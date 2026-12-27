@@ -1010,6 +1010,7916 @@
    ]
   },
   {
+   "number": 68,
+   "slug": "cops",
+   "name": "COPS",
+   "blurb": "COPS, the long-running ride-along reality series, from season 1 in 1989 through season 37. Episodes play in season and episode order and then loop.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": false,
+   "min_seconds": 600,
+   "max_seconds": 4000,
+   "title_prefix": "COPS: ",
+   "sources": [
+    {
+     "identifier": "cops-s-28-e-22-1080p-amazon-web-dl-dd-2.0-x-264-troll-hd",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "COPS/season 1/s01E10.mp4": [
+       [
+        1,
+        10
+       ],
+       "S01E10"
+      ],
+      "COPS/season 1/s01E11.mp4": [
+       [
+        1,
+        11
+       ],
+       "S01E11"
+      ],
+      "COPS/season 1/s01E12.mp4": [
+       [
+        1,
+        12
+       ],
+       "S01E12"
+      ],
+      "COPS/season 1/s01E13.mp4": [
+       [
+        1,
+        13
+       ],
+       "S01E13"
+      ],
+      "COPS/season 1/s01E14a.mp4": [
+       [
+        1,
+        14.1
+       ],
+       "S01E14, Part 1"
+      ],
+      "COPS/season 1/s01E14b.mp4": [
+       [
+        1,
+        14.2
+       ],
+       "S01E14, Part 2"
+      ],
+      "COPS/season 1/s01E3.mp4": [
+       [
+        1,
+        3
+       ],
+       "S01E03"
+      ],
+      "COPS/season 1/s01E4.mp4": [
+       [
+        1,
+        4
+       ],
+       "S01E04"
+      ],
+      "COPS/season 1/s01E5.mp4": [
+       [
+        1,
+        5
+       ],
+       "S01E05"
+      ],
+      "COPS/season 1/s01E6.mp4": [
+       [
+        1,
+        6
+       ],
+       "S01E06"
+      ],
+      "COPS/season 1/s01E7.mp4": [
+       [
+        1,
+        7
+       ],
+       "S01E07"
+      ],
+      "COPS/season 1/s01E8.mp4": [
+       [
+        1,
+        8
+       ],
+       "S01E08"
+      ],
+      "COPS/season 1/s01E9.mp4": [
+       [
+        1,
+        9
+       ],
+       "S01E09"
+      ],
+      "COPS/season 1/s1e01.mp4": [
+       [
+        1,
+        1
+       ],
+       "S01E01"
+      ],
+      "COPS/season 10/S10E10.mp4": [
+       [
+        10,
+        10
+       ],
+       "S10E10"
+      ],
+      "COPS/season 10/S10E14.mp4": [
+       [
+        10,
+        14
+       ],
+       "S10E14"
+      ],
+      "COPS/season 10/S10E15.mp4": [
+       [
+        10,
+        15
+       ],
+       "S10E15"
+      ],
+      "COPS/season 10/S10E16.mp4": [
+       [
+        10,
+        16
+       ],
+       "S10E16"
+      ],
+      "COPS/season 10/S10E17.mp4": [
+       [
+        10,
+        17
+       ],
+       "S10E17"
+      ],
+      "COPS/season 10/S10E2.mp4": [
+       [
+        10,
+        2
+       ],
+       "S10E02"
+      ],
+      "COPS/season 10/S10E22.mp4": [
+       [
+        10,
+        22
+       ],
+       "S10E22"
+      ],
+      "COPS/season 10/S10E26.mp4": [
+       [
+        10,
+        26
+       ],
+       "S10E26"
+      ],
+      "COPS/season 10/S10E27.mp4": [
+       [
+        10,
+        27
+       ],
+       "S10E27"
+      ],
+      "COPS/season 10/S10E28.mp4": [
+       [
+        10,
+        28
+       ],
+       "S10E28"
+      ],
+      "COPS/season 10/S10E3.mp4": [
+       [
+        10,
+        3
+       ],
+       "S10E03"
+      ],
+      "COPS/season 10/S10E30.mp4": [
+       [
+        10,
+        30
+       ],
+       "S10E30"
+      ],
+      "COPS/season 10/S10E31.mp4": [
+       [
+        10,
+        31
+       ],
+       "S10E31"
+      ],
+      "COPS/season 10/S10E32.mp4": [
+       [
+        10,
+        32
+       ],
+       "S10E32"
+      ],
+      "COPS/season 10/S10E33.mp4": [
+       [
+        10,
+        33
+       ],
+       "S10E33"
+      ],
+      "COPS/season 10/S10E34.mp4": [
+       [
+        10,
+        34
+       ],
+       "S10E34"
+      ],
+      "COPS/season 10/S10E35.mp4": [
+       [
+        10,
+        35
+       ],
+       "S10E35"
+      ],
+      "COPS/season 10/S10E36.mp4": [
+       [
+        10,
+        36
+       ],
+       "S10E36"
+      ],
+      "COPS/season 10/S10E4.mp4": [
+       [
+        10,
+        4
+       ],
+       "S10E04"
+      ],
+      "COPS/season 10/S10E7.mp4": [
+       [
+        10,
+        7
+       ],
+       "S10E07"
+      ],
+      "COPS/season 10/S10E8.mp4": [
+       [
+        10,
+        8
+       ],
+       "S10E08"
+      ],
+      "COPS/season 10/s10e18.mp4": [
+       [
+        10,
+        18
+       ],
+       "S10E18"
+      ],
+      "COPS/season 10/s10e19.mp4": [
+       [
+        10,
+        19
+       ],
+       "S10E19"
+      ],
+      "COPS/season 10/s10e20.mp4": [
+       [
+        10,
+        20
+       ],
+       "S10E20"
+      ],
+      "COPS/season 10/s10e21.mp4": [
+       [
+        10,
+        21
+       ],
+       "S10E21"
+      ],
+      "COPS/season 10/s10e6.mp4": [
+       [
+        10,
+        6
+       ],
+       "S10E06"
+      ],
+      "COPS/season 10/s10e9.mp4": [
+       [
+        10,
+        9
+       ],
+       "S10E09"
+      ],
+      "COPS/season 11/S11E10.mp4": [
+       [
+        11,
+        10
+       ],
+       "S11E10"
+      ],
+      "COPS/season 11/S11E11.mp4": [
+       [
+        11,
+        11
+       ],
+       "S11E11"
+      ],
+      "COPS/season 11/S11E12.mp4": [
+       [
+        11,
+        12
+       ],
+       "S11E12"
+      ],
+      "COPS/season 11/S11E13.mp4": [
+       [
+        11,
+        13
+       ],
+       "S11E13"
+      ],
+      "COPS/season 11/S11E15.mp4": [
+       [
+        11,
+        15
+       ],
+       "S11E15"
+      ],
+      "COPS/season 11/S11E16.mp4": [
+       [
+        11,
+        16
+       ],
+       "S11E16"
+      ],
+      "COPS/season 11/S11E17.mp4": [
+       [
+        11,
+        17
+       ],
+       "S11E17"
+      ],
+      "COPS/season 11/S11E18.mp4": [
+       [
+        11,
+        18
+       ],
+       "S11E18"
+      ],
+      "COPS/season 11/S11E19.mp4": [
+       [
+        11,
+        19
+       ],
+       "S11E19"
+      ],
+      "COPS/season 11/S11E2.mp4": [
+       [
+        11,
+        2
+       ],
+       "S11E02"
+      ],
+      "COPS/season 11/S11E21.mp4": [
+       [
+        11,
+        21
+       ],
+       "S11E21"
+      ],
+      "COPS/season 11/S11E22.mp4": [
+       [
+        11,
+        22
+       ],
+       "S11E22"
+      ],
+      "COPS/season 11/S11E23.mp4": [
+       [
+        11,
+        23
+       ],
+       "S11E23"
+      ],
+      "COPS/season 11/S11E25.mp4": [
+       [
+        11,
+        25
+       ],
+       "S11E25"
+      ],
+      "COPS/season 11/S11E27.mp4": [
+       [
+        11,
+        27
+       ],
+       "S11E27"
+      ],
+      "COPS/season 11/S11E29.mp4": [
+       [
+        11,
+        29
+       ],
+       "S11E29"
+      ],
+      "COPS/season 11/S11E3.mp4": [
+       [
+        11,
+        3
+       ],
+       "S11E03"
+      ],
+      "COPS/season 11/S11E30.mp4": [
+       [
+        11,
+        30
+       ],
+       "S11E30"
+      ],
+      "COPS/season 11/S11E31.mp4": [
+       [
+        11,
+        31
+       ],
+       "S11E31"
+      ],
+      "COPS/season 11/S11E32.mp4": [
+       [
+        11,
+        32
+       ],
+       "S11E32"
+      ],
+      "COPS/season 11/S11E4.mp4": [
+       [
+        11,
+        4
+       ],
+       "S11E04"
+      ],
+      "COPS/season 11/S11E7.mp4": [
+       [
+        11,
+        7
+       ],
+       "S11E07"
+      ],
+      "COPS/season 11/S11E9.mp4": [
+       [
+        11,
+        9
+       ],
+       "S11E09"
+      ],
+      "COPS/season 11/s11E6.mp4": [
+       [
+        11,
+        6
+       ],
+       "S11E06"
+      ],
+      "COPS/season 11/s11e1.mp4": [
+       [
+        11,
+        1
+       ],
+       "S11E01"
+      ],
+      "COPS/season 11/s11e20.mp4": [
+       [
+        11,
+        20
+       ],
+       "S11E20"
+      ],
+      "COPS/season 11/s11e24.mp4": [
+       [
+        11,
+        24
+       ],
+       "S11E24"
+      ],
+      "COPS/season 11/s11e28.mp4": [
+       [
+        11,
+        28
+       ],
+       "S11E28"
+      ],
+      "COPS/season 11/s11e33.mp4": [
+       [
+        11,
+        33
+       ],
+       "S11E33"
+      ],
+      "COPS/season 11/s11e34.mp4": [
+       [
+        11,
+        34
+       ],
+       "S11E34"
+      ],
+      "COPS/season 11/s11e35.mp4": [
+       [
+        11,
+        35
+       ],
+       "S11E35"
+      ],
+      "COPS/season 11/s11e36.mp4": [
+       [
+        11,
+        36
+       ],
+       "S11E36"
+      ],
+      "COPS/season 12/S12E1.mp4": [
+       [
+        12,
+        1
+       ],
+       "S12E01"
+      ],
+      "COPS/season 12/S12E10.mp4": [
+       [
+        12,
+        10
+       ],
+       "S12E10"
+      ],
+      "COPS/season 12/S12E11.mp4": [
+       [
+        12,
+        11
+       ],
+       "S12E11"
+      ],
+      "COPS/season 12/S12E12.mp4": [
+       [
+        12,
+        12
+       ],
+       "S12E12"
+      ],
+      "COPS/season 12/S12E13.mp4": [
+       [
+        12,
+        13
+       ],
+       "S12E13"
+      ],
+      "COPS/season 12/S12E14.mp4": [
+       [
+        12,
+        14
+       ],
+       "S12E14"
+      ],
+      "COPS/season 12/S12E15.mp4": [
+       [
+        12,
+        15
+       ],
+       "S12E15"
+      ],
+      "COPS/season 12/S12E16.mp4": [
+       [
+        12,
+        16
+       ],
+       "S12E16"
+      ],
+      "COPS/season 12/S12E17.mp4": [
+       [
+        12,
+        17
+       ],
+       "S12E17"
+      ],
+      "COPS/season 12/S12E18.mp4": [
+       [
+        12,
+        18
+       ],
+       "S12E18"
+      ],
+      "COPS/season 12/S12E19.mp4": [
+       [
+        12,
+        19
+       ],
+       "S12E19"
+      ],
+      "COPS/season 12/S12E20.mp4": [
+       [
+        12,
+        20
+       ],
+       "S12E20"
+      ],
+      "COPS/season 12/S12E21.mp4": [
+       [
+        12,
+        21
+       ],
+       "S12E21"
+      ],
+      "COPS/season 12/S12E22.mp4": [
+       [
+        12,
+        22
+       ],
+       "S12E22"
+      ],
+      "COPS/season 12/S12E23.mp4": [
+       [
+        12,
+        23
+       ],
+       "S12E23"
+      ],
+      "COPS/season 12/S12E24.mp4": [
+       [
+        12,
+        24
+       ],
+       "S12E24"
+      ],
+      "COPS/season 12/S12E25.mp4": [
+       [
+        12,
+        25
+       ],
+       "S12E25"
+      ],
+      "COPS/season 12/S12E26.mp4": [
+       [
+        12,
+        26
+       ],
+       "S12E26"
+      ],
+      "COPS/season 12/S12E27.mp4": [
+       [
+        12,
+        27
+       ],
+       "S12E27"
+      ],
+      "COPS/season 12/S12E28.mp4": [
+       [
+        12,
+        28
+       ],
+       "S12E28"
+      ],
+      "COPS/season 12/S12E29.mp4": [
+       [
+        12,
+        29
+       ],
+       "S12E29"
+      ],
+      "COPS/season 12/S12E3.mp4": [
+       [
+        12,
+        3
+       ],
+       "S12E03"
+      ],
+      "COPS/season 12/S12E30.mp4": [
+       [
+        12,
+        30
+       ],
+       "S12E30"
+      ],
+      "COPS/season 12/S12E31.mp4": [
+       [
+        12,
+        31
+       ],
+       "S12E31"
+      ],
+      "COPS/season 12/S12E32.mp4": [
+       [
+        12,
+        32
+       ],
+       "S12E32"
+      ],
+      "COPS/season 12/S12E33.mp4": [
+       [
+        12,
+        33
+       ],
+       "S12E33"
+      ],
+      "COPS/season 12/S12E35.mp4": [
+       [
+        12,
+        35
+       ],
+       "S12E35"
+      ],
+      "COPS/season 12/S12E36.mp4": [
+       [
+        12,
+        36
+       ],
+       "S12E36"
+      ],
+      "COPS/season 12/S12E4.mp4": [
+       [
+        12,
+        4
+       ],
+       "S12E04"
+      ],
+      "COPS/season 12/S12E5.mp4": [
+       [
+        12,
+        5
+       ],
+       "S12E05"
+      ],
+      "COPS/season 12/S12E6.mp4": [
+       [
+        12,
+        6
+       ],
+       "S12E06"
+      ],
+      "COPS/season 12/S12E7.mp4": [
+       [
+        12,
+        7
+       ],
+       "S12E07"
+      ],
+      "COPS/season 12/S12E8.mp4": [
+       [
+        12,
+        8
+       ],
+       "S12E08"
+      ],
+      "COPS/season 12/S12E9.mp4": [
+       [
+        12,
+        9
+       ],
+       "S12E09"
+      ],
+      "COPS/season 13/S13E1.mp4": [
+       [
+        13,
+        1
+       ],
+       "S13E01"
+      ],
+      "COPS/season 13/S13E11.mp4": [
+       [
+        13,
+        11
+       ],
+       "S13E11"
+      ],
+      "COPS/season 13/S13E13.mp4": [
+       [
+        13,
+        13
+       ],
+       "S13E13"
+      ],
+      "COPS/season 13/S13E14.mp4": [
+       [
+        13,
+        14
+       ],
+       "S13E14"
+      ],
+      "COPS/season 13/S13E15.mp4": [
+       [
+        13,
+        15
+       ],
+       "S13E15"
+      ],
+      "COPS/season 13/S13E16.mp4": [
+       [
+        13,
+        16
+       ],
+       "S13E16"
+      ],
+      "COPS/season 13/S13E17.mp4": [
+       [
+        13,
+        17
+       ],
+       "S13E17"
+      ],
+      "COPS/season 13/S13E18.mp4": [
+       [
+        13,
+        18
+       ],
+       "S13E18"
+      ],
+      "COPS/season 13/S13E19.mp4": [
+       [
+        13,
+        19
+       ],
+       "S13E19"
+      ],
+      "COPS/season 13/S13E2.mp4": [
+       [
+        13,
+        2
+       ],
+       "S13E02"
+      ],
+      "COPS/season 13/S13E20.mp4": [
+       [
+        13,
+        20
+       ],
+       "S13E20"
+      ],
+      "COPS/season 13/S13E21.mp4": [
+       [
+        13,
+        21
+       ],
+       "S13E21"
+      ],
+      "COPS/season 13/S13E22.mp4": [
+       [
+        13,
+        22
+       ],
+       "S13E22"
+      ],
+      "COPS/season 13/S13E23.mp4": [
+       [
+        13,
+        23
+       ],
+       "S13E23"
+      ],
+      "COPS/season 13/S13E24.mp4": [
+       [
+        13,
+        24
+       ],
+       "S13E24"
+      ],
+      "COPS/season 13/S13E25.mp4": [
+       [
+        13,
+        25
+       ],
+       "S13E25"
+      ],
+      "COPS/season 13/S13E26.mp4": [
+       [
+        13,
+        26
+       ],
+       "S13E26"
+      ],
+      "COPS/season 13/S13E27.mp4": [
+       [
+        13,
+        27
+       ],
+       "S13E27"
+      ],
+      "COPS/season 13/S13E28.mp4": [
+       [
+        13,
+        28
+       ],
+       "S13E28"
+      ],
+      "COPS/season 13/S13E3.mp4": [
+       [
+        13,
+        3
+       ],
+       "S13E03"
+      ],
+      "COPS/season 13/S13E30.mp4": [
+       [
+        13,
+        30
+       ],
+       "S13E30"
+      ],
+      "COPS/season 13/S13E31.mp4": [
+       [
+        13,
+        31
+       ],
+       "S13E31"
+      ],
+      "COPS/season 13/S13E32.mp4": [
+       [
+        13,
+        32
+       ],
+       "S13E32"
+      ],
+      "COPS/season 13/S13E33.mp4": [
+       [
+        13,
+        33
+       ],
+       "S13E33"
+      ],
+      "COPS/season 13/S13E34.mp4": [
+       [
+        13,
+        34
+       ],
+       "S13E34"
+      ],
+      "COPS/season 13/S13E35.mp4": [
+       [
+        13,
+        35
+       ],
+       "S13E35"
+      ],
+      "COPS/season 13/S13E36.mp4": [
+       [
+        13,
+        36
+       ],
+       "S13E36"
+      ],
+      "COPS/season 13/S13E5.mp4": [
+       [
+        13,
+        5
+       ],
+       "S13E05"
+      ],
+      "COPS/season 13/S13E6.mp4": [
+       [
+        13,
+        6
+       ],
+       "S13E06"
+      ],
+      "COPS/season 13/S13E7.mp4": [
+       [
+        13,
+        7
+       ],
+       "S13E07"
+      ],
+      "COPS/season 13/S13E8.mp4": [
+       [
+        13,
+        8
+       ],
+       "S13E08"
+      ],
+      "COPS/season 13/s13E12.mp4": [
+       [
+        13,
+        12
+       ],
+       "S13E12"
+      ],
+      "COPS/season 13/s13e10.mp4": [
+       [
+        13,
+        10
+       ],
+       "S13E10"
+      ],
+      "COPS/season 13/s13e29.mp4": [
+       [
+        13,
+        29
+       ],
+       "S13E29"
+      ],
+      "COPS/season 13/s13e37.mp4": [
+       [
+        13,
+        37
+       ],
+       "S13E37"
+      ],
+      "COPS/season 13/s13e38.mp4": [
+       [
+        13,
+        38
+       ],
+       "S13E38"
+      ],
+      "COPS/season 13/s13e39.mp4": [
+       [
+        13,
+        39
+       ],
+       "S13E39"
+      ],
+      "COPS/season 13/s13e4.mp4": [
+       [
+        13,
+        4
+       ],
+       "S13E04"
+      ],
+      "COPS/season 13/s13e40.mp4": [
+       [
+        13,
+        40
+       ],
+       "S13E40"
+      ],
+      "COPS/season 13/s13e9.mp4": [
+       [
+        13,
+        9
+       ],
+       "S13E09"
+      ],
+      "COPS/season 14/S14E1.mp4": [
+       [
+        14,
+        1
+       ],
+       "S14E01"
+      ],
+      "COPS/season 14/S14E10.mp4": [
+       [
+        14,
+        10
+       ],
+       "S14E10"
+      ],
+      "COPS/season 14/S14E11.mp4": [
+       [
+        14,
+        11
+       ],
+       "S14E11"
+      ],
+      "COPS/season 14/S14E12.mp4": [
+       [
+        14,
+        12
+       ],
+       "S14E12"
+      ],
+      "COPS/season 14/S14E13.mp4": [
+       [
+        14,
+        13
+       ],
+       "S14E13"
+      ],
+      "COPS/season 14/S14E14.mp4": [
+       [
+        14,
+        14
+       ],
+       "S14E14"
+      ],
+      "COPS/season 14/S14E15.mp4": [
+       [
+        14,
+        15
+       ],
+       "S14E15"
+      ],
+      "COPS/season 14/S14E16.mp4": [
+       [
+        14,
+        16
+       ],
+       "S14E16"
+      ],
+      "COPS/season 14/S14E17.mp4": [
+       [
+        14,
+        17
+       ],
+       "S14E17"
+      ],
+      "COPS/season 14/S14E18.mp4": [
+       [
+        14,
+        18
+       ],
+       "S14E18"
+      ],
+      "COPS/season 14/S14E19.mp4": [
+       [
+        14,
+        19
+       ],
+       "S14E19"
+      ],
+      "COPS/season 14/S14E2.mp4": [
+       [
+        14,
+        2
+       ],
+       "S14E02"
+      ],
+      "COPS/season 14/S14E20.mp4": [
+       [
+        14,
+        20
+       ],
+       "S14E20"
+      ],
+      "COPS/season 14/S14E21.mp4": [
+       [
+        14,
+        21
+       ],
+       "S14E21"
+      ],
+      "COPS/season 14/S14E22.mp4": [
+       [
+        14,
+        22
+       ],
+       "S14E22"
+      ],
+      "COPS/season 14/S14E23.mp4": [
+       [
+        14,
+        23
+       ],
+       "S14E23"
+      ],
+      "COPS/season 14/S14E24.mp4": [
+       [
+        14,
+        24
+       ],
+       "S14E24"
+      ],
+      "COPS/season 14/S14E26.mp4": [
+       [
+        14,
+        26
+       ],
+       "S14E26"
+      ],
+      "COPS/season 14/S14E27.mp4": [
+       [
+        14,
+        27
+       ],
+       "S14E27"
+      ],
+      "COPS/season 14/S14E28.mp4": [
+       [
+        14,
+        28
+       ],
+       "S14E28"
+      ],
+      "COPS/season 14/S14E29.mp4": [
+       [
+        14,
+        29
+       ],
+       "S14E29"
+      ],
+      "COPS/season 14/S14E3.mp4": [
+       [
+        14,
+        3
+       ],
+       "S14E03"
+      ],
+      "COPS/season 14/S14E30.mp4": [
+       [
+        14,
+        30
+       ],
+       "S14E30"
+      ],
+      "COPS/season 14/S14E31.mp4": [
+       [
+        14,
+        31
+       ],
+       "S14E31"
+      ],
+      "COPS/season 14/S14E32.mp4": [
+       [
+        14,
+        32
+       ],
+       "S14E32"
+      ],
+      "COPS/season 14/S14E33.mp4": [
+       [
+        14,
+        33
+       ],
+       "S14E33"
+      ],
+      "COPS/season 14/S14E34.mp4": [
+       [
+        14,
+        34
+       ],
+       "S14E34"
+      ],
+      "COPS/season 14/S14E35.mp4": [
+       [
+        14,
+        35
+       ],
+       "S14E35"
+      ],
+      "COPS/season 14/S14E36.mp4": [
+       [
+        14,
+        36
+       ],
+       "S14E36"
+      ],
+      "COPS/season 14/S14E4.mp4": [
+       [
+        14,
+        4
+       ],
+       "S14E04"
+      ],
+      "COPS/season 14/S14E5.mp4": [
+       [
+        14,
+        5
+       ],
+       "S14E05"
+      ],
+      "COPS/season 14/S14E6.mp4": [
+       [
+        14,
+        6
+       ],
+       "S14E06"
+      ],
+      "COPS/season 14/S14E7.mp4": [
+       [
+        14,
+        7
+       ],
+       "S14E07"
+      ],
+      "COPS/season 14/S14E8.mp4": [
+       [
+        14,
+        8
+       ],
+       "S14E08"
+      ],
+      "COPS/season 14/S14E9.mp4": [
+       [
+        14,
+        9
+       ],
+       "S14E09"
+      ],
+      "COPS/season 14/s14E25.mp4": [
+       [
+        14,
+        25
+       ],
+       "S14E25"
+      ],
+      "COPS/season 15/S15E1.mp4": [
+       [
+        15,
+        1
+       ],
+       "S15E01"
+      ],
+      "COPS/season 15/S15E10.mp4": [
+       [
+        15,
+        10
+       ],
+       "S15E10"
+      ],
+      "COPS/season 15/S15E11.mp4": [
+       [
+        15,
+        11
+       ],
+       "S15E11"
+      ],
+      "COPS/season 15/S15E12.mp4": [
+       [
+        15,
+        12
+       ],
+       "S15E12"
+      ],
+      "COPS/season 15/S15E13.mp4": [
+       [
+        15,
+        13
+       ],
+       "S15E13"
+      ],
+      "COPS/season 15/S15E14.mp4": [
+       [
+        15,
+        14
+       ],
+       "S15E14"
+      ],
+      "COPS/season 15/S15E15.mp4": [
+       [
+        15,
+        15
+       ],
+       "S15E15"
+      ],
+      "COPS/season 15/S15E16.mp4": [
+       [
+        15,
+        16
+       ],
+       "S15E16"
+      ],
+      "COPS/season 15/S15E19.mp4": [
+       [
+        15,
+        19
+       ],
+       "S15E19"
+      ],
+      "COPS/season 15/S15E2.mp4": [
+       [
+        15,
+        2
+       ],
+       "S15E02"
+      ],
+      "COPS/season 15/S15E28.mp4": [
+       [
+        15,
+        28
+       ],
+       "S15E28"
+      ],
+      "COPS/season 15/S15E29.mp4": [
+       [
+        15,
+        29
+       ],
+       "S15E29"
+      ],
+      "COPS/season 15/S15E3.mp4": [
+       [
+        15,
+        3
+       ],
+       "S15E03"
+      ],
+      "COPS/season 15/S15E31.mp4": [
+       [
+        15,
+        31
+       ],
+       "S15E31"
+      ],
+      "COPS/season 15/S15E4.mp4": [
+       [
+        15,
+        4
+       ],
+       "S15E04"
+      ],
+      "COPS/season 15/S15E5.mp4": [
+       [
+        15,
+        5
+       ],
+       "S15E05"
+      ],
+      "COPS/season 15/S15E6.mp4": [
+       [
+        15,
+        6
+       ],
+       "S15E06"
+      ],
+      "COPS/season 15/S15E7.mp4": [
+       [
+        15,
+        7
+       ],
+       "S15E07"
+      ],
+      "COPS/season 15/S15E8.mp4": [
+       [
+        15,
+        8
+       ],
+       "S15E08"
+      ],
+      "COPS/season 15/S15E9.mp4": [
+       [
+        15,
+        9
+       ],
+       "S15E09"
+      ],
+      "COPS/season 15/s15e17.mp4": [
+       [
+        15,
+        17
+       ],
+       "S15E17"
+      ],
+      "COPS/season 15/s15e18.mp4": [
+       [
+        15,
+        18
+       ],
+       "S15E18"
+      ],
+      "COPS/season 15/s15e20.mp4": [
+       [
+        15,
+        20
+       ],
+       "S15E20"
+      ],
+      "COPS/season 15/s15e21.mp4": [
+       [
+        15,
+        21
+       ],
+       "S15E21"
+      ],
+      "COPS/season 15/s15e22.mp4": [
+       [
+        15,
+        22
+       ],
+       "S15E22"
+      ],
+      "COPS/season 15/s15e23.mp4": [
+       [
+        15,
+        23
+       ],
+       "S15E23"
+      ],
+      "COPS/season 15/s15e24.mp4": [
+       [
+        15,
+        24
+       ],
+       "S15E24"
+      ],
+      "COPS/season 15/s15e25.mp4": [
+       [
+        15,
+        25
+       ],
+       "S15E25"
+      ],
+      "COPS/season 15/s15e26.mp4": [
+       [
+        15,
+        26
+       ],
+       "S15E26"
+      ],
+      "COPS/season 15/s15e27.mp4": [
+       [
+        15,
+        27
+       ],
+       "S15E27"
+      ],
+      "COPS/season 15/s15e30.mp4": [
+       [
+        15,
+        30
+       ],
+       "S15E30"
+      ],
+      "COPS/season 15/s15e32.mp4": [
+       [
+        15,
+        32
+       ],
+       "S15E32"
+      ],
+      "COPS/season 15/s15e33.mp4": [
+       [
+        15,
+        33
+       ],
+       "S15E33"
+      ],
+      "COPS/season 15/s15e34.mp4": [
+       [
+        15,
+        34
+       ],
+       "S15E34"
+      ],
+      "COPS/season 15/s15e35.mp4": [
+       [
+        15,
+        35
+       ],
+       "S15E35"
+      ],
+      "COPS/season 15/s15e36.mp4": [
+       [
+        15,
+        36
+       ],
+       "S15E36"
+      ],
+      "COPS/season 16/S16E1.mp4": [
+       [
+        16,
+        1
+       ],
+       "S16E01"
+      ],
+      "COPS/season 16/S16E2.mp4": [
+       [
+        16,
+        2
+       ],
+       "S16E02"
+      ],
+      "COPS/season 16/s16e10.mp4": [
+       [
+        16,
+        10
+       ],
+       "S16E10"
+      ],
+      "COPS/season 16/s16e11.mp4": [
+       [
+        16,
+        11
+       ],
+       "S16E11"
+      ],
+      "COPS/season 16/s16e12.mp4": [
+       [
+        16,
+        12
+       ],
+       "S16E12"
+      ],
+      "COPS/season 16/s16e13.mp4": [
+       [
+        16,
+        13
+       ],
+       "S16E13"
+      ],
+      "COPS/season 16/s16e14.mp4": [
+       [
+        16,
+        14
+       ],
+       "S16E14"
+      ],
+      "COPS/season 16/s16e15.mp4": [
+       [
+        16,
+        15
+       ],
+       "S16E15"
+      ],
+      "COPS/season 16/s16e16.mp4": [
+       [
+        16,
+        16
+       ],
+       "S16E16"
+      ],
+      "COPS/season 16/s16e17.mp4": [
+       [
+        16,
+        17
+       ],
+       "S16E17"
+      ],
+      "COPS/season 16/s16e18.mp4": [
+       [
+        16,
+        18
+       ],
+       "S16E18"
+      ],
+      "COPS/season 16/s16e19.mp4": [
+       [
+        16,
+        19
+       ],
+       "S16E19"
+      ],
+      "COPS/season 16/s16e20.mp4": [
+       [
+        16,
+        20
+       ],
+       "S16E20"
+      ],
+      "COPS/season 16/s16e21.mp4": [
+       [
+        16,
+        21
+       ],
+       "S16E21"
+      ],
+      "COPS/season 16/s16e22.mp4": [
+       [
+        16,
+        22
+       ],
+       "S16E22"
+      ],
+      "COPS/season 16/s16e23.mp4": [
+       [
+        16,
+        23
+       ],
+       "S16E23"
+      ],
+      "COPS/season 16/s16e24.mp4": [
+       [
+        16,
+        24
+       ],
+       "S16E24"
+      ],
+      "COPS/season 16/s16e25.mp4": [
+       [
+        16,
+        25
+       ],
+       "S16E25"
+      ],
+      "COPS/season 16/s16e26.mp4": [
+       [
+        16,
+        26
+       ],
+       "S16E26"
+      ],
+      "COPS/season 16/s16e27.mp4": [
+       [
+        16,
+        27
+       ],
+       "S16E27"
+      ],
+      "COPS/season 16/s16e28.mp4": [
+       [
+        16,
+        28
+       ],
+       "S16E28"
+      ],
+      "COPS/season 16/s16e29.mp4": [
+       [
+        16,
+        29
+       ],
+       "S16E29"
+      ],
+      "COPS/season 16/s16e3.mp4": [
+       [
+        16,
+        3
+       ],
+       "S16E03"
+      ],
+      "COPS/season 16/s16e30.mp4": [
+       [
+        16,
+        30
+       ],
+       "S16E30"
+      ],
+      "COPS/season 16/s16e31.mp4": [
+       [
+        16,
+        31
+       ],
+       "S16E31"
+      ],
+      "COPS/season 16/s16e32.mp4": [
+       [
+        16,
+        32
+       ],
+       "S16E32"
+      ],
+      "COPS/season 16/s16e33.mp4": [
+       [
+        16,
+        33
+       ],
+       "S16E33"
+      ],
+      "COPS/season 16/s16e34.mp4": [
+       [
+        16,
+        34
+       ],
+       "S16E34"
+      ],
+      "COPS/season 16/s16e35.mp4": [
+       [
+        16,
+        35
+       ],
+       "S16E35"
+      ],
+      "COPS/season 16/s16e36.mp4": [
+       [
+        16,
+        36
+       ],
+       "S16E36"
+      ],
+      "COPS/season 16/s16e37a.mp4": [
+       [
+        16,
+        37.1
+       ],
+       "S16E37, Part 1"
+      ],
+      "COPS/season 16/s16e37b.mp4": [
+       [
+        16,
+        37.2
+       ],
+       "S16E37, Part 2"
+      ],
+      "COPS/season 16/s16e4.mp4": [
+       [
+        16,
+        4
+       ],
+       "S16E04"
+      ],
+      "COPS/season 16/s16e5.mp4": [
+       [
+        16,
+        5
+       ],
+       "S16E05"
+      ],
+      "COPS/season 16/s16e6.mp4": [
+       [
+        16,
+        6
+       ],
+       "S16E06"
+      ],
+      "COPS/season 16/s16e7.mp4": [
+       [
+        16,
+        7
+       ],
+       "S16E07"
+      ],
+      "COPS/season 16/s16e8.mp4": [
+       [
+        16,
+        8
+       ],
+       "S16E08"
+      ],
+      "COPS/season 16/s16e9.mp4": [
+       [
+        16,
+        9
+       ],
+       "S16E09"
+      ],
+      "COPS/season 17/S17E12.mp4": [
+       [
+        17,
+        12
+       ],
+       "S17E12"
+      ],
+      "COPS/season 17/S17E13.mp4": [
+       [
+        17,
+        13
+       ],
+       "S17E13"
+      ],
+      "COPS/season 17/S17E15.mp4": [
+       [
+        17,
+        15
+       ],
+       "S17E15"
+      ],
+      "COPS/season 17/S17E16.mp4": [
+       [
+        17,
+        16
+       ],
+       "S17E16"
+      ],
+      "COPS/season 17/S17E17.mp4": [
+       [
+        17,
+        17
+       ],
+       "S17E17"
+      ],
+      "COPS/season 17/S17E4.mp4": [
+       [
+        17,
+        4
+       ],
+       "S17E04"
+      ],
+      "COPS/season 17/S17E5.mp4": [
+       [
+        17,
+        5
+       ],
+       "S17E05"
+      ],
+      "COPS/season 17/S17E7.mp4": [
+       [
+        17,
+        7
+       ],
+       "S17E07"
+      ],
+      "COPS/season 17/s17e1.mp4": [
+       [
+        17,
+        1
+       ],
+       "S17E01"
+      ],
+      "COPS/season 17/s17e10.mp4": [
+       [
+        17,
+        10
+       ],
+       "S17E10"
+      ],
+      "COPS/season 17/s17e11.mp4": [
+       [
+        17,
+        11
+       ],
+       "S17E11"
+      ],
+      "COPS/season 17/s17e18.mp4": [
+       [
+        17,
+        18
+       ],
+       "S17E18"
+      ],
+      "COPS/season 17/s17e19.mp4": [
+       [
+        17,
+        19
+       ],
+       "S17E19"
+      ],
+      "COPS/season 17/s17e2.mp4": [
+       [
+        17,
+        2
+       ],
+       "S17E02"
+      ],
+      "COPS/season 17/s17e20.mp4": [
+       [
+        17,
+        20
+       ],
+       "S17E20"
+      ],
+      "COPS/season 17/s17e21.mp4": [
+       [
+        17,
+        21
+       ],
+       "S17E21"
+      ],
+      "COPS/season 17/s17e22.mp4": [
+       [
+        17,
+        22
+       ],
+       "S17E22"
+      ],
+      "COPS/season 17/s17e23.mp4": [
+       [
+        17,
+        23
+       ],
+       "S17E23"
+      ],
+      "COPS/season 17/s17e25.mp4": [
+       [
+        17,
+        25
+       ],
+       "S17E25"
+      ],
+      "COPS/season 17/s17e26.mp4": [
+       [
+        17,
+        26
+       ],
+       "S17E26"
+      ],
+      "COPS/season 17/s17e27.mp4": [
+       [
+        17,
+        27
+       ],
+       "S17E27"
+      ],
+      "COPS/season 17/s17e28.mp4": [
+       [
+        17,
+        28
+       ],
+       "S17E28"
+      ],
+      "COPS/season 17/s17e29.mp4": [
+       [
+        17,
+        29
+       ],
+       "S17E29"
+      ],
+      "COPS/season 17/s17e3.mp4": [
+       [
+        17,
+        3
+       ],
+       "S17E03"
+      ],
+      "COPS/season 17/s17e30.mp4": [
+       [
+        17,
+        30
+       ],
+       "S17E30"
+      ],
+      "COPS/season 17/s17e31.mp4": [
+       [
+        17,
+        31
+       ],
+       "S17E31"
+      ],
+      "COPS/season 17/s17e32.mp4": [
+       [
+        17,
+        32
+       ],
+       "S17E32"
+      ],
+      "COPS/season 17/s17e33.mp4": [
+       [
+        17,
+        33
+       ],
+       "S17E33"
+      ],
+      "COPS/season 17/s17e34.mp4": [
+       [
+        17,
+        34
+       ],
+       "S17E34"
+      ],
+      "COPS/season 17/s17e35.mp4": [
+       [
+        17,
+        35
+       ],
+       "S17E35"
+      ],
+      "COPS/season 17/s17e36.mp4": [
+       [
+        17,
+        36
+       ],
+       "S17E36"
+      ],
+      "COPS/season 17/s17e6.mp4": [
+       [
+        17,
+        6
+       ],
+       "S17E06"
+      ],
+      "COPS/season 17/s17e8.mp4": [
+       [
+        17,
+        8
+       ],
+       "S17E08"
+      ],
+      "COPS/season 17/s17e9.mp4": [
+       [
+        17,
+        9
+       ],
+       "S17E09"
+      ],
+      "COPS/season 18/S18E1.mp4": [
+       [
+        18,
+        1
+       ],
+       "S18E01"
+      ],
+      "COPS/season 18/S18E10.mp4": [
+       [
+        18,
+        10
+       ],
+       "S18E10"
+      ],
+      "COPS/season 18/S18E11.mp4": [
+       [
+        18,
+        11
+       ],
+       "S18E11"
+      ],
+      "COPS/season 18/S18E12.mp4": [
+       [
+        18,
+        12
+       ],
+       "S18E12"
+      ],
+      "COPS/season 18/S18E13.mp4": [
+       [
+        18,
+        13
+       ],
+       "S18E13"
+      ],
+      "COPS/season 18/S18E14.mp4": [
+       [
+        18,
+        14
+       ],
+       "S18E14"
+      ],
+      "COPS/season 18/S18E15.mp4": [
+       [
+        18,
+        15
+       ],
+       "S18E15"
+      ],
+      "COPS/season 18/S18E16.mp4": [
+       [
+        18,
+        16
+       ],
+       "S18E16"
+      ],
+      "COPS/season 18/S18E17.mp4": [
+       [
+        18,
+        17
+       ],
+       "S18E17"
+      ],
+      "COPS/season 18/S18E18.mp4": [
+       [
+        18,
+        18
+       ],
+       "S18E18"
+      ],
+      "COPS/season 18/S18E2.mp4": [
+       [
+        18,
+        2
+       ],
+       "S18E02"
+      ],
+      "COPS/season 18/S18E26.mp4": [
+       [
+        18,
+        26
+       ],
+       "S18E26"
+      ],
+      "COPS/season 18/S18E29.mp4": [
+       [
+        18,
+        29
+       ],
+       "S18E29"
+      ],
+      "COPS/season 18/S18E3.mp4": [
+       [
+        18,
+        3
+       ],
+       "S18E03"
+      ],
+      "COPS/season 18/S18E31.mp4": [
+       [
+        18,
+        31
+       ],
+       "S18E31"
+      ],
+      "COPS/season 18/S18E33.mp4": [
+       [
+        18,
+        33
+       ],
+       "S18E33"
+      ],
+      "COPS/season 18/S18E6.mp4": [
+       [
+        18,
+        6
+       ],
+       "S18E06"
+      ],
+      "COPS/season 18/S18E7.mp4": [
+       [
+        18,
+        7
+       ],
+       "S18E07"
+      ],
+      "COPS/season 18/S18E8.mp4": [
+       [
+        18,
+        8
+       ],
+       "S18E08"
+      ],
+      "COPS/season 18/s18e19.mp4": [
+       [
+        18,
+        19
+       ],
+       "S18E19"
+      ],
+      "COPS/season 18/s18e20.mp4": [
+       [
+        18,
+        20
+       ],
+       "S18E20"
+      ],
+      "COPS/season 18/s18e21.mp4": [
+       [
+        18,
+        21
+       ],
+       "S18E21"
+      ],
+      "COPS/season 18/s18e22.mp4": [
+       [
+        18,
+        22
+       ],
+       "S18E22"
+      ],
+      "COPS/season 18/s18e23.mp4": [
+       [
+        18,
+        23
+       ],
+       "S18E23"
+      ],
+      "COPS/season 18/s18e24.mp4": [
+       [
+        18,
+        24
+       ],
+       "S18E24"
+      ],
+      "COPS/season 18/s18e25.mp4": [
+       [
+        18,
+        25
+       ],
+       "S18E25"
+      ],
+      "COPS/season 18/s18e27.mp4": [
+       [
+        18,
+        27
+       ],
+       "S18E27"
+      ],
+      "COPS/season 18/s18e28.mp4": [
+       [
+        18,
+        28
+       ],
+       "S18E28"
+      ],
+      "COPS/season 18/s18e30.mp4": [
+       [
+        18,
+        30
+       ],
+       "S18E30"
+      ],
+      "COPS/season 18/s18e32.mp4": [
+       [
+        18,
+        32
+       ],
+       "S18E32"
+      ],
+      "COPS/season 18/s18e34.mp4": [
+       [
+        18,
+        34
+       ],
+       "S18E34"
+      ],
+      "COPS/season 18/s18e35.mp4": [
+       [
+        18,
+        35
+       ],
+       "S18E35"
+      ],
+      "COPS/season 18/s18e36.mp4": [
+       [
+        18,
+        36
+       ],
+       "S18E36"
+      ],
+      "COPS/season 18/s18e5.mp4": [
+       [
+        18,
+        5
+       ],
+       "S18E05"
+      ],
+      "COPS/season 18/s18e9.mp4": [
+       [
+        18,
+        9
+       ],
+       "S18E09"
+      ],
+      "COPS/season 19/S19E19.mp4": [
+       [
+        19,
+        19
+       ],
+       "S19E19"
+      ],
+      "COPS/season 19/S19E26.mp4": [
+       [
+        19,
+        26
+       ],
+       "S19E26"
+      ],
+      "COPS/season 19/S19E27.mp4": [
+       [
+        19,
+        27
+       ],
+       "S19E27"
+      ],
+      "COPS/season 19/S19E28.mp4": [
+       [
+        19,
+        28
+       ],
+       "S19E28"
+      ],
+      "COPS/season 19/S19E29.mp4": [
+       [
+        19,
+        29
+       ],
+       "S19E29"
+      ],
+      "COPS/season 19/S19E30.mp4": [
+       [
+        19,
+        30
+       ],
+       "S19E30"
+      ],
+      "COPS/season 19/S19E32.mp4": [
+       [
+        19,
+        32
+       ],
+       "S19E32"
+      ],
+      "COPS/season 19/S19E33.mp4": [
+       [
+        19,
+        33
+       ],
+       "S19E33"
+      ],
+      "COPS/season 19/S19E34.mp4": [
+       [
+        19,
+        34
+       ],
+       "S19E34"
+      ],
+      "COPS/season 19/S19E35.mp4": [
+       [
+        19,
+        35
+       ],
+       "S19E35"
+      ],
+      "COPS/season 19/S19E36.mp4": [
+       [
+        19,
+        36
+       ],
+       "S19E36"
+      ],
+      "COPS/season 19/S19E9.mp4": [
+       [
+        19,
+        9
+       ],
+       "S19E09"
+      ],
+      "COPS/season 19/S19e8.mp4": [
+       [
+        19,
+        8
+       ],
+       "S19E08"
+      ],
+      "COPS/season 19/s19e1.mp4": [
+       [
+        19,
+        1
+       ],
+       "S19E01"
+      ],
+      "COPS/season 19/s19e10.mp4": [
+       [
+        19,
+        10
+       ],
+       "S19E10"
+      ],
+      "COPS/season 19/s19e11.mp4": [
+       [
+        19,
+        11
+       ],
+       "S19E11"
+      ],
+      "COPS/season 19/s19e12.mp4": [
+       [
+        19,
+        12
+       ],
+       "S19E12"
+      ],
+      "COPS/season 19/s19e13.mp4": [
+       [
+        19,
+        13
+       ],
+       "S19E13"
+      ],
+      "COPS/season 19/s19e14.mp4": [
+       [
+        19,
+        14
+       ],
+       "S19E14"
+      ],
+      "COPS/season 19/s19e15.mp4": [
+       [
+        19,
+        15
+       ],
+       "S19E15"
+      ],
+      "COPS/season 19/s19e16.mp4": [
+       [
+        19,
+        16
+       ],
+       "S19E16"
+      ],
+      "COPS/season 19/s19e17.mp4": [
+       [
+        19,
+        17
+       ],
+       "S19E17"
+      ],
+      "COPS/season 19/s19e18.mp4": [
+       [
+        19,
+        18
+       ],
+       "S19E18"
+      ],
+      "COPS/season 19/s19e2.mp4": [
+       [
+        19,
+        2
+       ],
+       "S19E02"
+      ],
+      "COPS/season 19/s19e20.mp4": [
+       [
+        19,
+        20
+       ],
+       "S19E20"
+      ],
+      "COPS/season 19/s19e21.mp4": [
+       [
+        19,
+        21
+       ],
+       "S19E21"
+      ],
+      "COPS/season 19/s19e22.mp4": [
+       [
+        19,
+        22
+       ],
+       "S19E22"
+      ],
+      "COPS/season 19/s19e23.mp4": [
+       [
+        19,
+        23
+       ],
+       "S19E23"
+      ],
+      "COPS/season 19/s19e24.mp4": [
+       [
+        19,
+        24
+       ],
+       "S19E24"
+      ],
+      "COPS/season 19/s19e3.mp4": [
+       [
+        19,
+        3
+       ],
+       "S19E03"
+      ],
+      "COPS/season 19/s19e31.mp4": [
+       [
+        19,
+        31
+       ],
+       "S19E31"
+      ],
+      "COPS/season 19/s19e4.mp4": [
+       [
+        19,
+        4
+       ],
+       "S19E04"
+      ],
+      "COPS/season 19/s19e5.mp4": [
+       [
+        19,
+        5
+       ],
+       "S19E05"
+      ],
+      "COPS/season 19/s19e6.mp4": [
+       [
+        19,
+        6
+       ],
+       "S19E06"
+      ],
+      "COPS/season 19/s19e7.mp4": [
+       [
+        19,
+        7
+       ],
+       "S19E07"
+      ],
+      "COPS/season 2/S2E18.mp4": [
+       [
+        2,
+        18
+       ],
+       "S02E18"
+      ],
+      "COPS/season 2/S2E5.mp4": [
+       [
+        2,
+        5
+       ],
+       "S02E05"
+      ],
+      "COPS/season 2/S2E6.mp4": [
+       [
+        2,
+        6
+       ],
+       "S02E06"
+      ],
+      "COPS/season 2/S2E9.mp4": [
+       [
+        2,
+        9
+       ],
+       "S02E09"
+      ],
+      "COPS/season 2/s2e11.mp4": [
+       [
+        2,
+        11
+       ],
+       "S02E11"
+      ],
+      "COPS/season 2/s2e12.mp4": [
+       [
+        2,
+        12
+       ],
+       "S02E12"
+      ],
+      "COPS/season 2/s2e13.mp4": [
+       [
+        2,
+        13
+       ],
+       "S02E13"
+      ],
+      "COPS/season 2/s2e15.mp4": [
+       [
+        2,
+        15
+       ],
+       "S02E15"
+      ],
+      "COPS/season 2/s2e16.mp4": [
+       [
+        2,
+        16
+       ],
+       "S02E16"
+      ],
+      "COPS/season 2/s2e17.mp4": [
+       [
+        2,
+        17
+       ],
+       "S02E17"
+      ],
+      "COPS/season 2/s2e19.mp4": [
+       [
+        2,
+        19
+       ],
+       "S02E19"
+      ],
+      "COPS/season 2/s2e2.mp4": [
+       [
+        2,
+        2
+       ],
+       "S02E02"
+      ],
+      "COPS/season 2/s2e20.mp4": [
+       [
+        2,
+        20
+       ],
+       "S02E20"
+      ],
+      "COPS/season 2/s2e24.mp4": [
+       [
+        2,
+        24
+       ],
+       "S02E24"
+      ],
+      "COPS/season 2/s2e26.mp4": [
+       [
+        2,
+        26
+       ],
+       "S02E26"
+      ],
+      "COPS/season 2/s2e27.mp4": [
+       [
+        2,
+        27
+       ],
+       "S02E27"
+      ],
+      "COPS/season 2/s2e28.mp4": [
+       [
+        2,
+        28
+       ],
+       "S02E28"
+      ],
+      "COPS/season 2/s2e29.mp4": [
+       [
+        2,
+        29
+       ],
+       "S02E29"
+      ],
+      "COPS/season 2/s2e3.mp4": [
+       [
+        2,
+        3
+       ],
+       "S02E03"
+      ],
+      "COPS/season 2/s2e30.mp4": [
+       [
+        2,
+        30
+       ],
+       "S02E30"
+      ],
+      "COPS/season 2/s2e31.mp4": [
+       [
+        2,
+        31
+       ],
+       "S02E31"
+      ],
+      "COPS/season 2/s2e32.mp4": [
+       [
+        2,
+        32
+       ],
+       "S02E32"
+      ],
+      "COPS/season 2/s2e4.mp4": [
+       [
+        2,
+        4
+       ],
+       "S02E04"
+      ],
+      "COPS/season 20/S20E1.mp4": [
+       [
+        20,
+        1
+       ],
+       "S20E01"
+      ],
+      "COPS/season 20/S20E10.mp4": [
+       [
+        20,
+        10
+       ],
+       "S20E10"
+      ],
+      "COPS/season 20/S20E11.mp4": [
+       [
+        20,
+        11
+       ],
+       "S20E11"
+      ],
+      "COPS/season 20/S20E12.mp4": [
+       [
+        20,
+        12
+       ],
+       "S20E12"
+      ],
+      "COPS/season 20/S20E13.mp4": [
+       [
+        20,
+        13
+       ],
+       "S20E13"
+      ],
+      "COPS/season 20/S20E14.mp4": [
+       [
+        20,
+        14
+       ],
+       "S20E14"
+      ],
+      "COPS/season 20/S20E15.mp4": [
+       [
+        20,
+        15
+       ],
+       "S20E15"
+      ],
+      "COPS/season 20/S20E16.mp4": [
+       [
+        20,
+        16
+       ],
+       "S20E16"
+      ],
+      "COPS/season 20/S20E17.mp4": [
+       [
+        20,
+        17
+       ],
+       "S20E17"
+      ],
+      "COPS/season 20/S20E18.mp4": [
+       [
+        20,
+        18
+       ],
+       "S20E18"
+      ],
+      "COPS/season 20/S20E19.mp4": [
+       [
+        20,
+        19
+       ],
+       "S20E19"
+      ],
+      "COPS/season 20/S20E2.mp4": [
+       [
+        20,
+        2
+       ],
+       "S20E02"
+      ],
+      "COPS/season 20/S20E20.mp4": [
+       [
+        20,
+        20
+       ],
+       "S20E20"
+      ],
+      "COPS/season 20/S20E21.mp4": [
+       [
+        20,
+        21
+       ],
+       "S20E21"
+      ],
+      "COPS/season 20/S20E22.mp4": [
+       [
+        20,
+        22
+       ],
+       "S20E22"
+      ],
+      "COPS/season 20/S20E23.mp4": [
+       [
+        20,
+        23
+       ],
+       "S20E23"
+      ],
+      "COPS/season 20/S20E24.mp4": [
+       [
+        20,
+        24
+       ],
+       "S20E24"
+      ],
+      "COPS/season 20/S20E25.mp4": [
+       [
+        20,
+        25
+       ],
+       "S20E25"
+      ],
+      "COPS/season 20/S20E26.mp4": [
+       [
+        20,
+        26
+       ],
+       "S20E26"
+      ],
+      "COPS/season 20/S20E27.mp4": [
+       [
+        20,
+        27
+       ],
+       "S20E27"
+      ],
+      "COPS/season 20/S20E28.mp4": [
+       [
+        20,
+        28
+       ],
+       "S20E28"
+      ],
+      "COPS/season 20/S20E29.mp4": [
+       [
+        20,
+        29
+       ],
+       "S20E29"
+      ],
+      "COPS/season 20/S20E3.mp4": [
+       [
+        20,
+        3
+       ],
+       "S20E03"
+      ],
+      "COPS/season 20/S20E30.mp4": [
+       [
+        20,
+        30
+       ],
+       "S20E30"
+      ],
+      "COPS/season 20/S20E31.mp4": [
+       [
+        20,
+        31
+       ],
+       "S20E31"
+      ],
+      "COPS/season 20/S20E32.mp4": [
+       [
+        20,
+        32
+       ],
+       "S20E32"
+      ],
+      "COPS/season 20/S20E33.mp4": [
+       [
+        20,
+        33
+       ],
+       "S20E33"
+      ],
+      "COPS/season 20/S20E34.mp4": [
+       [
+        20,
+        34
+       ],
+       "S20E34"
+      ],
+      "COPS/season 20/S20E35.mp4": [
+       [
+        20,
+        35
+       ],
+       "S20E35"
+      ],
+      "COPS/season 20/S20E36.mp4": [
+       [
+        20,
+        36
+       ],
+       "S20E36"
+      ],
+      "COPS/season 20/S20E37.mp4": [
+       [
+        20,
+        37
+       ],
+       "S20E37"
+      ],
+      "COPS/season 20/S20E38.mp4": [
+       [
+        20,
+        38
+       ],
+       "S20E38"
+      ],
+      "COPS/season 20/S20E39.mp4": [
+       [
+        20,
+        39
+       ],
+       "S20E39"
+      ],
+      "COPS/season 20/S20E4.mp4": [
+       [
+        20,
+        4
+       ],
+       "S20E04"
+      ],
+      "COPS/season 20/S20E5.mp4": [
+       [
+        20,
+        5
+       ],
+       "S20E05"
+      ],
+      "COPS/season 20/S20E6.mp4": [
+       [
+        20,
+        6
+       ],
+       "S20E06"
+      ],
+      "COPS/season 20/S20E8.mp4": [
+       [
+        20,
+        8
+       ],
+       "S20E08"
+      ],
+      "COPS/season 20/S20E9.mp4": [
+       [
+        20,
+        9
+       ],
+       "S20E09"
+      ],
+      "COPS/season 21/S21E1.mp4": [
+       [
+        21,
+        1
+       ],
+       "S21E01"
+      ],
+      "COPS/season 21/S21E10.mp4": [
+       [
+        21,
+        10
+       ],
+       "S21E10"
+      ],
+      "COPS/season 21/S21E11.mp4": [
+       [
+        21,
+        11
+       ],
+       "S21E11"
+      ],
+      "COPS/season 21/S21E12.mp4": [
+       [
+        21,
+        12
+       ],
+       "S21E12"
+      ],
+      "COPS/season 21/S21E13.mp4": [
+       [
+        21,
+        13
+       ],
+       "S21E13"
+      ],
+      "COPS/season 21/S21E16.mp4": [
+       [
+        21,
+        16
+       ],
+       "S21E16"
+      ],
+      "COPS/season 21/S21E17.mp4": [
+       [
+        21,
+        17
+       ],
+       "S21E17"
+      ],
+      "COPS/season 21/S21E18.mp4": [
+       [
+        21,
+        18
+       ],
+       "S21E18"
+      ],
+      "COPS/season 21/S21E19.mp4": [
+       [
+        21,
+        19
+       ],
+       "S21E19"
+      ],
+      "COPS/season 21/S21E2.mp4": [
+       [
+        21,
+        2
+       ],
+       "S21E02"
+      ],
+      "COPS/season 21/S21E20.mp4": [
+       [
+        21,
+        20
+       ],
+       "S21E20"
+      ],
+      "COPS/season 21/S21E21.mp4": [
+       [
+        21,
+        21
+       ],
+       "S21E21"
+      ],
+      "COPS/season 21/S21E22.mp4": [
+       [
+        21,
+        22
+       ],
+       "S21E22"
+      ],
+      "COPS/season 21/S21E24.mp4": [
+       [
+        21,
+        24
+       ],
+       "S21E24"
+      ],
+      "COPS/season 21/S21E25.mp4": [
+       [
+        21,
+        25
+       ],
+       "S21E25"
+      ],
+      "COPS/season 21/S21E26.mp4": [
+       [
+        21,
+        26
+       ],
+       "S21E26"
+      ],
+      "COPS/season 21/S21E27.mp4": [
+       [
+        21,
+        27
+       ],
+       "S21E27"
+      ],
+      "COPS/season 21/S21E28.mp4": [
+       [
+        21,
+        28
+       ],
+       "S21E28"
+      ],
+      "COPS/season 21/S21E29.mp4": [
+       [
+        21,
+        29
+       ],
+       "S21E29"
+      ],
+      "COPS/season 21/S21E3.mp4": [
+       [
+        21,
+        3
+       ],
+       "S21E03"
+      ],
+      "COPS/season 21/S21E30.mp4": [
+       [
+        21,
+        30
+       ],
+       "S21E30"
+      ],
+      "COPS/season 21/S21E31.mp4": [
+       [
+        21,
+        31
+       ],
+       "S21E31"
+      ],
+      "COPS/season 21/S21E32.mp4": [
+       [
+        21,
+        32
+       ],
+       "S21E32"
+      ],
+      "COPS/season 21/S21E33.mp4": [
+       [
+        21,
+        33
+       ],
+       "S21E33"
+      ],
+      "COPS/season 21/S21E36.mp4": [
+       [
+        21,
+        36
+       ],
+       "S21E36"
+      ],
+      "COPS/season 21/S21E4.mp4": [
+       [
+        21,
+        4
+       ],
+       "S21E04"
+      ],
+      "COPS/season 21/S21E5.mp4": [
+       [
+        21,
+        5
+       ],
+       "S21E05"
+      ],
+      "COPS/season 21/S21E6.mp4": [
+       [
+        21,
+        6
+       ],
+       "S21E06"
+      ],
+      "COPS/season 21/S21E7.mp4": [
+       [
+        21,
+        7
+       ],
+       "S21E07"
+      ],
+      "COPS/season 21/S21E8.mp4": [
+       [
+        21,
+        8
+       ],
+       "S21E08"
+      ],
+      "COPS/season 21/S21E9.mp4": [
+       [
+        21,
+        9
+       ],
+       "S21E09"
+      ],
+      "COPS/season 21/s21E14.mp4": [
+       [
+        21,
+        14
+       ],
+       "S21E14"
+      ],
+      "COPS/season 21/s21E15.mp4": [
+       [
+        21,
+        15
+       ],
+       "S21E15"
+      ],
+      "COPS/season 21/s21E23.mp4": [
+       [
+        21,
+        23
+       ],
+       "S21E23"
+      ],
+      "COPS/season 21/s21E34.mp4": [
+       [
+        21,
+        34
+       ],
+       "S21E34"
+      ],
+      "COPS/season 21/s21E35.mp4": [
+       [
+        21,
+        35
+       ],
+       "S21E35"
+      ],
+      "COPS/season 22/S22E1.mp4": [
+       [
+        22,
+        1
+       ],
+       "S22E01"
+      ],
+      "COPS/season 22/S22E10.mp4": [
+       [
+        22,
+        10
+       ],
+       "S22E10"
+      ],
+      "COPS/season 22/S22E11.mp4": [
+       [
+        22,
+        11
+       ],
+       "S22E11"
+      ],
+      "COPS/season 22/S22E12.mp4": [
+       [
+        22,
+        12
+       ],
+       "S22E12"
+      ],
+      "COPS/season 22/S22E13.mp4": [
+       [
+        22,
+        13
+       ],
+       "S22E13"
+      ],
+      "COPS/season 22/S22E14.mp4": [
+       [
+        22,
+        14
+       ],
+       "S22E14"
+      ],
+      "COPS/season 22/S22E15.mp4": [
+       [
+        22,
+        15
+       ],
+       "S22E15"
+      ],
+      "COPS/season 22/S22E16.mp4": [
+       [
+        22,
+        16
+       ],
+       "S22E16"
+      ],
+      "COPS/season 22/S22E17.mp4": [
+       [
+        22,
+        17
+       ],
+       "S22E17"
+      ],
+      "COPS/season 22/S22E18.mp4": [
+       [
+        22,
+        18
+       ],
+       "S22E18"
+      ],
+      "COPS/season 22/S22E19.mp4": [
+       [
+        22,
+        19
+       ],
+       "S22E19"
+      ],
+      "COPS/season 22/S22E2.mp4": [
+       [
+        22,
+        2
+       ],
+       "S22E02"
+      ],
+      "COPS/season 22/S22E20.mp4": [
+       [
+        22,
+        20
+       ],
+       "S22E20"
+      ],
+      "COPS/season 22/S22E21.mp4": [
+       [
+        22,
+        21
+       ],
+       "S22E21"
+      ],
+      "COPS/season 22/S22E22.mp4": [
+       [
+        22,
+        22
+       ],
+       "S22E22"
+      ],
+      "COPS/season 22/S22E24.mp4": [
+       [
+        22,
+        24
+       ],
+       "S22E24"
+      ],
+      "COPS/season 22/S22E25.mp4": [
+       [
+        22,
+        25
+       ],
+       "S22E25"
+      ],
+      "COPS/season 22/S22E26.mp4": [
+       [
+        22,
+        26
+       ],
+       "S22E26"
+      ],
+      "COPS/season 22/S22E27.mp4": [
+       [
+        22,
+        27
+       ],
+       "S22E27"
+      ],
+      "COPS/season 22/S22E28.mp4": [
+       [
+        22,
+        28
+       ],
+       "S22E28"
+      ],
+      "COPS/season 22/S22E29.mp4": [
+       [
+        22,
+        29
+       ],
+       "S22E29"
+      ],
+      "COPS/season 22/S22E3.mp4": [
+       [
+        22,
+        3
+       ],
+       "S22E03"
+      ],
+      "COPS/season 22/S22E30.mp4": [
+       [
+        22,
+        30
+       ],
+       "S22E30"
+      ],
+      "COPS/season 22/S22E31.mp4": [
+       [
+        22,
+        31
+       ],
+       "S22E31"
+      ],
+      "COPS/season 22/S22E32.mp4": [
+       [
+        22,
+        32
+       ],
+       "S22E32"
+      ],
+      "COPS/season 22/S22E33.mp4": [
+       [
+        22,
+        33
+       ],
+       "S22E33"
+      ],
+      "COPS/season 22/S22E4.mp4": [
+       [
+        22,
+        4
+       ],
+       "S22E04"
+      ],
+      "COPS/season 22/S22E5.mp4": [
+       [
+        22,
+        5
+       ],
+       "S22E05"
+      ],
+      "COPS/season 22/S22E6.mp4": [
+       [
+        22,
+        6
+       ],
+       "S22E06"
+      ],
+      "COPS/season 22/S22E7.mp4": [
+       [
+        22,
+        7
+       ],
+       "S22E07"
+      ],
+      "COPS/season 22/S22E8.mp4": [
+       [
+        22,
+        8
+       ],
+       "S22E08"
+      ],
+      "COPS/season 22/S22E9.mp4": [
+       [
+        22,
+        9
+       ],
+       "S22E09"
+      ],
+      "COPS/season 22/s22E23.mp4": [
+       [
+        22,
+        23
+       ],
+       "S22E23"
+      ],
+      "COPS/season 22/s22E34.mp4": [
+       [
+        22,
+        34
+       ],
+       "S22E34"
+      ],
+      "COPS/season 22/s22E35.mp4": [
+       [
+        22,
+        35
+       ],
+       "S22E35"
+      ],
+      "COPS/season 23/S23E01.mp4": [
+       [
+        23,
+        1
+       ],
+       "S23E01"
+      ],
+      "COPS/season 23/S23E02.mp4": [
+       [
+        23,
+        2
+       ],
+       "S23E02"
+      ],
+      "COPS/season 23/S23E03.mp4": [
+       [
+        23,
+        3
+       ],
+       "S23E03"
+      ],
+      "COPS/season 23/S23E04.mp4": [
+       [
+        23,
+        4
+       ],
+       "S23E04"
+      ],
+      "COPS/season 23/S23E05.mp4": [
+       [
+        23,
+        5
+       ],
+       "S23E05"
+      ],
+      "COPS/season 23/S23E06.mp4": [
+       [
+        23,
+        6
+       ],
+       "S23E06"
+      ],
+      "COPS/season 23/S23E07.mp4": [
+       [
+        23,
+        7
+       ],
+       "S23E07"
+      ],
+      "COPS/season 23/S23E08.mp4": [
+       [
+        23,
+        8
+       ],
+       "S23E08"
+      ],
+      "COPS/season 23/S23E09.mp4": [
+       [
+        23,
+        9
+       ],
+       "S23E09"
+      ],
+      "COPS/season 23/S23E10.mp4": [
+       [
+        23,
+        10
+       ],
+       "S23E10"
+      ],
+      "COPS/season 23/S23E11.mp4": [
+       [
+        23,
+        11
+       ],
+       "S23E11"
+      ],
+      "COPS/season 23/S23E13.mp4": [
+       [
+        23,
+        13
+       ],
+       "S23E13"
+      ],
+      "COPS/season 23/S23E14.mp4": [
+       [
+        23,
+        14
+       ],
+       "S23E14"
+      ],
+      "COPS/season 23/S23E15.mp4": [
+       [
+        23,
+        15
+       ],
+       "S23E15"
+      ],
+      "COPS/season 23/S23E16.mp4": [
+       [
+        23,
+        16
+       ],
+       "S23E16"
+      ],
+      "COPS/season 23/S23E17.mp4": [
+       [
+        23,
+        17
+       ],
+       "S23E17"
+      ],
+      "COPS/season 23/S23E18.mp4": [
+       [
+        23,
+        18
+       ],
+       "S23E18"
+      ],
+      "COPS/season 23/S23E19.mp4": [
+       [
+        23,
+        19
+       ],
+       "S23E19"
+      ],
+      "COPS/season 23/S23E20.mp4": [
+       [
+        23,
+        20
+       ],
+       "S23E20"
+      ],
+      "COPS/season 23/S23E21.mp4": [
+       [
+        23,
+        21
+       ],
+       "S23E21"
+      ],
+      "COPS/season 23/s23e12.mp4": [
+       [
+        23,
+        12
+       ],
+       "S23E12"
+      ],
+      "COPS/season 23/s23e22.mp4": [
+       [
+        23,
+        22
+       ],
+       "S23E22"
+      ],
+      "COPS/season 24/S24E1.mp4": [
+       [
+        24,
+        1
+       ],
+       "S24E01"
+      ],
+      "COPS/season 24/S24E10.mp4": [
+       [
+        24,
+        10
+       ],
+       "S24E10"
+      ],
+      "COPS/season 24/S24E11.mp4": [
+       [
+        24,
+        11
+       ],
+       "S24E11"
+      ],
+      "COPS/season 24/S24E12.mp4": [
+       [
+        24,
+        12
+       ],
+       "S24E12"
+      ],
+      "COPS/season 24/S24E13.mp4": [
+       [
+        24,
+        13
+       ],
+       "S24E13"
+      ],
+      "COPS/season 24/S24E14.mp4": [
+       [
+        24,
+        14
+       ],
+       "S24E14"
+      ],
+      "COPS/season 24/S24E15.mp4": [
+       [
+        24,
+        15
+       ],
+       "S24E15"
+      ],
+      "COPS/season 24/S24E16.mp4": [
+       [
+        24,
+        16
+       ],
+       "S24E16"
+      ],
+      "COPS/season 24/S24E17.mp4": [
+       [
+        24,
+        17
+       ],
+       "S24E17"
+      ],
+      "COPS/season 24/S24E18.mp4": [
+       [
+        24,
+        18
+       ],
+       "S24E18"
+      ],
+      "COPS/season 24/S24E19.mp4": [
+       [
+        24,
+        19
+       ],
+       "S24E19"
+      ],
+      "COPS/season 24/S24E2.mp4": [
+       [
+        24,
+        2
+       ],
+       "S24E02"
+      ],
+      "COPS/season 24/S24E20.mp4": [
+       [
+        24,
+        20
+       ],
+       "S24E20"
+      ],
+      "COPS/season 24/S24E21.mp4": [
+       [
+        24,
+        21
+       ],
+       "S24E21"
+      ],
+      "COPS/season 24/S24E22.mp4": [
+       [
+        24,
+        22
+       ],
+       "S24E22"
+      ],
+      "COPS/season 24/S24E3.mp4": [
+       [
+        24,
+        3
+       ],
+       "S24E03"
+      ],
+      "COPS/season 24/S24E4.mp4": [
+       [
+        24,
+        4
+       ],
+       "S24E04"
+      ],
+      "COPS/season 24/S24E5.mp4": [
+       [
+        24,
+        5
+       ],
+       "S24E05"
+      ],
+      "COPS/season 24/S24E6.mp4": [
+       [
+        24,
+        6
+       ],
+       "S24E06"
+      ],
+      "COPS/season 24/S24E7.mp4": [
+       [
+        24,
+        7
+       ],
+       "S24E07"
+      ],
+      "COPS/season 24/S24E8.mp4": [
+       [
+        24,
+        8
+       ],
+       "S24E08"
+      ],
+      "COPS/season 24/S24E9.mp4": [
+       [
+        24,
+        9
+       ],
+       "S24E09"
+      ],
+      "COPS/season 25/25x01 Odd Arrests #5.mp4": [
+       [
+        25,
+        1
+       ],
+       "S25E01: Odd Arrests #5"
+      ],
+      "COPS/season 25/25x02 Ho! Ho! Ho! #10.mp4": [
+       [
+        25,
+        2
+       ],
+       "S25E02: Ho! Ho! Ho! #10"
+      ],
+      "COPS/season 25/25x03 Street Arrests #3.mp4": [
+       [
+        25,
+        3
+       ],
+       "S25E03: Street Arrests #3"
+      ],
+      "COPS/season 25/25x04 Chases... and Cars #2.mp4": [
+       [
+        25,
+        4
+       ],
+       "S25E04: Chases... and Cars #2"
+      ],
+      "COPS/season 25/25x05 Liar, Liar #6.mp4": [
+       [
+        25,
+        5
+       ],
+       "S25E05: Liar, Liar #6"
+      ],
+      "COPS/season 25/25x06 Busted #2.mp4": [
+       [
+        25,
+        6
+       ],
+       "S25E06: Busted #2"
+      ],
+      "COPS/season 25/25x07 Wild and Crazy #2.mp4": [
+       [
+        25,
+        7
+       ],
+       "S25E07: Wild and Crazy #2"
+      ],
+      "COPS/season 25/25x08 Caught in a Lie.mp4": [
+       [
+        25,
+        8
+       ],
+       "S25E08: Caught in a Lie"
+      ],
+      "COPS/season 25/25x09 Street Patrol #3.mp4": [
+       [
+        25,
+        9
+       ],
+       "S25E09: Street Patrol #3"
+      ],
+      "COPS/season 25/25x10 Dazed and Confused #5! Special Edition.mp4": [
+       [
+        25,
+        10
+       ],
+       "S25E10: Dazed and Confused #5! Special Edition"
+      ],
+      "COPS/season 25/25x11 Stupid Behavior #5! Special Edition.mp4": [
+       [
+        25,
+        11
+       ],
+       "S25E11: Stupid Behavior #5! Special Edition"
+      ],
+      "COPS/season 25/25x12 Morons on Parade #6.mp4": [
+       [
+        25,
+        12
+       ],
+       "S25E12: Morons on Parade #6"
+      ],
+      "COPS/season 25/25x13 Taken Into Custody #3.mp4": [
+       [
+        25,
+        13
+       ],
+       "S25E13: Taken Into Custody #3"
+      ],
+      "COPS/season 25/25x14 Coast to Coast.mp4": [
+       [
+        25,
+        14
+       ],
+       "S25E14: Coast to Coast"
+      ],
+      "COPS/season 25/25x15 Fight Night.mp4": [
+       [
+        25,
+        15
+       ],
+       "S25E15: Fight Night"
+      ],
+      "COPS/season 25/25x16 Busted #3.mp4": [
+       [
+        25,
+        16
+       ],
+       "S25E16: Busted #3"
+      ],
+      "COPS/season 26/Cops.S26E13.720p.HDTV.x264-SYS.mp4": [
+       [
+        26,
+        13
+       ],
+       "S26E13"
+      ],
+      "COPS/season 26/Cops.S26E15.720p.HDTV.x264-TTVa.mp4": [
+       [
+        26,
+        15
+       ],
+       "S26E15"
+      ],
+      "COPS/season 26/Cops.S26E19.720p.HDTV.x264-TTVa.mp4": [
+       [
+        26,
+        19
+       ],
+       "S26E19"
+      ],
+      "COPS/season 26/cops.s26e01.720p.hdtv.x264-w4f.mp4": [
+       [
+        26,
+        1
+       ],
+       "S26E01"
+      ],
+      "COPS/season 26/cops.s26e02.720p.hdtv.x264-2hd.mp4": [
+       [
+        26,
+        2
+       ],
+       "S26E02"
+      ],
+      "COPS/season 26/cops.s26e03.720p.hdtv.x264-2hd.mp4": [
+       [
+        26,
+        3
+       ],
+       "S26E03"
+      ],
+      "COPS/season 26/cops.s26e04.720p.hdtv.x264-w4f.mp4": [
+       [
+        26,
+        4
+       ],
+       "S26E04"
+      ],
+      "COPS/season 26/cops.s26e05.720p.hdtv.x264-w4f.mp4": [
+       [
+        26,
+        5
+       ],
+       "S26E05"
+      ],
+      "COPS/season 26/cops.s26e06.720p.hdtv.x264-w4f.mp4": [
+       [
+        26,
+        6
+       ],
+       "S26E06"
+      ],
+      "COPS/season 26/cops.s26e07.720p.hdtv.x264-w4f.mp4": [
+       [
+        26,
+        7
+       ],
+       "S26E07"
+      ],
+      "COPS/season 26/cops.s26e08.720p.hdtv.x264-w4f.mp4": [
+       [
+        26,
+        8
+       ],
+       "S26E08"
+      ],
+      "COPS/season 26/cops.s26e09.720p.hdtv.x264-w4f.mp4": [
+       [
+        26,
+        9
+       ],
+       "S26E09"
+      ],
+      "COPS/season 26/cops.s26e10.720p.hdtv.x264-sys.mp4": [
+       [
+        26,
+        10
+       ],
+       "S26E10"
+      ],
+      "COPS/season 26/cops.s26e11.720p.hdtv.x264-sys.mp4": [
+       [
+        26,
+        11
+       ],
+       "S26E11"
+      ],
+      "COPS/season 26/cops.s26e12.720p.hdtv.x264-sys.mp4": [
+       [
+        26,
+        12
+       ],
+       "S26E12"
+      ],
+      "COPS/season 26/cops.s26e14.720p.hdtv.x264-sys.mp4": [
+       [
+        26,
+        14
+       ],
+       "S26E14"
+      ],
+      "COPS/season 26/cops.s26e16.720p.hdtv.x264-w4f.mp4": [
+       [
+        26,
+        16
+       ],
+       "S26E16"
+      ],
+      "COPS/season 26/cops.s26e17.720p.hdtv.x264-w4f.mp4": [
+       [
+        26,
+        17
+       ],
+       "S26E17"
+      ],
+      "COPS/season 26/cops.s26e18.720p.hdtv.x264-w4f.mp4": [
+       [
+        26,
+        18
+       ],
+       "S26E18"
+      ],
+      "COPS/season 26/cops.s26e20.720p.hdtv.x264-w4f.mp4": [
+       [
+        26,
+        20
+       ],
+       "S26E20"
+      ],
+      "COPS/season 26/cops.s26e21.720p.hdtv.x264-w4f.mp4": [
+       [
+        26,
+        21
+       ],
+       "S26E21"
+      ],
+      "COPS/season 26/cops.s26e22.720p.hdtv.x264-w4f.mp4": [
+       [
+        26,
+        22
+       ],
+       "S26E22"
+      ],
+      "COPS/season 27/01.mp4": [
+       [
+        27,
+        1
+       ],
+       "S27E01"
+      ],
+      "COPS/season 27/03.ia.mp4": [
+       [
+        27,
+        3
+       ],
+       "S27E03"
+      ],
+      "COPS/season 27/03.mp4": [
+       [
+        27,
+        3
+       ],
+       "S27E03"
+      ],
+      "COPS/season 27/04.mp4": [
+       [
+        27,
+        4
+       ],
+       "S27E04"
+      ],
+      "COPS/season 27/05.mp4": [
+       [
+        27,
+        5
+       ],
+       "S27E05"
+      ],
+      "COPS/season 27/06.mp4": [
+       [
+        27,
+        6
+       ],
+       "S27E06"
+      ],
+      "COPS/season 27/07.mp4": [
+       [
+        27,
+        7
+       ],
+       "S27E07"
+      ],
+      "COPS/season 27/08.mp4": [
+       [
+        27,
+        8
+       ],
+       "S27E08"
+      ],
+      "COPS/season 27/09.mp4": [
+       [
+        27,
+        9
+       ],
+       "S27E09"
+      ],
+      "COPS/season 27/10.mp4": [
+       [
+        27,
+        10
+       ],
+       "S27E10"
+      ],
+      "COPS/season 27/11.mp4": [
+       [
+        27,
+        11
+       ],
+       "S27E11"
+      ],
+      "COPS/season 27/12.ia.mp4": [
+       [
+        27,
+        12
+       ],
+       "S27E12"
+      ],
+      "COPS/season 27/12.mp4": [
+       [
+        27,
+        12
+       ],
+       "S27E12"
+      ],
+      "COPS/season 27/13.mp4": [
+       [
+        27,
+        13
+       ],
+       "S27E13"
+      ],
+      "COPS/season 27/14.mp4": [
+       [
+        27,
+        14
+       ],
+       "S27E14"
+      ],
+      "COPS/season 27/15.mp4": [
+       [
+        27,
+        15
+       ],
+       "S27E15"
+      ],
+      "COPS/season 27/16.mp4": [
+       [
+        27,
+        16
+       ],
+       "S27E16"
+      ],
+      "COPS/season 27/17.mp4": [
+       [
+        27,
+        17
+       ],
+       "S27E17"
+      ],
+      "COPS/season 27/18.mp4": [
+       [
+        27,
+        18
+       ],
+       "S27E18"
+      ],
+      "COPS/season 27/19.mp4": [
+       [
+        27,
+        19
+       ],
+       "S27E19"
+      ],
+      "COPS/season 27/20.mp4": [
+       [
+        27,
+        20
+       ],
+       "S27E20"
+      ],
+      "COPS/season 27/21.mp4": [
+       [
+        27,
+        21
+       ],
+       "S27E21"
+      ],
+      "COPS/season 27/22.mp4": [
+       [
+        27,
+        22
+       ],
+       "S27E22"
+      ],
+      "COPS/season 27/23.mp4": [
+       [
+        27,
+        23
+       ],
+       "S27E23"
+      ],
+      "COPS/season 27/24.mp4": [
+       [
+        27,
+        24
+       ],
+       "S27E24"
+      ],
+      "COPS/season 27/25.mp4": [
+       [
+        27,
+        25
+       ],
+       "S27E25"
+      ],
+      "COPS/season 27/26.mp4": [
+       [
+        27,
+        26
+       ],
+       "S27E26"
+      ],
+      "COPS/season 27/27.mp4": [
+       [
+        27,
+        27
+       ],
+       "S27E27"
+      ],
+      "COPS/season 27/28.mp4": [
+       [
+        27,
+        28
+       ],
+       "S27E28"
+      ],
+      "COPS/season 27/29.mp4": [
+       [
+        27,
+        29
+       ],
+       "S27E29"
+      ],
+      "COPS/season 27/30.mp4": [
+       [
+        27,
+        30
+       ],
+       "S27E30"
+      ],
+      "COPS/season 27/31.mp4": [
+       [
+        27,
+        31
+       ],
+       "S27E31"
+      ],
+      "COPS/season 27/32.mp4": [
+       [
+        27,
+        32
+       ],
+       "S27E32"
+      ],
+      "COPS/season 27/33.mp4": [
+       [
+        27,
+        33
+       ],
+       "S27E33"
+      ],
+      "COPS/season 28/Cops S28E01 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        1
+       ],
+       "S28E01"
+      ],
+      "COPS/season 28/Cops S28E02 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        2
+       ],
+       "S28E02"
+      ],
+      "COPS/season 28/Cops S28E03 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        3
+       ],
+       "S28E03"
+      ],
+      "COPS/season 28/Cops S28E04 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        4
+       ],
+       "S28E04"
+      ],
+      "COPS/season 28/Cops S28E05 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        5
+       ],
+       "S28E05"
+      ],
+      "COPS/season 28/Cops S28E06 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        6
+       ],
+       "S28E06"
+      ],
+      "COPS/season 28/Cops S28E07 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        7
+       ],
+       "S28E07"
+      ],
+      "COPS/season 28/Cops S28E08 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        8
+       ],
+       "S28E08"
+      ],
+      "COPS/season 28/Cops S28E09 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        9
+       ],
+       "S28E09"
+      ],
+      "COPS/season 28/Cops S28E10 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        10
+       ],
+       "S28E10"
+      ],
+      "COPS/season 28/Cops S28E11 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        11
+       ],
+       "S28E11"
+      ],
+      "COPS/season 28/Cops S28E12 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        12
+       ],
+       "S28E12"
+      ],
+      "COPS/season 28/Cops S28E13 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        13
+       ],
+       "S28E13"
+      ],
+      "COPS/season 28/Cops S28E14 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        14
+       ],
+       "S28E14"
+      ],
+      "COPS/season 28/Cops S28E15 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        15
+       ],
+       "S28E15"
+      ],
+      "COPS/season 28/Cops S28E16 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        16
+       ],
+       "S28E16"
+      ],
+      "COPS/season 28/Cops S28E17 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        17
+       ],
+       "S28E17"
+      ],
+      "COPS/season 28/Cops S28E18 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        18
+       ],
+       "S28E18"
+      ],
+      "COPS/season 28/Cops S28E19 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        19
+       ],
+       "S28E19"
+      ],
+      "COPS/season 28/Cops S28E20 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        20
+       ],
+       "S28E20"
+      ],
+      "COPS/season 28/Cops S28E21 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        21
+       ],
+       "S28E21"
+      ],
+      "COPS/season 28/Cops S28E22 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        22
+       ],
+       "S28E22"
+      ],
+      "COPS/season 28/Cops S28E23 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        23
+       ],
+       "S28E23"
+      ],
+      "COPS/season 28/Cops S28E24 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        24
+       ],
+       "S28E24"
+      ],
+      "COPS/season 28/Cops S28E25 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        25
+       ],
+       "S28E25"
+      ],
+      "COPS/season 28/Cops S28E26 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        26
+       ],
+       "S28E26"
+      ],
+      "COPS/season 28/Cops S28E27 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        27
+       ],
+       "S28E27"
+      ],
+      "COPS/season 28/Cops S28E28 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        28
+       ],
+       "S28E28"
+      ],
+      "COPS/season 28/Cops S28E29 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        29
+       ],
+       "S28E29"
+      ],
+      "COPS/season 28/Cops S28E30 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        30
+       ],
+       "S28E30"
+      ],
+      "COPS/season 28/Cops S28E31 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        31
+       ],
+       "S28E31"
+      ],
+      "COPS/season 28/Cops S28E32 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        32
+       ],
+       "S28E32"
+      ],
+      "COPS/season 28/Cops S28E33 1080p Amazon WEB-DL DD+ 2.0 x264-TrollHD.mp4": [
+       [
+        28,
+        33
+       ],
+       "S28E33"
+      ],
+      "COPS/season 29/Cops S29E01 1080p WebRip x265.ia.mp4": [
+       [
+        29,
+        1
+       ],
+       "S29E01"
+      ],
+      "COPS/season 29/Cops S29E01 1080p WebRip x265.mp4": [
+       [
+        29,
+        1
+       ],
+       "S29E01"
+      ],
+      "COPS/season 29/Cops S29E02 1080p WebRip x265.ia.mp4": [
+       [
+        29,
+        2
+       ],
+       "S29E02"
+      ],
+      "COPS/season 29/Cops S29E02 1080p WebRip x265.mp4": [
+       [
+        29,
+        2
+       ],
+       "S29E02"
+      ],
+      "COPS/season 29/Cops S29E03 720p HDTV x265.ia.mp4": [
+       [
+        29,
+        3
+       ],
+       "S29E03"
+      ],
+      "COPS/season 29/Cops S29E03 720p HDTV x265.mp4": [
+       [
+        29,
+        3
+       ],
+       "S29E03"
+      ],
+      "COPS/season 29/Cops S29E04 720p HDTV x265.ia.mp4": [
+       [
+        29,
+        4
+       ],
+       "S29E04"
+      ],
+      "COPS/season 29/Cops S29E04 720p HDTV x265.mp4": [
+       [
+        29,
+        4
+       ],
+       "S29E04"
+      ],
+      "COPS/season 29/Cops S29E05 720p HDTV x265.ia.mp4": [
+       [
+        29,
+        5
+       ],
+       "S29E05"
+      ],
+      "COPS/season 29/Cops S29E05 720p HDTV x265.mp4": [
+       [
+        29,
+        5
+       ],
+       "S29E05"
+      ],
+      "COPS/season 29/Cops S29E06 1080p WebRip x265.ia.mp4": [
+       [
+        29,
+        6
+       ],
+       "S29E06"
+      ],
+      "COPS/season 29/Cops S29E06 1080p WebRip x265.mp4": [
+       [
+        29,
+        6
+       ],
+       "S29E06"
+      ],
+      "COPS/season 29/Cops S29E07 720p HDTV x265.ia.mp4": [
+       [
+        29,
+        7
+       ],
+       "S29E07"
+      ],
+      "COPS/season 29/Cops S29E07 720p HDTV x265.mp4": [
+       [
+        29,
+        7
+       ],
+       "S29E07"
+      ],
+      "COPS/season 29/Cops S29E08 720p HDTV x265.ia.mp4": [
+       [
+        29,
+        8
+       ],
+       "S29E08"
+      ],
+      "COPS/season 29/Cops S29E08 720p HDTV x265.mp4": [
+       [
+        29,
+        8
+       ],
+       "S29E08"
+      ],
+      "COPS/season 29/Cops S29E09 720p HDTV x265.ia.mp4": [
+       [
+        29,
+        9
+       ],
+       "S29E09"
+      ],
+      "COPS/season 29/Cops S29E09 720p HDTV x265.mp4": [
+       [
+        29,
+        9
+       ],
+       "S29E09"
+      ],
+      "COPS/season 29/Cops S29E10 720p HDTV x265.ia.mp4": [
+       [
+        29,
+        10
+       ],
+       "S29E10"
+      ],
+      "COPS/season 29/Cops S29E10 720p HDTV x265.mp4": [
+       [
+        29,
+        10
+       ],
+       "S29E10"
+      ],
+      "COPS/season 29/Cops S29E11 720p HDTV x265.ia.mp4": [
+       [
+        29,
+        11
+       ],
+       "S29E11"
+      ],
+      "COPS/season 29/Cops S29E11 720p HDTV x265.mp4": [
+       [
+        29,
+        11
+       ],
+       "S29E11"
+      ],
+      "COPS/season 29/Cops S29E12 720p HDTV x265.ia.mp4": [
+       [
+        29,
+        12
+       ],
+       "S29E12"
+      ],
+      "COPS/season 29/Cops S29E12 720p HDTV x265.mp4": [
+       [
+        29,
+        12
+       ],
+       "S29E12"
+      ],
+      "COPS/season 29/Cops S29E13 PROPER 720p HDTV x265.ia.mp4": [
+       [
+        29,
+        13
+       ],
+       "S29E13"
+      ],
+      "COPS/season 29/Cops S29E13 PROPER 720p HDTV x265.mp4": [
+       [
+        29,
+        13
+       ],
+       "S29E13"
+      ],
+      "COPS/season 29/Cops S29E14 720p HDTV x265.ia.mp4": [
+       [
+        29,
+        14
+       ],
+       "S29E14"
+      ],
+      "COPS/season 29/Cops S29E14 720p HDTV x265.mp4": [
+       [
+        29,
+        14
+       ],
+       "S29E14"
+      ],
+      "COPS/season 29/Cops S29E15 720p HDTV x265.ia.mp4": [
+       [
+        29,
+        15
+       ],
+       "S29E15"
+      ],
+      "COPS/season 29/Cops S29E15 720p HDTV x265.mp4": [
+       [
+        29,
+        15
+       ],
+       "S29E15"
+      ],
+      "COPS/season 29/Cops S29E16 720p HDTV x265.ia.mp4": [
+       [
+        29,
+        16
+       ],
+       "S29E16"
+      ],
+      "COPS/season 29/Cops S29E16 720p HDTV x265.mp4": [
+       [
+        29,
+        16
+       ],
+       "S29E16"
+      ],
+      "COPS/season 29/Cops S29E17 720p HDTV x265.ia.mp4": [
+       [
+        29,
+        17
+       ],
+       "S29E17"
+      ],
+      "COPS/season 29/Cops S29E17 720p HDTV x265.mp4": [
+       [
+        29,
+        17
+       ],
+       "S29E17"
+      ],
+      "COPS/season 29/Cops S29E18 720p HDTV x265.ia.mp4": [
+       [
+        29,
+        18
+       ],
+       "S29E18"
+      ],
+      "COPS/season 29/Cops S29E18 720p HDTV x265.mp4": [
+       [
+        29,
+        18
+       ],
+       "S29E18"
+      ],
+      "COPS/season 29/Cops S29E19 720p HDTV x265.ia.mp4": [
+       [
+        29,
+        19
+       ],
+       "S29E19"
+      ],
+      "COPS/season 29/Cops S29E19 720p HDTV x265.mp4": [
+       [
+        29,
+        19
+       ],
+       "S29E19"
+      ],
+      "COPS/season 29/Cops S29E20 720p HDTV x265.ia.mp4": [
+       [
+        29,
+        20
+       ],
+       "S29E20"
+      ],
+      "COPS/season 29/Cops S29E20 720p HDTV x265.mp4": [
+       [
+        29,
+        20
+       ],
+       "S29E20"
+      ],
+      "COPS/season 29/Cops S29E21 720p HDTV x265.ia.mp4": [
+       [
+        29,
+        21
+       ],
+       "S29E21"
+      ],
+      "COPS/season 29/Cops S29E21 720p HDTV x265.mp4": [
+       [
+        29,
+        21
+       ],
+       "S29E21"
+      ],
+      "COPS/season 29/Cops S29E22 720p HDTV x265.ia.mp4": [
+       [
+        29,
+        22
+       ],
+       "S29E22"
+      ],
+      "COPS/season 29/Cops S29E22 720p HDTV x265.mp4": [
+       [
+        29,
+        22
+       ],
+       "S29E22"
+      ],
+      "COPS/season 29/Cops S29E23 720p HDTV x265.ia.mp4": [
+       [
+        29,
+        23
+       ],
+       "S29E23"
+      ],
+      "COPS/season 29/Cops S29E23 720p HDTV x265.mp4": [
+       [
+        29,
+        23
+       ],
+       "S29E23"
+      ],
+      "COPS/season 29/Cops S29E24 720p HDTV x265.ia.mp4": [
+       [
+        29,
+        24
+       ],
+       "S29E24"
+      ],
+      "COPS/season 29/Cops S29E24 720p HDTV x265.mp4": [
+       [
+        29,
+        24
+       ],
+       "S29E24"
+      ],
+      "COPS/season 29/Cops S29E25 720p HDTV x265.ia.mp4": [
+       [
+        29,
+        25
+       ],
+       "S29E25"
+      ],
+      "COPS/season 29/Cops S29E25 720p HDTV x265.mp4": [
+       [
+        29,
+        25
+       ],
+       "S29E25"
+      ],
+      "COPS/season 29/Cops S29E26 720p HDTV x265.mp4": [
+       [
+        29,
+        26
+       ],
+       "S29E26"
+      ],
+      "COPS/season 29/Cops S29E27 720p HDTV x265.ia.mp4": [
+       [
+        29,
+        27
+       ],
+       "S29E27"
+      ],
+      "COPS/season 29/Cops S29E27 720p HDTV x265.mp4": [
+       [
+        29,
+        27
+       ],
+       "S29E27"
+      ],
+      "COPS/season 29/Cops S29E28 720p HDTV x265.mp4": [
+       [
+        29,
+        28
+       ],
+       "S29E28"
+      ],
+      "COPS/season 29/Cops S29E29 720p HDTV x265.ia.mp4": [
+       [
+        29,
+        29
+       ],
+       "S29E29"
+      ],
+      "COPS/season 29/Cops S29E29 720p HDTV x265.mp4": [
+       [
+        29,
+        29
+       ],
+       "S29E29"
+      ],
+      "COPS/season 29/Cops S29E30 720p HDTV x265.ia.mp4": [
+       [
+        29,
+        30
+       ],
+       "S29E30"
+      ],
+      "COPS/season 29/Cops S29E30 720p HDTV x265.mp4": [
+       [
+        29,
+        30
+       ],
+       "S29E30"
+      ],
+      "COPS/season 29/Cops S29E31 720p HDTV x265.ia.mp4": [
+       [
+        29,
+        31
+       ],
+       "S29E31"
+      ],
+      "COPS/season 29/Cops S29E31 720p HDTV x265.mp4": [
+       [
+        29,
+        31
+       ],
+       "S29E31"
+      ],
+      "COPS/season 29/Cops S29E32 1080p Web x265.mp4": [
+       [
+        29,
+        32
+       ],
+       "S29E32"
+      ],
+      "COPS/season 29/Cops S29E33 1080p Web x265.mp4": [
+       [
+        29,
+        33
+       ],
+       "S29E33"
+      ],
+      "COPS/season 3/s3E17.mp4": [
+       [
+        3,
+        17
+       ],
+       "S03E17"
+      ],
+      "COPS/season 3/s3e05.mp4": [
+       [
+        3,
+        5
+       ],
+       "S03E05"
+      ],
+      "COPS/season 3/s3e06.mp4": [
+       [
+        3,
+        6
+       ],
+       "S03E06"
+      ],
+      "COPS/season 3/s3e07.mp4": [
+       [
+        3,
+        7
+       ],
+       "S03E07"
+      ],
+      "COPS/season 3/s3e09.mp4": [
+       [
+        3,
+        9
+       ],
+       "S03E09"
+      ],
+      "COPS/season 3/s3e10.mp4": [
+       [
+        3,
+        10
+       ],
+       "S03E10"
+      ],
+      "COPS/season 3/s3e11.mp4": [
+       [
+        3,
+        11
+       ],
+       "S03E11"
+      ],
+      "COPS/season 3/s3e14.mp4": [
+       [
+        3,
+        14
+       ],
+       "S03E14"
+      ],
+      "COPS/season 3/s3e15.mp4": [
+       [
+        3,
+        15
+       ],
+       "S03E15"
+      ],
+      "COPS/season 3/s3e19.mp4": [
+       [
+        3,
+        19
+       ],
+       "S03E19"
+      ],
+      "COPS/season 3/s3e23.mp4": [
+       [
+        3,
+        23
+       ],
+       "S03E23"
+      ],
+      "COPS/season 3/s3e25.mp4": [
+       [
+        3,
+        25
+       ],
+       "S03E25"
+      ],
+      "COPS/season 3/s3e27.mp4": [
+       [
+        3,
+        27
+       ],
+       "S03E27"
+      ],
+      "COPS/season 3/s3e30.mp4": [
+       [
+        3,
+        30
+       ],
+       "S03E30"
+      ],
+      "COPS/season 3/s3e32.mp4": [
+       [
+        3,
+        32
+       ],
+       "S03E32"
+      ],
+      "COPS/season 3/s3e34.mp4": [
+       [
+        3,
+        34
+       ],
+       "S03E34"
+      ],
+      "COPS/season 3/s3e35.mp4": [
+       [
+        3,
+        35
+       ],
+       "S03E35"
+      ],
+      "COPS/season 3/s3e37.mp4": [
+       [
+        3,
+        37
+       ],
+       "S03E37"
+      ],
+      "COPS/season 3/s3e39a.mp4": [
+       [
+        3,
+        39.1
+       ],
+       "S03E39, Part 1"
+      ],
+      "COPS/season 3/s3e39b.mp4": [
+       [
+        3,
+        39.2
+       ],
+       "S03E39, Part 2"
+      ],
+      "COPS/season 30/Cops.S30E01.HDTV.x264-W4F[ettv].mp4": [
+       [
+        30,
+        1
+       ],
+       "S30E01"
+      ],
+      "COPS/season 30/Cops.S30E02.HDTV.x264-KILLERS[ettv].mp4": [
+       [
+        30,
+        2
+       ],
+       "S30E02"
+      ],
+      "COPS/season 30/Cops.S30E03.HDTV.x264-KILLERS[ettv].mp4": [
+       [
+        30,
+        3
+       ],
+       "S30E03"
+      ],
+      "COPS/season 30/Cops.S30E04.WEB.x264-TBS[ettv].mp4": [
+       [
+        30,
+        4
+       ],
+       "S30E04"
+      ],
+      "COPS/season 30/Cops.S30E05.HDTV.x264-KILLERS[ettv].mp4": [
+       [
+        30,
+        5
+       ],
+       "S30E05"
+      ],
+      "COPS/season 30/Cops.S30E06.HDTV.x264-KILLERS[ettv].mp4": [
+       [
+        30,
+        6
+       ],
+       "S30E06"
+      ],
+      "COPS/season 30/Cops.S30E07.HDTV.x264-UAV[ettv].mp4": [
+       [
+        30,
+        7
+       ],
+       "S30E07"
+      ],
+      "COPS/season 30/Cops.S30E08.HDTV.x264-KILLERS[ettv].mp4": [
+       [
+        30,
+        8
+       ],
+       "S30E08"
+      ],
+      "COPS/season 30/Cops.S30E09.WEB.x264-TBS[ettv].mp4": [
+       [
+        30,
+        9
+       ],
+       "S30E09"
+      ],
+      "COPS/season 30/Cops.S30E10.HDTV.x264-UAV[ettv].mp4": [
+       [
+        30,
+        10
+       ],
+       "S30E10"
+      ],
+      "COPS/season 30/Cops.S30E11.HDTV.x264-UAV[ettv].mp4": [
+       [
+        30,
+        11
+       ],
+       "S30E11"
+      ],
+      "COPS/season 30/Cops.S30E12.REAL.WEB.x264-TBS[ettv].mp4": [
+       [
+        30,
+        12
+       ],
+       "S30E12"
+      ],
+      "COPS/season 30/Cops.S30E13.HDTV.x264-KILLERS[ettv].mp4": [
+       [
+        30,
+        13
+       ],
+       "S30E13"
+      ],
+      "COPS/season 30/Cops.S30E14.HDTV.x264-KILLERS[ettv].mp4": [
+       [
+        30,
+        14
+       ],
+       "S30E14"
+      ],
+      "COPS/season 30/Cops.S30E15.HDTV.x264-KILLERS[ettv].mp4": [
+       [
+        30,
+        15
+       ],
+       "S30E15"
+      ],
+      "COPS/season 30/Cops.S30E16.WEB.x264-TBS[ettv].mp4": [
+       [
+        30,
+        16
+       ],
+       "S30E16"
+      ],
+      "COPS/season 30/Cops.S30E17.HDTV.x264-KILLERS[ettv].mp4": [
+       [
+        30,
+        17
+       ],
+       "S30E17"
+      ],
+      "COPS/season 30/Cops.S30E18.HDTV.x264-KILLERS[ettv].mp4": [
+       [
+        30,
+        18
+       ],
+       "S30E18"
+      ],
+      "COPS/season 30/Cops.S30E19.HDTV.x264-W4F[ettv].mp4": [
+       [
+        30,
+        19
+       ],
+       "S30E19"
+      ],
+      "COPS/season 30/Cops.S30E20.HDTV.x264-KILLERS[ettv].mp4": [
+       [
+        30,
+        20
+       ],
+       "S30E20"
+      ],
+      "COPS/season 30/Cops.S30E21.HDTV.x264-KILLERS[ettv].mp4": [
+       [
+        30,
+        21
+       ],
+       "S30E21"
+      ],
+      "COPS/season 30/Cops.S30E22.HDTV.x264-KILLERS[ettv].mp4": [
+       [
+        30,
+        22
+       ],
+       "S30E22"
+      ],
+      "COPS/season 30/Cops.S30E23.WEB.x264-TBS[ettv].mp4": [
+       [
+        30,
+        23
+       ],
+       "S30E23"
+      ],
+      "COPS/season 30/Cops.S30E24.WEB.x264-TBS[ettv].mp4": [
+       [
+        30,
+        24
+       ],
+       "S30E24"
+      ],
+      "COPS/season 30/Cops.S30E25.WEB.x264-TBS[ettv].mp4": [
+       [
+        30,
+        25
+       ],
+       "S30E25"
+      ],
+      "COPS/season 30/Cops.S30E26.HDTV.x264-KILLERS[ettv].mp4": [
+       [
+        30,
+        26
+       ],
+       "S30E26"
+      ],
+      "COPS/season 30/Cops.S30E27.WEB.x264-TBS[ettv].mp4": [
+       [
+        30,
+        27
+       ],
+       "S30E27"
+      ],
+      "COPS/season 30/Cops.S30E28.HDTV.x264-KILLERS[ettv].mp4": [
+       [
+        30,
+        28
+       ],
+       "S30E28"
+      ],
+      "COPS/season 30/Cops.S30E29.WEB.x264-TBS[ettv].mp4": [
+       [
+        30,
+        29
+       ],
+       "S30E29"
+      ],
+      "COPS/season 30/Cops.S30E30.WEB.x264-TBS[ettv].mp4": [
+       [
+        30,
+        30
+       ],
+       "S30E30"
+      ],
+      "COPS/season 30/Cops.S30E31.WEB.x264-TBS[ettv].mp4": [
+       [
+        30,
+        31
+       ],
+       "S30E31"
+      ],
+      "COPS/season 30/Cops.S30E32.WEB.x264-TBS[ettv].mp4": [
+       [
+        30,
+        32
+       ],
+       "S30E32"
+      ],
+      "COPS/season 30/Cops.S30E33.HDTV.x264-KILLERS[ettv].mp4": [
+       [
+        30,
+        33
+       ],
+       "S30E33"
+      ],
+      "COPS/season 31/Cops.S31E12.720p.HDTV.x264-W4F[eztv].mp4": [
+       [
+        31,
+        12
+       ],
+       "S31E12"
+      ],
+      "COPS/season 31/Cops.S31E14.FUCK.TRUMP.Rip.x264-PBS[ettv].mp4": [
+       [
+        31,
+        14
+       ],
+       "S31E14"
+      ],
+      "COPS/season 31/Cops.S31E15.FUCK.TRUMP.Rip.x264-PBS[ettv].mp4": [
+       [
+        31,
+        15
+       ],
+       "S31E15"
+      ],
+      "COPS/season 31/Cops.S31E22.720p.FUCK.TRUMP.Rip.x264-PBS[ettv].mp4": [
+       [
+        31,
+        22
+       ],
+       "S31E22"
+      ],
+      "COPS/season 31/Cops.S31E27.720p.FUCK.TRUMP.Rip.x264-PBS[ettv].mp4": [
+       [
+        31,
+        27
+       ],
+       "S31E27"
+      ],
+      "COPS/season 31/cops.s31e01.hdtv.x264-w4f.mp4": [
+       [
+        31,
+        1
+       ],
+       "S31E01"
+      ],
+      "COPS/season 31/cops.s31e02.FUCK.TRUMP.x264-tbs[ettv].mp4": [
+       [
+        31,
+        2
+       ],
+       "S31E02"
+      ],
+      "COPS/season 31/cops.s31e03.720p.FUCK.TRUMP.x264-tbs[ettv].mp4": [
+       [
+        31,
+        3
+       ],
+       "S31E03"
+      ],
+      "COPS/season 31/cops.s31e04.720p.FUCK.TRUMP.x264-tbs[ettv].mp4": [
+       [
+        31,
+        4
+       ],
+       "S31E04"
+      ],
+      "COPS/season 31/cops.s31e05.FUCK.TRUMP.x264-tbs[ettv].mp4": [
+       [
+        31,
+        5
+       ],
+       "S31E05"
+      ],
+      "COPS/season 31/cops.s31e06.FUCK.TRUMP.x264-tbs[ettv].mp4": [
+       [
+        31,
+        6
+       ],
+       "S31E06"
+      ],
+      "COPS/season 31/cops.s31e07.FUCK.TRUMP.x264-tbs[ettv].mp4": [
+       [
+        31,
+        7
+       ],
+       "S31E07"
+      ],
+      "COPS/season 31/cops.s31e08.FUCK.TRUMP.x264-tbs[ettv].mp4": [
+       [
+        31,
+        8
+       ],
+       "S31E08"
+      ],
+      "COPS/season 31/cops.s31e09.1080p.FUCK.TRUMP.x264-tbs.mp4": [
+       [
+        31,
+        9
+       ],
+       "S31E09"
+      ],
+      "COPS/season 31/cops.s31e10.hdtv.x264-w4f[ettv].mp4": [
+       [
+        31,
+        10
+       ],
+       "S31E10"
+      ],
+      "COPS/season 31/cops.s31e11.FUCK.TRUMP.x264-tbs[ettv].mp4": [
+       [
+        31,
+        11
+       ],
+       "S31E11"
+      ],
+      "COPS/season 31/cops.s31e13.1080p.FUCK.TRUMP.x264-cookiemonster.mp4": [
+       [
+        31,
+        13
+       ],
+       "S31E13"
+      ],
+      "COPS/season 31/cops.s31e16.720p.FUCK.TRUMP.x264-tbs[ettv].mp4": [
+       [
+        31,
+        16
+       ],
+       "S31E16"
+      ],
+      "COPS/season 31/cops.s31e17.hdtv.x264-w4f.mp4": [
+       [
+        31,
+        17
+       ],
+       "S31E17"
+      ],
+      "COPS/season 31/cops.s31e18.hdtv.x264-w4f[eztv].mp4": [
+       [
+        31,
+        18
+       ],
+       "S31E18"
+      ],
+      "COPS/season 31/cops.s31e19.720p.hdtv.x264-w4f.mp4": [
+       [
+        31,
+        19
+       ],
+       "S31E19"
+      ],
+      "COPS/season 31/cops.s31e20.720p.FUCK.TRUMP.x264-tbs[ettv].mp4": [
+       [
+        31,
+        20
+       ],
+       "S31E20"
+      ],
+      "COPS/season 31/cops.s31e21.hdtv.x264-w4f[ettv].mp4": [
+       [
+        31,
+        21
+       ],
+       "S31E21"
+      ],
+      "COPS/season 31/cops.s31e23.720p.FUCK.TRUMP.x264-cookiemonster[ettv].mp4": [
+       [
+        31,
+        23
+       ],
+       "S31E23"
+      ],
+      "COPS/season 31/cops.s31e24.720p.FUCK.TRUMP.x264-tbs[ettv].mp4": [
+       [
+        31,
+        24
+       ],
+       "S31E24"
+      ],
+      "COPS/season 31/cops.s31e25.FUCK.TRUMP.x264-tbs.mp4": [
+       [
+        31,
+        25
+       ],
+       "S31E25"
+      ],
+      "COPS/season 31/cops.s31e26.720p.FUCK.TRUMP.x264-tbs[ettv].mp4": [
+       [
+        31,
+        26
+       ],
+       "S31E26"
+      ],
+      "COPS/season 31/cops.s31e28.FUCK.TRUMP.x264-tbs.mp4": [
+       [
+        31,
+        28
+       ],
+       "S31E28"
+      ],
+      "COPS/season 31/cops.s31e30.FUCK.TRUMP.x264-cookiemonster.mp4": [
+       [
+        31,
+        30
+       ],
+       "S31E30"
+      ],
+      "COPS/season 31/cops.s31e31.FUCK.TRUMP.x264-tbs.mp4": [
+       [
+        31,
+        31
+       ],
+       "S31E31"
+      ],
+      "COPS/season 31/cops.s31e32.FUCK.TRUMP.x264-tbs.mp4": [
+       [
+        31,
+        32
+       ],
+       "S31E32"
+      ],
+      "COPS/season 31/cops.s31e33.720p.FUCK.TRUMP.x264-tbs[eztv].mp4": [
+       [
+        31,
+        33
+       ],
+       "S31E33"
+      ],
+      "COPS/season 32/Cops.S32E11.1080p.WEB.x264-LiGATE.mp4": [
+       [
+        32,
+        11
+       ],
+       "S32E11"
+      ],
+      "COPS/season 32/Cops.S32E14.WEB.x264-TBS[eztv].mp4": [
+       [
+        32,
+        14
+       ],
+       "S32E14"
+      ],
+      "COPS/season 32/Cops.S32E22.720p.WEB.x264-LiGATE[eztv].mp4": [
+       [
+        32,
+        22
+       ],
+       "S32E22"
+      ],
+      "COPS/season 32/Cops.S32E23.WEB.x264-LiGATE[eztv].mp4": [
+       [
+        32,
+        23
+       ],
+       "S32E23"
+      ],
+      "COPS/season 32/Cops.S32E24.1080p.WEB.x264-LiGATE.mp4": [
+       [
+        32,
+        24
+       ],
+       "S32E24"
+      ],
+      "COPS/season 32/Cops.S32E25.Points.For.Neatness.HDTV.x264-CRiMSON[eztv].mp4": [
+       [
+        32,
+        25
+       ],
+       "S32E25: Points For Neatness"
+      ],
+      "COPS/season 32/Cops.S32E29.Wrong.Away.Home.WEB.x264-LiGATE[eztv].mp4": [
+       [
+        32,
+        29
+       ],
+       "S32E29: Wrong Away Home"
+      ],
+      "COPS/season 32/Cops.S32E31.Taking.the.Low.Road.720p.WEB.x264-CookieMonster[eztv.io].mp4": [
+       [
+        32,
+        31
+       ],
+       "S32E31: Taking the Low Road"
+      ],
+      "COPS/season 32/Cops.S32E32.Dog.Days.Are.Over.720p.WEB.x264-LiGATE[eztv.io].mp4": [
+       [
+        32,
+        32
+       ],
+       "S32E32: Dog Days Are Over"
+      ],
+      "COPS/season 32/cops.s32e01.1080p.web.x264-cookiemonster.mp4": [
+       [
+        32,
+        1
+       ],
+       "S32E01"
+      ],
+      "COPS/season 32/cops.s32e02.720p.web.x264-tbs[eztv].mp4": [
+       [
+        32,
+        2
+       ],
+       "S32E02"
+      ],
+      "COPS/season 32/cops.s32e03.web.x264-tbs.mp4": [
+       [
+        32,
+        3
+       ],
+       "S32E03"
+      ],
+      "COPS/season 32/cops.s32e04.1080p.web.x264-tbs.mp4": [
+       [
+        32,
+        4
+       ],
+       "S32E04"
+      ],
+      "COPS/season 32/cops.s32e05.1080p.web.x264-tbs.mp4": [
+       [
+        32,
+        5
+       ],
+       "S32E05"
+      ],
+      "COPS/season 32/cops.s32e06.1080p.web.x264-cookiemonster.mp4": [
+       [
+        32,
+        6
+       ],
+       "S32E06"
+      ],
+      "COPS/season 32/cops.s32e07.1080p.web.x264-cookiemonster.mp4": [
+       [
+        32,
+        7
+       ],
+       "S32E07"
+      ],
+      "COPS/season 32/cops.s32e08.1080p.web.x264-cookiemonster.mp4": [
+       [
+        32,
+        8
+       ],
+       "S32E08"
+      ],
+      "COPS/season 32/cops.s32e09.web.x264-cookiemonster.mp4": [
+       [
+        32,
+        9
+       ],
+       "S32E09"
+      ],
+      "COPS/season 32/cops.s32e10.1080p.web.x264-cookiemonster.mp4": [
+       [
+        32,
+        10
+       ],
+       "S32E10"
+      ],
+      "COPS/season 32/cops.s32e12.1080p.web.x264-tbs.mp4": [
+       [
+        32,
+        12
+       ],
+       "S32E12"
+      ],
+      "COPS/season 32/cops.s32e13.web.x264-cookiemonster[eztv].mp4": [
+       [
+        32,
+        13
+       ],
+       "S32E13"
+      ],
+      "COPS/season 32/cops.s32e15.1080p.web.x264-trump.mp4": [
+       [
+        32,
+        15
+       ],
+       "S32E15"
+      ],
+      "COPS/season 32/cops.s32e16.1080p.web.x264-trump.mp4": [
+       [
+        32,
+        16
+       ],
+       "S32E16"
+      ],
+      "COPS/season 32/cops.s32e17.1080p.web.x264-tbs.mp4": [
+       [
+        32,
+        17
+       ],
+       "S32E17"
+      ],
+      "COPS/season 32/cops.s32e18.1080p.web.x264-tbs.mp4": [
+       [
+        32,
+        18
+       ],
+       "S32E18"
+      ],
+      "COPS/season 32/cops.s32e19.720p.web.x264-tbs.mp4": [
+       [
+        32,
+        19
+       ],
+       "S32E19"
+      ],
+      "COPS/season 32/cops.s32e20.web.x264-tbs[eztv].mp4": [
+       [
+        32,
+        20
+       ],
+       "S32E20"
+      ],
+      "COPS/season 32/cops.s32e21.720p.web.x264-tbs[eztv].mp4": [
+       [
+        32,
+        21
+       ],
+       "S32E21"
+      ],
+      "COPS/season 32/cops.s32e26.slow.and.unsteady.720p.web.x264-cookiemonster.mp4": [
+       [
+        32,
+        26
+       ],
+       "S32E26: Slow And Unsteady"
+      ],
+      "COPS/season 32/cops.s32e27.you.got.it.twisted.720p.web.x264-cookiemonster[eztv].mp4": [
+       [
+        32,
+        27
+       ],
+       "S32E27: You Got It Twisted"
+      ],
+      "COPS/season 32/cops.s32e28.gun.in.the.gutter.720p.web.x264-cookiemonster[eztv].mp4": [
+       [
+        32,
+        28
+       ],
+       "S32E28: Gun In The Gutter"
+      ],
+      "COPS/season 32/cops.s32e30.counterfeit.cruising.720p.web.x264-cookiemonster[eztv].mp4": [
+       [
+        32,
+        30
+       ],
+       "S32E30: Counterfeit Cruising"
+      ],
+      "COPS/season 32/cops.s32e33.love.and.marriage.720p.web.x264-cookiemonster[eztv].mp4": [
+       [
+        32,
+        33
+       ],
+       "S32E33: Love And Marriage"
+      ],
+      "COPS/season 33/Cops s33e01 Stolen Cars and Firearms 720p WEBRip.ia.mp4": [
+       [
+        33,
+        1
+       ],
+       "S33E01: Stolen Cars and Firearms"
+      ],
+      "COPS/season 33/Cops s33e01 Stolen Cars and Firearms 720p WEBRip.mp4": [
+       [
+        33,
+        1
+       ],
+       "S33E01: Stolen Cars and Firearms"
+      ],
+      "COPS/season 33/Cops s33e02 Take it to the Bank 720p WEBRip.ia.mp4": [
+       [
+        33,
+        2
+       ],
+       "S33E02: Take it to the Bank"
+      ],
+      "COPS/season 33/Cops s33e02 Take it to the Bank 720p WEBRip.mp4": [
+       [
+        33,
+        2
+       ],
+       "S33E02: Take it to the Bank"
+      ],
+      "COPS/season 33/Cops s33e03 Tears and Fears 720p WEBRip.ia.mp4": [
+       [
+        33,
+        3
+       ],
+       "S33E03: Tears and Fears"
+      ],
+      "COPS/season 33/Cops s33e03 Tears and Fears 720p WEBRip.mp4": [
+       [
+        33,
+        3
+       ],
+       "S33E03: Tears and Fears"
+      ],
+      "COPS/season 33/Cops s33e04 Third Wheeling 720p WEBRip.ia.mp4": [
+       [
+        33,
+        4
+       ],
+       "S33E04: Third Wheeling"
+      ],
+      "COPS/season 33/Cops s33e04 Third Wheeling 720p WEBRip.mp4": [
+       [
+        33,
+        4
+       ],
+       "S33E04: Third Wheeling"
+      ],
+      "COPS/season 33/Cops s33e05 Well Do It Live 720p WEBRip.ia.mp4": [
+       [
+        33,
+        5
+       ],
+       "S33E05: Well Do It Live"
+      ],
+      "COPS/season 33/Cops s33e05 Well Do It Live 720p WEBRip.mp4": [
+       [
+        33,
+        5
+       ],
+       "S33E05: Well Do It Live"
+      ],
+      "COPS/season 33/Cops s33e06 Bike in the Bushes 720p WEBRip.ia.mp4": [
+       [
+        33,
+        6
+       ],
+       "S33E06: Bike in the Bushes"
+      ],
+      "COPS/season 33/Cops s33e06 Bike in the Bushes 720p WEBRip.mp4": [
+       [
+        33,
+        6
+       ],
+       "S33E06: Bike in the Bushes"
+      ],
+      "COPS/season 33/Cops s33e07 Heart of Glass 720p WEBRip.ia.mp4": [
+       [
+        33,
+        7
+       ],
+       "S33E07: Heart of Glass"
+      ],
+      "COPS/season 33/Cops s33e07 Heart of Glass 720p WEBRip.mp4": [
+       [
+        33,
+        7
+       ],
+       "S33E07: Heart of Glass"
+      ],
+      "COPS/season 33/Cops s33e08 Avoiding the Truth 720p WEBRip.ia.mp4": [
+       [
+        33,
+        8
+       ],
+       "S33E08: Avoiding the Truth"
+      ],
+      "COPS/season 33/Cops s33e08 Avoiding the Truth 720p WEBRip.mp4": [
+       [
+        33,
+        8
+       ],
+       "S33E08: Avoiding the Truth"
+      ],
+      "COPS/season 33/Cops s33e09 Cant Tell You How to Live 720p WEBRip.ia.mp4": [
+       [
+        33,
+        9
+       ],
+       "S33E09: Cant Tell You How to Live"
+      ],
+      "COPS/season 33/Cops s33e09 Cant Tell You How to Live 720p WEBRip.mp4": [
+       [
+        33,
+        9
+       ],
+       "S33E09: Cant Tell You How to Live"
+      ],
+      "COPS/season 33/Cops s33e10 Act Your Age 720p WEBRip.ia.mp4": [
+       [
+        33,
+        10
+       ],
+       "S33E10: Act Your Age"
+      ],
+      "COPS/season 33/Cops s33e10 Act Your Age 720p WEBRip.mp4": [
+       [
+        33,
+        10
+       ],
+       "S33E10: Act Your Age"
+      ],
+      "COPS/season 33/Cops s33e11 Betrayal and Baby Formula 720p WEBRip.ia.mp4": [
+       [
+        33,
+        11
+       ],
+       "S33E11: Betrayal and Baby Formula"
+      ],
+      "COPS/season 33/Cops s33e11 Betrayal and Baby Formula 720p WEBRip.mp4": [
+       [
+        33,
+        11
+       ],
+       "S33E11: Betrayal and Baby Formula"
+      ],
+      "COPS/season 33/Cops s33e12 Running on Empty 720p WEBRip.ia.mp4": [
+       [
+        33,
+        12
+       ],
+       "S33E12: Running on Empty"
+      ],
+      "COPS/season 33/Cops s33e12 Running on Empty 720p WEBRip.mp4": [
+       [
+        33,
+        12
+       ],
+       "S33E12: Running on Empty"
+      ],
+      "COPS/season 33/Cops s33e13 See You Later Alligator 720p WEBRip.ia.mp4": [
+       [
+        33,
+        13
+       ],
+       "S33E13: See You Later Alligator"
+      ],
+      "COPS/season 33/Cops s33e13 See You Later Alligator 720p WEBRip.mp4": [
+       [
+        33,
+        13
+       ],
+       "S33E13: See You Later Alligator"
+      ],
+      "COPS/season 33/Cops s33e14 Pedal to the Metal 720p WEBRip.ia.mp4": [
+       [
+        33,
+        14
+       ],
+       "S33E14: Pedal to the Metal"
+      ],
+      "COPS/season 33/Cops s33e14 Pedal to the Metal 720p WEBRip.mp4": [
+       [
+        33,
+        14
+       ],
+       "S33E14: Pedal to the Metal"
+      ],
+      "COPS/season 33/Cops s33e15 Nine Lives 720p WEBRip.ia.mp4": [
+       [
+        33,
+        15
+       ],
+       "S33E15: Nine Lives"
+      ],
+      "COPS/season 33/Cops s33e15 Nine Lives 720p WEBRip.mp4": [
+       [
+        33,
+        15
+       ],
+       "S33E15: Nine Lives"
+      ],
+      "COPS/season 33/Cops s33e16 Whats Your Sign 720p WEBRip.ia.mp4": [
+       [
+        33,
+        16
+       ],
+       "S33E16: Whats Your Sign"
+      ],
+      "COPS/season 33/Cops s33e16 Whats Your Sign 720p WEBRip.mp4": [
+       [
+        33,
+        16
+       ],
+       "S33E16: Whats Your Sign"
+      ],
+      "COPS/season 33/Cops s33e17 Over the Hill 720p WEBRip.ia.mp4": [
+       [
+        33,
+        17
+       ],
+       "S33E17: Over the Hill"
+      ],
+      "COPS/season 33/Cops s33e17 Over the Hill 720p WEBRip.mp4": [
+       [
+        33,
+        17
+       ],
+       "S33E17: Over the Hill"
+      ],
+      "COPS/season 33/Cops s33e18 Hefty Amounts 720p WEBRip.ia.mp4": [
+       [
+        33,
+        18
+       ],
+       "S33E18: Hefty Amounts"
+      ],
+      "COPS/season 33/Cops s33e18 Hefty Amounts 720p WEBRip.mp4": [
+       [
+        33,
+        18
+       ],
+       "S33E18: Hefty Amounts"
+      ],
+      "COPS/season 33/Cops s33e19 Anger Management 720p WEBRip.ia.mp4": [
+       [
+        33,
+        19
+       ],
+       "S33E19: Anger Management"
+      ],
+      "COPS/season 33/Cops s33e19 Anger Management 720p WEBRip.mp4": [
+       [
+        33,
+        19
+       ],
+       "S33E19: Anger Management"
+      ],
+      "COPS/season 33/Cops s33e20 Totaled Car Karma 720p WEBRip.ia.mp4": [
+       [
+        33,
+        20
+       ],
+       "S33E20: Totaled Car Karma"
+      ],
+      "COPS/season 33/Cops s33e20 Totaled Car Karma 720p WEBRip.mp4": [
+       [
+        33,
+        20
+       ],
+       "S33E20: Totaled Car Karma"
+      ],
+      "COPS/season 33/Cops s33e21 Say It Dont Spray It 720p WEBRip.ia.mp4": [
+       [
+        33,
+        21
+       ],
+       "S33E21: Say It Dont Spray It"
+      ],
+      "COPS/season 33/Cops s33e21 Say It Dont Spray It 720p WEBRip.mp4": [
+       [
+        33,
+        21
+       ],
+       "S33E21: Say It Dont Spray It"
+      ],
+      "COPS/season 33/Cops s33e22 Eat My Dust 720p WEBRip.ia.mp4": [
+       [
+        33,
+        22
+       ],
+       "S33E22: Eat My Dust"
+      ],
+      "COPS/season 33/Cops s33e22 Eat My Dust 720p WEBRip.mp4": [
+       [
+        33,
+        22
+       ],
+       "S33E22: Eat My Dust"
+      ],
+      "COPS/season 33/Cops s33e23 In Hot Water 720p WEBRip.ia.mp4": [
+       [
+        33,
+        23
+       ],
+       "S33E23: In Hot Water"
+      ],
+      "COPS/season 33/Cops s33e23 In Hot Water 720p WEBRip.mp4": [
+       [
+        33,
+        23
+       ],
+       "S33E23: In Hot Water"
+      ],
+      "COPS/season 33/Cops s33e24 Mr Clean Getaway 720p WEBRip.ia.mp4": [
+       [
+        33,
+        24
+       ],
+       "S33E24: Mr Clean Getaway"
+      ],
+      "COPS/season 33/Cops s33e24 Mr Clean Getaway 720p WEBRip.mp4": [
+       [
+        33,
+        24
+       ],
+       "S33E24: Mr Clean Getaway"
+      ],
+      "COPS/season 33/Cops s33e25 Get to the Point 720p WEBRip.ia.mp4": [
+       [
+        33,
+        25
+       ],
+       "S33E25: Get to the Point"
+      ],
+      "COPS/season 33/Cops s33e25 Get to the Point 720p WEBRip.mp4": [
+       [
+        33,
+        25
+       ],
+       "S33E25: Get to the Point"
+      ],
+      "COPS/season 33/Cops s33e26 Very Superstitious 720p WEBRip.ia.mp4": [
+       [
+        33,
+        26
+       ],
+       "S33E26: Very Superstitious"
+      ],
+      "COPS/season 33/Cops s33e26 Very Superstitious 720p WEBRip.mp4": [
+       [
+        33,
+        26
+       ],
+       "S33E26: Very Superstitious"
+      ],
+      "COPS/season 33/Cops s33e27 Take a Ride with Me 720p WEBRip.ia.mp4": [
+       [
+        33,
+        27
+       ],
+       "S33E27: Take a Ride with Me"
+      ],
+      "COPS/season 33/Cops s33e27 Take a Ride with Me 720p WEBRip.mp4": [
+       [
+        33,
+        27
+       ],
+       "S33E27: Take a Ride with Me"
+      ],
+      "COPS/season 33/Cops s33e28 Funny Way of Learning 720p WEBRip.ia.mp4": [
+       [
+        33,
+        28
+       ],
+       "S33E28: Funny Way of Learning"
+      ],
+      "COPS/season 33/Cops s33e28 Funny Way of Learning 720p WEBRip.mp4": [
+       [
+        33,
+        28
+       ],
+       "S33E28: Funny Way of Learning"
+      ],
+      "COPS/season 33/Cops s33e29 Scared Shirtless 720p WEBRip.ia.mp4": [
+       [
+        33,
+        29
+       ],
+       "S33E29: Scared Shirtless"
+      ],
+      "COPS/season 33/Cops s33e29 Scared Shirtless 720p WEBRip.mp4": [
+       [
+        33,
+        29
+       ],
+       "S33E29: Scared Shirtless"
+      ],
+      "COPS/season 33/Cops s33e30 Cowboy Take Me Away 720p WEBRip.ia.mp4": [
+       [
+        33,
+        30
+       ],
+       "S33E30: Cowboy Take Me Away"
+      ],
+      "COPS/season 33/Cops s33e30 Cowboy Take Me Away 720p WEBRip.mp4": [
+       [
+        33,
+        30
+       ],
+       "S33E30: Cowboy Take Me Away"
+      ],
+      "COPS/season 33/Cops s33e31 Acting Kinda Shady 720p WEBRip.ia.mp4": [
+       [
+        33,
+        31
+       ],
+       "S33E31: Acting Kinda Shady"
+      ],
+      "COPS/season 33/Cops s33e31 Acting Kinda Shady 720p WEBRip.mp4": [
+       [
+        33,
+        31
+       ],
+       "S33E31: Acting Kinda Shady"
+      ],
+      "COPS/season 33/Cops s33e32 Start Your Engines 720p WEBRip.ia.mp4": [
+       [
+        33,
+        32
+       ],
+       "S33E32: Start Your Engines"
+      ],
+      "COPS/season 33/Cops s33e32 Start Your Engines 720p WEBRip.mp4": [
+       [
+        33,
+        32
+       ],
+       "S33E32: Start Your Engines"
+      ],
+      "COPS/season 33/Cops s33e33 Fight or Flight 720p WEBRip.ia.mp4": [
+       [
+        33,
+        33
+       ],
+       "S33E33: Fight or Flight"
+      ],
+      "COPS/season 33/Cops s33e33 Fight or Flight 720p WEBRip.mp4": [
+       [
+        33,
+        33
+       ],
+       "S33E33: Fight or Flight"
+      ],
+      "COPS/season 34/Cops.S34E01.Who.Can.It.Be.Now.1080p.WEB.h264-SiLENTWAR.mp4": [
+       [
+        34,
+        1
+       ],
+       "S34E01: Who Can It Be Now"
+      ],
+      "COPS/season 34/Cops.S34E02.Dipping.and.Driving.1080p.WEB.h264-SiLENTWAR.mp4": [
+       [
+        34,
+        2
+       ],
+       "S34E02: Dipping and Driving"
+      ],
+      "COPS/season 34/Cops.S34E03.Baby.I.Have.to.Go.to.Jail.1080p.WEB.h264-SiLENTWAR.mp4": [
+       [
+        34,
+        3
+       ],
+       "S34E03: Baby I Have to Go to Jail"
+      ],
+      "COPS/season 34/Cops.S34E04.Share.the.Road.1080p.WEB.h264-SiLENTWAR.mp4": [
+       [
+        34,
+        4
+       ],
+       "S34E04: Share the Road"
+      ],
+      "COPS/season 34/Cops.S34E05.Double.Jeopardy.1080p.WEB.h264-SiLENTWAR.mp4": [
+       [
+        34,
+        5
+       ],
+       "S34E05: Double Jeopardy"
+      ],
+      "COPS/season 34/Cops.S34E06.Gloves.Off.1080p.WEB.h264-SiLENTWAR.mp4": [
+       [
+        34,
+        6
+       ],
+       "S34E06: Gloves Off"
+      ],
+      "COPS/season 34/Cops.S34E07.A.Family.Affair.1080p.WEB.h264-SiLENTWAR.mp4": [
+       [
+        34,
+        7
+       ],
+       "S34E07: A Family Affair"
+      ],
+      "COPS/season 34/Cops.S34E08.Fury.Road.1080p.WEB.h264-SiLENTWAR.mp4": [
+       [
+        34,
+        8
+       ],
+       "S34E08: Fury Road"
+      ],
+      "COPS/season 34/Cops.S34E09.Fixin.to.Stop.1080p.WEB.h264-SiLENTWAR.mp4": [
+       [
+        34,
+        9
+       ],
+       "S34E09: Fixin to Stop"
+      ],
+      "COPS/season 34/Cops.S34E10.Intruder.Alert.1080p.WEB.h264-SiLENTWAR.mp4": [
+       [
+        34,
+        10
+       ],
+       "S34E10: Intruder Alert"
+      ],
+      "COPS/season 34/Cops.S34E11.Pass.the.Buck.1080p.WEB.h264-SiLENTWAR.mp4": [
+       [
+        34,
+        11
+       ],
+       "S34E11: Pass the Buck"
+      ],
+      "COPS/season 34/Cops.S34E12.Baby.on.the.Way.1080p.WEB.h264-SiLENTWAR.mp4": [
+       [
+        34,
+        12
+       ],
+       "S34E12: Baby on the Way"
+      ],
+      "COPS/season 34/Cops.S34E13.Carside.Confessions.1080p.WEB.h264-THESTORM.mp4": [
+       [
+        34,
+        13
+       ],
+       "S34E13: Carside Confessions"
+      ],
+      "COPS/season 34/Cops.S34E14.Out.of.Towner.1080p.WEB.h264-THESTORM.mp4": [
+       [
+        34,
+        14
+       ],
+       "S34E14: Out of Towner"
+      ],
+      "COPS/season 34/Cops.S34E15.PIT.Stop.1080p.WEB.h264-THESTORM.mp4": [
+       [
+        34,
+        15
+       ],
+       "S34E15: PIT Stop"
+      ],
+      "COPS/season 34/Cops.S34E16.No.Good.Very.Bad.Day.1080p.WEB.h264-THESTORM.mp4": [
+       [
+        34,
+        16
+       ],
+       "S34E16: No Good Very Bad Day"
+      ],
+      "COPS/season 34/Cops.S34E17.Palms.are.Sweaty.1080p.WEB.h264-THESTORM.mp4": [
+       [
+        34,
+        17
+       ],
+       "S34E17: Palms are Sweaty"
+      ],
+      "COPS/season 35/Cops.S35E01.1080p.WEB.h264-BAE[eztv.re].mp4": [
+       [
+        35,
+        1
+       ],
+       "S35E01"
+      ],
+      "COPS/season 35/Cops.S35E02.1080p.HEVC.x265-MeGusta[eztv.re].mp4": [
+       [
+        35,
+        2
+       ],
+       "S35E02"
+      ],
+      "COPS/season 35/Cops.S35E03.1080p.HEVC.x265-MeGusta[eztv.re].mp4": [
+       [
+        35,
+        3
+       ],
+       "S35E03"
+      ],
+      "COPS/season 35/Cops.S35E04.1080p.HEVC.x265-MeGusta[eztv.re].mp4": [
+       [
+        35,
+        4
+       ],
+       "S35E04"
+      ],
+      "COPS/season 35/Cops.S35E05.1080p.WEB.h264-BAE[eztv.re].mp4": [
+       [
+        35,
+        5
+       ],
+       "S35E05"
+      ],
+      "COPS/season 35/Cops.S35E06.1080p.HEVC.x265-MeGusta[eztv.re].mp4": [
+       [
+        35,
+        6
+       ],
+       "S35E06"
+      ],
+      "COPS/season 35/Cops.S35E07.1080p.WEB.h264-BAE[eztv.re].mp4": [
+       [
+        35,
+        7
+       ],
+       "S35E07"
+      ],
+      "COPS/season 35/Cops.S35E08.1080p.WEB.h264-BAE[eztv.re].mp4": [
+       [
+        35,
+        8
+       ],
+       "S35E08"
+      ],
+      "COPS/season 35/Cops.S35E09.1080p.HEVC.x265-MeGusta[eztv.re].mp4": [
+       [
+        35,
+        9
+       ],
+       "S35E09"
+      ],
+      "COPS/season 35/Cops.S35E10.1080p.HEVC.x265-MeGusta[eztv.re].mp4": [
+       [
+        35,
+        10
+       ],
+       "S35E10"
+      ],
+      "COPS/season 35/Cops.S35E11.1080p.HEVC.x265-MeGusta[eztv.re].mp4": [
+       [
+        35,
+        11
+       ],
+       "S35E11"
+      ],
+      "COPS/season 35/Cops.S35E12.1080p.HEVC.x265-MeGusta[eztv.re].mp4": [
+       [
+        35,
+        12
+       ],
+       "S35E12"
+      ],
+      "COPS/season 35/Cops.S35E13.1080p.HEVC.x265-MeGusta[eztv.re].mp4": [
+       [
+        35,
+        13
+       ],
+       "S35E13"
+      ],
+      "COPS/season 35/Cops.S35E14.1080p.HEVC.x265-MeGusta[eztv.re].mp4": [
+       [
+        35,
+        14
+       ],
+       "S35E14"
+      ],
+      "COPS/season 35/Cops.S35E15.1080p.HEVC.x265-MeGusta[eztv.re].mp4": [
+       [
+        35,
+        15
+       ],
+       "S35E15"
+      ],
+      "COPS/season 35/Cops.S35E16.1080p.HEVC.x265-MeGusta[eztv.re].mp4": [
+       [
+        35,
+        16
+       ],
+       "S35E16"
+      ],
+      "COPS/season 35/Cops.S35E17.1080p.HEVC.x265-MeGusta[eztv.re].mp4": [
+       [
+        35,
+        17
+       ],
+       "S35E17"
+      ],
+      "COPS/season 35/Cops.S35E18.480p.x264-mSD[eztv.re].mp4": [
+       [
+        35,
+        18
+       ],
+       "S35E18"
+      ],
+      "COPS/season 35/Cops.S35E19.1080p.HEVC.x265-MeGusta[eztv.re].mp4": [
+       [
+        35,
+        19
+       ],
+       "S35E19"
+      ],
+      "COPS/season 35/Cops.S35E20.WEB.x264-TORRENTGALAXY.mp4": [
+       [
+        35,
+        20
+       ],
+       "S35E20"
+      ],
+      "COPS/season 35/Cops.S35E21.720p.WEB.h264-BAE.mp4": [
+       [
+        35,
+        21
+       ],
+       "S35E21"
+      ],
+      "COPS/season 35/Cops.S35E24.1080p.HEVC.x265-MeGusta[eztv.re].mp4": [
+       [
+        35,
+        24
+       ],
+       "S35E24"
+      ],
+      "COPS/season 35/Cops.S35E25.WEB.x264-TORRENTGALAXY.mp4": [
+       [
+        35,
+        25
+       ],
+       "S35E25"
+      ],
+      "COPS/season 35/Cops.S35E26.1080p.WEB.h264-BAE[EZTVx.to].mp4": [
+       [
+        35,
+        26
+       ],
+       "S35E26"
+      ],
+      "COPS/season 35/Cops.S35E28.1080p.HEVC.x265-MeGusta[EZTVx.to].mp4": [
+       [
+        35,
+        28
+       ],
+       "S35E28"
+      ],
+      "COPS/season 35/Cops.S35E30.1080p.HEVC.x265-MeGusta[EZTVx.to].mp4": [
+       [
+        35,
+        30
+       ],
+       "S35E30"
+      ],
+      "COPS/season 35/Cops.S35E31.1080p.HEVC.x265-MeGusta[EZTVx.to].mp4": [
+       [
+        35,
+        31
+       ],
+       "S35E31"
+      ],
+      "COPS/season 35/Cops.S35E32.1080p.HEVC.x265-MeGusta[EZTVx.to].mp4": [
+       [
+        35,
+        32
+       ],
+       "S35E32"
+      ],
+      "COPS/season 35/Cops.S35E33.1080p.HEVC.x265-MeGusta[EZTVx.to].mp4": [
+       [
+        35,
+        33
+       ],
+       "S35E33"
+      ],
+      "COPS/season 36/Cops S36E09 1080p WEB-DL H264-NGP[EZTVx.to].mp4": [
+       [
+        36,
+        9
+       ],
+       "S36E09"
+      ],
+      "COPS/season 36/Cops.S36E02.WEB.x264-TORRENTGALAXY.mp4": [
+       [
+        36,
+        2
+       ],
+       "S36E02"
+      ],
+      "COPS/season 36/Cops.S36E07.WEB.x264-TORRENTGALAXY.mp4": [
+       [
+        36,
+        7
+       ],
+       "S36E07"
+      ],
+      "COPS/season 36/Cops.S36E08.1080p.HEVC.x265-MeGusta[EZTVx.to].mp4": [
+       [
+        36,
+        8
+       ],
+       "S36E08"
+      ],
+      "COPS/season 36/Cops.S36E10.1080p.WEB.h264-BAE[EZTVx.to].mp4": [
+       [
+        36,
+        10
+       ],
+       "S36E10"
+      ],
+      "COPS/season 36/Cops.S36E11.720p.WEB.h264-BAE[EZTVx.to].mp4": [
+       [
+        36,
+        11
+       ],
+       "S36E11"
+      ],
+      "COPS/season 36/Cops.S36E13.720p.HEVC.x265-MeGusta[EZTVx.to].mp4": [
+       [
+        36,
+        13
+       ],
+       "S36E13"
+      ],
+      "COPS/season 36/Cops.S36E14.720p.HEVC.x265-MeGusta[EZTVx.to].mp4": [
+       [
+        36,
+        14
+       ],
+       "S36E14"
+      ],
+      "COPS/season 36/Cops.S36E16.720p.HEVC.x265-MeGusta[EZTVx.to].mp4": [
+       [
+        36,
+        16
+       ],
+       "S36E16"
+      ],
+      "COPS/season 36/Cops.S36E20.1080p.HEVC.x265-MeGusta[EZTVx.to].mp4": [
+       [
+        36,
+        20
+       ],
+       "S36E20"
+      ],
+      "COPS/season 36/Cops.S36E21.1080p.AV1.10bit-MeGusta[EZTVx.to].mp4": [
+       [
+        36,
+        21
+       ],
+       "S36E21"
+      ],
+      "COPS/season 37/Cops S37E07 720p WEB H264-JFF[EZTVx.to].mp4": [
+       [
+        37,
+        7
+       ],
+       "S37E07"
+      ],
+      "COPS/season 37/Cops.S37E01.1080p.WEB.h264-BAE[EZTVx.to].mp4": [
+       [
+        37,
+        1
+       ],
+       "S37E01"
+      ],
+      "COPS/season 37/Cops.S37E09.720p.HEVC.x265-MeGusta[EZTVx.to].mp4": [
+       [
+        37,
+        9
+       ],
+       "S37E09"
+      ],
+      "COPS/season 37/Cops.S37E10.720p.HEVC.x265-MeGusta[EZTVx.to].mp4": [
+       [
+        37,
+        10
+       ],
+       "S37E10"
+      ],
+      "COPS/season 37/Cops.S37E11.480p.x264-mSD[EZTVx.to].mp4": [
+       [
+        37,
+        11
+       ],
+       "S37E11"
+      ],
+      "COPS/season 37/Cops.S37E13.720p.HEVC.x265-MeGusta[EZTVx.to].mp4": [
+       [
+        37,
+        13
+       ],
+       "S37E13"
+      ],
+      "COPS/season 37/Cops.S37E14.480p.x264-mSD[EZTVx.to].mp4": [
+       [
+        37,
+        14
+       ],
+       "S37E14"
+      ],
+      "COPS/season 37/Cops.S37E17.480p.x264-mSD[EZTVx.to].mp4": [
+       [
+        37,
+        17
+       ],
+       "S37E17"
+      ],
+      "COPS/season 37/Cops.S37E18.720p.HEVC.x265-MeGusta[EZTVx.to].mp4": [
+       [
+        37,
+        18
+       ],
+       "S37E18"
+      ],
+      "COPS/season 37/Cops.S37E19.480p.x264-mSD[EZTVx.to].mp4": [
+       [
+        37,
+        19
+       ],
+       "S37E19"
+      ],
+      "COPS/season 37/Cops.S37E20.480p.x264-mSD[EZTVx.to].mp4": [
+       [
+        37,
+        20
+       ],
+       "S37E20"
+      ],
+      "COPS/season 37/Cops.S37E22.480p.x264-mSD[EZTVx.to].mp4": [
+       [
+        37,
+        22
+       ],
+       "S37E22"
+      ],
+      "COPS/season 37/Cops.S37E24.720p.HEVC.x265-MeGusta[EZTVx.to].mp4": [
+       [
+        37,
+        24
+       ],
+       "S37E24"
+      ],
+      "COPS/season 37/Cops.S37E25.720p.HEVC.x265-MeGusta[EZTVx.to].mp4": [
+       [
+        37,
+        25
+       ],
+       "S37E25"
+      ],
+      "COPS/season 37/Cops.S37E26.720p.HEVC.x265-MeGusta[EZTVx.to].mp4": [
+       [
+        37,
+        26
+       ],
+       "S37E26"
+      ],
+      "COPS/season 37/Cops.S37E27.480p.x264-mSD[EZTVx.to].mp4": [
+       [
+        37,
+        27
+       ],
+       "S37E27"
+      ],
+      "COPS/season 37/Cops.S37E28.480p.x264-mSD[EZTVx.to].mp4": [
+       [
+        37,
+        28
+       ],
+       "S37E28"
+      ],
+      "COPS/season 37/Cops.S37E29.480p.x264-mSD[EZTVx.to].mp4": [
+       [
+        37,
+        29
+       ],
+       "S37E29"
+      ],
+      "COPS/season 37/Cops.S37E31.480p.x264-mSD[EZTVx.to].mp4": [
+       [
+        37,
+        31
+       ],
+       "S37E31"
+      ],
+      "COPS/season 37/Cops.S37E32.720p.HEVC.x265-MeGusta[EZTVx.to].mp4": [
+       [
+        37,
+        32
+       ],
+       "S37E32"
+      ],
+      "COPS/season 37/Cops.S37E33.720p.HEVC.x265-MeGusta[EZTVx.to].mp4": [
+       [
+        37,
+        33
+       ],
+       "S37E33"
+      ],
+      "COPS/season 37/Cops.S37E34.720p.HEVC.x265-MeGusta[EZTVx.to].mp4": [
+       [
+        37,
+        34
+       ],
+       "S37E34"
+      ],
+      "COPS/season 37/Cops.S37E35.480p.x264-mSD[EZTVx.to].mp4": [
+       [
+        37,
+        35
+       ],
+       "S37E35"
+      ],
+      "COPS/season 4/s4e02.mp4": [
+       [
+        4,
+        2
+       ],
+       "S04E02"
+      ],
+      "COPS/season 4/s4e06.mp4": [
+       [
+        4,
+        6
+       ],
+       "S04E06"
+      ],
+      "COPS/season 4/s4e07.mp4": [
+       [
+        4,
+        7
+       ],
+       "S04E07"
+      ],
+      "COPS/season 4/s4e08.mp4": [
+       [
+        4,
+        8
+       ],
+       "S04E08"
+      ],
+      "COPS/season 4/s4e10.mp4": [
+       [
+        4,
+        10
+       ],
+       "S04E10"
+      ],
+      "COPS/season 4/s4e12.mp4": [
+       [
+        4,
+        12
+       ],
+       "S04E12"
+      ],
+      "COPS/season 4/s4e13.mp4": [
+       [
+        4,
+        13
+       ],
+       "S04E13"
+      ],
+      "COPS/season 4/s4e14.mp4": [
+       [
+        4,
+        14
+       ],
+       "S04E14"
+      ],
+      "COPS/season 4/s4e15.mp4": [
+       [
+        4,
+        15
+       ],
+       "S04E15"
+      ],
+      "COPS/season 4/s4e16.mp4": [
+       [
+        4,
+        16
+       ],
+       "S04E16"
+      ],
+      "COPS/season 4/s4e18.mp4": [
+       [
+        4,
+        18
+       ],
+       "S04E18"
+      ],
+      "COPS/season 4/s4e22.mp4": [
+       [
+        4,
+        22
+       ],
+       "S04E22"
+      ],
+      "COPS/season 4/s4e23.mp4": [
+       [
+        4,
+        23
+       ],
+       "S04E23"
+      ],
+      "COPS/season 4/s4e28.mp4": [
+       [
+        4,
+        28
+       ],
+       "S04E28"
+      ],
+      "COPS/season 4/s4e29.mp4": [
+       [
+        4,
+        29
+       ],
+       "S04E29"
+      ],
+      "COPS/season 4/s4e31.mp4": [
+       [
+        4,
+        31
+       ],
+       "S04E31"
+      ],
+      "COPS/season 4/s4e32.mp4": [
+       [
+        4,
+        32
+       ],
+       "S04E32"
+      ],
+      "COPS/season 4/s4e33.mp4": [
+       [
+        4,
+        33
+       ],
+       "S04E33"
+      ],
+      "COPS/season 4/s4e41.mp4": [
+       [
+        4,
+        41
+       ],
+       "S04E41"
+      ],
+      "COPS/season 4/s4e42.mp4": [
+       [
+        4,
+        42
+       ],
+       "S04E42"
+      ],
+      "COPS/season 4/s4e43.mp4": [
+       [
+        4,
+        43
+       ],
+       "S04E43"
+      ],
+      "COPS/season 4/s4e44.mp4": [
+       [
+        4,
+        44
+       ],
+       "S04E44"
+      ],
+      "COPS/season 4/s4e45.mp4": [
+       [
+        4,
+        45
+       ],
+       "S04E45"
+      ],
+      "COPS/season 5/s5e1.mp4": [
+       [
+        5,
+        1
+       ],
+       "S05E01"
+      ],
+      "COPS/season 5/s5e11.mp4": [
+       [
+        5,
+        11
+       ],
+       "S05E11"
+      ],
+      "COPS/season 5/s5e12.mp4": [
+       [
+        5,
+        12
+       ],
+       "S05E12"
+      ],
+      "COPS/season 5/s5e13.mp4": [
+       [
+        5,
+        13
+       ],
+       "S05E13"
+      ],
+      "COPS/season 5/s5e14.mp4": [
+       [
+        5,
+        14
+       ],
+       "S05E14"
+      ],
+      "COPS/season 5/s5e15.mp4": [
+       [
+        5,
+        15
+       ],
+       "S05E15"
+      ],
+      "COPS/season 5/s5e16.mp4": [
+       [
+        5,
+        16
+       ],
+       "S05E16"
+      ],
+      "COPS/season 5/s5e18.mp4": [
+       [
+        5,
+        18
+       ],
+       "S05E18"
+      ],
+      "COPS/season 5/s5e20.mp4": [
+       [
+        5,
+        20
+       ],
+       "S05E20"
+      ],
+      "COPS/season 5/s5e21.mp4": [
+       [
+        5,
+        21
+       ],
+       "S05E21"
+      ],
+      "COPS/season 5/s5e22.mp4": [
+       [
+        5,
+        22
+       ],
+       "S05E22"
+      ],
+      "COPS/season 5/s5e23.mp4": [
+       [
+        5,
+        23
+       ],
+       "S05E23"
+      ],
+      "COPS/season 5/s5e24.mp4": [
+       [
+        5,
+        24
+       ],
+       "S05E24"
+      ],
+      "COPS/season 5/s5e26.mp4": [
+       [
+        5,
+        26
+       ],
+       "S05E26"
+      ],
+      "COPS/season 5/s5e28.mp4": [
+       [
+        5,
+        28
+       ],
+       "S05E28"
+      ],
+      "COPS/season 5/s5e3.mp4": [
+       [
+        5,
+        3
+       ],
+       "S05E03"
+      ],
+      "COPS/season 5/s5e30.mp4": [
+       [
+        5,
+        30
+       ],
+       "S05E30"
+      ],
+      "COPS/season 5/s5e34.mp4": [
+       [
+        5,
+        34
+       ],
+       "S05E34"
+      ],
+      "COPS/season 5/s5e36.mp4": [
+       [
+        5,
+        36
+       ],
+       "S05E36"
+      ],
+      "COPS/season 5/s5e39.mp4": [
+       [
+        5,
+        39
+       ],
+       "S05E39"
+      ],
+      "COPS/season 5/s5e41.mp4": [
+       [
+        5,
+        41
+       ],
+       "S05E41"
+      ],
+      "COPS/season 5/s5e43.mp4": [
+       [
+        5,
+        43
+       ],
+       "S05E43"
+      ],
+      "COPS/season 5/s5e45.mp4": [
+       [
+        5,
+        45
+       ],
+       "S05E45"
+      ],
+      "COPS/season 5/s5e46.mp4": [
+       [
+        5,
+        46
+       ],
+       "S05E46"
+      ],
+      "COPS/season 5/s5e5.mp4": [
+       [
+        5,
+        5
+       ],
+       "S05E05"
+      ],
+      "COPS/season 5/s5e6.mp4": [
+       [
+        5,
+        6
+       ],
+       "S05E06"
+      ],
+      "COPS/season 5/s5e7.mp4": [
+       [
+        5,
+        7
+       ],
+       "S05E07"
+      ],
+      "COPS/season 5/s5e8.mp4": [
+       [
+        5,
+        8
+       ],
+       "S05E08"
+      ],
+      "COPS/season 5/s5e9.mp4": [
+       [
+        5,
+        9
+       ],
+       "S05E09"
+      ],
+      "COPS/season 6/s6e1.mp4": [
+       [
+        6,
+        1
+       ],
+       "S06E01"
+      ],
+      "COPS/season 6/s6e10.mp4": [
+       [
+        6,
+        10
+       ],
+       "S06E10"
+      ],
+      "COPS/season 6/s6e11.mp4": [
+       [
+        6,
+        11
+       ],
+       "S06E11"
+      ],
+      "COPS/season 6/s6e12.mp4": [
+       [
+        6,
+        12
+       ],
+       "S06E12"
+      ],
+      "COPS/season 6/s6e14.mp4": [
+       [
+        6,
+        14
+       ],
+       "S06E14"
+      ],
+      "COPS/season 6/s6e15.mp4": [
+       [
+        6,
+        15
+       ],
+       "S06E15"
+      ],
+      "COPS/season 6/s6e16.mp4": [
+       [
+        6,
+        16
+       ],
+       "S06E16"
+      ],
+      "COPS/season 6/s6e17.mp4": [
+       [
+        6,
+        17
+       ],
+       "S06E17"
+      ],
+      "COPS/season 6/s6e18.mp4": [
+       [
+        6,
+        18
+       ],
+       "S06E18"
+      ],
+      "COPS/season 6/s6e19.mp4": [
+       [
+        6,
+        19
+       ],
+       "S06E19"
+      ],
+      "COPS/season 6/s6e2.mp4": [
+       [
+        6,
+        2
+       ],
+       "S06E02"
+      ],
+      "COPS/season 6/s6e20.mp4": [
+       [
+        6,
+        20
+       ],
+       "S06E20"
+      ],
+      "COPS/season 6/s6e22.mp4": [
+       [
+        6,
+        22
+       ],
+       "S06E22"
+      ],
+      "COPS/season 6/s6e23.mp4": [
+       [
+        6,
+        23
+       ],
+       "S06E23"
+      ],
+      "COPS/season 6/s6e24.mp4": [
+       [
+        6,
+        24
+       ],
+       "S06E24"
+      ],
+      "COPS/season 6/s6e25.mp4": [
+       [
+        6,
+        25
+       ],
+       "S06E25"
+      ],
+      "COPS/season 6/s6e26.mp4": [
+       [
+        6,
+        26
+       ],
+       "S06E26"
+      ],
+      "COPS/season 6/s6e27.mp4": [
+       [
+        6,
+        27
+       ],
+       "S06E27"
+      ],
+      "COPS/season 6/s6e28.mp4": [
+       [
+        6,
+        28
+       ],
+       "S06E28"
+      ],
+      "COPS/season 6/s6e29.mp4": [
+       [
+        6,
+        29
+       ],
+       "S06E29"
+      ],
+      "COPS/season 6/s6e31.mp4": [
+       [
+        6,
+        31
+       ],
+       "S06E31"
+      ],
+      "COPS/season 6/s6e32.mp4": [
+       [
+        6,
+        32
+       ],
+       "S06E32"
+      ],
+      "COPS/season 6/s6e33.mp4": [
+       [
+        6,
+        33
+       ],
+       "S06E33"
+      ],
+      "COPS/season 6/s6e35.mp4": [
+       [
+        6,
+        35
+       ],
+       "S06E35"
+      ],
+      "COPS/season 6/s6e36.mp4": [
+       [
+        6,
+        36
+       ],
+       "S06E36"
+      ],
+      "COPS/season 6/s6e37.mp4": [
+       [
+        6,
+        37
+       ],
+       "S06E37"
+      ],
+      "COPS/season 6/s6e38.mp4": [
+       [
+        6,
+        38
+       ],
+       "S06E38"
+      ],
+      "COPS/season 6/s6e39.mp4": [
+       [
+        6,
+        39
+       ],
+       "S06E39"
+      ],
+      "COPS/season 6/s6e40.mp4": [
+       [
+        6,
+        40
+       ],
+       "S06E40"
+      ],
+      "COPS/season 6/s6e41.mp4": [
+       [
+        6,
+        41
+       ],
+       "S06E41"
+      ],
+      "COPS/season 6/s6e42.mp4": [
+       [
+        6,
+        42
+       ],
+       "S06E42"
+      ],
+      "COPS/season 6/s6e43.mp4": [
+       [
+        6,
+        43
+       ],
+       "S06E43"
+      ],
+      "COPS/season 6/s6e44.mp4": [
+       [
+        6,
+        44
+       ],
+       "S06E44"
+      ],
+      "COPS/season 6/s6e45.mp4": [
+       [
+        6,
+        45
+       ],
+       "S06E45"
+      ],
+      "COPS/season 6/s6e6.mp4": [
+       [
+        6,
+        6
+       ],
+       "S06E06"
+      ],
+      "COPS/season 6/s6e8.mp4": [
+       [
+        6,
+        8
+       ],
+       "S06E08"
+      ],
+      "COPS/season 6/s6e9.mp4": [
+       [
+        6,
+        9
+       ],
+       "S06E09"
+      ],
+      "COPS/season 7/s7e10.mp4": [
+       [
+        7,
+        10
+       ],
+       "S07E10"
+      ],
+      "COPS/season 7/s7e11.mp4": [
+       [
+        7,
+        11
+       ],
+       "S07E11"
+      ],
+      "COPS/season 7/s7e12.mp4": [
+       [
+        7,
+        12
+       ],
+       "S07E12"
+      ],
+      "COPS/season 7/s7e13.mp4": [
+       [
+        7,
+        13
+       ],
+       "S07E13"
+      ],
+      "COPS/season 7/s7e16.mp4": [
+       [
+        7,
+        16
+       ],
+       "S07E16"
+      ],
+      "COPS/season 7/s7e17.mp4": [
+       [
+        7,
+        17
+       ],
+       "S07E17"
+      ],
+      "COPS/season 7/s7e2.mp4": [
+       [
+        7,
+        2
+       ],
+       "S07E02"
+      ],
+      "COPS/season 7/s7e22.mp4": [
+       [
+        7,
+        22
+       ],
+       "S07E22"
+      ],
+      "COPS/season 7/s7e23.mp4": [
+       [
+        7,
+        23
+       ],
+       "S07E23"
+      ],
+      "COPS/season 7/s7e25.mp4": [
+       [
+        7,
+        25
+       ],
+       "S07E25"
+      ],
+      "COPS/season 7/s7e27.mp4": [
+       [
+        7,
+        27
+       ],
+       "S07E27"
+      ],
+      "COPS/season 7/s7e28.mp4": [
+       [
+        7,
+        28
+       ],
+       "S07E28"
+      ],
+      "COPS/season 7/s7e29.mp4": [
+       [
+        7,
+        29
+       ],
+       "S07E29"
+      ],
+      "COPS/season 7/s7e31.mp4": [
+       [
+        7,
+        31
+       ],
+       "S07E31"
+      ],
+      "COPS/season 7/s7e32.mp4": [
+       [
+        7,
+        32
+       ],
+       "S07E32"
+      ],
+      "COPS/season 7/s7e34.mp4": [
+       [
+        7,
+        34
+       ],
+       "S07E34"
+      ],
+      "COPS/season 7/s7e35.mp4": [
+       [
+        7,
+        35
+       ],
+       "S07E35"
+      ],
+      "COPS/season 7/s7e6.mp4": [
+       [
+        7,
+        6
+       ],
+       "S07E06"
+      ],
+      "COPS/season 7/s7e7.mp4": [
+       [
+        7,
+        7
+       ],
+       "S07E07"
+      ],
+      "COPS/season 7/s7e8.mp4": [
+       [
+        7,
+        8
+       ],
+       "S07E08"
+      ],
+      "COPS/season 7/s7e9.mp4": [
+       [
+        7,
+        9
+       ],
+       "S07E09"
+      ],
+      "COPS/season 8/s8e1.mp4": [
+       [
+        8,
+        1
+       ],
+       "S08E01"
+      ],
+      "COPS/season 8/s8e10.mp4": [
+       [
+        8,
+        10
+       ],
+       "S08E10"
+      ],
+      "COPS/season 8/s8e11.mp4": [
+       [
+        8,
+        11
+       ],
+       "S08E11"
+      ],
+      "COPS/season 8/s8e13.mp4": [
+       [
+        8,
+        13
+       ],
+       "S08E13"
+      ],
+      "COPS/season 8/s8e14.mp4": [
+       [
+        8,
+        14
+       ],
+       "S08E14"
+      ],
+      "COPS/season 8/s8e15.mp4": [
+       [
+        8,
+        15
+       ],
+       "S08E15"
+      ],
+      "COPS/season 8/s8e16.mp4": [
+       [
+        8,
+        16
+       ],
+       "S08E16"
+      ],
+      "COPS/season 8/s8e17.mp4": [
+       [
+        8,
+        17
+       ],
+       "S08E17"
+      ],
+      "COPS/season 8/s8e19.mp4": [
+       [
+        8,
+        19
+       ],
+       "S08E19"
+      ],
+      "COPS/season 8/s8e2.mp4": [
+       [
+        8,
+        2
+       ],
+       "S08E02"
+      ],
+      "COPS/season 8/s8e20.mp4": [
+       [
+        8,
+        20
+       ],
+       "S08E20"
+      ],
+      "COPS/season 8/s8e21.mp4": [
+       [
+        8,
+        21
+       ],
+       "S08E21"
+      ],
+      "COPS/season 8/s8e23.mp4": [
+       [
+        8,
+        23
+       ],
+       "S08E23"
+      ],
+      "COPS/season 8/s8e24.mp4": [
+       [
+        8,
+        24
+       ],
+       "S08E24"
+      ],
+      "COPS/season 8/s8e25.mp4": [
+       [
+        8,
+        25
+       ],
+       "S08E25"
+      ],
+      "COPS/season 8/s8e26.mp4": [
+       [
+        8,
+        26
+       ],
+       "S08E26"
+      ],
+      "COPS/season 8/s8e27.mp4": [
+       [
+        8,
+        27
+       ],
+       "S08E27"
+      ],
+      "COPS/season 8/s8e28.mp4": [
+       [
+        8,
+        28
+       ],
+       "S08E28"
+      ],
+      "COPS/season 8/s8e29.mp4": [
+       [
+        8,
+        29
+       ],
+       "S08E29"
+      ],
+      "COPS/season 8/s8e3.mp4": [
+       [
+        8,
+        3
+       ],
+       "S08E03"
+      ],
+      "COPS/season 8/s8e31.mp4": [
+       [
+        8,
+        31
+       ],
+       "S08E31"
+      ],
+      "COPS/season 8/s8e32.mp4": [
+       [
+        8,
+        32
+       ],
+       "S08E32"
+      ],
+      "COPS/season 8/s8e33.mp4": [
+       [
+        8,
+        33
+       ],
+       "S08E33"
+      ],
+      "COPS/season 8/s8e34.mp4": [
+       [
+        8,
+        34
+       ],
+       "S08E34"
+      ],
+      "COPS/season 8/s8e35.mp4": [
+       [
+        8,
+        35
+       ],
+       "S08E35"
+      ],
+      "COPS/season 8/s8e36.mp4": [
+       [
+        8,
+        36
+       ],
+       "S08E36"
+      ],
+      "COPS/season 8/s8e37.mp4": [
+       [
+        8,
+        37
+       ],
+       "S08E37"
+      ],
+      "COPS/season 8/s8e38.mp4": [
+       [
+        8,
+        38
+       ],
+       "S08E38"
+      ],
+      "COPS/season 8/s8e6.mp4": [
+       [
+        8,
+        6
+       ],
+       "S08E06"
+      ],
+      "COPS/season 8/s8e7.mp4": [
+       [
+        8,
+        7
+       ],
+       "S08E07"
+      ],
+      "COPS/season 8/s8e8.mp4": [
+       [
+        8,
+        8
+       ],
+       "S08E08"
+      ],
+      "COPS/season 8/s8e9.mp4": [
+       [
+        8,
+        9
+       ],
+       "S08E09"
+      ],
+      "COPS/season 9/s9e13.mp4": [
+       [
+        9,
+        13
+       ],
+       "S09E13"
+      ],
+      "COPS/season 9/s9e14.mp4": [
+       [
+        9,
+        14
+       ],
+       "S09E14"
+      ],
+      "COPS/season 9/s9e15.mp4": [
+       [
+        9,
+        15
+       ],
+       "S09E15"
+      ],
+      "COPS/season 9/s9e16.mp4": [
+       [
+        9,
+        16
+       ],
+       "S09E16"
+      ],
+      "COPS/season 9/s9e17.mp4": [
+       [
+        9,
+        17
+       ],
+       "S09E17"
+      ],
+      "COPS/season 9/s9e19.mp4": [
+       [
+        9,
+        19
+       ],
+       "S09E19"
+      ],
+      "COPS/season 9/s9e20.mp4": [
+       [
+        9,
+        20
+       ],
+       "S09E20"
+      ],
+      "COPS/season 9/s9e22.mp4": [
+       [
+        9,
+        22
+       ],
+       "S09E22"
+      ],
+      "COPS/season 9/s9e23.mp4": [
+       [
+        9,
+        23
+       ],
+       "S09E23"
+      ],
+      "COPS/season 9/s9e24.mp4": [
+       [
+        9,
+        24
+       ],
+       "S09E24"
+      ],
+      "COPS/season 9/s9e27.mp4": [
+       [
+        9,
+        27
+       ],
+       "S09E27"
+      ],
+      "COPS/season 9/s9e29.mp4": [
+       [
+        9,
+        29
+       ],
+       "S09E29"
+      ],
+      "COPS/season 9/s9e30.mp4": [
+       [
+        9,
+        30
+       ],
+       "S09E30"
+      ],
+      "COPS/season 9/s9e32.mp4": [
+       [
+        9,
+        32
+       ],
+       "S09E32"
+      ],
+      "COPS/season 9/s9e35.mp4": [
+       [
+        9,
+        35
+       ],
+       "S09E35"
+      ],
+      "COPS/season 9/s9e36.mp4": [
+       [
+        9,
+        36
+       ],
+       "S09E36"
+      ],
+      "COPS/season 9/s9e8.mp4": [
+       [
+        9,
+        8
+       ],
+       "S09E08"
+      ]
+     }
+    }
+   ]
+  },
+  {
    "number": 70,
    "slug": "creature-feature",
    "name": "CREATURE FEATURE",
