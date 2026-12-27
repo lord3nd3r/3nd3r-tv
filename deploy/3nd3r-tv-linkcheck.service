@@ -5,7 +5,7 @@ Wants=network-online.target
 
 [Service]
 Type=oneshot
-User=ender
+User=root
 WorkingDirectory=/home/ender/3nd3r-tv
 ExecStart=/usr/bin/python3 /home/ender/3nd3r-tv/check_links.py --deploy /var/www/tv
 Nice=10
