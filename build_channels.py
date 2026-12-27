@@ -364,6 +364,100 @@ def build_channel(ch, defaults, refresh=False, log=print):
     return programs
 
 
+def clean_episode_title(t):
+    t = t.replace(".", " ").replace("_", " ").replace("’", "'")
+    t = re.sub(r"\s+", " ", t).strip(" -")
+    t = re.sub(r"-(Part|part)\s*(\d)", r", Part \2", t)
+    t = re.sub(r"\s*,\s*Part", ", Part", t)
+    return t
+
+
+def build_series_channel(ch, defaults, refresh=False, log=print):
+    """Series channels: every matching episode, in season/episode (or release) order, never shuffled.
+
+    Each source lists an identifier and an episode_regex whose groups are
+    (season, episode, title) or, for movies, (year, title) when order == "release".
+    """
+    programs = []
+    order = ch.get("order", "episode")
+    min_d = float(ch.get("min_seconds", defaults.get("min_seconds", 45)))
+    max_d = float(ch.get("max_seconds", defaults.get("max_seconds", 4 * 3600)))
+    for src in ch["sources"]:
+        ids = [src["identifier"]] if "identifier" in src else list(src.get("identifiers", []))
+        for ident in ids:
+            try:
+                meta = metadata(ident, refresh)
+            except Exception as e:  # noqa: BLE001
+                log(f"  ! metadata failed {ident}: {e}")
+                continue
+            m = meta.get("metadata", {})
+            if m.get("access-restricted-item") == "true":
+                log(f"  ! {ident} is access-restricted, skipped")
+                continue
+            vids = pick_videos(meta)
+            if "file_regex" in src:
+                rx = re.compile(src["file_regex"])
+                vids = [v for v in vids if rx.search(v["file"])]
+            if "file_exclude" in src:
+                rx = re.compile(src["file_exclude"], re.I)
+                vids = [v for v in vids if not rx.search(v["file"])]
+            erx = re.compile(src["episode_regex"]) if "episode_regex" in src else None
+            unmatched = []
+            for v in vids:
+                if v["duration"] < min_d or v["duration"] > max_d:
+                    continue
+                base = v["file"].split("/")[-1]
+                title = None
+                key = None
+                if "titles" in src and (base in src["titles"] or v["file"] in src["titles"]):
+                    ent = src["titles"].get(v["file"], src["titles"].get(base))
+                    key = tuple(ent[0])
+                    title = ent[1]
+                elif erx:
+                    mm = erx.search(v["file"])
+                    if not mm:
+                        unmatched.append(base)
+                        continue
+                    g = mm.groups()
+                    if order == "release":
+                        key = (int(g[0]),)
+                        title = g[1]
+                    else:
+                        key = (int(g[0]), int(g[1]))
+                        title = g[2]
+                else:
+                    unmatched.append(base)
+                    continue
+                title = clean_episode_title(title)
+                for a, b in src.get("title_replace", []) + ch.get("title_replace", []):
+                    title = re.sub(a, b, title)
+                prefix = src.get("title_prefix", ch.get("title_prefix", ""))
+                programs.append({
+                    "id": ident,
+                    "file": v["file"],
+                    "title": (prefix + title).strip(),
+                    "duration": v["duration"],
+                    "year": None,
+                    "rewind": bool(src.get("rewind", ch.get("rewind", False))),
+                    "_key": key,
+                })
+            if unmatched:
+                log(f"    ({ident}: {len(unmatched)} files not matched, e.g. {unmatched[:3]})")
+    # dedupe by episode key (keep first source listed) and by file
+    seen_k, seen_f, out = set(), set(), []
+    for p in programs:
+        fk = (p["id"], p["file"])
+        if fk in seen_f or p["_key"] in seen_k:
+            continue
+        seen_f.add(fk)
+        seen_k.add(p["_key"])
+        out.append(p)
+    out.sort(key=lambda p: (p["_key"], p["file"]))
+    for p in out:
+        p.pop("_key", None)
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--def", dest="deffile", default=os.path.join(HERE, "channels.def.json"))
@@ -388,7 +482,10 @@ def main():
             channels.append(existing[ch["slug"]])
             continue
         print(f"[{ch['number']}] {ch['name']}", flush=True)
-        programs = build_channel(ch, defaults, args.refresh)
+        if ch.get("series"):
+            programs = build_series_channel(ch, defaults, args.refresh)
+        else:
+            programs = build_channel(ch, defaults, args.refresh)
         if not args.no_verify and programs:
             with ThreadPoolExecutor(8) as ex:
                 results = list(ex.map(lambda p: check_url(video_url(p)), programs))

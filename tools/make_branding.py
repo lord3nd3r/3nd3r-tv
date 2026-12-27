@@ -87,6 +87,10 @@ GLYPHS = {
   "newsreel": '<circle cx="32" cy="32" r="17" fill="none" stroke="#fff6d8" stroke-width="3"/><ellipse cx="32" cy="32" rx="8" ry="17" fill="none" stroke="#fff6d8" stroke-width="2"/><path d="M15 32h34M18 24h28M18 40h28" stroke="#fff6d8" stroke-width="2"/>',
   "mission-control": '<path d="M32 10c7 6 9 16 7 26h-14c-2-10 0-20 7-26z" fill="#fff6d8"/><circle cx="32" cy="24" r="3.5" fill="#4f8cff"/><path d="M25 32l-6 8h6zM39 32l6 8h-6z" fill="#ff4fa3"/><path d="M29 38h6l-3 10z" fill="#ffb23f"/>',
   "starship": '<path d="M32 10l6 16 14 4-14 4-6 18-6-18-14-4 14-4z" fill="#9fd3ff"/><circle cx="46" cy="16" r="2.5" fill="#fff"/><circle cx="17" cy="44" r="2" fill="#fff"/>',
+  "star-trek-tng": '<ellipse cx="32" cy="33" rx="21" ry="7" fill="none" stroke="#9fd3ff" stroke-width="2.5" transform="rotate(-20 32 33)"/><path d="M32 14l4.5 14.5L51 33l-14.5 4.5L32 52l-4.5-14.5L13 33l14.5-4.5z" fill="#ffe066"/>',
+  "star-trek-voyager": '<path d="M14 48C22 44 30 34 44 16" stroke="#ff8fc7" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M18 52C28 46 38 36 48 22" stroke="#b46bff" stroke-width="2" fill="none" stroke-linecap="round" opacity=".8"/><path d="M46 12l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#fff6d8"/>',
+  "star-trek-ds9": '<circle cx="32" cy="32" r="17" fill="none" stroke="#f2c14e" stroke-width="4"/><circle cx="32" cy="32" r="6" fill="#f2c14e"/><path d="M32 15v11M32 38v11M15 32h11M38 32h11" stroke="#f2c14e" stroke-width="3"/><circle cx="49" cy="15" r="2" fill="#fff"/>',
+  "star-trek-enterprise": '<path d="M32 10c6 7 8 16 7 26l5 8h-8l-4-4-4 4h-8l5-8c-1-10 1-19 7-26z" fill="#c9c3e6"/><circle cx="32" cy="26" r="3" fill="#4f8cff"/><path d="M29 46l3 8 3-8z" fill="#ff7a3d"/>',
   "training-day": '<rect x="17" y="14" width="30" height="38" rx="3" fill="#fff6d8"/><rect x="26" y="11" width="12" height="6" rx="2" fill="#8d82c9"/><path d="M22 26l3 3 5-6M22 35l3 3 5-6M34 27h9M34 36h9" stroke="#3a2f6b" stroke-width="2" fill="none"/>',
   "duck-and-cover": '<path d="M32 12l16 6v12c0 10-7 17-16 21-9-4-16-11-16-21V18z" fill="#ffe066" stroke="#1a1236" stroke-width="2"/><circle cx="32" cy="30" r="7" fill="#1a1236"/><path d="M32 30l5-5" stroke="#ff4fa3" stroke-width="2"/>',
   "dusty-trail": '<path d="M18 22q14 6 28 0l-2 6q-12 4-24 0z" fill="#c98a4b"/><path d="M24 16h16l2 8H22z" fill="#a86b34"/><path d="M14 30q18 10 36 0-2 12-18 12T14 30z" fill="#c98a4b"/>',
@@ -100,6 +104,7 @@ ACCENTS = {
   "hearthside": "#ff7a3d", "saturday-morning": "#ffd23f", "slapstick": "#ff4fa3", "laugh-track": "#3fe0c5",
   "computer-chronicles": "#6ee7a8", "homeroom": "#ffe066", "manners-matter": "#ff8fc7", "commercial-break": "#ffb23f",
   "wild-kingdom": "#3fe0c5", "newsreel": "#c9c3e6", "mission-control": "#4f8cff", "starship": "#9fd3ff",
+  "star-trek-tng": "#ffe066", "star-trek-voyager": "#ff8fc7", "star-trek-ds9": "#f2c14e", "star-trek-enterprise": "#c9c3e6",
   "training-day": "#f2c14e", "duck-and-cover": "#ffe066", "dusty-trail": "#e0a060", "whodunit": "#8fb4ff",
   "creature-feature": "#b46bff", "rocket-pictures": "#3fe0c5", "feature-presentation": "#ff6b6b", "travelogue": "#f2c14e",
 }

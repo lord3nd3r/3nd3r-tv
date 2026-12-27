@@ -10,7 +10,7 @@ Every channel is a playlist on a fixed, looping schedule. Each browser works out
 - Full-screen player with a corner channel emblem (the station "bug"), plus a short burst of static when you change channels.
 - Channel up/down, typing a channel number, and a TV guide grid with channels as rows and 30-minute columns in your local time.
 - An info panel with what's on now, a progress bar, UP NEXT, the channel blurb, and the next 12 hours.
-- Each channel has its own URL, for example `/starship`.
+- Each channel has its own URL, for example `/star-trek-voyager`.
 - Works on desktop and mobile. Swipe up or down on the picture to change channels.
 - Starts muted so autoplay works. Unmute with the sound button or **M**.
 - If a video errors or stalls for 15 seconds, the player shows static briefly and skips to the next item on that channel.
@@ -48,7 +48,7 @@ deploy/                nginx site config and the systemd link-check timer
 
 ```sh
 python3 build_channels.py              # rebuild every channel
-python3 build_channels.py --only starship
+python3 build_channels.py --only star-trek-voyager
 python3 build_channels.py --refresh    # ignore the metadata cache in .cache/
 python3 build_channels.py --no-verify  # skip URL checks (faster, not for production)
 ```
