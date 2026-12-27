@@ -794,6 +794,37 @@
    ]
   },
   {
+   "number": 64,
+   "slug": "torchwood",
+   "name": "TORCHWOOD",
+   "blurb": "Torchwood, all four series in order: the Cardiff team from Everything Changes, through Children of Earth, to Miracle Day.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 600,
+   "max_seconds": 9000,
+   "title_prefix": "Torchwood: ",
+   "title_replace": [
+    [
+     "Escape To L A$",
+     "Escape to L.A."
+    ]
+   ],
+   "sources": [
+    {
+     "identifiers": [
+      "TW06S1",
+      "TW06S2",
+      "TW06S3",
+      "TW06S4"
+     ],
+     "file_regex": "\\.mp4$",
+     "episode_regex": "S([0-9]{2})[Ee]([0-9]{2})\\s+(.+?)(?:\\.ia)?\\.mp4$"
+    }
+   ]
+  },
+  {
    "number": 70,
    "slug": "creature-feature",
    "name": "CREATURE FEATURE",

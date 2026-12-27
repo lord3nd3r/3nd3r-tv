@@ -93,6 +93,7 @@ GLYPHS = {
   "star-trek-enterprise": '<path d="M32 10c6 7 8 16 7 26l5 8h-8l-4-4-4 4h-8l5-8c-1-10 1-19 7-26z" fill="#c9c3e6"/><circle cx="32" cy="26" r="3" fill="#4f8cff"/><path d="M29 46l3 8 3-8z" fill="#ff7a3d"/>',
   "doctor-who-classic": '<rect x="22" y="16" width="20" height="34" rx="1.5" fill="#2f5fb3" stroke="#fff6d8" stroke-width="1.5"/><rect x="19" y="13" width="26" height="4" rx="1" fill="#2f5fb3" stroke="#fff6d8" stroke-width="1.2"/><rect x="29" y="8" width="6" height="5" fill="#fff6d8"/><rect x="25" y="21" width="5" height="5" fill="#fff6d8"/><rect x="34" y="21" width="5" height="5" fill="#fff6d8"/><rect x="25" y="29" width="5" height="5" fill="#fff6d8"/><rect x="34" y="29" width="5" height="5" fill="#fff6d8"/><rect x="30" y="38" width="7" height="12" fill="#1a1236"/><circle cx="35" cy="44" r="0.9" fill="#fff6d8"/>',
   "doctor-who": '<circle cx="32" cy="32" r="19" fill="none" stroke="#ffb23f" stroke-width="2" stroke-dasharray="4 3"/><circle cx="32" cy="32" r="13" fill="none" stroke="#3fe0c5" stroke-width="2"/><path d="M32 17v30M19 32h26" stroke="#fff6d8" stroke-width="1.5" opacity=".7"/><circle cx="32" cy="32" r="5" fill="#ff4fa3"/><circle cx="32" cy="32" r="2" fill="#fff"/>',
+  "torchwood": '<path d="M32 10l17 6v13c0 11-7 19-17 23-10-4-17-12-17-23V16z" fill="#1d1a3a" stroke="#ff4fa3" stroke-width="2"/><text x="32" y="41" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="24" fill="#fff6d8">T</text><path d="M22 20h20" stroke="#3fe0c5" stroke-width="2"/>',
   "training-day": '<rect x="17" y="14" width="30" height="38" rx="3" fill="#fff6d8"/><rect x="26" y="11" width="12" height="6" rx="2" fill="#8d82c9"/><path d="M22 26l3 3 5-6M22 35l3 3 5-6M34 27h9M34 36h9" stroke="#3a2f6b" stroke-width="2" fill="none"/>',
   "duck-and-cover": '<path d="M32 12l16 6v12c0 10-7 17-16 21-9-4-16-11-16-21V18z" fill="#ffe066" stroke="#1a1236" stroke-width="2"/><circle cx="32" cy="30" r="7" fill="#1a1236"/><path d="M32 30l5-5" stroke="#ff4fa3" stroke-width="2"/>',
   "dusty-trail": '<path d="M18 22q14 6 28 0l-2 6q-12 4-24 0z" fill="#c98a4b"/><path d="M24 16h16l2 8H22z" fill="#a86b34"/><path d="M14 30q18 10 36 0-2 12-18 12T14 30z" fill="#c98a4b"/>',
@@ -109,6 +110,7 @@ ACCENTS = {
   "star-trek-tng": "#ffe066", "star-trek-voyager": "#ff8fc7", "star-trek-ds9": "#f2c14e", "star-trek-enterprise": "#c9c3e6",
   "doctor-who-classic": "#6f9bff",
   "doctor-who": "#ffb23f",
+  "torchwood": "#ff4fa3",
   "training-day": "#f2c14e", "duck-and-cover": "#ffe066", "dusty-trail": "#e0a060", "whodunit": "#8fb4ff",
   "creature-feature": "#b46bff", "rocket-pictures": "#3fe0c5", "feature-presentation": "#ff6b6b", "travelogue": "#f2c14e",
 }
