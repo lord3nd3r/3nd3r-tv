@@ -40017,6 +40017,4902 @@
     }
    ],
    "category": "Anime"
+  },
+  {
+   "number": 118,
+   "slug": "anime-medabots",
+   "name": "MEDABOTS",
+   "blurb": "Medabots, the English dub. Seasons 1-3 in order.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 600,
+   "max_seconds": 3600,
+   "title_prefix": "Medabots: ",
+   "sources": [
+    {
+     "identifier": "medabots-seasons-1-3-english-dub",
+     "titles": {
+      "[Rillant] Medabots S01E01 [SDBD 480p H265].mp4": [
+       [
+        1,
+        1
+       ],
+       "S1E01"
+      ],
+      "[Rillant] Medabots S01E02 [SDBD 480p H265].mp4": [
+       [
+        1,
+        2
+       ],
+       "S1E02"
+      ],
+      "[Rillant] Medabots S01E03 [SDBD 480p H265].mp4": [
+       [
+        1,
+        3
+       ],
+       "S1E03"
+      ],
+      "[Rillant] Medabots S01E04 [SDBD 480p H265].mp4": [
+       [
+        1,
+        4
+       ],
+       "S1E04"
+      ],
+      "[Rillant] Medabots S01E05 [SDBD 480p H265].mp4": [
+       [
+        1,
+        5
+       ],
+       "S1E05"
+      ],
+      "[Rillant] Medabots S01E06 [SDBD 480p H265].mp4": [
+       [
+        1,
+        6
+       ],
+       "S1E06"
+      ],
+      "[Rillant] Medabots S01E07 [SDBD 480p H265].mp4": [
+       [
+        1,
+        7
+       ],
+       "S1E07"
+      ],
+      "[Rillant] Medabots S01E08 [SDBD 480p H265].mp4": [
+       [
+        1,
+        8
+       ],
+       "S1E08"
+      ],
+      "[Rillant] Medabots S01E09 [SDBD 480p H265].mp4": [
+       [
+        1,
+        9
+       ],
+       "S1E09"
+      ],
+      "[Rillant] Medabots S01E10 [SDBD 480p H265].mp4": [
+       [
+        1,
+        10
+       ],
+       "S1E10"
+      ],
+      "[Rillant] Medabots S01E11 [SDBD 480p H265].mp4": [
+       [
+        1,
+        11
+       ],
+       "S1E11"
+      ],
+      "[Rillant] Medabots S01E12 [SDBD 480p H265].mp4": [
+       [
+        1,
+        12
+       ],
+       "S1E12"
+      ],
+      "[Rillant] Medabots S01E13 [SDBD 480p H265].mp4": [
+       [
+        1,
+        13
+       ],
+       "S1E13"
+      ],
+      "[Rillant] Medabots S01E14 [SDBD 480p H265].mp4": [
+       [
+        1,
+        14
+       ],
+       "S1E14"
+      ],
+      "[Rillant] Medabots S01E15 [SDBD 480p H265].mp4": [
+       [
+        1,
+        15
+       ],
+       "S1E15"
+      ],
+      "[Rillant] Medabots S01E16 [SDBD 480p H265].mp4": [
+       [
+        1,
+        16
+       ],
+       "S1E16"
+      ],
+      "[Rillant] Medabots S01E17 [SDBD 480p H265].mp4": [
+       [
+        1,
+        17
+       ],
+       "S1E17"
+      ],
+      "[Rillant] Medabots S01E18 [SDBD 480p H265].mp4": [
+       [
+        1,
+        18
+       ],
+       "S1E18"
+      ],
+      "[Rillant] Medabots S01E19 [SDBD 480p H265].mp4": [
+       [
+        1,
+        19
+       ],
+       "S1E19"
+      ],
+      "[Rillant] Medabots S01E20 [SDBD 480p H265].mp4": [
+       [
+        1,
+        20
+       ],
+       "S1E20"
+      ],
+      "[Rillant] Medabots S01E21 [SDBD 480p H265].mp4": [
+       [
+        1,
+        21
+       ],
+       "S1E21"
+      ],
+      "[Rillant] Medabots S01E22 [SDBD 480p H265].mp4": [
+       [
+        1,
+        22
+       ],
+       "S1E22"
+      ],
+      "[Rillant] Medabots S01E23 [SDBD 480p H265].mp4": [
+       [
+        1,
+        23
+       ],
+       "S1E23"
+      ],
+      "[Rillant] Medabots S01E24 [SDBD 480p H265].mp4": [
+       [
+        1,
+        24
+       ],
+       "S1E24"
+      ],
+      "[Rillant] Medabots S01E25 [SDBD 480p H265].mp4": [
+       [
+        1,
+        25
+       ],
+       "S1E25"
+      ],
+      "[Rillant] Medabots S01E26 [SDBD 480p H265].mp4": [
+       [
+        1,
+        26
+       ],
+       "S1E26"
+      ],
+      "[Rillant] Medabots S02E01 [SDBD 480p H265].mp4": [
+       [
+        2,
+        1
+       ],
+       "S2E01"
+      ],
+      "[Rillant] Medabots S02E02 [SDBD 480p H265].mp4": [
+       [
+        2,
+        2
+       ],
+       "S2E02"
+      ],
+      "[Rillant] Medabots S02E03 [SDBD 480p H265].mp4": [
+       [
+        2,
+        3
+       ],
+       "S2E03"
+      ],
+      "[Rillant] Medabots S02E04 [SDBD 480p H265].mp4": [
+       [
+        2,
+        4
+       ],
+       "S2E04"
+      ],
+      "[Rillant] Medabots S02E05 [SDBD 480p H265].mp4": [
+       [
+        2,
+        5
+       ],
+       "S2E05"
+      ],
+      "[Rillant] Medabots S02E06 [SDBD 480p H265].mp4": [
+       [
+        2,
+        6
+       ],
+       "S2E06"
+      ],
+      "[Rillant] Medabots S02E07 [SDBD 480p H265].mp4": [
+       [
+        2,
+        7
+       ],
+       "S2E07"
+      ],
+      "[Rillant] Medabots S02E08 [SDBD 480p H265].mp4": [
+       [
+        2,
+        8
+       ],
+       "S2E08"
+      ],
+      "[Rillant] Medabots S02E09 [SDBD 480p H265].mp4": [
+       [
+        2,
+        9
+       ],
+       "S2E09"
+      ],
+      "[Rillant] Medabots S02E10 [SDBD 480p H265].mp4": [
+       [
+        2,
+        10
+       ],
+       "S2E10"
+      ],
+      "[Rillant] Medabots S02E11 [SDBD 480p H265].mp4": [
+       [
+        2,
+        11
+       ],
+       "S2E11"
+      ],
+      "[Rillant] Medabots S02E12 [SDBD 480p H265].mp4": [
+       [
+        2,
+        12
+       ],
+       "S2E12"
+      ],
+      "[Rillant] Medabots S02E13 [SDBD 480p H265].mp4": [
+       [
+        2,
+        13
+       ],
+       "S2E13"
+      ],
+      "[Rillant] Medabots S02E14 [SDBD 480p H265].mp4": [
+       [
+        2,
+        14
+       ],
+       "S2E14"
+      ],
+      "[Rillant] Medabots S02E15 [SDBD 480p H265].mp4": [
+       [
+        2,
+        15
+       ],
+       "S2E15"
+      ],
+      "[Rillant] Medabots S02E16 [SDBD 480p H265].mp4": [
+       [
+        2,
+        16
+       ],
+       "S2E16"
+      ],
+      "[Rillant] Medabots S02E17 [SDBD 480p H265].mp4": [
+       [
+        2,
+        17
+       ],
+       "S2E17"
+      ],
+      "[Rillant] Medabots S02E18 [SDBD 480p H265].mp4": [
+       [
+        2,
+        18
+       ],
+       "S2E18"
+      ],
+      "[Rillant] Medabots S02E19 [SDBD 480p H265].mp4": [
+       [
+        2,
+        19
+       ],
+       "S2E19"
+      ],
+      "[Rillant] Medabots S02E20 [SDBD 480p H265].mp4": [
+       [
+        2,
+        20
+       ],
+       "S2E20"
+      ],
+      "[Rillant] Medabots S02E21 [SDBD 480p H265].mp4": [
+       [
+        2,
+        21
+       ],
+       "S2E21"
+      ],
+      "[Rillant] Medabots S02E22 [SDBD 480p H265].mp4": [
+       [
+        2,
+        22
+       ],
+       "S2E22"
+      ],
+      "[Rillant] Medabots S02E23 [SDBD 480p H265].mp4": [
+       [
+        2,
+        23
+       ],
+       "S2E23"
+      ],
+      "[Rillant] Medabots S02E24 [SDBD 480p H265].mp4": [
+       [
+        2,
+        24
+       ],
+       "S2E24"
+      ],
+      "[Rillant] Medabots S02E25 [SDBD 480p H265].mp4": [
+       [
+        2,
+        25
+       ],
+       "S2E25"
+      ],
+      "[Rillant] Medabots S02E26 [SDBD 480p H265].mp4": [
+       [
+        2,
+        26
+       ],
+       "S2E26"
+      ],
+      "[Rillant] Medabots S03E01 [SDBD 480p H265].mp4": [
+       [
+        3,
+        1
+       ],
+       "S3E01"
+      ],
+      "[Rillant] Medabots S03E02 [SDBD 480p H265].mp4": [
+       [
+        3,
+        2
+       ],
+       "S3E02"
+      ],
+      "[Rillant] Medabots S03E03 [SDBD 480p H265].mp4": [
+       [
+        3,
+        3
+       ],
+       "S3E03"
+      ],
+      "[Rillant] Medabots S03E04 [SDBD 480p H265].mp4": [
+       [
+        3,
+        4
+       ],
+       "S3E04"
+      ],
+      "[Rillant] Medabots S03E05 [SDBD 480p H265].mp4": [
+       [
+        3,
+        5
+       ],
+       "S3E05"
+      ],
+      "[Rillant] Medabots S03E06 [SDBD 480p H265].mp4": [
+       [
+        3,
+        6
+       ],
+       "S3E06"
+      ],
+      "[Rillant] Medabots S03E07 [SDBD 480p H265].mp4": [
+       [
+        3,
+        7
+       ],
+       "S3E07"
+      ],
+      "[Rillant] Medabots S03E08 [SDBD 480p H265].mp4": [
+       [
+        3,
+        8
+       ],
+       "S3E08"
+      ],
+      "[Rillant] Medabots S03E09 [SDBD 480p H265].mp4": [
+       [
+        3,
+        9
+       ],
+       "S3E09"
+      ],
+      "[Rillant] Medabots S03E10 [SDBD 480p H265].mp4": [
+       [
+        3,
+        10
+       ],
+       "S3E10"
+      ],
+      "[Rillant] Medabots S03E11 [SDBD 480p H265].mp4": [
+       [
+        3,
+        11
+       ],
+       "S3E11"
+      ],
+      "[Rillant] Medabots S03E12 [SDBD 480p H265].mp4": [
+       [
+        3,
+        12
+       ],
+       "S3E12"
+      ],
+      "[Rillant] Medabots S03E13 [SDBD 480p H265].mp4": [
+       [
+        3,
+        13
+       ],
+       "S3E13"
+      ],
+      "[Rillant] Medabots S03E14 [SDBD 480p H265].mp4": [
+       [
+        3,
+        14
+       ],
+       "S3E14"
+      ],
+      "[Rillant] Medabots S03E15 [SDBD 480p H265].mp4": [
+       [
+        3,
+        15
+       ],
+       "S3E15"
+      ],
+      "[Rillant] Medabots S03E16 [SDBD 480p H265].mp4": [
+       [
+        3,
+        16
+       ],
+       "S3E16"
+      ],
+      "[Rillant] Medabots S03E17 [SDBD 480p H265].mp4": [
+       [
+        3,
+        17
+       ],
+       "S3E17"
+      ],
+      "[Rillant] Medabots S03E18 [SDBD 480p H265].mp4": [
+       [
+        3,
+        18
+       ],
+       "S3E18"
+      ],
+      "[Rillant] Medabots S03E19 [SDBD 480p H265].mp4": [
+       [
+        3,
+        19
+       ],
+       "S3E19"
+      ],
+      "[Rillant] Medabots S03E20 [SDBD 480p H265].mp4": [
+       [
+        3,
+        20
+       ],
+       "S3E20"
+      ],
+      "[Rillant] Medabots S03E21 [SDBD 480p H265].mp4": [
+       [
+        3,
+        21
+       ],
+       "S3E21"
+      ],
+      "[Rillant] Medabots S03E22 [SDBD 480p H265].mp4": [
+       [
+        3,
+        22
+       ],
+       "S3E22"
+      ],
+      "[Rillant] Medabots S03E23 [SDBD 480p H265].mp4": [
+       [
+        3,
+        23
+       ],
+       "S3E23"
+      ],
+      "[Rillant] Medabots S03E24 [SDBD 480p H265].mp4": [
+       [
+        3,
+        24
+       ],
+       "S3E24"
+      ],
+      "[Rillant] Medabots S03E25 [SDBD 480p H265].mp4": [
+       [
+        3,
+        25
+       ],
+       "S3E25"
+      ],
+      "[Rillant] Medabots S03E26 [SDBD 480p H265].mp4": [
+       [
+        3,
+        26
+       ],
+       "S3E26"
+      ],
+      "[Rillant] Medabots S03E27 [SDBD 480p H265].mp4": [
+       [
+        3,
+        27
+       ],
+       "S3E27"
+      ],
+      "[Rillant] Medabots S03E28 [SDBD 480p H265].mp4": [
+       [
+        3,
+        28
+       ],
+       "S3E28"
+      ],
+      "[Rillant] Medabots S03E29 [SDBD 480p H265].mp4": [
+       [
+        3,
+        29
+       ],
+       "S3E29"
+      ],
+      "[Rillant] Medabots S03E30 [SDBD 480p H265].mp4": [
+       [
+        3,
+        30
+       ],
+       "S3E30"
+      ],
+      "[Rillant] Medabots S03E31 [SDBD 480p H265].mp4": [
+       [
+        3,
+        31
+       ],
+       "S3E31"
+      ],
+      "[Rillant] Medabots S03E32 [SDBD 480p H265].mp4": [
+       [
+        3,
+        32
+       ],
+       "S3E32"
+      ],
+      "[Rillant] Medabots S03E33 [SDBD 480p H265].mp4": [
+       [
+        3,
+        33
+       ],
+       "S3E33"
+      ],
+      "[Rillant] Medabots S03E34 [SDBD 480p H265].mp4": [
+       [
+        3,
+        34
+       ],
+       "S3E34"
+      ],
+      "[Rillant] Medabots S03E35 [SDBD 480p H265].mp4": [
+       [
+        3,
+        35
+       ],
+       "S3E35"
+      ],
+      "[Rillant] Medabots S03E36 [SDBD 480p H265].mp4": [
+       [
+        3,
+        36
+       ],
+       "S3E36"
+      ],
+      "[Rillant] Medabots S03E37 [SDBD 480p H265].mp4": [
+       [
+        3,
+        37
+       ],
+       "S3E37"
+      ],
+      "[Rillant] Medabots S03E38 [SDBD 480p H265].mp4": [
+       [
+        3,
+        38
+       ],
+       "S3E38"
+      ],
+      "[Rillant] Medabots S03E39 [SDBD 480p H265].mp4": [
+       [
+        3,
+        39
+       ],
+       "S3E39"
+      ]
+     }
+    }
+   ],
+   "category": "Anime"
+  },
+  {
+   "number": 119,
+   "slug": "anime-robotech",
+   "name": "ROBOTECH",
+   "blurb": "Robotech (1985). All 85 episodes in order: The Macross Saga, The Robotech Masters and The New Generation.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 600,
+   "max_seconds": 3600,
+   "title_prefix": "Robotech: ",
+   "sources": [
+    {
+     "identifier": "robotech-restored",
+     "titles": {
+      "Robotech_UHD_S01E01.ia.mp4": [
+       [
+        1,
+        1
+       ],
+       "Macross 1"
+      ],
+      "Robotech_UHD_S01E02.ia.mp4": [
+       [
+        1,
+        2
+       ],
+       "Macross 2"
+      ],
+      "Robotech_UHD_S01E03.ia.mp4": [
+       [
+        1,
+        3
+       ],
+       "Macross 3"
+      ],
+      "Robotech_UHD_S01E04.ia.mp4": [
+       [
+        1,
+        4
+       ],
+       "Macross 4"
+      ],
+      "Robotech_UHD_S01E05.ia.mp4": [
+       [
+        1,
+        5
+       ],
+       "Macross 5"
+      ],
+      "Robotech_UHD_S01E06.ia.mp4": [
+       [
+        1,
+        6
+       ],
+       "Macross 6"
+      ],
+      "Robotech_UHD_S01E07.ia.mp4": [
+       [
+        1,
+        7
+       ],
+       "Macross 7"
+      ],
+      "Robotech_UHD_S01E08.ia.mp4": [
+       [
+        1,
+        8
+       ],
+       "Macross 8"
+      ],
+      "Robotech_UHD_S01E09.ia.mp4": [
+       [
+        1,
+        9
+       ],
+       "Macross 9"
+      ],
+      "Robotech_UHD_S01E10.ia.mp4": [
+       [
+        1,
+        10
+       ],
+       "Macross 10"
+      ],
+      "Robotech_UHD_S01E11.ia.mp4": [
+       [
+        1,
+        11
+       ],
+       "Macross 11"
+      ],
+      "Robotech_UHD_S01E12.ia.mp4": [
+       [
+        1,
+        12
+       ],
+       "Macross 12"
+      ],
+      "Robotech_UHD_S01E13.ia.mp4": [
+       [
+        1,
+        13
+       ],
+       "Macross 13"
+      ],
+      "Robotech_UHD_S01E14.ia.mp4": [
+       [
+        1,
+        14
+       ],
+       "Macross 14"
+      ],
+      "Robotech_UHD_S01E15.ia.mp4": [
+       [
+        1,
+        15
+       ],
+       "Macross 15"
+      ],
+      "Robotech_UHD_S01E16.ia.mp4": [
+       [
+        1,
+        16
+       ],
+       "Macross 16"
+      ],
+      "Robotech_UHD_S01E17.ia.mp4": [
+       [
+        1,
+        17
+       ],
+       "Macross 17"
+      ],
+      "Robotech_UHD_S01E18.ia.mp4": [
+       [
+        1,
+        18
+       ],
+       "Macross 18"
+      ],
+      "Robotech_UHD_S01E19.ia.mp4": [
+       [
+        1,
+        19
+       ],
+       "Macross 19"
+      ],
+      "Robotech_UHD_S01E20.ia.mp4": [
+       [
+        1,
+        20
+       ],
+       "Macross 20"
+      ],
+      "Robotech_UHD_S01E21.ia.mp4": [
+       [
+        1,
+        21
+       ],
+       "Macross 21"
+      ],
+      "Robotech_UHD_S01E22.ia.mp4": [
+       [
+        1,
+        22
+       ],
+       "Macross 22"
+      ],
+      "Robotech_UHD_S01E23.ia.mp4": [
+       [
+        1,
+        23
+       ],
+       "Macross 23"
+      ],
+      "Robotech_UHD_S01E24.ia.mp4": [
+       [
+        1,
+        24
+       ],
+       "Macross 24"
+      ],
+      "Robotech_UHD_S01E25.ia.mp4": [
+       [
+        1,
+        25
+       ],
+       "Macross 25"
+      ],
+      "Robotech_UHD_S01E26.ia.mp4": [
+       [
+        1,
+        26
+       ],
+       "Macross 26"
+      ],
+      "Robotech_UHD_S01E27.ia.mp4": [
+       [
+        1,
+        27
+       ],
+       "Macross 27"
+      ],
+      "Robotech_UHD_S01E28.ia.mp4": [
+       [
+        1,
+        28
+       ],
+       "Macross 28"
+      ],
+      "Robotech_UHD_S01E29_v2.ia.mp4": [
+       [
+        1,
+        29
+       ],
+       "Macross 29"
+      ],
+      "Robotech_UHD_S01E30.ia.mp4": [
+       [
+        1,
+        30
+       ],
+       "Macross 30"
+      ],
+      "Robotech_UHD_S01E31.ia.mp4": [
+       [
+        1,
+        31
+       ],
+       "Macross 31"
+      ],
+      "Robotech_UHD_S01E32.ia.mp4": [
+       [
+        1,
+        32
+       ],
+       "Macross 32"
+      ],
+      "Robotech_UHD_S01E33.ia.mp4": [
+       [
+        1,
+        33
+       ],
+       "Macross 33"
+      ],
+      "Robotech_UHD_S01E34.ia.mp4": [
+       [
+        1,
+        34
+       ],
+       "Macross 34"
+      ],
+      "Robotech_UHD_S01E35.ia.mp4": [
+       [
+        1,
+        35
+       ],
+       "Macross 35"
+      ],
+      "Robotech_UHD_S01E36.ia.mp4": [
+       [
+        1,
+        36
+       ],
+       "Macross 36"
+      ],
+      "Robotech_UHD_S02E01.ia.mp4": [
+       [
+        2,
+        1
+       ],
+       "Robotech Masters 1"
+      ],
+      "Robotech_UHD_S02E02.ia.mp4": [
+       [
+        2,
+        2
+       ],
+       "Robotech Masters 2"
+      ],
+      "Robotech_UHD_S02E03.ia.mp4": [
+       [
+        2,
+        3
+       ],
+       "Robotech Masters 3"
+      ],
+      "Robotech_UHD_S02E04.ia.mp4": [
+       [
+        2,
+        4
+       ],
+       "Robotech Masters 4"
+      ],
+      "Robotech_UHD_S02E05.ia.mp4": [
+       [
+        2,
+        5
+       ],
+       "Robotech Masters 5"
+      ],
+      "Robotech_UHD_S02E06.ia.mp4": [
+       [
+        2,
+        6
+       ],
+       "Robotech Masters 6"
+      ],
+      "Robotech_UHD_S02E07.ia.mp4": [
+       [
+        2,
+        7
+       ],
+       "Robotech Masters 7"
+      ],
+      "Robotech_UHD_S02E08.ia.mp4": [
+       [
+        2,
+        8
+       ],
+       "Robotech Masters 8"
+      ],
+      "Robotech_UHD_S02E09.ia.mp4": [
+       [
+        2,
+        9
+       ],
+       "Robotech Masters 9"
+      ],
+      "Robotech_UHD_S02E10.ia.mp4": [
+       [
+        2,
+        10
+       ],
+       "Robotech Masters 10"
+      ],
+      "Robotech_UHD_S02E11.ia.mp4": [
+       [
+        2,
+        11
+       ],
+       "Robotech Masters 11"
+      ],
+      "Robotech_UHD_S02E12.ia.mp4": [
+       [
+        2,
+        12
+       ],
+       "Robotech Masters 12"
+      ],
+      "Robotech_UHD_S02E13.ia.mp4": [
+       [
+        2,
+        13
+       ],
+       "Robotech Masters 13"
+      ],
+      "Robotech_UHD_S02E14.ia.mp4": [
+       [
+        2,
+        14
+       ],
+       "Robotech Masters 14"
+      ],
+      "Robotech_UHD_S02E15.ia.mp4": [
+       [
+        2,
+        15
+       ],
+       "Robotech Masters 15"
+      ],
+      "Robotech_UHD_S02E16.ia.mp4": [
+       [
+        2,
+        16
+       ],
+       "Robotech Masters 16"
+      ],
+      "Robotech_UHD_S02E17.ia.mp4": [
+       [
+        2,
+        17
+       ],
+       "Robotech Masters 17"
+      ],
+      "Robotech_UHD_S02E18.ia.mp4": [
+       [
+        2,
+        18
+       ],
+       "Robotech Masters 18"
+      ],
+      "Robotech_UHD_S02E19.ia.mp4": [
+       [
+        2,
+        19
+       ],
+       "Robotech Masters 19"
+      ],
+      "Robotech_UHD_S02E20.ia.mp4": [
+       [
+        2,
+        20
+       ],
+       "Robotech Masters 20"
+      ],
+      "Robotech_UHD_S02E21.ia.mp4": [
+       [
+        2,
+        21
+       ],
+       "Robotech Masters 21"
+      ],
+      "Robotech_UHD_S02E22.ia.mp4": [
+       [
+        2,
+        22
+       ],
+       "Robotech Masters 22"
+      ],
+      "Robotech_UHD_S02E23.ia.mp4": [
+       [
+        2,
+        23
+       ],
+       "Robotech Masters 23"
+      ],
+      "Robotech_UHD_S02E24.ia.mp4": [
+       [
+        2,
+        24
+       ],
+       "Robotech Masters 24"
+      ],
+      "Robotech_UHD_S03E01.ia.mp4": [
+       [
+        3,
+        1
+       ],
+       "New Generation 1"
+      ],
+      "Robotech_UHD_S03E02.ia.mp4": [
+       [
+        3,
+        2
+       ],
+       "New Generation 2"
+      ],
+      "Robotech_UHD_S03E03.ia.mp4": [
+       [
+        3,
+        3
+       ],
+       "New Generation 3"
+      ],
+      "Robotech_UHD_S03E04.ia.mp4": [
+       [
+        3,
+        4
+       ],
+       "New Generation 4"
+      ],
+      "Robotech_UHD_S03E05.ia.mp4": [
+       [
+        3,
+        5
+       ],
+       "New Generation 5"
+      ],
+      "Robotech_UHD_S03E06.ia.mp4": [
+       [
+        3,
+        6
+       ],
+       "New Generation 6"
+      ],
+      "Robotech_UHD_S03E07.ia.mp4": [
+       [
+        3,
+        7
+       ],
+       "New Generation 7"
+      ],
+      "Robotech_UHD_S03E08.ia.mp4": [
+       [
+        3,
+        8
+       ],
+       "New Generation 8"
+      ],
+      "Robotech_UHD_S03E09.ia.mp4": [
+       [
+        3,
+        9
+       ],
+       "New Generation 9"
+      ],
+      "Robotech_UHD_S03E10.ia.mp4": [
+       [
+        3,
+        10
+       ],
+       "New Generation 10"
+      ],
+      "Robotech_UHD_S03E11.ia.mp4": [
+       [
+        3,
+        11
+       ],
+       "New Generation 11"
+      ],
+      "Robotech_UHD_S03E12.ia.mp4": [
+       [
+        3,
+        12
+       ],
+       "New Generation 12"
+      ],
+      "Robotech_UHD_S03E13.ia.mp4": [
+       [
+        3,
+        13
+       ],
+       "New Generation 13"
+      ],
+      "Robotech_UHD_S03E14.ia.mp4": [
+       [
+        3,
+        14
+       ],
+       "New Generation 14"
+      ],
+      "Robotech_UHD_S03E15.ia.mp4": [
+       [
+        3,
+        15
+       ],
+       "New Generation 15"
+      ],
+      "Robotech_UHD_S03E16.ia.mp4": [
+       [
+        3,
+        16
+       ],
+       "New Generation 16"
+      ],
+      "Robotech_UHD_S03E17.ia.mp4": [
+       [
+        3,
+        17
+       ],
+       "New Generation 17"
+      ],
+      "Robotech_UHD_S03E18.ia.mp4": [
+       [
+        3,
+        18
+       ],
+       "New Generation 18"
+      ],
+      "Robotech_UHD_S03E19.ia.mp4": [
+       [
+        3,
+        19
+       ],
+       "New Generation 19"
+      ],
+      "Robotech_UHD_S03E20.ia.mp4": [
+       [
+        3,
+        20
+       ],
+       "New Generation 20"
+      ],
+      "Robotech_UHD_S03E21.ia.mp4": [
+       [
+        3,
+        21
+       ],
+       "New Generation 21"
+      ],
+      "Robotech_UHD_S03E22.ia.mp4": [
+       [
+        3,
+        22
+       ],
+       "New Generation 22"
+      ],
+      "Robotech_UHD_S03E23.ia.mp4": [
+       [
+        3,
+        23
+       ],
+       "New Generation 23"
+      ],
+      "Robotech_UHD_S03E24.ia.mp4": [
+       [
+        3,
+        24
+       ],
+       "New Generation 24"
+      ],
+      "Robotech_UHD_S03E25.ia.mp4": [
+       [
+        3,
+        25
+       ],
+       "New Generation 25"
+      ]
+     }
+    }
+   ],
+   "category": "Anime"
+  },
+  {
+   "number": 120,
+   "slug": "anime-bobobo-bo-bo-bobo",
+   "name": "BOBOBO-BO BO-BOBO",
+   "blurb": "Bobobo-bo Bo-bobo, the English dub. All 76 episodes in order.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 600,
+   "max_seconds": 3600,
+   "title_prefix": "Bobobo-bo Bo-bobo: ",
+   "sources": [
+    {
+     "identifier": "bobobo_bo_bo_bobo",
+     "titles": {
+      "Boboboubo Boubobo - 01 .mp4": [
+       [
+        1,
+        1
+       ],
+       "1"
+      ],
+      "Boboboubo Boubobo - 02 .mp4": [
+       [
+        1,
+        2
+       ],
+       "2"
+      ],
+      "Boboboubo Boubobo - 03 .mp4": [
+       [
+        1,
+        3
+       ],
+       "3"
+      ],
+      "Boboboubo Boubobo - 04 .mp4": [
+       [
+        1,
+        4
+       ],
+       "4"
+      ],
+      "Boboboubo Boubobo - 05 .mp4": [
+       [
+        1,
+        5
+       ],
+       "5"
+      ],
+      "Boboboubo Boubobo - 06 .mp4": [
+       [
+        1,
+        6
+       ],
+       "6"
+      ],
+      "Boboboubo Boubobo - 07 .mp4": [
+       [
+        1,
+        7
+       ],
+       "7"
+      ],
+      "Boboboubo Boubobo - 08 .mp4": [
+       [
+        1,
+        8
+       ],
+       "8"
+      ],
+      "Boboboubo Boubobo - 09 .mp4": [
+       [
+        1,
+        9
+       ],
+       "9"
+      ],
+      "Boboboubo Boubobo - 10 .mp4": [
+       [
+        1,
+        10
+       ],
+       "10"
+      ],
+      "Boboboubo Boubobo - 11 .mp4": [
+       [
+        1,
+        11
+       ],
+       "11"
+      ],
+      "Boboboubo Boubobo - 12 .mp4": [
+       [
+        1,
+        12
+       ],
+       "12"
+      ],
+      "Boboboubo Boubobo - 13 .mp4": [
+       [
+        1,
+        13
+       ],
+       "13"
+      ],
+      "Boboboubo Boubobo - 14 .mp4": [
+       [
+        1,
+        14
+       ],
+       "14"
+      ],
+      "Boboboubo Boubobo - 15 .mp4": [
+       [
+        1,
+        15
+       ],
+       "15"
+      ],
+      "Boboboubo Boubobo - 16 .mp4": [
+       [
+        1,
+        16
+       ],
+       "16"
+      ],
+      "Boboboubo Boubobo - 17 .mp4": [
+       [
+        1,
+        17
+       ],
+       "17"
+      ],
+      "Boboboubo Boubobo - 18 .mp4": [
+       [
+        1,
+        18
+       ],
+       "18"
+      ],
+      "Boboboubo Boubobo - 19 .mp4": [
+       [
+        1,
+        19
+       ],
+       "19"
+      ],
+      "Boboboubo Boubobo - 20 .mp4": [
+       [
+        1,
+        20
+       ],
+       "20"
+      ],
+      "Boboboubo Boubobo - 21 .mp4": [
+       [
+        1,
+        21
+       ],
+       "21"
+      ],
+      "Boboboubo Boubobo - 22 .mp4": [
+       [
+        1,
+        22
+       ],
+       "22"
+      ],
+      "Boboboubo Boubobo - 23 .mp4": [
+       [
+        1,
+        23
+       ],
+       "23"
+      ],
+      "Boboboubo Boubobo - 24 .mp4": [
+       [
+        1,
+        24
+       ],
+       "24"
+      ],
+      "Boboboubo Boubobo - 25 .mp4": [
+       [
+        1,
+        25
+       ],
+       "25"
+      ],
+      "Boboboubo Boubobo - 26 .mp4": [
+       [
+        1,
+        26
+       ],
+       "26"
+      ],
+      "Boboboubo Boubobo - 27 .mp4": [
+       [
+        1,
+        27
+       ],
+       "27"
+      ],
+      "Boboboubo Boubobo - 28 .mp4": [
+       [
+        1,
+        28
+       ],
+       "28"
+      ],
+      "Boboboubo Boubobo - 29 .mp4": [
+       [
+        1,
+        29
+       ],
+       "29"
+      ],
+      "Boboboubo Boubobo - 30 .mp4": [
+       [
+        1,
+        30
+       ],
+       "30"
+      ],
+      "Boboboubo Boubobo - 31 .mp4": [
+       [
+        1,
+        31
+       ],
+       "31"
+      ],
+      "Boboboubo Boubobo - 32 .mp4": [
+       [
+        1,
+        32
+       ],
+       "32"
+      ],
+      "Boboboubo Boubobo - 33 .mp4": [
+       [
+        1,
+        33
+       ],
+       "33"
+      ],
+      "Boboboubo Boubobo - 34 .mp4": [
+       [
+        1,
+        34
+       ],
+       "34"
+      ],
+      "Boboboubo Boubobo - 35 .mp4": [
+       [
+        1,
+        35
+       ],
+       "35"
+      ],
+      "Boboboubo Boubobo - 36 .mp4": [
+       [
+        1,
+        36
+       ],
+       "36"
+      ],
+      "Boboboubo Boubobo - 37 .mp4": [
+       [
+        1,
+        37
+       ],
+       "37"
+      ],
+      "Boboboubo Boubobo - 38 .mp4": [
+       [
+        1,
+        38
+       ],
+       "38"
+      ],
+      "Boboboubo Boubobo - 39 .mp4": [
+       [
+        1,
+        39
+       ],
+       "39"
+      ],
+      "Boboboubo Boubobo - 40 .mp4": [
+       [
+        1,
+        40
+       ],
+       "40"
+      ],
+      "Boboboubo Boubobo - 41 .mp4": [
+       [
+        1,
+        41
+       ],
+       "41"
+      ],
+      "Boboboubo Boubobo - 42 .mp4": [
+       [
+        1,
+        42
+       ],
+       "42"
+      ],
+      "Boboboubo Boubobo - 43 .mp4": [
+       [
+        1,
+        43
+       ],
+       "43"
+      ],
+      "Boboboubo Boubobo - 44 .mp4": [
+       [
+        1,
+        44
+       ],
+       "44"
+      ],
+      "Boboboubo Boubobo - 45 .mp4": [
+       [
+        1,
+        45
+       ],
+       "45"
+      ],
+      "Boboboubo Boubobo - 46 .mp4": [
+       [
+        1,
+        46
+       ],
+       "46"
+      ],
+      "Boboboubo Boubobo - 47 .mp4": [
+       [
+        1,
+        47
+       ],
+       "47"
+      ],
+      "Boboboubo Boubobo - 48 .mp4": [
+       [
+        1,
+        48
+       ],
+       "48"
+      ],
+      "Boboboubo Boubobo - 49 .mp4": [
+       [
+        1,
+        49
+       ],
+       "49"
+      ],
+      "Boboboubo Boubobo - 50 .mp4": [
+       [
+        1,
+        50
+       ],
+       "50"
+      ],
+      "Boboboubo Boubobo - 51 .mp4": [
+       [
+        1,
+        51
+       ],
+       "51"
+      ],
+      "Boboboubo Boubobo - 52 .mp4": [
+       [
+        1,
+        52
+       ],
+       "52"
+      ],
+      "Boboboubo Boubobo - 53 .mp4": [
+       [
+        1,
+        53
+       ],
+       "53"
+      ],
+      "Boboboubo Boubobo - 54 .mp4": [
+       [
+        1,
+        54
+       ],
+       "54"
+      ],
+      "Boboboubo Boubobo - 55 .mp4": [
+       [
+        1,
+        55
+       ],
+       "55"
+      ],
+      "Boboboubo Boubobo - 56 .mp4": [
+       [
+        1,
+        56
+       ],
+       "56"
+      ],
+      "Boboboubo Boubobo - 57 .mp4": [
+       [
+        1,
+        57
+       ],
+       "57"
+      ],
+      "Boboboubo Boubobo - 58 .mp4": [
+       [
+        1,
+        58
+       ],
+       "58"
+      ],
+      "Boboboubo Boubobo - 59 .mp4": [
+       [
+        1,
+        59
+       ],
+       "59"
+      ],
+      "Boboboubo Boubobo - 60 .mp4": [
+       [
+        1,
+        60
+       ],
+       "60"
+      ],
+      "Boboboubo Boubobo - 61 .mp4": [
+       [
+        1,
+        61
+       ],
+       "61"
+      ],
+      "Boboboubo Boubobo - 62 .mp4": [
+       [
+        1,
+        62
+       ],
+       "62"
+      ],
+      "Boboboubo Boubobo - 63 .mp4": [
+       [
+        1,
+        63
+       ],
+       "63"
+      ],
+      "Boboboubo Boubobo - 64 .mp4": [
+       [
+        1,
+        64
+       ],
+       "64"
+      ],
+      "Boboboubo Boubobo - 65 .mp4": [
+       [
+        1,
+        65
+       ],
+       "65"
+      ],
+      "Boboboubo Boubobo - 66 .mp4": [
+       [
+        1,
+        66
+       ],
+       "66"
+      ],
+      "Boboboubo Boubobo - 67 .mp4": [
+       [
+        1,
+        67
+       ],
+       "67"
+      ],
+      "Boboboubo Boubobo - 68 .mp4": [
+       [
+        1,
+        68
+       ],
+       "68"
+      ],
+      "Boboboubo Boubobo - 69 .mp4": [
+       [
+        1,
+        69
+       ],
+       "69"
+      ],
+      "Boboboubo Boubobo - 70 .mp4": [
+       [
+        1,
+        70
+       ],
+       "70"
+      ],
+      "Boboboubo Boubobo - 71 .mp4": [
+       [
+        1,
+        71
+       ],
+       "71"
+      ],
+      "Boboboubo Boubobo - 72 .mp4": [
+       [
+        1,
+        72
+       ],
+       "72"
+      ],
+      "Boboboubo Boubobo - 73 .mp4": [
+       [
+        1,
+        73
+       ],
+       "73"
+      ],
+      "Boboboubo Boubobo - 74 .mp4": [
+       [
+        1,
+        74
+       ],
+       "74"
+      ],
+      "Boboboubo Boubobo - 75 .mp4": [
+       [
+        1,
+        75
+       ],
+       "75"
+      ],
+      "Boboboubo Boubobo - 76.mp4": [
+       [
+        1,
+        76
+       ],
+       "76"
+      ]
+     }
+    }
+   ],
+   "category": "Anime"
+  },
+  {
+   "number": 121,
+   "slug": "anime-sgt-frog",
+   "name": "SGT. FROG",
+   "blurb": "Sgt. Frog, the Funimation English dub. All 78 episodes in order.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 600,
+   "max_seconds": 3600,
+   "title_prefix": "Sgt. Frog: ",
+   "sources": [
+    {
+     "identifier": "sgtfrogfunimation",
+     "titles": {
+      "[3mperorNero] Sgt. Frog S01E01 Meet The Sergeant!.mp4": [
+       [
+        1,
+        1
+       ],
+       "1 - Meet The Sergeant!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E02 Bag Of Secrets!.mp4": [
+       [
+        1,
+        2
+       ],
+       "2 - Bag Of Secrets!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E03 Amphibian On The Verge Of A Nervous Breakdown!.mp4": [
+       [
+        1,
+        3
+       ],
+       "3 - Amphibian On The Verge Of A Nervous Breakdown!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E04 Blood Violence Death Kill!.mp4": [
+       [
+        1,
+        4
+       ],
+       "4 - Blood Violence Death Kill!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E05 The Day The Gundam Cried!.mp4": [
+       [
+        1,
+        5
+       ],
+       "5 - The Day The Gundam Cried!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E06 Ghost Kiss-Perer!.mp4": [
+       [
+        1,
+        6
+       ],
+       "6 - Ghost Kiss-Perer!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E07 Apocalypse Later!.mp4": [
+       [
+        1,
+        7
+       ],
+       "7 - Apocalypse Later!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E08 Base The Final Frontier!.mp4": [
+       [
+        1,
+        8
+       ],
+       "8 - Base The Final Frontier!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E09 Desperately Seeking Brains!.mp4": [
+       [
+        1,
+        9
+       ],
+       "9 - Desperately Seeking Brains!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E10 Sgt. Frog Versus The Cavitians Of Cavity 9!.mp4": [
+       [
+        1,
+        10
+       ],
+       "10 - Sgt. Frog Versus The Cavitians Of Cavity 9!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E11 Fake It 'Til You Make It!.mp4": [
+       [
+        1,
+        11
+       ],
+       "11 - Fake It 'Til You Make It!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E12 Pop $Tartled!.mp4": [
+       [
+        1,
+        12
+       ],
+       "12 - Pop $Tartled!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E13 Viper I Hardly Knew Her!.mp4": [
+       [
+        1,
+        13
+       ],
+       "13 - Viper I Hardly Knew Her!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E14 The Silence Of The Plans!.mp4": [
+       [
+        1,
+        14
+       ],
+       "14 - The Silence Of The Plans!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E15 The Dark Momoka Saga!.mp4": [
+       [
+        1,
+        15
+       ],
+       "15 - The Dark Momoka Saga!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E16 Twin At All Costs!.mp4": [
+       [
+        1,
+        16
+       ],
+       "16 - Twin At All Costs!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E17 Froggy Paddle!.mp4": [
+       [
+        1,
+        17
+       ],
+       "17 - Froggy Paddle!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E18 Wet Hot Beaches!.mp4": [
+       [
+        1,
+        18
+       ],
+       "18 - Wet Hot Beaches!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E19 Keroro Killed The Radio Star!.mp4": [
+       [
+        1,
+        19
+       ],
+       "19 - Keroro Killed The Radio Star!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E20 20,000 Leaps Under The Sea!.mp4": [
+       [
+        1,
+        20
+       ],
+       "20 - 20,000 Leaps Under The Sea!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E21 Some Like It Scorching And Miserable!.mp4": [
+       [
+        1,
+        21
+       ],
+       "21 - Some Like It Scorching And Miserable!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E22 Lose The Boss!.mp4": [
+       [
+        1,
+        22
+       ],
+       "22 - Lose The Boss!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E23 The Clone Wars (The Unsucky Version)!.mp4": [
+       [
+        1,
+        23
+       ],
+       "23 - The Clone Wars (The Unsucky Version)!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E24 Lost Action Hero!.mp4": [
+       [
+        1,
+        24
+       ],
+       "24 - Lost Action Hero!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E25 A Justified War!.mp4": [
+       [
+        1,
+        25
+       ],
+       "25 - A Justified War!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E26 Let The Games Impend!.mp4": [
+       [
+        1,
+        26
+       ],
+       "26 - Let The Games Impend!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E27 Should I Spa Or Should I Go Now.mp4": [
+       [
+        1,
+        27
+       ],
+       "27 - Should I Spa Or Should I Go Now"
+      ],
+      "[3mperorNero] Sgt. Frog S01E28 Das Snow Boot!.mp4": [
+       [
+        1,
+        28
+       ],
+       "28 - Das Snow Boot!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E29 Actor Schmactor!.mp4": [
+       [
+        1,
+        29
+       ],
+       "29 - Actor Schmactor!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E30 Extreme Makeover Momoka Edition!.mp4": [
+       [
+        1,
+        30
+       ],
+       "30 - Extreme Makeover Momoka Edition!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E31 Lost In Transportation!.mp4": [
+       [
+        1,
+        31
+       ],
+       "31 - Lost In Transportation!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E32 Animal Army Attack!.mp4": [
+       [
+        1,
+        32
+       ],
+       "32 - Animal Army Attack!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E33 The Episode We Wanted To Call Tiny Toons Or Animaniacs, But Those Were Already Taken!.mp4": [
+       [
+        1,
+        33
+       ],
+       "33 - The Episode We Wanted To Call Tiny Toons Or Animaniacs, But Those Were Already Taken!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E34 Hot Spring Hilarity!.mp4": [
+       [
+        1,
+        34
+       ],
+       "34 - Hot Spring Hilarity!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E35 The Birthday The Earth Stood Still!.mp4": [
+       [
+        1,
+        35
+       ],
+       "35 - The Birthday The Earth Stood Still!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E36 A Frog In Winter!.mp4": [
+       [
+        1,
+        36
+       ],
+       "36 - A Frog In Winter!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E37 Storefront Shinobi!.mp4": [
+       [
+        1,
+        37
+       ],
+       "37 - Storefront Shinobi!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E38 One Potato, Two Potato, Sweet Potato, Amore!.mp4": [
+       [
+        1,
+        38
+       ],
+       "38 - One Potato, Two Potato, Sweet Potato, Amore!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E39 The Space Frog Who Stole Christmas!.mp4": [
+       [
+        1,
+        39
+       ],
+       "39 - The Space Frog Who Stole Christmas!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E40 We Don't Needs No Education!.mp4": [
+       [
+        1,
+        40
+       ],
+       "40 - We Don't Needs No Education!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E41 A Low Down Dirty Game.mp4": [
+       [
+        1,
+        41
+       ],
+       "41 - A Low Down Dirty Game"
+      ],
+      "[3mperorNero] Sgt. Frog S01E42 War Of The Worlds Cup.mp4": [
+       [
+        1,
+        42
+       ],
+       "42 - War Of The Worlds Cup"
+      ],
+      "[3mperorNero] Sgt. Frog S01E43 Springtime For Hitters.mp4": [
+       [
+        1,
+        43
+       ],
+       "43 - Springtime For Hitters"
+      ],
+      "[3mperorNero] Sgt. Frog S01E44 Domo Arigato, Aki Roboto.mp4": [
+       [
+        1,
+        44
+       ],
+       "44 - Domo Arigato, Aki Roboto"
+      ],
+      "[3mperorNero] Sgt. Frog S01E45 V For Valentinedetta.mp4": [
+       [
+        1,
+        45
+       ],
+       "45 - V For Valentinedetta"
+      ],
+      "[3mperorNero] Sgt. Frog S01E46 Ghost In The Cell.mp4": [
+       [
+        1,
+        46
+       ],
+       "46 - Ghost In The Cell"
+      ],
+      "[3mperorNero] Sgt. Frog S01E47 Frogs And Dolls.mp4": [
+       [
+        1,
+        47
+       ],
+       "47 - Frogs And Dolls"
+      ],
+      "[3mperorNero] Sgt. Frog S01E48 Lazy Days And Mondays Always Get Me Down.mp4": [
+       [
+        1,
+        48
+       ],
+       "48 - Lazy Days And Mondays Always Get Me Down"
+      ],
+      "[3mperorNero] Sgt. Frog S01E49 How To Succeed In Pekopon Conquering Without Really Trying..mp4": [
+       [
+        1,
+        49
+       ],
+       "49 - How To Succeed In Pekopon Conquering Without Really Trying"
+      ],
+      "[3mperorNero] Sgt. Frog S01E50 No More Mr. Nice Frogs.mp4": [
+       [
+        1,
+        50
+       ],
+       "50 - No More Mr. Nice Frogs"
+      ],
+      "[3mperorNero] Sgt. Frog S01E51 Farewell To Arms, Legs, And Other Froggy Parts!.mp4": [
+       [
+        1,
+        51
+       ],
+       "51 - Farewell To Arms, Legs, And Other Froggy Parts!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E52 Green Dwarf Back To Earth!.mp4": [
+       [
+        1,
+        52
+       ],
+       "52 - Green Dwarf Back To Earth!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E53 Cherry Blossoms Of Terror!.mp4": [
+       [
+        1,
+        53
+       ],
+       "53 - Cherry Blossoms Of Terror!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E54 Dial M For Maybe I Can Solve This Murder!.mp4": [
+       [
+        1,
+        54
+       ],
+       "54 - Dial M For Maybe I Can Solve This Murder!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E55 Armagarden!.mp4": [
+       [
+        1,
+        55
+       ],
+       "55 - Armagarden!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E56 Hard To (Be A) Swallow!.mp4": [
+       [
+        1,
+        56
+       ],
+       "56 - Hard To (Be A) Swallow!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E57 Viper Rash!.mp4": [
+       [
+        1,
+        57
+       ],
+       "57 - Viper Rash!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E58 My Snoballs Give Me Redbulls!.mp4": [
+       [
+        1,
+        58
+       ],
+       "58 - My Snoballs Give Me Redbulls!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E59 The House That Trash Built!.mp4": [
+       [
+        1,
+        59
+       ],
+       "59 - The House That Trash Built!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E60 Honey, I Shrunk The Frogs!.mp4": [
+       [
+        1,
+        60
+       ],
+       "60 - Honey, I Shrunk The Frogs!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E61 Very Superstitious, Writings On The Rock-Stone Thing!.mp4": [
+       [
+        1,
+        61
+       ],
+       "61 - Very Superstitious, Writings On The Rock-Stone Thing!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E62 Take Another Little Piece Of My Art Now Baby!.mp4": [
+       [
+        1,
+        62
+       ],
+       "62 - Take Another Little Piece Of My Art Now Baby!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E63 It Had To Be Ew!.mp4": [
+       [
+        1,
+        63
+       ],
+       "63 - It Had To Be Ew!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E64 I Won't Cry With A Little Help From My Friends!.mp4": [
+       [
+        1,
+        64
+       ],
+       "64 - I Won't Cry With A Little Help From My Friends!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E65 Et The Extra-Special Terrestrial.mp4": [
+       [
+        1,
+        65
+       ],
+       "65 - Et The Extra-Special Terrestrial"
+      ],
+      "[3mperorNero] Sgt. Frog S01E66 Love In The Time Of Color T.V..mp4": [
+       [
+        1,
+        66
+       ],
+       "66 - Love In The Time Of Color T.V"
+      ],
+      "[3mperorNero] Sgt. Frog S01E67 Friday Night Frights!.mp4": [
+       [
+        1,
+        67
+       ],
+       "67 - Friday Night Frights!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E68 House Of 1000 Floors-Es!.mp4": [
+       [
+        1,
+        68
+       ],
+       "68 - House Of 1000 Floors-Es!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E69 Return To The Wet Hot Beaches!.mp4": [
+       [
+        1,
+        69
+       ],
+       "69 - Return To The Wet Hot Beaches!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E70 War And Pc!.mp4": [
+       [
+        1,
+        70
+       ],
+       "70 - War And Pc!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E71 The Backup Planet!.mp4": [
+       [
+        1,
+        71
+       ],
+       "71 - The Backup Planet!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E72 Beetlemania!.mp4": [
+       [
+        1,
+        72
+       ],
+       "72 - Beetlemania!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E73 Flux Capacitor I Hardly Flux Ca-Know It-Her!.mp4": [
+       [
+        1,
+        73
+       ],
+       "73 - Flux Capacitor I Hardly Flux Ca-Know It-Her!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E74 My Goodness, My Guinness Record!.mp4": [
+       [
+        1,
+        74
+       ],
+       "74 - My Goodness, My Guinness Record!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E75 Me, Myself, And I'm Mean!.mp4": [
+       [
+        1,
+        75
+       ],
+       "75 - Me, Myself, And I'm Mean!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E76 To The Moon, Palace!.mp4": [
+       [
+        1,
+        76
+       ],
+       "76 - To The Moon, Palace!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E77 The Red String Theory!.mp4": [
+       [
+        1,
+        77
+       ],
+       "77 - The Red String Theory!"
+      ],
+      "[3mperorNero] Sgt. Frog S01E78 Frogs Of The Bermuda Triangle!.mp4": [
+       [
+        1,
+        78
+       ],
+       "78 - Frogs Of The Bermuda Triangle!"
+      ]
+     }
+    }
+   ],
+   "category": "Anime"
+  },
+  {
+   "number": 122,
+   "slug": "anime-voltron-legendary-defender",
+   "name": "VOLTRON: LEGENDARY DEFENDER",
+   "blurb": "Voltron: Legendary Defender (2016). All episodes of seasons 1-8 in order.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 600,
+   "max_seconds": 9000,
+   "title_prefix": "Voltron Legendary Defender: ",
+   "sources": [
+    {
+     "identifier": "voltron-legendary-defender-2016",
+     "titles": {
+      "Voltron_ Legendary Defender_S01E01_The Rise of Voltron.ia.mp4": [
+       [
+        1,
+        1
+       ],
+       "S1E01 - The Rise of Voltron"
+      ],
+      "Voltron_ Legendary Defender_S01E02_Some Assembly Required.ia.mp4": [
+       [
+        1,
+        2
+       ],
+       "S1E02 - Some Assembly Required"
+      ],
+      "Voltron_ Legendary Defender_S01E03_Return of the Gladiator.ia.mp4": [
+       [
+        1,
+        3
+       ],
+       "S1E03 - Return of the Gladiator"
+      ],
+      "Voltron_ Legendary Defender_S01E04_Fall of the Castle of Lions.ia.mp4": [
+       [
+        1,
+        4
+       ],
+       "S1E04 - Fall of the Castle of Lions"
+      ],
+      "Voltron_ Legendary Defender_S01E05_Tears of the Balmera.ia.mp4": [
+       [
+        1,
+        5
+       ],
+       "S1E05 - Tears of the Balmera"
+      ],
+      "Voltron_ Legendary Defender_S01E06_Taking Flight.ia.mp4": [
+       [
+        1,
+        6
+       ],
+       "S1E06 - Taking Flight"
+      ],
+      "Voltron_ Legendary Defender_S01E07_Return to the Balmera.ia.mp4": [
+       [
+        1,
+        7
+       ],
+       "S1E07 - Return to the Balmera"
+      ],
+      "Voltron_ Legendary Defender_S01E08_Rebirth.ia.mp4": [
+       [
+        1,
+        8
+       ],
+       "S1E08 - Rebirth"
+      ],
+      "Voltron_ Legendary Defender_S01E09_Crystal Venom.ia.mp4": [
+       [
+        1,
+        9
+       ],
+       "S1E09 - Crystal Venom"
+      ],
+      "Voltron_ Legendary Defender_S01E10_Collection and Extraction.ia.mp4": [
+       [
+        1,
+        10
+       ],
+       "S1E10 - Collection and Extraction"
+      ],
+      "Voltron_ Legendary Defender_S01E11_The Black Paladin.ia.mp4": [
+       [
+        1,
+        11
+       ],
+       "S1E11 - The Black Paladin"
+      ],
+      "Voltron_ Legendary Defender_S02E01_Across the Universe.ia.mp4": [
+       [
+        2,
+        1
+       ],
+       "S2E01 - Across the Universe"
+      ],
+      "Voltron_ Legendary Defender_S02E02_The Depths.ia.mp4": [
+       [
+        2,
+        2
+       ],
+       "S2E02 - The Depths"
+      ],
+      "Voltron_ Legendary Defender_S02E03_Shiro's Escape.ia.mp4": [
+       [
+        2,
+        3
+       ],
+       "S2E03 - Shiro's Escape"
+      ],
+      "Voltron_ Legendary Defender_S02E04_Greening the Cube.ia.mp4": [
+       [
+        2,
+        4
+       ],
+       "S2E04 - Greening the Cube"
+      ],
+      "Voltron_ Legendary Defender_S02E05_Eye of the Storm.ia.mp4": [
+       [
+        2,
+        5
+       ],
+       "S2E05 - Eye of the Storm"
+      ],
+      "Voltron_ Legendary Defender_S02E06_The Ark of Taujeer.ia.mp4": [
+       [
+        2,
+        6
+       ],
+       "S2E06 - The Ark of Taujeer"
+      ],
+      "Voltron_ Legendary Defender_S02E07_Space Mall.ia.mp4": [
+       [
+        2,
+        7
+       ],
+       "S2E07 - Space Mall"
+      ],
+      "Voltron_ Legendary Defender_S02E08_The Blade of Marmora.ia.mp4": [
+       [
+        2,
+        8
+       ],
+       "S2E08 - The Blade of Marmora"
+      ],
+      "Voltron_ Legendary Defender_S02E09_The Belly of the Weblum.ia.mp4": [
+       [
+        2,
+        9
+       ],
+       "S2E09 - The Belly of the Weblum"
+      ],
+      "Voltron_ Legendary Defender_S02E10_Escape from Beta Traz.ia.mp4": [
+       [
+        2,
+        10
+       ],
+       "S2E10 - Escape from Beta Traz"
+      ],
+      "Voltron_ Legendary Defender_S02E11_Stayin' Alive.ia.mp4": [
+       [
+        2,
+        11
+       ],
+       "S2E11 - Stayin' Alive"
+      ],
+      "Voltron_ Legendary Defender_S02E12_Best Laid Plans.ia.mp4": [
+       [
+        2,
+        12
+       ],
+       "S2E12 - Best Laid Plans"
+      ],
+      "Voltron_ Legendary Defender_S02E13_Blackout.ia.mp4": [
+       [
+        2,
+        13
+       ],
+       "S2E13 - Blackout"
+      ],
+      "Voltron_ Legendary Defender_S03E01_Changing of the Guard.ia.mp4": [
+       [
+        3,
+        1
+       ],
+       "S3E01 - Changing of the Guard"
+      ],
+      "Voltron_ Legendary Defender_S03E02_Red Paladin.ia.mp4": [
+       [
+        3,
+        2
+       ],
+       "S3E02 - Red Paladin"
+      ],
+      "Voltron_ Legendary Defender_S03E03_The Hunted.ia.mp4": [
+       [
+        3,
+        3
+       ],
+       "S3E03 - The Hunted"
+      ],
+      "Voltron_ Legendary Defender_S03E04_Hole in the Sky.ia.mp4": [
+       [
+        3,
+        4
+       ],
+       "S3E04 - Hole in the Sky"
+      ],
+      "Voltron_ Legendary Defender_S03E05_The Journey.ia.mp4": [
+       [
+        3,
+        5
+       ],
+       "S3E05 - The Journey"
+      ],
+      "Voltron_ Legendary Defender_S03E06_Tailing a Comet.ia.mp4": [
+       [
+        3,
+        6
+       ],
+       "S3E06 - Tailing a Comet"
+      ],
+      "Voltron_ Legendary Defender_S03E07_The Legend Begins.ia.mp4": [
+       [
+        3,
+        7
+       ],
+       "S3E07 - The Legend Begins"
+      ],
+      "Voltron_ Legendary Defender_S04E01_Code of Honor.ia.mp4": [
+       [
+        4,
+        1
+       ],
+       "S4E01 - Code of Honor"
+      ],
+      "Voltron_ Legendary Defender_S04E02_Reunion.ia.mp4": [
+       [
+        4,
+        2
+       ],
+       "S4E02 - Reunion"
+      ],
+      "Voltron_ Legendary Defender_S04E03_Black Site.ia.mp4": [
+       [
+        4,
+        3
+       ],
+       "S4E03 - Black Site"
+      ],
+      "Voltron_ Legendary Defender_S04E04_The Voltron Show!.ia.mp4": [
+       [
+        4,
+        4
+       ],
+       "S4E04 - The Voltron Show!"
+      ],
+      "Voltron_ Legendary Defender_S04E05_Begin the Blitz.ia.mp4": [
+       [
+        4,
+        5
+       ],
+       "S4E05 - Begin the Blitz"
+      ],
+      "Voltron_ Legendary Defender_S04E06_A New Defender.ia.mp4": [
+       [
+        4,
+        6
+       ],
+       "S4E06 - A New Defender"
+      ],
+      "Voltron_ Legendary Defender_S05E01_The Prisoner.ia.mp4": [
+       [
+        5,
+        1
+       ],
+       "S5E01 - The Prisoner"
+      ],
+      "Voltron_ Legendary Defender_S05E02_Blood Duel.ia.mp4": [
+       [
+        5,
+        2
+       ],
+       "S5E02 - Blood Duel"
+      ],
+      "Voltron_ Legendary Defender_S05E03_Postmortem.ia.mp4": [
+       [
+        5,
+        3
+       ],
+       "S5E03 - Postmortem"
+      ],
+      "Voltron_ Legendary Defender_S05E04_Kral Zera.ia.mp4": [
+       [
+        5,
+        4
+       ],
+       "S5E04 - Kral Zera"
+      ],
+      "Voltron_ Legendary Defender_S05E05_Bloodlines.ia.mp4": [
+       [
+        5,
+        5
+       ],
+       "S5E05 - Bloodlines"
+      ],
+      "Voltron_ Legendary Defender_S05E06_White Lion.ia.mp4": [
+       [
+        5,
+        6
+       ],
+       "S5E06 - White Lion"
+      ],
+      "Voltron_ Legendary Defender_S06E01_Omega Shield.ia.mp4": [
+       [
+        6,
+        1
+       ],
+       "S6E01 - Omega Shield"
+      ],
+      "Voltron_ Legendary Defender_S06E02_Razor's Edge.ia.mp4": [
+       [
+        6,
+        2
+       ],
+       "S6E02 - Razor's Edge"
+      ],
+      "Voltron_ Legendary Defender_S06E03_Monsters & Mana.ia.mp4": [
+       [
+        6,
+        3
+       ],
+       "S6E03 - Monsters & Mana"
+      ],
+      "Voltron_ Legendary Defender_S06E04_The Colony.ia.mp4": [
+       [
+        6,
+        4
+       ],
+       "S6E04 - The Colony"
+      ],
+      "Voltron_ Legendary Defender_S06E05_The Black Paladins.ia.mp4": [
+       [
+        6,
+        5
+       ],
+       "S6E05 - The Black Paladins"
+      ],
+      "Voltron_ Legendary Defender_S06E06_All Good Things.ia.mp4": [
+       [
+        6,
+        6
+       ],
+       "S6E06 - All Good Things"
+      ],
+      "Voltron_ Legendary Defender_S06E07_Defender of All Universes.ia.mp4": [
+       [
+        6,
+        7
+       ],
+       "S6E07 - Defender of All Universes"
+      ],
+      "Voltron_ Legendary Defender_S07E01_A Little Adventure.ia.mp4": [
+       [
+        7,
+        1
+       ],
+       "S7E01 - A Little Adventure"
+      ],
+      "Voltron_ Legendary Defender_S07E02_The Road Home.ia.mp4": [
+       [
+        7,
+        2
+       ],
+       "S7E02 - The Road Home"
+      ],
+      "Voltron_ Legendary Defender_S07E03_The Way Forward.ia.mp4": [
+       [
+        7,
+        3
+       ],
+       "S7E03 - The Way Forward"
+      ],
+      "Voltron_ Legendary Defender_S07E04_The Feud!.ia.mp4": [
+       [
+        7,
+        4
+       ],
+       "S7E04 - The Feud!"
+      ],
+      "Voltron_ Legendary Defender_S07E05_The Ruins.ia.mp4": [
+       [
+        7,
+        5
+       ],
+       "S7E05 - The Ruins"
+      ],
+      "Voltron_ Legendary Defender_S07E06_The Journey Within.ia.mp4": [
+       [
+        7,
+        6
+       ],
+       "S7E06 - The Journey Within"
+      ],
+      "Voltron_ Legendary Defender_S07E07_The Last Stand, Part 1.ia.mp4": [
+       [
+        7,
+        7
+       ],
+       "S7E07 - The Last Stand, Part 1"
+      ],
+      "Voltron_ Legendary Defender_S07E08_The Last Stand, Part 2.ia.mp4": [
+       [
+        7,
+        8
+       ],
+       "S7E08 - The Last Stand, Part 2"
+      ],
+      "Voltron_ Legendary Defender_S07E09_Know Your Enemy.ia.mp4": [
+       [
+        7,
+        9
+       ],
+       "S7E09 - Know Your Enemy"
+      ],
+      "Voltron_ Legendary Defender_S07E10_Heart of the Lion.ia.mp4": [
+       [
+        7,
+        10
+       ],
+       "S7E10 - Heart of the Lion"
+      ],
+      "Voltron_ Legendary Defender_S07E11_Trial by Fire.ia.mp4": [
+       [
+        7,
+        11
+       ],
+       "S7E11 - Trial by Fire"
+      ],
+      "Voltron_ Legendary Defender_S07E12_Lions' Pride, Part 1.ia.mp4": [
+       [
+        7,
+        12
+       ],
+       "S7E12 - Lions' Pride, Part 1"
+      ],
+      "Voltron_ Legendary Defender_S07E13_Lions' Pride, Part 2.ia.mp4": [
+       [
+        7,
+        13
+       ],
+       "S7E13 - Lions' Pride, Part 2"
+      ],
+      "Voltron_ Legendary Defender_S08E01_Launch Date.ia.mp4": [
+       [
+        8,
+        1
+       ],
+       "S8E01 - Launch Date"
+      ],
+      "Voltron_ Legendary Defender_S08E02_Shadows.ia.mp4": [
+       [
+        8,
+        2
+       ],
+       "S8E02 - Shadows"
+      ],
+      "Voltron_ Legendary Defender_S08E03_The Prisoner's Dilemma.ia.mp4": [
+       [
+        8,
+        3
+       ],
+       "S8E03 - The Prisoner's Dilemma"
+      ],
+      "Voltron_ Legendary Defender_S08E04_Battle Scars.ia.mp4": [
+       [
+        8,
+        4
+       ],
+       "S8E04 - Battle Scars"
+      ],
+      "Voltron_ Legendary Defender_S08E05_The Grudge.ia.mp4": [
+       [
+        8,
+        5
+       ],
+       "S8E05 - The Grudge"
+      ],
+      "Voltron_ Legendary Defender_S08E06_Genesis.ia.mp4": [
+       [
+        8,
+        6
+       ],
+       "S8E06 - Genesis"
+      ],
+      "Voltron_ Legendary Defender_S08E07_Day Forty-Seven.ia.mp4": [
+       [
+        8,
+        7
+       ],
+       "S8E07 - Day Forty-Seven"
+      ],
+      "Voltron_ Legendary Defender_S08E08_Clear Day.ia.mp4": [
+       [
+        8,
+        8
+       ],
+       "S8E08 - Clear Day"
+      ],
+      "Voltron_ Legendary Defender_S08E09_Knights of Light, Part 1.ia.mp4": [
+       [
+        8,
+        9
+       ],
+       "S8E09 - Knights of Light, Part 1"
+      ],
+      "Voltron_ Legendary Defender_S08E10_Knights of Light, Part 2.ia.mp4": [
+       [
+        8,
+        10
+       ],
+       "S8E10 - Knights of Light, Part 2"
+      ],
+      "Voltron_ Legendary Defender_S08E11_Uncharted Regions.ia.mp4": [
+       [
+        8,
+        11
+       ],
+       "S8E11 - Uncharted Regions"
+      ],
+      "Voltron_ Legendary Defender_S08E12_The Zenith.ia.mp4": [
+       [
+        8,
+        12
+       ],
+       "S8E12 - The Zenith"
+      ],
+      "Voltron_ Legendary Defender_S08E13_The End Is the Beginning.ia.mp4": [
+       [
+        8,
+        13
+       ],
+       "S8E13 - The End Is the Beginning"
+      ]
+     }
+    }
+   ],
+   "category": "Anime"
+  },
+  {
+   "number": 123,
+   "slug": "anime-star-blazers",
+   "name": "STAR BLAZERS",
+   "blurb": "Star Blazers, the English dub. Seasons 1 and 2 in order, then The Bolar Wars.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 600,
+   "max_seconds": 3600,
+   "title_prefix": "Star Blazers: ",
+   "sources": [
+    {
+     "identifier": "1x-08-the-battle-of-pluto-part-2-hi-q",
+     "titles": {
+      "1x01 - The Sleeping Giant (HiQ).mp4": [
+       [
+        1,
+        1
+       ],
+       "S1E01 - The Sleeping Giant"
+      ],
+      "1x02 - The Giant Awakens (HiQ).mp4": [
+       [
+        1,
+        2
+       ],
+       "S1E02 - The Giant Awakens"
+      ],
+      "1x03 - Launch of the Argo (HiQ).mp4": [
+       [
+        1,
+        3
+       ],
+       "S1E03 - Launch of the Argo"
+      ],
+      "1x04 - Space Warp (HiQ).mp4": [
+       [
+        1,
+        4
+       ],
+       "S1E04 - Space Warp"
+      ],
+      "1x05 - The Floating Continent (HiQ).mp4": [
+       [
+        1,
+        5
+       ],
+       "S1E05 - The Floating Continent"
+      ],
+      "1x06 - The Ghost of Recent Past (HiQ).mp4": [
+       [
+        1,
+        6
+       ],
+       "S1E06 - The Ghost of Recent Past"
+      ],
+      "1x07 - The Battle of Pluto - Part 1 (HiQ).mp4": [
+       [
+        1,
+        7
+       ],
+       "S1E07 - The Battle of Pluto - Part 1"
+      ],
+      "1x08 - The Battle of Pluto - Part 2 (HiQ).mp4": [
+       [
+        1,
+        8
+       ],
+       "S1E08 - The Battle of Pluto - Part 2"
+      ],
+      "1x09 - Gantz's Last Stand (HiQ).mp4": [
+       [
+        1,
+        9
+       ],
+       "S1E09 - Gantz's Last Stand"
+      ],
+      "1x10 - We Will Return (HiQ).mp4": [
+       [
+        1,
+        10
+       ],
+       "S1E10 - We Will Return"
+      ],
+      "1x11 - The Desslok Mines (HiQ).mp4": [
+       [
+        1,
+        11
+       ],
+       "S1E11 - The Desslok Mines"
+      ],
+      "1x12 - The Sea of Fire (HiQ).mp4": [
+       [
+        1,
+        12
+       ],
+       "S1E12 - The Sea of Fire"
+      ],
+      "1x13 - Know Thine Enemy (HiQ).mp4": [
+       [
+        1,
+        13
+       ],
+       "S1E13 - Know Thine Enemy"
+      ],
+      "1x14 - The Worst of Times (HiQ).mp4": [
+       [
+        1,
+        14
+       ],
+       "S1E14 - The Worst of Times"
+      ],
+      "1x15 - The Galactic Whirlpool (HiQ).mp4": [
+       [
+        1,
+        15
+       ],
+       "S1E15 - The Galactic Whirlpool"
+      ],
+      "1x16 - Tin Wit's Tale (HiQ).mp4": [
+       [
+        1,
+        16
+       ],
+       "S1E16 - Tin Wit's Tale"
+      ],
+      "1x17 - The Burdens of Command (HiQ).mp4": [
+       [
+        1,
+        17
+       ],
+       "S1E17 - The Burdens of Command"
+      ],
+      "1x18 - The Magnetron Wave (HiQ).mp4": [
+       [
+        1,
+        18
+       ],
+       "S1E18 - The Magnetron Wave"
+      ],
+      "1x19 - Little Boy Lost (HiQ).mp4": [
+       [
+        1,
+        19
+       ],
+       "S1E19 - Little Boy Lost"
+      ],
+      "1x20 - The Battle of Balun (HiQ).mp4": [
+       [
+        1,
+        20
+       ],
+       "S1E20 - The Battle of Balun"
+      ],
+      "1x21 - The Battle of the Rainbow Cluster - Part 1 (HiQ).mp4": [
+       [
+        1,
+        21
+       ],
+       "S1E21 - The Battle of the Rainbow Cluster - Part 1"
+      ],
+      "1x22 - The Battle of the Rainbow Cluster - Part 2 (HiQ).mp4": [
+       [
+        1,
+        22
+       ],
+       "S1E22 - The Battle of the Rainbow Cluster - Part 2"
+      ],
+      "1x23 - A Shocking Surprise (HiQ).mp4": [
+       [
+        1,
+        23
+       ],
+       "S1E23 - A Shocking Surprise"
+      ],
+      "1x24 - No Quarter (HiQ).mp4": [
+       [
+        1,
+        24
+       ],
+       "S1E24 - No Quarter"
+      ],
+      "1x25 - Welcome to Iscandar (HiQ).mp4": [
+       [
+        1,
+        25
+       ],
+       "S1E25 - Welcome to Iscandar"
+      ],
+      "1x26 - Journey's End (HiQ).mp4": [
+       [
+        1,
+        26
+       ],
+       "S1E26 - Journey's End"
+      ],
+      "2x01 - A New Enemy (HiQ).mp4": [
+       [
+        2,
+        1
+       ],
+       "S2E01 - A New Enemy"
+      ],
+      "2x02 - Storm Warning (HiQ).mp4": [
+       [
+        2,
+        2
+       ],
+       "S2E02 - Storm Warning"
+      ],
+      "2x03 - Choices (HiQ).mp4": [
+       [
+        2,
+        3
+       ],
+       "S2E03 - Choices"
+      ],
+      "2x04 - Mutiny (HiQ).mp4": [
+       [
+        2,
+        4
+       ],
+       "S2E04 - Mutiny"
+      ],
+      "2x05 - The Chase (HiQ).mp4": [
+       [
+        2,
+        5
+       ],
+       "S2E05 - The Chase"
+      ],
+      "2x06 - Rescue on Brumus (HiQ).mp4": [
+       [
+        2,
+        6
+       ],
+       "S2E06 - Rescue on Brumus"
+      ],
+      "2x07 - A Clash of Perspectives (HiQ).mp4": [
+       [
+        2,
+        7
+       ],
+       "S2E07 - A Clash of Perspectives"
+      ],
+      "2x08 - The Sargasso of Space (HiQ).mp4": [
+       [
+        2,
+        8
+       ],
+       "S2E08 - The Sargasso of Space"
+      ],
+      "2x09 - The Captive (HiQ).mp4": [
+       [
+        2,
+        9
+       ],
+       "S2E09 - The Captive"
+      ],
+      "2x10 - Carpe Diem (HiQ).mp4": [
+       [
+        2,
+        10
+       ],
+       "S2E10 - Carpe Diem"
+      ],
+      "2x11 - The Star Flies (HiQ).mp4": [
+       [
+        2,
+        11
+       ],
+       "S2E11 - The Star Flies"
+      ],
+      "2x12 - Cause and Effect (HiQ).mp4": [
+       [
+        2,
+        12
+       ],
+       "S2E12 - Cause and Effect"
+      ],
+      "2x13 - Trap on Telezart (HiQ).mp4": [
+       [
+        2,
+        13
+       ],
+       "S2E13 - Trap on Telezart"
+      ],
+      "2x14 - Eyes For The Prize (HiQ).mp4": [
+       [
+        2,
+        14
+       ],
+       "S2E14 - Eyes For The Prize"
+      ],
+      "2x15 - Trelana (HiQ).mp4": [
+       [
+        2,
+        15
+       ],
+       "S2E15 - Trelana"
+      ],
+      "2x16 - Farewell to Telezart (HiQ).mp4": [
+       [
+        2,
+        16
+       ],
+       "S2E16 - Farewell to Telezart"
+      ],
+      "2x17 - Confrontation (HiQ).mp4": [
+       [
+        2,
+        17
+       ],
+       "S2E17 - Confrontation"
+      ],
+      "2x18 - Gideon's Trumpet (HiQ).mp4": [
+       [
+        2,
+        18
+       ],
+       "S2E18 - Gideon's Trumpet"
+      ],
+      "2x19 - Requeim for Brumus (HiQ).mp4": [
+       [
+        2,
+        19
+       ],
+       "S2E19 - Requeim for Brumus"
+      ],
+      "2x20 - The Battle of Saturn - Part 1 (HiQ).mp4": [
+       [
+        2,
+        20
+       ],
+       "S2E20 - The Battle of Saturn - Part 1"
+      ],
+      "2x21 - The Battle of Saturn - Part 2 (HiQ).mp4": [
+       [
+        2,
+        21
+       ],
+       "S2E21 - The Battle of Saturn - Part 2"
+      ],
+      "2x22 - Aftermath (HiQ).mp4": [
+       [
+        2,
+        22
+       ],
+       "S2E22 - Aftermath"
+      ],
+      "2x23 - Desslok's Revenge (HiQ).mp4": [
+       [
+        2,
+        23
+       ],
+       "S2E23 - Desslok's Revenge"
+      ],
+      "2x24 - Old Scores Settled (HiQ).mp4": [
+       [
+        2,
+        24
+       ],
+       "S2E24 - Old Scores Settled"
+      ],
+      "2x25 - A Desperate Gamble (HiQ).mp4": [
+       [
+        2,
+        25
+       ],
+       "S2E25 - A Desperate Gamble"
+      ],
+      "2x26 - End Game (HiQ - series finale).mp4": [
+       [
+        2,
+        26
+       ],
+       "S2E26 - End Game"
+      ]
+     }
+    },
+    {
+     "identifier": "21losthope",
+     "titles": {
+      "01 Solar System Faces Destruction.ia.mp4": [
+       [
+        3,
+        1
+       ],
+       "Bolar Wars 1 - Solar System Faces Destruction"
+      ],
+      "02 Great Battle on the Milky Way.ia.mp4": [
+       [
+        3,
+        2
+       ],
+       "Bolar Wars 2 - Great Battle on the Milky Way"
+      ],
+      "03 Star Force Embarks at Dawn.ia.mp4": [
+       [
+        3,
+        3
+       ],
+       "Bolar Wars 3 - Star Force Embarks at Dawn"
+      ],
+      "04 Shoot for the Planet Mars.ia.mp4": [
+       [
+        3,
+        4
+       ],
+       "Bolar Wars 4 - Shoot for the Planet Mars"
+      ],
+      "05 S.O.S. Legendra!.ia.mp4": [
+       [
+        3,
+        5
+       ],
+       "Bolar Wars 5 - S.O.S. Legendra!"
+      ],
+      "06 Great Battle Near Planet Brumas.ia.mp4": [
+       [
+        3,
+        6
+       ],
+       "Bolar Wars 6 - Great Battle Near Planet Brumas"
+      ],
+      "07 Rough Seas of Alpha Centauri.ia.mp4": [
+       [
+        3,
+        7
+       ],
+       "Bolar Wars 7 - Rough Seas of Alpha Centauri"
+      ],
+      "08 The Last Pioneer.ia.mp4": [
+       [
+        3,
+        8
+       ],
+       "Bolar Wars 8 - The Last Pioneer"
+      ],
+      "09 Battle at Barnards Star.ia.mp4": [
+       [
+        3,
+        9
+       ],
+       "Bolar Wars 9 - Battle at Barnards Star"
+      ],
+      "10 Dagon's New Fleet Counterattacks.ia.mp4": [
+       [
+        3,
+        10
+       ],
+       "Bolar Wars 10 - Dagon's New Fleet Counterattacks"
+      ],
+      "11 Star Force Faces Danger at Cygnus.ia.mp4": [
+       [
+        3,
+        11
+       ],
+       "Bolar Wars 11 - Star Force Faces Danger at Cygnus"
+      ],
+      "12 Stellar Proson Camp.ia.mp4": [
+       [
+        3,
+        12
+       ],
+       "Bolar Wars 12 - Stellar Proson Camp"
+      ],
+      "13 Dreadful Bolar Federation.ia.mp4": [
+       [
+        3,
+        13
+       ],
+       "Bolar Wars 13 - Dreadful Bolar Federation"
+      ],
+      "14 Subspace Submarine Captain Galman Wolf.ia.mp4": [
+       [
+        3,
+        14
+       ],
+       "Bolar Wars 14 - Subspace Submarine Captain Galman Wolf"
+      ],
+      "15 Star Force Becomes a Prisoner.ia.mp4": [
+       [
+        3,
+        15
+       ],
+       "Bolar Wars 15 - Star Force Becomes a Prisoner"
+      ],
+      "16 Festive Day for Desslok.ia.mp4": [
+       [
+        3,
+        16
+       ],
+       "Bolar Wars 16 - Festive Day for Desslok"
+      ],
+      "17 Desslok's Empire in Crisis.ia.mp4": [
+       [
+        3,
+        17
+       ],
+       "Bolar Wars 17 - Desslok's Empire in Crisis"
+      ],
+      "18 The Angry Sun.ia.mp4": [
+       [
+        3,
+        18
+       ],
+       "Bolar Wars 18 - The Angry Sun"
+      ],
+      "19 On the Way to Planet Phantom.ia.mp4": [
+       [
+        3,
+        19
+       ],
+       "Bolar Wars 19 - On the Way to Planet Phantom"
+      ],
+      "20 Planet Phantom.ia.mp4": [
+       [
+        3,
+        20
+       ],
+       "Bolar Wars 20 - Planet Phantom"
+      ],
+      "21 Lost Hope.ia.mp4": [
+       [
+        3,
+        21
+       ],
+       "Bolar Wars 21 - Lost Hope"
+      ],
+      "22 Farewell Planet Phantom.ia.mp4": [
+       [
+        3,
+        22
+       ],
+       "Bolar Wars 22 - Farewell Planet Phantom"
+      ],
+      "23 Battle at the Scalageck Star Cluster.ia.mp4": [
+       [
+        3,
+        23
+       ],
+       "Bolar Wars 23 - Battle at the Scalageck Star Cluster"
+      ],
+      "24 Secret of Planet Guardiana.ia.mp4": [
+       [
+        3,
+        24
+       ],
+       "Bolar Wars 24 - Secret of Planet Guardiana"
+      ],
+      "25 Star Force Shoot That Sun.ia.mp4": [
+       [
+        3,
+        25
+       ],
+       "Bolar Wars 25 - Star Force Shoot That Sun"
+      ]
+     }
+    }
+   ],
+   "category": "Anime"
+  },
+  {
+   "number": 124,
+   "slug": "anime-voltron",
+   "name": "VOLTRON",
+   "blurb": "Voltron, the 1984 English dub. Lion Force followed by Vehicle Force, in order.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 600,
+   "max_seconds": 3600,
+   "title_prefix": "Voltron: ",
+   "sources": [
+    {
+     "identifier": "voltron-lion-force",
+     "titles": {
+      "Episode 01.mp4": [
+       [
+        1,
+        1
+       ],
+       "Lion Force 1"
+      ],
+      "Episode 02.mp4": [
+       [
+        1,
+        2
+       ],
+       "Lion Force 2"
+      ],
+      "Episode 03.mp4": [
+       [
+        1,
+        3
+       ],
+       "Lion Force 3"
+      ],
+      "Episode 04.mp4": [
+       [
+        1,
+        4
+       ],
+       "Lion Force 4"
+      ],
+      "Episode 05.mp4": [
+       [
+        1,
+        5
+       ],
+       "Lion Force 5"
+      ],
+      "Episode 06.mp4": [
+       [
+        1,
+        6
+       ],
+       "Lion Force 6"
+      ],
+      "Episode 07.mp4": [
+       [
+        1,
+        7
+       ],
+       "Lion Force 7"
+      ],
+      "Episode 08.mp4": [
+       [
+        1,
+        8
+       ],
+       "Lion Force 8"
+      ],
+      "Episode 09.mp4": [
+       [
+        1,
+        9
+       ],
+       "Lion Force 9"
+      ],
+      "Episode 10.mp4": [
+       [
+        1,
+        10
+       ],
+       "Lion Force 10"
+      ],
+      "Episode 11.mp4": [
+       [
+        1,
+        11
+       ],
+       "Lion Force 11"
+      ],
+      "Episode 12.mp4": [
+       [
+        1,
+        12
+       ],
+       "Lion Force 12"
+      ],
+      "Episode 13.mp4": [
+       [
+        1,
+        13
+       ],
+       "Lion Force 13"
+      ],
+      "Episode 14.mp4": [
+       [
+        1,
+        14
+       ],
+       "Lion Force 14"
+      ],
+      "Episode 15.mp4": [
+       [
+        1,
+        15
+       ],
+       "Lion Force 15"
+      ],
+      "Episode 16.mp4": [
+       [
+        1,
+        16
+       ],
+       "Lion Force 16"
+      ],
+      "Episode 17.mp4": [
+       [
+        1,
+        17
+       ],
+       "Lion Force 17"
+      ],
+      "Episode 18.mp4": [
+       [
+        1,
+        18
+       ],
+       "Lion Force 18"
+      ],
+      "Episode 19.mp4": [
+       [
+        1,
+        19
+       ],
+       "Lion Force 19"
+      ],
+      "Episode 20.mp4": [
+       [
+        1,
+        20
+       ],
+       "Lion Force 20"
+      ],
+      "Episode 21.mp4": [
+       [
+        1,
+        21
+       ],
+       "Lion Force 21"
+      ],
+      "Episode 22.mp4": [
+       [
+        1,
+        22
+       ],
+       "Lion Force 22"
+      ],
+      "Episode 23.mp4": [
+       [
+        1,
+        23
+       ],
+       "Lion Force 23"
+      ],
+      "Episode 24.mp4": [
+       [
+        1,
+        24
+       ],
+       "Lion Force 24"
+      ],
+      "Episode 25.mp4": [
+       [
+        1,
+        25
+       ],
+       "Lion Force 25"
+      ],
+      "Episode 26.mp4": [
+       [
+        1,
+        26
+       ],
+       "Lion Force 26"
+      ],
+      "Episode 27.mp4": [
+       [
+        1,
+        27
+       ],
+       "Lion Force 27"
+      ],
+      "Episode 28.mp4": [
+       [
+        1,
+        28
+       ],
+       "Lion Force 28"
+      ],
+      "Episode 29.mp4": [
+       [
+        1,
+        29
+       ],
+       "Lion Force 29"
+      ],
+      "Episode 30.mp4": [
+       [
+        1,
+        30
+       ],
+       "Lion Force 30"
+      ],
+      "Episode 31.mp4": [
+       [
+        1,
+        31
+       ],
+       "Lion Force 31"
+      ],
+      "Episode 32.mp4": [
+       [
+        1,
+        32
+       ],
+       "Lion Force 32"
+      ],
+      "Episode 33.mp4": [
+       [
+        1,
+        33
+       ],
+       "Lion Force 33"
+      ],
+      "Episode 34.mp4": [
+       [
+        1,
+        34
+       ],
+       "Lion Force 34"
+      ],
+      "Episode 35.mp4": [
+       [
+        1,
+        35
+       ],
+       "Lion Force 35"
+      ],
+      "Episode 36.mp4": [
+       [
+        1,
+        36
+       ],
+       "Lion Force 36"
+      ],
+      "Episode 37.mp4": [
+       [
+        1,
+        37
+       ],
+       "Lion Force 37"
+      ],
+      "Episode 38.mp4": [
+       [
+        1,
+        38
+       ],
+       "Lion Force 38"
+      ],
+      "Episode 39.mp4": [
+       [
+        1,
+        39
+       ],
+       "Lion Force 39"
+      ],
+      "Episode 40.mp4": [
+       [
+        1,
+        40
+       ],
+       "Lion Force 40"
+      ],
+      "Episode 41.mp4": [
+       [
+        1,
+        41
+       ],
+       "Lion Force 41"
+      ],
+      "Episode 42.mp4": [
+       [
+        1,
+        42
+       ],
+       "Lion Force 42"
+      ],
+      "Episode 43.mp4": [
+       [
+        1,
+        43
+       ],
+       "Lion Force 43"
+      ],
+      "Episode 44.mp4": [
+       [
+        1,
+        44
+       ],
+       "Lion Force 44"
+      ],
+      "Episode 45.mp4": [
+       [
+        1,
+        45
+       ],
+       "Lion Force 45"
+      ],
+      "Episode 46.mp4": [
+       [
+        1,
+        46
+       ],
+       "Lion Force 46"
+      ],
+      "Episode 47.mp4": [
+       [
+        1,
+        47
+       ],
+       "Lion Force 47"
+      ],
+      "Episode 48.mp4": [
+       [
+        1,
+        48
+       ],
+       "Lion Force 48"
+      ],
+      "Episode 49.mp4": [
+       [
+        1,
+        49
+       ],
+       "Lion Force 49"
+      ],
+      "Episode 50.mp4": [
+       [
+        1,
+        50
+       ],
+       "Lion Force 50"
+      ],
+      "Episode 51.mp4": [
+       [
+        1,
+        51
+       ],
+       "Lion Force 51"
+      ],
+      "Episode 52.mp4": [
+       [
+        1,
+        52
+       ],
+       "Lion Force 52"
+      ],
+      "Episode 53.mp4": [
+       [
+        1,
+        53
+       ],
+       "Lion Force 53"
+      ],
+      "Episode 54.mp4": [
+       [
+        1,
+        54
+       ],
+       "Lion Force 54"
+      ],
+      "Episode 55.mp4": [
+       [
+        1,
+        55
+       ],
+       "Lion Force 55"
+      ],
+      "Episode 56.mp4": [
+       [
+        1,
+        56
+       ],
+       "Lion Force 56"
+      ],
+      "Episode 57.mp4": [
+       [
+        1,
+        57
+       ],
+       "Lion Force 57"
+      ],
+      "Episode 58.mp4": [
+       [
+        1,
+        58
+       ],
+       "Lion Force 58"
+      ],
+      "Episode 59.mp4": [
+       [
+        1,
+        59
+       ],
+       "Lion Force 59"
+      ],
+      "Episode 60.mp4": [
+       [
+        1,
+        60
+       ],
+       "Lion Force 60"
+      ],
+      "Episode 61.mp4": [
+       [
+        1,
+        61
+       ],
+       "Lion Force 61"
+      ],
+      "Episode 62.mp4": [
+       [
+        1,
+        62
+       ],
+       "Lion Force 62"
+      ],
+      "Episode 63.mp4": [
+       [
+        1,
+        63
+       ],
+       "Lion Force 63"
+      ],
+      "Episode 64.mp4": [
+       [
+        1,
+        64
+       ],
+       "Lion Force 64"
+      ],
+      "Episode 65.mp4": [
+       [
+        1,
+        65
+       ],
+       "Lion Force 65"
+      ],
+      "Episode 66.mp4": [
+       [
+        1,
+        66
+       ],
+       "Lion Force 66"
+      ],
+      "Episode 67.mp4": [
+       [
+        1,
+        67
+       ],
+       "Lion Force 67"
+      ],
+      "Episode 68.mp4": [
+       [
+        1,
+        68
+       ],
+       "Lion Force 68"
+      ],
+      "Episode 69.mp4": [
+       [
+        1,
+        69
+       ],
+       "Lion Force 69"
+      ],
+      "Episode 70.mp4": [
+       [
+        1,
+        70
+       ],
+       "Lion Force 70"
+      ],
+      "Episode 71.mp4": [
+       [
+        1,
+        71
+       ],
+       "Lion Force 71"
+      ],
+      "Episode 72.mp4": [
+       [
+        1,
+        72
+       ],
+       "Lion Force 72"
+      ]
+     }
+    },
+    {
+     "identifier": "voltron-vehicle-force",
+     "titles": {
+      "Episode 01.mp4": [
+       [
+        2,
+        1
+       ],
+       "Vehicle Force 1"
+      ],
+      "Episode 02.mp4": [
+       [
+        2,
+        2
+       ],
+       "Vehicle Force 2"
+      ],
+      "Episode 03.mp4": [
+       [
+        2,
+        3
+       ],
+       "Vehicle Force 3"
+      ],
+      "Episode 04.mp4": [
+       [
+        2,
+        4
+       ],
+       "Vehicle Force 4"
+      ],
+      "Episode 05.mp4": [
+       [
+        2,
+        5
+       ],
+       "Vehicle Force 5"
+      ],
+      "Episode 06.mp4": [
+       [
+        2,
+        6
+       ],
+       "Vehicle Force 6"
+      ],
+      "Episode 07.mp4": [
+       [
+        2,
+        7
+       ],
+       "Vehicle Force 7"
+      ],
+      "Episode 08.mp4": [
+       [
+        2,
+        8
+       ],
+       "Vehicle Force 8"
+      ],
+      "Episode 09.mp4": [
+       [
+        2,
+        9
+       ],
+       "Vehicle Force 9"
+      ],
+      "Episode 10.mp4": [
+       [
+        2,
+        10
+       ],
+       "Vehicle Force 10"
+      ],
+      "Episode 11.mp4": [
+       [
+        2,
+        11
+       ],
+       "Vehicle Force 11"
+      ],
+      "Episode 12.mp4": [
+       [
+        2,
+        12
+       ],
+       "Vehicle Force 12"
+      ],
+      "Episode 13.mp4": [
+       [
+        2,
+        13
+       ],
+       "Vehicle Force 13"
+      ],
+      "Episode 14.mp4": [
+       [
+        2,
+        14
+       ],
+       "Vehicle Force 14"
+      ],
+      "Episode 15.mp4": [
+       [
+        2,
+        15
+       ],
+       "Vehicle Force 15"
+      ],
+      "Episode 16.mp4": [
+       [
+        2,
+        16
+       ],
+       "Vehicle Force 16"
+      ],
+      "Episode 17.mp4": [
+       [
+        2,
+        17
+       ],
+       "Vehicle Force 17"
+      ],
+      "Episode 18.mp4": [
+       [
+        2,
+        18
+       ],
+       "Vehicle Force 18"
+      ],
+      "Episode 19.mp4": [
+       [
+        2,
+        19
+       ],
+       "Vehicle Force 19"
+      ],
+      "Episode 20.mp4": [
+       [
+        2,
+        20
+       ],
+       "Vehicle Force 20"
+      ],
+      "Episode 21.mp4": [
+       [
+        2,
+        21
+       ],
+       "Vehicle Force 21"
+      ],
+      "Episode 22.mp4": [
+       [
+        2,
+        22
+       ],
+       "Vehicle Force 22"
+      ],
+      "Episode 23.mp4": [
+       [
+        2,
+        23
+       ],
+       "Vehicle Force 23"
+      ],
+      "Episode 24.mp4": [
+       [
+        2,
+        24
+       ],
+       "Vehicle Force 24"
+      ],
+      "Episode 25.mp4": [
+       [
+        2,
+        25
+       ],
+       "Vehicle Force 25"
+      ],
+      "Episode 26.mp4": [
+       [
+        2,
+        26
+       ],
+       "Vehicle Force 26"
+      ],
+      "Episode 27.mp4": [
+       [
+        2,
+        27
+       ],
+       "Vehicle Force 27"
+      ],
+      "Episode 28.mp4": [
+       [
+        2,
+        28
+       ],
+       "Vehicle Force 28"
+      ],
+      "Episode 29.mp4": [
+       [
+        2,
+        29
+       ],
+       "Vehicle Force 29"
+      ],
+      "Episode 30.mp4": [
+       [
+        2,
+        30
+       ],
+       "Vehicle Force 30"
+      ],
+      "Episode 31.mp4": [
+       [
+        2,
+        31
+       ],
+       "Vehicle Force 31"
+      ],
+      "Episode 32.mp4": [
+       [
+        2,
+        32
+       ],
+       "Vehicle Force 32"
+      ],
+      "Episode 33.mp4": [
+       [
+        2,
+        33
+       ],
+       "Vehicle Force 33"
+      ],
+      "Episode 34.mp4": [
+       [
+        2,
+        34
+       ],
+       "Vehicle Force 34"
+      ],
+      "Episode 35.mp4": [
+       [
+        2,
+        35
+       ],
+       "Vehicle Force 35"
+      ],
+      "Episode 36.mp4": [
+       [
+        2,
+        36
+       ],
+       "Vehicle Force 36"
+      ],
+      "Episode 37.mp4": [
+       [
+        2,
+        37
+       ],
+       "Vehicle Force 37"
+      ],
+      "Episode 38.mp4": [
+       [
+        2,
+        38
+       ],
+       "Vehicle Force 38"
+      ],
+      "Episode 39.mp4": [
+       [
+        2,
+        39
+       ],
+       "Vehicle Force 39"
+      ],
+      "Episode 40.mp4": [
+       [
+        2,
+        40
+       ],
+       "Vehicle Force 40"
+      ],
+      "Episode 41.mp4": [
+       [
+        2,
+        41
+       ],
+       "Vehicle Force 41"
+      ],
+      "Episode 42.mp4": [
+       [
+        2,
+        42
+       ],
+       "Vehicle Force 42"
+      ],
+      "Episode 43.mp4": [
+       [
+        2,
+        43
+       ],
+       "Vehicle Force 43"
+      ],
+      "Episode 44.mp4": [
+       [
+        2,
+        44
+       ],
+       "Vehicle Force 44"
+      ],
+      "Episode 45.mp4": [
+       [
+        2,
+        45
+       ],
+       "Vehicle Force 45"
+      ],
+      "Episode 46.mp4": [
+       [
+        2,
+        46
+       ],
+       "Vehicle Force 46"
+      ],
+      "Episode 47.mp4": [
+       [
+        2,
+        47
+       ],
+       "Vehicle Force 47"
+      ],
+      "Episode 48.mp4": [
+       [
+        2,
+        48
+       ],
+       "Vehicle Force 48"
+      ],
+      "Episode 49.mp4": [
+       [
+        2,
+        49
+       ],
+       "Vehicle Force 49"
+      ],
+      "Episode 50.mp4": [
+       [
+        2,
+        50
+       ],
+       "Vehicle Force 50"
+      ],
+      "Episode 51.mp4": [
+       [
+        2,
+        51
+       ],
+       "Vehicle Force 51"
+      ],
+      "Episode 52.mp4": [
+       [
+        2,
+        52
+       ],
+       "Vehicle Force 52"
+      ]
+     }
+    }
+   ],
+   "category": "Anime"
+  },
+  {
+   "number": 125,
+   "slug": "anime-zoids",
+   "name": "ZOIDS: CHAOTIC CENTURY",
+   "blurb": "Zoids: Chaotic Century, the English dub. All 67 episodes in order.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 600,
+   "max_seconds": 3600,
+   "title_prefix": "Zoids: ",
+   "sources": [
+    {
+     "identifier": "zoids-chaotic-century",
+     "titles": {
+      "Zoids Chaotic Century/Zoids Chaotic Century - 01.ia.mp4": [
+       [
+        1,
+        1
+       ],
+       "1"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 02.ia.mp4": [
+       [
+        1,
+        2
+       ],
+       "2"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 03.ia.mp4": [
+       [
+        1,
+        3
+       ],
+       "3"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 04.ia.mp4": [
+       [
+        1,
+        4
+       ],
+       "4"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 05.ia.mp4": [
+       [
+        1,
+        5
+       ],
+       "5"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 06.ia.mp4": [
+       [
+        1,
+        6
+       ],
+       "6"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 07.ia.mp4": [
+       [
+        1,
+        7
+       ],
+       "7"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 08.ia.mp4": [
+       [
+        1,
+        8
+       ],
+       "8"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 09.ia.mp4": [
+       [
+        1,
+        9
+       ],
+       "9"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 10.ia.mp4": [
+       [
+        1,
+        10
+       ],
+       "10"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 11.ia.mp4": [
+       [
+        1,
+        11
+       ],
+       "11"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 12.ia.mp4": [
+       [
+        1,
+        12
+       ],
+       "12"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 13.ia.mp4": [
+       [
+        1,
+        13
+       ],
+       "13"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 14.ia.mp4": [
+       [
+        1,
+        14
+       ],
+       "14"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 15.ia.mp4": [
+       [
+        1,
+        15
+       ],
+       "15"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 16.ia.mp4": [
+       [
+        1,
+        16
+       ],
+       "16"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 17.ia.mp4": [
+       [
+        1,
+        17
+       ],
+       "17"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 18.ia.mp4": [
+       [
+        1,
+        18
+       ],
+       "18"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 19.ia.mp4": [
+       [
+        1,
+        19
+       ],
+       "19"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 20.ia.mp4": [
+       [
+        1,
+        20
+       ],
+       "20"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 21.ia.mp4": [
+       [
+        1,
+        21
+       ],
+       "21"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 22.ia.mp4": [
+       [
+        1,
+        22
+       ],
+       "22"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 23.ia.mp4": [
+       [
+        1,
+        23
+       ],
+       "23"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 24.ia.mp4": [
+       [
+        1,
+        24
+       ],
+       "24"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 25.ia.mp4": [
+       [
+        1,
+        25
+       ],
+       "25"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 26.ia.mp4": [
+       [
+        1,
+        26
+       ],
+       "26"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 27.ia.mp4": [
+       [
+        1,
+        27
+       ],
+       "27"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 28.ia.mp4": [
+       [
+        1,
+        28
+       ],
+       "28"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 29.ia.mp4": [
+       [
+        1,
+        29
+       ],
+       "29"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 30.ia.mp4": [
+       [
+        1,
+        30
+       ],
+       "30"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 31.ia.mp4": [
+       [
+        1,
+        31
+       ],
+       "31"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 32.ia.mp4": [
+       [
+        1,
+        32
+       ],
+       "32"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 33.ia.mp4": [
+       [
+        1,
+        33
+       ],
+       "33"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 34.ia.mp4": [
+       [
+        1,
+        34
+       ],
+       "34"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 35.ia.mp4": [
+       [
+        1,
+        35
+       ],
+       "35"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 36.ia.mp4": [
+       [
+        1,
+        36
+       ],
+       "36"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 37.ia.mp4": [
+       [
+        1,
+        37
+       ],
+       "37"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 38.ia.mp4": [
+       [
+        1,
+        38
+       ],
+       "38"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 39.ia.mp4": [
+       [
+        1,
+        39
+       ],
+       "39"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 40.ia.mp4": [
+       [
+        1,
+        40
+       ],
+       "40"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 41.ia.mp4": [
+       [
+        1,
+        41
+       ],
+       "41"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 42.ia.mp4": [
+       [
+        1,
+        42
+       ],
+       "42"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 43.ia.mp4": [
+       [
+        1,
+        43
+       ],
+       "43"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 44.ia.mp4": [
+       [
+        1,
+        44
+       ],
+       "44"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 45.ia.mp4": [
+       [
+        1,
+        45
+       ],
+       "45"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 46.ia.mp4": [
+       [
+        1,
+        46
+       ],
+       "46"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 47.ia.mp4": [
+       [
+        1,
+        47
+       ],
+       "47"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 48.ia.mp4": [
+       [
+        1,
+        48
+       ],
+       "48"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 49.ia.mp4": [
+       [
+        1,
+        49
+       ],
+       "49"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 50.ia.mp4": [
+       [
+        1,
+        50
+       ],
+       "50"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 51.ia.mp4": [
+       [
+        1,
+        51
+       ],
+       "51"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 52.ia.mp4": [
+       [
+        1,
+        52
+       ],
+       "52"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 53.ia.mp4": [
+       [
+        1,
+        53
+       ],
+       "53"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 54.ia.mp4": [
+       [
+        1,
+        54
+       ],
+       "54"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 55.ia.mp4": [
+       [
+        1,
+        55
+       ],
+       "55"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 56.ia.mp4": [
+       [
+        1,
+        56
+       ],
+       "56"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 57.ia.mp4": [
+       [
+        1,
+        57
+       ],
+       "57"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 58.ia.mp4": [
+       [
+        1,
+        58
+       ],
+       "58"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 59.ia.mp4": [
+       [
+        1,
+        59
+       ],
+       "59"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 60.ia.mp4": [
+       [
+        1,
+        60
+       ],
+       "60"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 61.ia.mp4": [
+       [
+        1,
+        61
+       ],
+       "61"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 62.ia.mp4": [
+       [
+        1,
+        62
+       ],
+       "62"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 63.ia.mp4": [
+       [
+        1,
+        63
+       ],
+       "63"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 64.ia.mp4": [
+       [
+        1,
+        64
+       ],
+       "64"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 65.ia.mp4": [
+       [
+        1,
+        65
+       ],
+       "65"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 66.ia.mp4": [
+       [
+        1,
+        66
+       ],
+       "66"
+      ],
+      "Zoids Chaotic Century/Zoids Chaotic Century - 67.ia.mp4": [
+       [
+        1,
+        67
+       ],
+       "67"
+      ]
+     }
+    }
+   ],
+   "category": "Anime"
   }
  ]
 }
