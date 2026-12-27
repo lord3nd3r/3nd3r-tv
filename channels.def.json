@@ -415,6 +415,213 @@
    ]
   },
   {
+   "number": 62,
+   "slug": "doctor-who-classic",
+   "name": "DOCTOR WHO CLASSIC",
+   "blurb": "Classic Doctor Who, from An Unearthly Child in 1963 through Survival in 1989, plus the 1996 TV movie. Every surviving episode in broadcast order, with animated reconstructions standing in for the missing ones.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 300,
+   "max_seconds": 12000,
+   "title_prefix": "Doctor Who: ",
+   "title_replace": [
+    [
+     "\\((?:Episode |Part )?One(?:, animated)?\\)",
+     ", Part 1"
+    ],
+    [
+     "\\((?:Episode |Part )?ONE(?:, [Aa]nimated)?\\)",
+     ", Part 1"
+    ],
+    [
+     "\\((?:Episode |Part )?Two(?:, animated)?\\)",
+     ", Part 2"
+    ],
+    [
+     "\\((?:Episode |Part )?TWO(?:, [Aa]nimated)?\\)",
+     ", Part 2"
+    ],
+    [
+     "\\((?:Episode |Part )?Three(?:, animated)?\\)",
+     ", Part 3"
+    ],
+    [
+     "\\((?:Episode |Part )?THREE(?:, [Aa]nimated)?\\)",
+     ", Part 3"
+    ],
+    [
+     "\\((?:Episode |Part )?Four(?:, animated)?\\)",
+     ", Part 4"
+    ],
+    [
+     "\\((?:Episode |Part )?FOUR(?:, [Aa]nimated)?\\)",
+     ", Part 4"
+    ],
+    [
+     "\\((?:Episode |Part )?Five(?:, animated)?\\)",
+     ", Part 5"
+    ],
+    [
+     "\\((?:Episode |Part )?FIVE(?:, [Aa]nimated)?\\)",
+     ", Part 5"
+    ],
+    [
+     "\\((?:Episode |Part )?Six(?:, animated)?\\)",
+     ", Part 6"
+    ],
+    [
+     "\\((?:Episode |Part )?SIX(?:, [Aa]nimated)?\\)",
+     ", Part 6"
+    ],
+    [
+     "\\((?:Episode |Part )?Seven(?:, animated)?\\)",
+     ", Part 7"
+    ],
+    [
+     "\\((?:Episode |Part )?SEVEN(?:, [Aa]nimated)?\\)",
+     ", Part 7"
+    ],
+    [
+     "\\((?:Episode |Part )?Eight(?:, animated)?\\)",
+     ", Part 8"
+    ],
+    [
+     "\\((?:Episode |Part )?EIGHT(?:, [Aa]nimated)?\\)",
+     ", Part 8"
+    ],
+    [
+     "\\((?:Episode |Part )?Nine(?:, animated)?\\)",
+     ", Part 9"
+    ],
+    [
+     "\\((?:Episode |Part )?NINE(?:, [Aa]nimated)?\\)",
+     ", Part 9"
+    ],
+    [
+     "\\((?:Episode |Part )?Ten(?:, animated)?\\)",
+     ", Part 10"
+    ],
+    [
+     "\\((?:Episode |Part )?TEN(?:, [Aa]nimated)?\\)",
+     ", Part 10"
+    ],
+    [
+     "\\((?:Episode |Part )?Eleven(?:, animated)?\\)",
+     ", Part 11"
+    ],
+    [
+     "\\((?:Episode |Part )?ELEVEN(?:, [Aa]nimated)?\\)",
+     ", Part 11"
+    ],
+    [
+     "\\((?:Episode |Part )?Twelve(?:, animated)?\\)",
+     ", Part 12"
+    ],
+    [
+     "\\((?:Episode |Part )?TWELVE(?:, [Aa]nimated)?\\)",
+     ", Part 12"
+    ],
+    [
+     "\\((?:Episode |Part )?Thirteen(?:, animated)?\\)",
+     ", Part 13"
+    ],
+    [
+     "\\((?:Episode |Part )?THIRTEEN(?:, [Aa]nimated)?\\)",
+     ", Part 13"
+    ],
+    [
+     "\\((?:Episode |Part )?Fourteen(?:, animated)?\\)",
+     ", Part 14"
+    ],
+    [
+     "\\((?:Episode |Part )?FOURTEEN(?:, [Aa]nimated)?\\)",
+     ", Part 14"
+    ],
+    [
+     "\\((?:Episode |Part )?1(?:, [Aa]nimated)?\\)",
+     ", Part 1"
+    ],
+    [
+     "\\((?:Episode |Part )?2(?:, [Aa]nimated)?\\)",
+     ", Part 2"
+    ],
+    [
+     "\\((?:Episode |Part )?3(?:, [Aa]nimated)?\\)",
+     ", Part 3"
+    ],
+    [
+     "\\((?:Episode |Part )?4(?:, [Aa]nimated)?\\)",
+     ", Part 4"
+    ],
+    [
+     "\\((?:Episode |Part )?5(?:, [Aa]nimated)?\\)",
+     ", Part 5"
+    ],
+    [
+     "\\((?:Episode |Part )?6(?:, [Aa]nimated)?\\)",
+     ", Part 6"
+    ],
+    [
+     "\\((?:Episode |Part )?7(?:, [Aa]nimated)?\\)",
+     ", Part 7"
+    ],
+    [
+     "\\((?:Episode |Part )?8(?:, [Aa]nimated)?\\)",
+     ", Part 8"
+    ],
+    [
+     "\\((?:Episode |Part )?9(?:, [Aa]nimated)?\\)",
+     ", Part 9"
+    ],
+    [
+     "\\((?:Episode |Part )?10(?:, [Aa]nimated)?\\)",
+     ", Part 10"
+    ],
+    [
+     "\\((?:Episode |Part )?11(?:, [Aa]nimated)?\\)",
+     ", Part 11"
+    ],
+    [
+     "\\((?:Episode |Part )?12(?:, [Aa]nimated)?\\)",
+     ", Part 12"
+    ],
+    [
+     "\\((?:Episode |Part )?13(?:, [Aa]nimated)?\\)",
+     ", Part 13"
+    ],
+    [
+     "\\((?:Episode |Part )?14(?:, [Aa]nimated)?\\)",
+     ", Part 14"
+    ],
+    [
+     "\\s*\\((?:Recon|Remake|Special Edition)\\)",
+     ""
+    ],
+    [
+     "\\s*\\[[0-9]{4}, Omnibus\\]",
+     " (2017 animated reconstruction)"
+    ],
+    [
+     "^Doctor Who The Movie \\(The Enemy Within\\)$",
+     "The Movie (1996)"
+    ],
+    [
+     "\\s+,",
+     ","
+    ]
+   ],
+   "sources": [
+    {
+     "identifier": "doctorwhoclassic",
+     "file_regex": "\\.mp4$",
+     "file_exclude": "Unaired Pilot|Marco Polo - Intro|Marco Polo - End|Teaser|Disney Time|Doctor In Distress|K-9 & Company|Transmission Version|Shada \\[1992\\]|Mission to the Unknown \\(Recon\\)",
+     "episode_regex": "S([0-9]{2})E([0-9]+(?:\\.[0-9]+)?)\\s*-?\\s*(.+?)(?:\\.ia)?\\.mp4$"
+    }
+   ]
+  },
+  {
    "number": 70,
    "slug": "creature-feature",
    "name": "CREATURE FEATURE",

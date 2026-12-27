@@ -423,8 +423,12 @@ def build_series_channel(ch, defaults, refresh=False, log=print):
                         key = (int(g[0]),)
                         title = g[1]
                     else:
-                        key = (int(g[0]), int(g[1]))
+                        key = (int(g[0]), float(g[1]))
                         title = g[2]
+                        if src.get("key_from_folder"):
+                            fm = re.search(src["key_from_folder"], v["file"])
+                            if fm:
+                                key = (int(fm.group(1)), float(g[1]))
                 else:
                     unmatched.append(base)
                     continue
@@ -444,13 +448,21 @@ def build_series_channel(ch, defaults, refresh=False, log=print):
             if unmatched:
                 log(f"    ({ident}: {len(unmatched)} files not matched, e.g. {unmatched[:3]})")
     # dedupe by episode key (keep first source listed) and by file
-    seen_k, seen_f, out = set(), set(), []
+    # Prefer h.264 derivatives when the same episode appears twice.
+    def pref(p):
+        return 0 if p["file"].endswith(".ia.mp4") else 1
+    seen_k, seen_f, out = {}, set(), []
     for p in programs:
         fk = (p["id"], p["file"])
-        if fk in seen_f or p["_key"] in seen_k:
+        if fk in seen_f:
             continue
         seen_f.add(fk)
-        seen_k.add(p["_key"])
+        if p["_key"] in seen_k:
+            i = seen_k[p["_key"]]
+            if pref(p) < pref(out[i]):
+                out[i] = p
+            continue
+        seen_k[p["_key"]] = len(out)
         out.append(p)
     out.sort(key=lambda p: (p["_key"], p["file"]))
     for p in out:
