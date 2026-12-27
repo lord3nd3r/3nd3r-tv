@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="star-trek-tos channel emblem">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2158"/><stop offset="1" stop-color="#0e0a22"/></linearGradient>
+    <pattern id="sl" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="1.2" fill="#000" opacity=".22"/></pattern>
+    <clipPath id="cp"><rect x="3" y="3" width="58" height="58" rx="14"/></clipPath>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="14" fill="url(#bg)" stroke="#e8b04a" stroke-width="3"/>
+  <g clip-path="url(#cp)">
+    <rect x="3" y="3" width="58" height="5" fill="#e8b04a"/>
+    <ellipse cx="32" cy="33" rx="21" ry="7" fill="none" stroke="#9fd3ff" stroke-width="2.5" transform="rotate(-20 32 33)"/><path d="M32 14l4.5 14.5L51 33l-14.5 4.5L32 52l-4.5-14.5L13 33l14.5-4.5z" fill="#ffe066"/>
+    <rect x="3" y="3" width="58" height="58" fill="url(#sl)"/>
+  <text x="32" y="58" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="7" letter-spacing=".5" fill="#fff6d8">TOS</text></g>
+</svg>

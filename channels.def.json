@@ -12717,6 +12717,44 @@
      }
     }
    ]
+  },
+  {
+   "number": 53,
+   "slug": "star-trek-tos",
+   "name": "STAR TREK: TOS",
+   "blurb": "Star Trek: The Original Series, 1966-1969. All 79 episodes of the three seasons in the order they aired, starting with The Man Trap.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 1200,
+   "max_seconds": 5400,
+   "title_prefix": "Star Trek: ",
+   "sources": [
+    {
+     "identifier": "star-trek-tos-complete",
+     "file_regex": "\\.mp4$",
+     "episode_regex": "S(\\d{2})E(\\d{2}) - (.+?) SDTV\\.mp4$"
+    }
+   ],
+   "title_replace": [
+    [
+     "The Menagerie \\(1\\)",
+     "The Menagerie, Part 1"
+    ],
+    [
+     "The Menagerie \\(2\\)",
+     "The Menagerie, Part 2"
+    ],
+    [
+     "Operation - Annihilate",
+     "Operation: Annihilate"
+    ],
+    [
+     "Assignment - Earth",
+     "Assignment: Earth"
+    ]
+   ]
   }
  ]
 }
