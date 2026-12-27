@@ -13011,6 +13011,32 @@
      }
     }
    ]
+  },
+  {
+   "number": 57,
+   "slug": "star-trek-lower-decks",
+   "name": "STAR TREK: LOWER DECKS",
+   "blurb": "Star Trek: Lower Decks, the 2020-2024 animated series. All 50 episodes of the five seasons in order.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 900,
+   "max_seconds": 5400,
+   "title_prefix": "Lower Decks: ",
+   "title_replace": [
+    [
+     " \\(2\\)$",
+     ""
+    ]
+   ],
+   "sources": [
+    {
+     "identifier": "star-trek-lower-decks-complete",
+     "file_regex": "\\.mp4$",
+     "episode_regex": "S(\\d{2})E(\\d{2}) - (.+?) (?:WEBRip|HDTV|WEB-DL|WEB)[^/]*\\.mp4$"
+    }
+   ]
   }
  ]
 }
