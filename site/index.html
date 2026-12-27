@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://tv.3nd3r.net/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/style.css?v=4">
+<link rel="stylesheet" href="/style.css?v=5">
 </head>
 <body class="mode-landing">
 
@@ -26,6 +26,7 @@
     <p class="tagline">Retro cable TV, rebuilt from the Internet Archive. Always on, always in sync.</p>
     <div class="landing-stats" id="landingStats"></div>
     <button id="tuneBtn" class="tune-btn" type="button">TUNE IN</button>
+    <div id="resumeBox" class="resume-box" hidden></div>
     <p class="hint">or press any key</p>
     <p class="landing-donate"><a class="donate-btn" href="https://3nd3r.net/donate" target="_blank" rel="noopener"><span class="heart" aria-hidden="true">&#9829;</span> Donate</a></p>
     <nav class="landing-channels" id="landingChannels" aria-label="Channels"></nav>
@@ -41,6 +42,7 @@
     <div id="staticLabel" class="static-label" hidden>SEARCHING FOR SIGNAL&hellip;</div>
 
     <img id="bug" class="bug" src="/bugs/default.svg" alt="">
+    <div id="floatReactions" class="float-reactions" aria-hidden="true"></div>
 
     <div id="osd" class="osd">
       <div class="osd-top">
@@ -68,10 +70,20 @@
     <div id="chanEntry" class="chan-entry" hidden></div>
     <button id="unmuteHint" class="unmute-hint" type="button" hidden>🔇 TAP FOR SOUND</button>
 
+    <div class="react-bar" id="reactBar" aria-label="Reactions">
+      <button type="button" class="react-btn" data-emoji="🔥" aria-label="React fire"><span class="em">🔥</span><span class="rc">0</span></button>
+      <button type="button" class="react-btn" data-emoji="😂" aria-label="React laugh"><span class="em">😂</span><span class="rc">0</span></button>
+      <button type="button" class="react-btn" data-emoji="❤️" aria-label="React heart"><span class="em">❤️</span><span class="rc">0</span></button>
+      <button type="button" class="react-btn" data-emoji="😮" aria-label="React wow"><span class="em">😮</span><span class="rc">0</span></button>
+      <button type="button" class="react-btn" data-emoji="👍" aria-label="React thumbs up"><span class="em">👍</span><span class="rc">0</span></button>
+      <button type="button" class="react-btn" data-emoji="💀" aria-label="React skull"><span class="em">💀</span><span class="rc">0</span></button>
+    </div>
+
     <div class="controls" id="controls">
       <button type="button" data-act="prev" title="Previous channel (Page Down / Arrow Down)" aria-label="Previous channel">CH&#9660;</button>
       <button type="button" data-act="next" title="Next channel (Page Up / Arrow Up)" aria-label="Next channel">CH&#9650;</button>
       <button type="button" data-act="mute" id="muteBtn" title="Mute / unmute (M)" aria-label="Mute or unmute">🔇</button>
+      <button type="button" data-act="fav" id="favCtlBtn" class="fav-btn" title="Favorite channel (S)" aria-label="Favorite channel" aria-pressed="false">&#9734;</button>
       <button type="button" data-act="info" title="Show info (I)" aria-label="Show program info">INFO</button>
       <button type="button" data-act="guide" title="TV guide (G)" aria-label="TV guide">GUIDE</button>
       <button type="button" data-act="list" title="Next 12 hours (L)" aria-label="Next 12 hours">LIST</button>
@@ -104,6 +116,7 @@
   <a class="rail-donate" href="https://3nd3r.net/donate" target="_blank" rel="noopener"><span class="heart" aria-hidden="true">&#9829;</span> Donate</a>
   </div>
   <div class="guide-scroll" id="guideScroll">
+    <div id="guideToast" class="guide-toast" hidden></div>
     <div class="guide-grid" id="guideGrid"></div>
     <div class="now-line" id="nowLine"></div>
   </div>
@@ -112,6 +125,7 @@
     <span><kbd>&uarr;</kbd><kbd>&darr;</kbd> channel</span>
     <span><kbd>&larr;</kbd><kbd>&rarr;</kbd> scroll time</span>
     <span><kbd>0</kbd>-<kbd>9</kbd> channel number</span>
+    <span><kbd>S</kbd> favorite</span>
     <span><kbd>Enter</kbd> tune</span>
     <span><kbd>G</kbd> / <kbd>Esc</kbd> close</span>
     <span>Times shown in your local time</span>
@@ -126,6 +140,7 @@
       <div class="det-ch" id="detCh"></div>
       <h2 id="detName"></h2>
     </div>
+    <button type="button" data-act="fav" id="detFavBtn" class="fav-btn fav-head" title="Favorite channel (S)" aria-label="Favorite channel" aria-pressed="false">&#9734;</button>
     <a class="donate-btn donate-head" href="https://3nd3r.net/donate" target="_blank" rel="noopener" title="Support 3nd3r TV"><span class="heart" aria-hidden="true">&#9829;</span> Donate</a>
     <button type="button" class="close" data-act="close" aria-label="Close">&times;</button>
   </header>
@@ -139,6 +154,6 @@
 </section>
 
 <noscript>3nd3r TV needs JavaScript to work out what's on right now.</noscript>
-<script src="/app.js?v=6"></script>
+<script src="/app.js?v=7"></script>
 </body>
 </html>

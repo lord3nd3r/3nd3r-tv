@@ -1,0 +1,13 @@
+{
+  "name": "3nd3r-tv-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lightweight backend for 3nd3r TV (reactions, live chat, optional OAuth)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --no-warnings server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

@@ -406,3 +406,119 @@ video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: con
 @media (max-width: 1024px), (max-height: 520px) and (pointer: coarse) {
   .rail-donate { display: none; }
 }
+
+/* ---------- Phase 1: Continue watching, Favorites, Reactions ---------- */
+.resume-box {
+  margin: 18px auto 0; max-width: 460px;
+}
+.resume-btn {
+  display: inline-flex; align-items: center; gap: 12px; width: 100%; max-width: 460px;
+  padding: 10px 16px; border-radius: 12px; text-align: left;
+  background: rgba(31, 24, 80, .92); border: 2px solid var(--teal); color: var(--text);
+  box-shadow: 0 4px 18px rgba(63, 224, 197, .18);
+  transition: transform .15s, border-color .15s, background .15s;
+}
+.resume-btn:hover, .resume-btn:focus-visible {
+  transform: translateY(-1px); border-color: var(--amber); background: var(--panel2); outline: none;
+}
+.resume-btn img { width: 38px; height: 38px; flex: none; }
+.resume-meta { min-width: 0; flex: 1; }
+.resume-lbl { font-size: 11px; letter-spacing: 2px; color: var(--teal); text-transform: uppercase; font-weight: bold; }
+.resume-ch { font-size: 14px; font-weight: bold; color: var(--amber); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 2px; }
+.resume-now { font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 2px; }
+
+.landing-channels a .fav-mark { color: var(--amber); margin-left: auto; font-size: 14px; flex: none; }
+
+/* Star buttons */
+.fav-btn {
+  font-size: 17px; line-height: 1; color: var(--muted);
+  transition: color .15s, transform .15s, border-color .15s;
+}
+.fav-btn.fav-active { color: var(--amber); border-color: var(--amber) !important; text-shadow: 0 0 10px rgba(255, 209, 102, .45); }
+.fav-head {
+  background: var(--panel2); border: 1px solid var(--line); border-radius: 6px;
+  padding: 6px 10px; min-width: 38px; min-height: 36px; margin-left: auto;
+}
+.details .panel-head .fav-head + .donate-head { margin-left: 0; }
+.g-star {
+  background: transparent; border: none; color: var(--muted); font-size: 17px; line-height: 1;
+  padding: 4px; margin-left: auto; flex: none; min-width: 28px; min-height: 28px;
+  display: inline-flex; align-items: center; justify-content: center; border-radius: 6px;
+}
+.g-star:hover { color: var(--amber); background: rgba(255,209,102,.12); }
+.g-star.fav-active { color: var(--amber); }
+.g-cat[data-cat="Favorites"] span { color: var(--amber); }
+#guideCats button[data-cat="Favorites"] { color: var(--amber); }
+#guideCats button[data-cat="Favorites"].active { color: var(--amber); }
+.guide-toast {
+  position: sticky; top: 44px; left: 12px; z-index: 9;
+  display: inline-block; margin: 8px 12px; padding: 8px 14px; border-radius: 8px;
+  background: rgba(22, 17, 58, .96); border: 1px solid var(--amber); color: var(--amber);
+  font-size: 12px; letter-spacing: .5px; box-shadow: 0 6px 20px rgba(0,0,0,.45);
+}
+
+/* Reaction bar */
+.react-bar {
+  position: absolute; left: 50%; bottom: 64px; transform: translateX(-50%); z-index: 6;
+  display: flex; gap: 5px; align-items: center; padding: 4px 8px;
+  background: rgba(13, 10, 36, .84); border: 1px solid var(--line); border-radius: 999px;
+  backdrop-filter: blur(6px); opacity: 0; transition: opacity .3s, transform .15s;
+}
+.screen.show-osd .react-bar, .react-bar:hover, .react-bar:focus-within { opacity: 1; }
+.react-bar.rate-limited { border-color: var(--pink); animation: reactShake .28s ease-in-out; }
+@keyframes reactShake {
+  0%, 100% { transform: translateX(-50%); }
+  25% { transform: translateX(calc(-50% - 5px)); }
+  75% { transform: translateX(calc(-50% + 5px)); }
+}
+.react-btn {
+  display: inline-flex; align-items: center; gap: 4px;
+  background: rgba(31, 24, 80, .75); color: var(--text);
+  border: 1px solid rgba(167, 159, 214, .28); border-radius: 999px;
+  padding: 4px 9px; font-size: 13px; line-height: 1.1;
+  transition: transform .12s, border-color .12s, background .12s;
+}
+.react-btn:hover, .react-btn:focus-visible {
+  border-color: var(--amber); background: var(--panel2); transform: scale(1.06); outline: none;
+}
+.react-btn:active { transform: scale(.94); }
+.react-btn .em { font-size: 15px; }
+.react-btn .rc { font-size: 11px; color: var(--amber); font-weight: bold; min-width: 10px; }
+
+/* Floating emojis */
+.float-reactions {
+  position: absolute; inset: 0; z-index: 4; pointer-events: none; overflow: hidden;
+}
+.float-emoji {
+  position: absolute; bottom: 88px; font-size: clamp(24px, 4vw, 38px);
+  filter: drop-shadow(0 3px 6px rgba(0,0,0,.65));
+  animation: floatUp 2.2s cubic-bezier(.16, .84, .44, 1) forwards;
+  will-change: transform, opacity;
+}
+@keyframes floatUp {
+  0% { transform: translate(0, 0) scale(.6); opacity: 0; }
+  12% { transform: translate(var(--dx1, 6px), -28px) scale(1.12); opacity: 1; }
+  80% { opacity: .92; }
+  100% { transform: translate(var(--dx2, -10px), -260px) scale(1.05); opacity: 0; }
+}
+
+/* Adjust OSD bottom padding slightly so react-bar sits comfortably below program info */
+.osd-bottom { padding-bottom: 114px; }
+
+@media (max-width: 1024px), (max-height: 520px) and (pointer: coarse) {
+  .react-bar {
+    bottom: calc(max(8px, env(safe-area-inset-bottom)) + 116px); z-index: 7;
+    max-width: calc(100vw - 12px); overflow-x: auto; scrollbar-width: none;
+    padding: 4px 6px; gap: 4px; opacity: 1;
+  }
+  .react-bar::-webkit-scrollbar { display: none; }
+  .react-btn { min-height: 36px; padding: 4px 8px; flex: none; }
+  .osd-bottom { padding-bottom: 168px; }
+  .g-star { min-width: 34px; min-height: 34px; font-size: 18px; }
+  .fav-head { min-height: 44px; min-width: 44px; }
+  body:has(#guide:not([hidden])) .react-bar { display: none; }
+}
+@media (orientation: landscape) and (max-height: 520px) {
+  .react-bar { bottom: 56px; padding: 2px 6px; }
+  .react-btn { min-height: 30px; padding: 2px 7px; font-size: 12px; }
+}

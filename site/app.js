@@ -31,6 +31,205 @@
   let wantSound = false;
   try { wantSound = localStorage.getItem("3nd3r-tv-sound") === "1"; } catch (e) {}
 
+  // ---------- Phase 1: Favorites, Continue Watching, Reactions ----------
+  const FAVS_KEY = "3nd3r-tv-favs";
+  const LAST_KEY = "3nd3r-tv-last";
+  const CID_KEY = "3nd3r-tv-cid";
+  const EMOJIS = ["🔥", "😂", "❤️", "😮", "👍", "💀"];
+  let favs = new Set();
+  try {
+    const raw = JSON.parse(localStorage.getItem(FAVS_KEY) || "[]");
+    if (Array.isArray(raw)) favs = new Set(raw.filter((x) => typeof x === "string"));
+  } catch (e) {}
+
+  let clientId = "";
+  try {
+    clientId = localStorage.getItem(CID_KEY) || "";
+    if (!/^[a-zA-Z0-9_-]{8,64}$/.test(clientId)) {
+      clientId = "c_" + Math.random().toString(36).slice(2, 10) + Date.now().toString(36);
+      localStorage.setItem(CID_KEY, clientId);
+    }
+  } catch (e) {
+    clientId = "c_" + Math.random().toString(36).slice(2, 10);
+  }
+
+  function saveFavs() {
+    try { localStorage.setItem(FAVS_KEY, JSON.stringify(Array.from(favs))); } catch (e) {}
+  }
+  function isFav(slug) { return favs.has(slug); }
+  function toggleFav(slug) {
+    if (!slug) return;
+    if (favs.has(slug)) favs.delete(slug); else favs.add(slug);
+    saveFavs();
+    syncFavUI();
+    if (guideOpen()) renderGuide();
+    if (window._renderLandingChannels) window._renderLandingChannels();
+  }
+  function syncFavUI() {
+    const ch = cur >= 0 ? channels[cur] : null;
+    const active = !!(ch && isFav(ch.slug));
+    for (const id of ["favCtlBtn", "detFavBtn"]) {
+      const btn = $(id);
+      if (!btn) continue;
+      btn.classList.toggle("fav-active", active);
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+      btn.innerHTML = active ? "&#9733;" : "&#9734;";
+      btn.title = active ? "Remove from favorites (S)" : "Favorite channel (S)";
+    }
+    document.querySelectorAll(".g-star[data-slug]").forEach((btn) => {
+      const on = isFav(btn.dataset.slug);
+      btn.classList.toggle("fav-active", on);
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+      btn.innerHTML = on ? "&#9733;" : "&#9734;";
+    });
+  }
+
+  function saveLastWatched(ch) {
+    if (!ch) return;
+    try {
+      localStorage.setItem(LAST_KEY, JSON.stringify({ slug: ch.slug, number: ch.number, name: ch.name, at: Date.now() }));
+    } catch (e) {}
+  }
+  function loadLastWatched() {
+    try {
+      const obj = JSON.parse(localStorage.getItem(LAST_KEY) || "null");
+      if (obj && typeof obj.slug === "string") return obj;
+    } catch (e) {}
+    return null;
+  }
+  function renderResumePrompt() {
+    const box = $("resumeBox");
+    if (!box) return;
+    const last = loadLastWatched();
+    if (!last) { box.hidden = true; return; }
+    const idx = channels.findIndex((c) => c.slug === last.slug);
+    if (idx < 0) { box.hidden = true; return; }
+    const ch = channels[idx];
+    const np = locate(ch, nowSec()).program;
+    box.hidden = false;
+    box.innerHTML = '<button type="button" class="resume-btn" id="resumeBtn">' +
+      '<img src="' + bugUrl(ch) + '" alt="" onerror="this.src=\'/bugs/default.svg\'">' +
+      '<div class="resume-meta">' +
+      '<div class="resume-lbl">&#9654; Continue Watching</div>' +
+      '<div class="resume-ch">CH ' + esc(ch.number) + " &middot; " + esc(ch.name) + "</div>" +
+      '<div class="resume-now">On now: ' + esc(np.title) + "</div>" +
+      "</div></button>";
+    $("resumeBtn").addEventListener("click", (e) => {
+      e.stopPropagation();
+      tune(idx, { force: true });
+      setMuted(true);
+    });
+  }
+
+  // Reactions + WebSocket
+  let ws = null;
+  let wsRetry = 1000;
+  let wsTimer = null;
+  let reactCounts = {};
+  let toastTimer = null;
+  function showGuideToast(msg) {
+    const el = $("guideToast");
+    if (!el) return;
+    el.textContent = msg;
+    el.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => { el.hidden = true; }, 3200);
+  }
+  function renderReactCounts(counts) {
+    reactCounts = counts || {};
+    document.querySelectorAll("#reactBar .react-btn").forEach((b) => {
+      const em = b.dataset.emoji;
+      const n = reactCounts[em] || 0;
+      const rc = b.querySelector(".rc");
+      if (rc) rc.textContent = n > 999 ? (n / 1000).toFixed(1) + "k" : String(n);
+    });
+  }
+  function spawnFloatingEmoji(emoji) {
+    const layer = $("floatReactions");
+    if (!layer) return;
+    const span = document.createElement("span");
+    span.className = "float-emoji";
+    span.textContent = emoji;
+    const rightPct = 6 + Math.random() * 24;
+    span.style.right = rightPct.toFixed(1) + "%";
+    span.style.setProperty("--dx1", ((Math.random() - 0.5) * 30).toFixed(0) + "px");
+    span.style.setProperty("--dx2", ((Math.random() - 0.5) * 50).toFixed(0) + "px");
+    layer.appendChild(span);
+    setTimeout(() => span.remove(), 2300);
+  }
+  function subscribeCurrentChannel() {
+    if (cur < 0 || !channels[cur]) return;
+    const slug = channels[cur].slug;
+    if (ws && ws.readyState === 1) {
+      try { ws.send(JSON.stringify({ type: "subscribe", channel: slug })); } catch (e) {}
+    }
+    fetch("/api/reactions?ch=" + encodeURIComponent(slug), { cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => { if (d && cur >= 0 && channels[cur].slug === d.channel) renderReactCounts(d.counts); })
+      .catch(() => {});
+  }
+  function connectWS() {
+    if (ws && (ws.readyState === 0 || ws.readyState === 1)) return;
+    const proto = location.protocol === "https:" ? "wss:" : "ws:";
+    try {
+      ws = new WebSocket(proto + "//" + location.host + "/ws/");
+    } catch (e) { return; }
+    ws.addEventListener("open", () => {
+      wsRetry = 1000;
+      if (cur >= 0 && channels[cur]) {
+        try { ws.send(JSON.stringify({ type: "subscribe", channel: channels[cur].slug })); } catch (e) {}
+      }
+    });
+    ws.addEventListener("message", (ev) => {
+      let msg;
+      try { msg = JSON.parse(ev.data); } catch (e) { return; }
+      if (!msg || cur < 0 || !channels[cur]) return;
+      if (msg.channel !== channels[cur].slug) return;
+      if (msg.type === "counts" && msg.counts) {
+        renderReactCounts(msg.counts);
+      } else if (msg.type === "reaction") {
+        if (msg.counts) renderReactCounts(msg.counts);
+        if (msg.sender !== clientId && msg.emoji) spawnFloatingEmoji(msg.emoji);
+      }
+    });
+    ws.addEventListener("close", () => {
+      ws = null;
+      clearTimeout(wsTimer);
+      wsTimer = setTimeout(() => { wsRetry = Math.min(15000, wsRetry * 1.6); connectWS(); }, wsRetry);
+    });
+    ws.addEventListener("error", () => { try { ws.close(); } catch (e) {} });
+  }
+  async function sendReaction(emoji) {
+    if (cur < 0 || !channels[cur]) return;
+    const ch = channels[cur];
+    const bar = $("reactBar");
+    try {
+      const r = await fetch("/api/reactions", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ channel: ch.slug, emoji, clientId }),
+      });
+      if (r.status === 429) {
+        if (bar) {
+          bar.classList.remove("rate-limited");
+          void bar.offsetWidth;
+          bar.classList.add("rate-limited");
+        }
+        return;
+      }
+      if (r.ok) {
+        const d = await r.json();
+        if (cur >= 0 && channels[cur].slug === d.channel) {
+          renderReactCounts(d.counts);
+          spawnFloatingEmoji(emoji);
+        }
+      }
+    } catch (e) {
+      // Offline fallback: still animate locally so UI feels responsive
+      spawnFloatingEmoji(emoji);
+    }
+  }
+
   // ---------- helpers ----------
   const nowSec = () => Date.now() / 1000;
 
@@ -256,6 +455,10 @@
     showOsd();
     clearTimeout(tuneTimer);
     tuneTimer = setTimeout(() => { tuneTimer = null; tick(true); }, first ? 600 : STATIC_MS);
+    saveLastWatched(ch);
+    syncFavUI();
+    renderReactCounts({});
+    subscribeCurrentChannel();
     if (guideOpen()) { markGuideCurrent(); }
     if (detailsOpen()) renderDetails();
   }
@@ -302,7 +505,9 @@
   function renderCats() {
     const nav = $("guideCats");
     const cats = guideCategories();
+    const favCount = channels.filter((c) => isFav(c.slug)).length;
     let html = '<button type="button" data-cat="" class="' + (guideCat ? "" : "active") + '">All<span class="cnt">' + channels.length + "</span></button>";
+    html += '<button type="button" data-cat="Favorites" class="' + (guideCat === "Favorites" ? "active" : "") + '">&#9733; Favorites<span class="cnt">' + favCount + "</span></button>";
     for (const k of cats) {
       const n = channels.filter((c) => catOf(c) === k).length;
       html += '<button type="button" data-cat="' + esc(k) + '" class="' + (guideCat === k ? "active" : "") + '">' + esc(k) + '<span class="cnt">' + n + "</span></button>";
@@ -319,6 +524,12 @@
     const groups = guideCategories();
     const rows = [];
     let gridRow = 1;
+    const favRows = [];
+    channels.forEach((ch, ci) => { if (isFav(ch.slug)) favRows.push({ ch, ci }); });
+    if (favRows.length) {
+      rows.push({ cat: "Favorites" });
+      for (const fr of favRows) rows.push(fr);
+    }
     for (const k of groups) {
       rows.push({ cat: k });
       channels.forEach((ch, ci) => { if (catOf(ch) === k) rows.push({ ch, ci }); });
@@ -338,9 +549,12 @@
       const isCur = ci === cur;
       const np = locate(ch, now).program;
       gridRow++;
+      const favOn = isFav(ch.slug);
       html += '<div class="g-chan' + (isCur ? " current" : "") + '" data-ch="' + ci + '" style="grid-row:' + gridRow + '"><div class="g-chan-in">' +
         '<span class="num">' + esc(ch.number) + '</span><img src="' + bugUrl(ch) + '" alt="" onerror="this.src=\'/bugs/default.svg\'">' +
-        '<span class="nm">' + esc(ch.name) + '</span><span class="np">' + esc(np.title) + "</span></div></div>";
+        '<span class="nm">' + esc(ch.name) + '</span>' +
+        '<button type="button" class="g-star' + (favOn ? " fav-active" : "") + '" data-slug="' + esc(ch.slug) + '" aria-label="Toggle favorite" aria-pressed="' + (favOn ? "true" : "false") + '" title="Favorite">' + (favOn ? "&#9733;" : "&#9734;") + '</button>' +
+        '<span class="np">' + esc(np.title) + "</span></div></div>";
       html += '<div class="g-row' + (isCur ? " current" : "") + '" data-ch="' + ci + '" style="grid-row:' + gridRow + ';grid-column: 2 / span ' + slots + '">';
       for (const pos of lineup(ch, guideStart, end)) {
         const a = Math.max(pos.start, guideStart), b = Math.min(pos.end, end);
@@ -402,6 +616,7 @@
     $("detLink").href = "/" + ch.slug;
     $("detLink").textContent = "tv.3nd3r.net/" + ch.slug;
     $("detArchive").href = "https://archive.org/details/" + encodeURIComponent(p.id);
+    syncFavUI();
   }
 
   // ---------- number entry ----------
@@ -450,6 +665,7 @@
       case "l": case "L": case "i": case "I": toggleDetails(); break;
       case "m": case "M": toggleMute(); break;
       case "f": case "F": toggleFull(); break;
+      case "s": case "S": if (cur >= 0) toggleFav(channels[cur].slug); break;
       case "Backspace": if (lastCh >= 0) tune(lastCh); break;
       case "Escape":
         if (guideOpen()) closeGuide();
@@ -483,7 +699,7 @@
 
   let touchY = null;
   screen.addEventListener("click", (e) => {
-    if (e.target.closest(".controls") || e.target.closest(".unmute-hint")) return;
+    if (e.target.closest(".controls") || e.target.closest(".unmute-hint") || e.target.closest(".react-bar")) return;
     if (guideOpen()) { closeGuide(); return; }
     if (detailsOpen()) { closeDetails(); return; }
     if (screen.classList.contains("show-osd")) screen.classList.remove("show-osd"); else showOsd();
@@ -503,6 +719,7 @@
       case "prev": tune(cur - 1); break;
       case "next": tune(cur + 1); break;
       case "mute": toggleMute(); break;
+      case "fav": if (cur >= 0) toggleFav(channels[cur].slug); break;
       case "info": case "list": toggleDetails(); break;
       case "guide": toggleGuide(); break;
       case "full": toggleFull(); break;
@@ -517,13 +734,31 @@
     const b = e.target.closest("button[data-cat]");
     if (!b) return;
     const k = b.dataset.cat;
+    if (k === "Favorites" && !channels.some((c) => isFav(c.slug))) {
+      showGuideToast("No favorites yet — tap ★ on any channel to pin it here.");
+      return;
+    }
     const hdr = k ? Array.from(document.querySelectorAll(".g-cat")).find((el) => el.dataset.cat === k) : null;
     if (hdr) $("guideScroll").scrollTop = Math.max(0, hdr.offsetTop - 36);
     else $("guideScroll").scrollTop = 0;
     document.querySelectorAll("#guideCats button").forEach((x) => x.classList.toggle("active", x.dataset.cat === k));
   });
 
+  $("reactBar").addEventListener("click", (e) => {
+    const b = e.target.closest(".react-btn");
+    if (!b) return;
+    e.stopPropagation();
+    showOsd();
+    sendReaction(b.dataset.emoji);
+  });
+
   $("guideGrid").addEventListener("click", (e) => {
+    const star = e.target.closest(".g-star");
+    if (star) {
+      e.stopPropagation();
+      toggleFav(star.dataset.slug);
+      return;
+    }
     const el = e.target.closest("[data-ch]");
     if (!el) return;
     tune(+el.dataset.ch);
@@ -572,8 +807,14 @@
     const hours = channels.reduce((a, c) => a + c.duration, 0) / 3600;
     $("landingStats").innerHTML = "<span>" + channels.length + " channels</span><span>&#9679;</span><span>" +
       Math.round(hours).toLocaleString() + " hours in rotation</span><span>&#9679;</span><span>24/7 synced schedule</span>";
-    $("landingChannels").innerHTML = channels.map((c) => '<a href="/' + esc(c.slug) + '"><span class="num">' + esc(c.number) +
-      '</span><img src="' + bugUrl(c) + '" alt="" onerror="this.src=\'/bugs/default.svg\'"><span class="nm">' + esc(c.name) + "</span></a>").join("");
+    window._renderLandingChannels = function renderLandingChannels() {
+      $("landingChannels").innerHTML = channels.map((c) => '<a href="/' + esc(c.slug) + '"><span class="num">' + esc(c.number) +
+        '</span><img src="' + bugUrl(c) + '" alt="" onerror="this.src=\'/bugs/default.svg\'"><span class="nm">' + esc(c.name) + "</span>" +
+        (isFav(c.slug) ? '<span class="fav-mark" aria-label="Favorite">&#9733;</span>' : "") + "</a>").join("");
+    };
+    window._renderLandingChannels();
+    renderResumePrompt();
+    connectWS();
     $("landingChannels").addEventListener("click", (e) => {
       const a = e.target.closest("a");
       if (!a) return;
@@ -608,6 +849,8 @@
         return { channel: ch.slug, index: pos.idx, id: pos.program.id, file: pos.program.file, title: pos.program.title, offset: +pos.offset.toFixed(2), start: pos.start, end: pos.end };
       },
       videoState: () => ({ src: video.currentSrc, currentTime: video.currentTime, paused: video.paused, muted: video.muted, readyState: video.readyState, error: video.error && video.error.code, skip }),
+      favorites: () => Array.from(favs),
+      reactions: () => ({ ...reactCounts }),
     };
   }).catch((err) => {
     $("landingStats").textContent = "Could not load the channel lineup.";

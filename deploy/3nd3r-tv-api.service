@@ -1,0 +1,18 @@
+[Unit]
+Description=3nd3r TV Community API & WebSocket Server
+After=network.target
+
+[Service]
+Type=simple
+User=ender
+Group=ender
+WorkingDirectory=/home/ender/3nd3r-tv/server
+EnvironmentFile=-/etc/3nd3r-tv/env
+ExecStart=/usr/bin/node --no-warnings /home/ender/3nd3r-tv/server/server.js
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
