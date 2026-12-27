@@ -435,6 +435,8 @@ def build_series_channel(ch, defaults, refresh=False, log=print):
                 title = clean_episode_title(title)
                 for a, b in src.get("title_replace", []) + ch.get("title_replace", []):
                     title = re.sub(a, b, title)
+                if ch.get("title_year_from_key") and key and not re.search(r"\(\d{4}\)$", title):
+                    title = f"{title} ({int(key[0])})"
                 prefix = src.get("title_prefix", ch.get("title_prefix", ""))
                 programs.append({
                     "id": ident,

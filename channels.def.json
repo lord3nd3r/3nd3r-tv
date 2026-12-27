@@ -55,6 +55,47 @@
    ]
   },
   {
+   "number": 3,
+   "slug": "looney-tunes",
+   "name": "LOONEY TUNES",
+   "blurb": "Looney Tunes and Merrie Melodies theatrical shorts, from Bosko the Talk-Ink Kid in 1929 to the end of the original run in 1969, in release order.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": false,
+   "min_seconds": 120,
+   "max_seconds": 1800,
+   "title_prefix": "Looney Tunes: ",
+   "title_year_from_key": true,
+   "sources": [
+    {
+     "identifier": "looney-tunes-complete",
+     "file_regex": "\\.mp4$",
+     "episode_regex": "S(\\d{4})E(\\d+)\\s*[-_]\\s*(.+?)(?:\\.ia)?\\.mp4$"
+    },
+    {
+     "identifier": "the-1000-looney-tunes-merrie-melodies",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1933/s1933e23 - Sittin' on a Backyard Fence.mp4": [
+       [
+        1933,
+        23
+       ],
+       "Sittin' on a Backyard Fence"
+      ],
+      "1940/s1940e37 - Porky's Hired Hand.mp4": [
+       [
+        1940,
+        37
+       ],
+       "Porky's Hired Hand"
+      ]
+     }
+    }
+   ]
+  },
+  {
    "number": 4,
    "slug": "slapstick",
    "name": "SLAPSTICK",
@@ -825,77 +866,6 @@
    ]
   },
   {
-   "number": 70,
-   "slug": "creature-feature",
-   "name": "CREATURE FEATURE",
-   "blurb": "Stay up late and lock the doors. Public domain horror, from haunted houses to monsters from the deep.",
-   "target_hours": 14,
-   "sources": [
-    {
-     "query": "collection:SciFi_Horror AND mediatype:movies AND licenseurl:*publicdomain* AND subject:horror",
-     "rows": 40,
-     "single": true
-    },
-    {
-     "query": "collection:feature_films AND mediatype:movies AND subject:horror AND licenseurl:*publicdomain*",
-     "rows": 40,
-     "single": true
-    }
-   ]
-  },
-  {
-   "number": 71,
-   "slug": "rocket-pictures",
-   "name": "ROCKET PICTURES",
-   "blurb": "Flying saucers, bug-eyed monsters, and cardboard spaceships. Public domain science fiction B-movies.",
-   "target_hours": 12,
-   "sources": [
-    {
-     "query": "collection:feature_films AND mediatype:movies AND subject:(\"science fiction\") AND licenseurl:*publicdomain*",
-     "rows": 40,
-     "single": true
-    },
-    {
-     "query": "collection:SciFi_Horror AND mediatype:movies AND licenseurl:*publicdomain* AND subject:(\"science fiction\")",
-     "rows": 30,
-     "single": true
-    }
-   ],
-   "exclude_title": "nude|naked|\\bsex\\b|sexy|porn|xxx|stag |erotic|molest|birth of a nation|fetish|burlesque queen|nudist|striptease|pin-?up|exploitation|adult|lesbian|gay |teenagers from|reefer|marijuana|satan|cheerleaders|home movie|intro|subrip|cropped|espacio|panorama ephemera|hormel|coney|living dead"
-  },
-  {
-   "number": 80,
-   "slug": "feature-presentation",
-   "name": "FEATURE PRESENTATION",
-   "blurb": "Tonight's movie, every night. Public domain feature films: dramas, comedies, and classics from Hollywood's vault.",
-   "target_hours": 20,
-   "min_seconds": 2400,
-   "sources": [
-    {
-     "query": "collection:feature_films AND mediatype:movies AND licenseurl:*publicdomain*",
-     "rows": 60,
-     "single": true
-    }
-   ]
-  },
-  {
-   "number": 90,
-   "slug": "travelogue",
-   "name": "TRAVELOGUE",
-   "blurb": "See the world from your armchair. Vintage travel films, scenic tours, and home movies from family road trips.",
-   "target_hours": 6,
-   "sources": [
-    {
-     "query": "collection:prelinger AND mediatype:movies AND subject:(travel OR tourism OR vacation)",
-     "rows": 60
-    },
-    {
-     "query": "collection:prelinger AND mediatype:movies AND title:\"roads to romance\"",
-     "rows": 20
-    }
-   ]
-  },
-  {
    "number": 65,
    "slug": "k-9",
    "name": "K-9",
@@ -1002,6 +972,77 @@
        "The Lost"
       ]
      }
+    }
+   ]
+  },
+  {
+   "number": 70,
+   "slug": "creature-feature",
+   "name": "CREATURE FEATURE",
+   "blurb": "Stay up late and lock the doors. Public domain horror, from haunted houses to monsters from the deep.",
+   "target_hours": 14,
+   "sources": [
+    {
+     "query": "collection:SciFi_Horror AND mediatype:movies AND licenseurl:*publicdomain* AND subject:horror",
+     "rows": 40,
+     "single": true
+    },
+    {
+     "query": "collection:feature_films AND mediatype:movies AND subject:horror AND licenseurl:*publicdomain*",
+     "rows": 40,
+     "single": true
+    }
+   ]
+  },
+  {
+   "number": 71,
+   "slug": "rocket-pictures",
+   "name": "ROCKET PICTURES",
+   "blurb": "Flying saucers, bug-eyed monsters, and cardboard spaceships. Public domain science fiction B-movies.",
+   "target_hours": 12,
+   "sources": [
+    {
+     "query": "collection:feature_films AND mediatype:movies AND subject:(\"science fiction\") AND licenseurl:*publicdomain*",
+     "rows": 40,
+     "single": true
+    },
+    {
+     "query": "collection:SciFi_Horror AND mediatype:movies AND licenseurl:*publicdomain* AND subject:(\"science fiction\")",
+     "rows": 30,
+     "single": true
+    }
+   ],
+   "exclude_title": "nude|naked|\\bsex\\b|sexy|porn|xxx|stag |erotic|molest|birth of a nation|fetish|burlesque queen|nudist|striptease|pin-?up|exploitation|adult|lesbian|gay |teenagers from|reefer|marijuana|satan|cheerleaders|home movie|intro|subrip|cropped|espacio|panorama ephemera|hormel|coney|living dead"
+  },
+  {
+   "number": 80,
+   "slug": "feature-presentation",
+   "name": "FEATURE PRESENTATION",
+   "blurb": "Tonight's movie, every night. Public domain feature films: dramas, comedies, and classics from Hollywood's vault.",
+   "target_hours": 20,
+   "min_seconds": 2400,
+   "sources": [
+    {
+     "query": "collection:feature_films AND mediatype:movies AND licenseurl:*publicdomain*",
+     "rows": 60,
+     "single": true
+    }
+   ]
+  },
+  {
+   "number": 90,
+   "slug": "travelogue",
+   "name": "TRAVELOGUE",
+   "blurb": "See the world from your armchair. Vintage travel films, scenic tours, and home movies from family road trips.",
+   "target_hours": 6,
+   "sources": [
+    {
+     "query": "collection:prelinger AND mediatype:movies AND subject:(travel OR tourism OR vacation)",
+     "rows": 60
+    },
+    {
+     "query": "collection:prelinger AND mediatype:movies AND title:\"roads to romance\"",
+     "rows": 20
     }
    ]
   }
