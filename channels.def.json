@@ -12690,6 +12690,33 @@
      }
     }
    ]
+  },
+  {
+   "number": 84,
+   "slug": "stargate-movies",
+   "name": "STARGATE MOVIES",
+   "blurb": "The Stargate movies, starting with the 1994 film.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 3000,
+   "max_seconds": 10800,
+   "sources": [
+    {
+     "identifier": "stargate-movie",
+     "file_regex": "^Stargate film and bonus/Stargate Movie\\.ia\\.mp4$",
+     "titles": {
+      "Stargate film and bonus/Stargate Movie.ia.mp4": [
+       [
+        1994,
+        1
+       ],
+       "Stargate (1994)"
+      ]
+     }
+    }
+   ]
   }
  ]
 }
