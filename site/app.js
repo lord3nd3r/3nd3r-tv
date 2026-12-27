@@ -35,6 +35,7 @@
   const FAVS_KEY = "3nd3r-tv-favs";
   const LAST_KEY = "3nd3r-tv-last";
   const CID_KEY = "3nd3r-tv-cid";
+  const NICK_KEY = "3nd3r-tv-nick";
   const EMOJIS = ["🔥", "😂", "❤️", "😮", "👍", "💀"];
   let favs = new Set();
   try {
@@ -121,6 +122,117 @@
     });
   }
 
+  // ---------- Phase 2: Live Channel Chat ----------
+  let chatNick = "";
+  let chatMsgs = [];
+  let chatViewers = 1;
+  let chatErrTimer = null;
+  try {
+    const saved = (localStorage.getItem(NICK_KEY) || "").trim().replace(/[^a-zA-Z0-9_-]/g, "").slice(0, 20);
+    if (saved.length >= 2) chatNick = saved;
+  } catch (e) {}
+
+  function chatOpen() { const el = $("chat"); return !!(el && !el.hidden); }
+  function nickColor(nick) {
+    const palette = ["#ffd166", "#3fe0c5", "#ff7eb6", "#8ecae6", "#c792ea", "#a8e6cf", "#ffb703", "#90e0ef"];
+    let h = 0;
+    for (let i = 0; i < nick.length; i++) h = (h * 31 + nick.charCodeAt(i)) | 0;
+    return palette[Math.abs(h) % palette.length];
+  }
+  function updateChatHeader() {
+    const ch = cur >= 0 ? channels[cur] : null;
+    if (ch) {
+      $("chatCh").textContent = "CH " + ch.number;
+      $("chatName").textContent = ch.name;
+      $("chatInput").placeholder = "Chat on CH " + ch.number + "...";
+    }
+    $("chatViewers").textContent = "● " + Math.max(1, chatViewers);
+    $("chatNickBtn").textContent = chatNick || "Set nick";
+  }
+  function showChatError(msg) {
+    const el = $("chatErr");
+    if (!el) return;
+    el.textContent = msg;
+    el.hidden = false;
+    clearTimeout(chatErrTimer);
+    chatErrTimer = setTimeout(() => { el.hidden = true; }, 4000);
+  }
+  function renderChatMessages(scrollBottom) {
+    const box = $("chatMessages");
+    if (!box) return;
+    const nearBottom = scrollBottom || (box.scrollHeight - box.scrollTop - box.clientHeight < 60);
+    if (!chatMsgs.length) {
+      box.innerHTML = '<div class="chat-empty">No messages on this channel yet.<br>Say hi!</div>';
+      return;
+    }
+    box.innerHTML = chatMsgs.map((m) => {
+      const ts = new Date(m.createdAt).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+      return '<div class="chat-row" data-mid="' + m.id + '"><span class="chat-ts">' + esc(ts) + '</span>' +
+        (m.source === "irc" ? '<span class="chat-irc">IRC</span>' : "") +
+        '<span class="chat-nick" style="color:' + nickColor(m.nick) + '">' + esc(m.nick) + '</span>' +
+        '<span class="chat-txt">' + esc(m.text) + "</span></div>";
+    }).join("");
+    if (nearBottom) box.scrollTop = box.scrollHeight;
+  }
+  function openChat() {
+    if (detailsOpen()) closeDetails();
+    $("chat").hidden = false;
+    $("chatUnread").hidden = true;
+    updateChatHeader();
+    renderChatMessages(true);
+    if (!chatNick) {
+      $("chatNickBar").hidden = false;
+      $("chatNickInput").focus();
+    } else {
+      $("chatInput").focus();
+    }
+    screen.classList.add("show-osd");
+  }
+  function closeChat() { $("chat").hidden = true; showOsd(); }
+  function toggleChat() { chatOpen() ? closeChat() : openChat(); }
+
+  function saveNick(raw) {
+    const clean = String(raw || "").trim().replace(/[^a-zA-Z0-9_-]/g, "").slice(0, 20);
+    if (clean.length < 2) {
+      showChatError("Nick must be 2-20 letters, numbers, _ or -.");
+      return false;
+    }
+    chatNick = clean;
+    try { localStorage.setItem(NICK_KEY, chatNick); } catch (e) {}
+    $("chatNickBar").hidden = true;
+    updateChatHeader();
+    $("chatInput").focus();
+    return true;
+  }
+  function sendChatMessage(rawText) {
+    if (cur < 0 || !channels[cur]) return;
+    if (!chatNick) {
+      $("chatNickBar").hidden = false;
+      $("chatNickInput").focus();
+      showChatError("Pick a nick first.");
+      return;
+    }
+    const text = String(rawText || "").trim();
+    if (!text) return;
+    if (!ws || ws.readyState !== 1) {
+      showChatError("Reconnecting to chat...");
+      connectWS();
+      return;
+    }
+    try {
+      ws.send(JSON.stringify({
+        type: "chat_send",
+        channel: channels[cur].slug,
+        nick: chatNick,
+        text,
+        clientId,
+      }));
+      $("chatInput").value = "";
+    } catch (e) {
+      showChatError("Could not send message.");
+    }
+  }
+
   // Reactions + WebSocket
   let ws = null;
   let wsRetry = 1000;
@@ -167,6 +279,17 @@
       .then((r) => (r.ok ? r.json() : null))
       .then((d) => { if (d && cur >= 0 && channels[cur].slug === d.channel) renderReactCounts(d.counts); })
       .catch(() => {});
+    fetch("/api/chat?ch=" + encodeURIComponent(slug), { cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => {
+        if (d && cur >= 0 && channels[cur].slug === d.channel) {
+          chatMsgs = Array.isArray(d.messages) ? d.messages : [];
+          if (typeof d.viewers === "number") chatViewers = Math.max(1, d.viewers);
+          updateChatHeader();
+          if (chatOpen()) renderChatMessages(true);
+        }
+      })
+      .catch(() => {});
   }
   function connectWS() {
     if (ws && (ws.readyState === 0 || ws.readyState === 1)) return;
@@ -184,12 +307,30 @@
       let msg;
       try { msg = JSON.parse(ev.data); } catch (e) { return; }
       if (!msg || cur < 0 || !channels[cur]) return;
-      if (msg.channel !== channels[cur].slug) return;
+      if (msg.type === "chat_error") { showChatError(msg.error || "Chat error."); return; }
+      const msgCh = msg.channel || (msg.message && msg.message.channel);
+      if (msgCh && msgCh !== channels[cur].slug) return;
       if (msg.type === "counts" && msg.counts) {
         renderReactCounts(msg.counts);
       } else if (msg.type === "reaction") {
         if (msg.counts) renderReactCounts(msg.counts);
         if (msg.sender !== clientId && msg.emoji) spawnFloatingEmoji(msg.emoji);
+      } else if (msg.type === "viewers" && typeof msg.count === "number") {
+        chatViewers = Math.max(1, msg.count);
+        updateChatHeader();
+      } else if (msg.type === "chat_history" && Array.isArray(msg.messages)) {
+        chatMsgs = msg.messages;
+        if (chatOpen()) renderChatMessages(true);
+      } else if (msg.type === "chat_msg" && msg.message) {
+        if (!chatMsgs.some((x) => x.id === msg.message.id)) {
+          chatMsgs.push(msg.message);
+          if (chatMsgs.length > 100) chatMsgs.shift();
+        }
+        if (chatOpen()) renderChatMessages(false);
+        else $("chatUnread").hidden = false;
+      } else if (msg.type === "chat_delete" && typeof msg.id === "number") {
+        chatMsgs = chatMsgs.filter((x) => x.id !== msg.id);
+        if (chatOpen()) renderChatMessages(false);
       }
     });
     ws.addEventListener("close", () => {
@@ -318,7 +459,7 @@
   function showOsd(ms) {
     screen.classList.add("show-osd");
     clearTimeout(osdTimer);
-    osdTimer = setTimeout(() => { if (!guideOpen() && !detailsOpen()) screen.classList.remove("show-osd"); }, ms || OSD_MS);
+    osdTimer = setTimeout(() => { if (!guideOpen() && !detailsOpen() && !chatOpen()) screen.classList.remove("show-osd"); }, ms || OSD_MS);
   }
 
   // ---------- playback ----------
@@ -458,6 +599,11 @@
     saveLastWatched(ch);
     syncFavUI();
     renderReactCounts({});
+    chatMsgs = [];
+    chatViewers = 1;
+    $("chatUnread").hidden = true;
+    updateChatHeader();
+    if (chatOpen()) renderChatMessages(true);
     subscribeCurrentChannel();
     if (guideOpen()) { markGuideCurrent(); }
     if (detailsOpen()) renderDetails();
@@ -591,7 +737,7 @@
   }
 
   // ---------- details ----------
-  function openDetails() { $("details").hidden = false; renderDetails(); screen.classList.add("show-osd"); }
+  function openDetails() { if (chatOpen()) closeChat(); $("details").hidden = false; renderDetails(); screen.classList.add("show-osd"); }
   function closeDetails() { $("details").hidden = true; showOsd(); }
   function toggleDetails() { detailsOpen() ? closeDetails() : openDetails(); }
 
@@ -666,10 +812,12 @@
       case "m": case "M": toggleMute(); break;
       case "f": case "F": toggleFull(); break;
       case "s": case "S": if (cur >= 0) toggleFav(channels[cur].slug); break;
+      case "c": case "C": toggleChat(); break;
       case "Backspace": if (lastCh >= 0) tune(lastCh); break;
       case "Escape":
         if (guideOpen()) closeGuide();
         else if (detailsOpen()) closeDetails();
+        else if (chatOpen()) closeChat();
         else showOsd();
         break;
       default: showOsd();
@@ -702,6 +850,7 @@
     if (e.target.closest(".controls") || e.target.closest(".unmute-hint") || e.target.closest(".react-bar")) return;
     if (guideOpen()) { closeGuide(); return; }
     if (detailsOpen()) { closeDetails(); return; }
+    if (chatOpen()) { closeChat(); return; }
     if (screen.classList.contains("show-osd")) screen.classList.remove("show-osd"); else showOsd();
   });
   screen.addEventListener("mousemove", () => { if (!screen.classList.contains("show-osd")) showOsd(); });
@@ -710,7 +859,7 @@
     if (touchY === null) return;
     const dy = e.changedTouches[0].clientY - touchY;
     touchY = null;
-    if (Math.abs(dy) > 70 && !guideOpen() && !detailsOpen()) tune(dy < 0 ? cur + 1 : cur - 1);
+    if (Math.abs(dy) > 70 && !guideOpen() && !detailsOpen() && !chatOpen()) tune(dy < 0 ? cur + 1 : cur - 1);
   }, { passive: true });
 
   document.querySelectorAll("[data-act]").forEach((b) => b.addEventListener("click", (e) => {
@@ -720,6 +869,8 @@
       case "next": tune(cur + 1); break;
       case "mute": toggleMute(); break;
       case "fav": if (cur >= 0) toggleFav(channels[cur].slug); break;
+      case "chat": toggleChat(); break;
+      case "close-chat": closeChat(); break;
       case "info": case "list": toggleDetails(); break;
       case "guide": toggleGuide(); break;
       case "full": toggleFull(); break;
@@ -742,6 +893,20 @@
     if (hdr) $("guideScroll").scrollTop = Math.max(0, hdr.offsetTop - 36);
     else $("guideScroll").scrollTop = 0;
     document.querySelectorAll("#guideCats button").forEach((x) => x.classList.toggle("active", x.dataset.cat === k));
+  });
+
+  $("chatNickBtn").addEventListener("click", () => {
+    const bar = $("chatNickBar");
+    bar.hidden = !bar.hidden;
+    if (!bar.hidden) { $("chatNickInput").value = chatNick; $("chatNickInput").focus(); }
+  });
+  $("chatNickBar").addEventListener("submit", (e) => {
+    e.preventDefault();
+    saveNick($("chatNickInput").value);
+  });
+  $("chatForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    sendChatMessage($("chatInput").value);
   });
 
   $("reactBar").addEventListener("click", (e) => {
@@ -851,6 +1016,7 @@
       videoState: () => ({ src: video.currentSrc, currentTime: video.currentTime, paused: video.paused, muted: video.muted, readyState: video.readyState, error: video.error && video.error.code, skip }),
       favorites: () => Array.from(favs),
       reactions: () => ({ ...reactCounts }),
+      chatMessages: () => chatMsgs.slice(),
     };
   }).catch((err) => {
     $("landingStats").textContent = "Could not load the channel lineup.";

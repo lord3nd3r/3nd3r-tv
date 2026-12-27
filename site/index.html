@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://tv.3nd3r.net/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/style.css?v=5">
+<link rel="stylesheet" href="/style.css?v=6">
 </head>
 <body class="mode-landing">
 
@@ -87,6 +87,7 @@
       <button type="button" data-act="info" title="Show info (I)" aria-label="Show program info">INFO</button>
       <button type="button" data-act="guide" title="TV guide (G)" aria-label="TV guide">GUIDE</button>
       <button type="button" data-act="list" title="Next 12 hours (L)" aria-label="Next 12 hours">LIST</button>
+      <button type="button" data-act="chat" id="chatCtlBtn" title="Channel chat (C)" aria-label="Channel chat">CHAT<span id="chatUnread" class="chat-dot" hidden></span></button>
       <button type="button" data-act="full" title="Fullscreen (F)" aria-label="Fullscreen">&#9974;</button>
       <form class="goto-ch" id="gotoForm" autocomplete="off">
         <input id="gotoInput" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="3" placeholder="CH #" aria-label="Go to channel number" enterkeyhint="go">
@@ -126,6 +127,7 @@
     <span><kbd>&larr;</kbd><kbd>&rarr;</kbd> scroll time</span>
     <span><kbd>0</kbd>-<kbd>9</kbd> channel number</span>
     <span><kbd>S</kbd> favorite</span>
+    <span><kbd>C</kbd> chat</span>
     <span><kbd>Enter</kbd> tune</span>
     <span><kbd>G</kbd> / <kbd>Esc</kbd> close</span>
     <span>Times shown in your local time</span>
@@ -153,7 +155,31 @@
   </div>
 </section>
 
+<!-- Live Channel Chat -->
+<section id="chat" class="chat" hidden aria-label="Channel chat">
+  <header class="panel-head chat-head">
+    <div class="chat-title-wrap">
+      <div class="det-ch" id="chatCh">CH 00</div>
+      <h2 id="chatName">CHAT</h2>
+    </div>
+    <span class="chat-viewers" id="chatViewers" title="Watching this channel">● 1</span>
+    <button type="button" class="chat-nick-pill" id="chatNickBtn" title="Change your chat nick">Set nick</button>
+    <button type="button" class="close" data-act="close-chat" aria-label="Close chat">&times;</button>
+  </header>
+  <form id="chatNickBar" class="chat-nick-bar" hidden autocomplete="off">
+    <label for="chatNickInput">Nick:</label>
+    <input id="chatNickInput" type="text" maxlength="20" placeholder="Your nick (2-20 chars)" aria-label="Chat nickname">
+    <button type="submit">SAVE</button>
+  </form>
+  <div id="chatMessages" class="chat-messages" role="log" aria-live="polite"></div>
+  <div id="chatErr" class="chat-err" hidden></div>
+  <form id="chatForm" class="chat-form" autocomplete="off">
+    <input id="chatInput" type="text" maxlength="240" placeholder="Say something..." aria-label="Chat message" enterkeyhint="send">
+    <button type="submit">SEND</button>
+  </form>
+</section>
+
 <noscript>3nd3r TV needs JavaScript to work out what's on right now.</noscript>
-<script src="/app.js?v=7"></script>
+<script src="/app.js?v=8"></script>
 </body>
 </html>
