@@ -11107,6 +11107,1099 @@
      }
     }
    ]
+  },
+  {
+   "number": 81,
+   "slug": "stargate-sg-1",
+   "name": "STARGATE SG-1",
+   "blurb": "Stargate SG-1, the 1997-2007 series. Seasons 1 through 7 in broadcast order, starting with the two-hour pilot Children of the Gods.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 1200,
+   "max_seconds": 9000,
+   "title_prefix": "Stargate SG-1: ",
+   "sources": [
+    {
+     "identifier": "stargate-movie",
+     "file_regex": "^Season 1/.*\\.ia\\.mp4$",
+     "titles": {
+      "Season 1/Season 1 ep 1 Pilot Children of the Gods.ia.mp4": [
+       [
+        1,
+        1
+       ],
+       "Children of the Gods"
+      ],
+      "Season 1/Season 1 ep 10 Bloodlines.ia.mp4": [
+       [
+        1,
+        12
+       ],
+       "Bloodlines"
+      ],
+      "Season 1/Season 1 ep 11 Fire and Water.ia.mp4": [
+       [
+        1,
+        13
+       ],
+       "Fire and Water"
+      ],
+      "Season 1/Season 1 ep 12 The Nox.ia.mp4": [
+       [
+        1,
+        8
+       ],
+       "The Nox"
+      ],
+      "Season 1/Season 1 ep 13 Hathor.ia.mp4": [
+       [
+        1,
+        14
+       ],
+       "Hathor"
+      ],
+      "Season 1/Season 1 ep 14 Cor-ai.ia.mp4": [
+       [
+        1,
+        16
+       ],
+       "Cor-Ai"
+      ],
+      "Season 1/Season 1 ep 15 Singularity.ia.mp4": [
+       [
+        1,
+        15
+       ],
+       "Singularity"
+      ],
+      "Season 1/Season 1 ep 16 Enigma.ia.mp4": [
+       [
+        1,
+        17
+       ],
+       "Enigma"
+      ],
+      "Season 1/Season 1 ep 17 Tin Man.ia.mp4": [
+       [
+        1,
+        18
+       ],
+       "Tin Man"
+      ],
+      "Season 1/Season 1 ep 18 Solitudes.ia.mp4": [
+       [
+        1,
+        19
+       ],
+       "Solitudes"
+      ],
+      "Season 1/Season 1 ep 19 There But For The Grace of God.ia.mp4": [
+       [
+        1,
+        20
+       ],
+       "There But For The Grace of God"
+      ],
+      "Season 1/Season 1 ep 2 The Enemy Within.ia.mp4": [
+       [
+        1,
+        3
+       ],
+       "The Enemy Within"
+      ],
+      "Season 1/Season 1 ep 20 Politics.ia.mp4": [
+       [
+        1,
+        21
+       ],
+       "Politics"
+      ],
+      "Season 1/Season 1 ep 21 Within The Serpents Grasp.ia.mp4": [
+       [
+        1,
+        22
+       ],
+       "Within the Serpent's Grasp"
+      ],
+      "Season 1/Season 1 ep 3 Emancipation.ia.mp4": [
+       [
+        1,
+        4
+       ],
+       "Emancipation"
+      ],
+      "Season 1/Season 1 ep 4 The Broca Divide.ia.mp4": [
+       [
+        1,
+        5
+       ],
+       "The Broca Divide"
+      ],
+      "Season 1/Season 1 ep 5 The First Commandment.ia.mp4": [
+       [
+        1,
+        6
+       ],
+       "The First Commandment"
+      ],
+      "Season 1/Season 1 ep 6 Brief Candle.ia.mp4": [
+       [
+        1,
+        9
+       ],
+       "Brief Candle"
+      ],
+      "Season 1/Season 1 ep 7 Cold Lazerus.ia.mp4": [
+       [
+        1,
+        7
+       ],
+       "Cold Lazarus"
+      ],
+      "Season 1/Season 1 ep 8 Thor's Hammer.ia.mp4": [
+       [
+        1,
+        10
+       ],
+       "Thor's Hammer"
+      ],
+      "Season 1/Season 1 ep 9 The Torment of Tantalus.ia.mp4": [
+       [
+        1,
+        11
+       ],
+       "The Torment of Tantalus"
+      ]
+     }
+    },
+    {
+     "identifier": "season-2-ep-6-thors-chariot",
+     "file_regex": "^Season 2/.*\\.ia\\.mp4$",
+     "titles": {
+      "Season 2/Season 2 ep 1 The Serpents Lair.ia.mp4": [
+       [
+        2,
+        1
+       ],
+       "The Serpent's Lair"
+      ],
+      "Season 2/Season 2 ep 10 Bane.ia.mp4": [
+       [
+        2,
+        10
+       ],
+       "Bane"
+      ],
+      "Season 2/Season 2 ep 11 The Tok'ra part 1.ia.mp4": [
+       [
+        2,
+        11
+       ],
+       "The Tok'ra, Part 1"
+      ],
+      "Season 2/Season 2 ep 12 The Tok'ra part 2.ia.mp4": [
+       [
+        2,
+        12
+       ],
+       "The Tok'ra, Part 2"
+      ],
+      "Season 2/Season 2 ep 13 Spirits.ia.mp4": [
+       [
+        2,
+        13
+       ],
+       "Spirits"
+      ],
+      "Season 2/Season 2 ep 14 Touchstone.ia.mp4": [
+       [
+        2,
+        14
+       ],
+       "Touchstone"
+      ],
+      "Season 2/Season 2 ep 15 A Matter of Time.ia.mp4": [
+       [
+        2,
+        16
+       ],
+       "A Matter of Time"
+      ],
+      "Season 2/Season 2 ep 16 The Fifth Race.ia.mp4": [
+       [
+        2,
+        15
+       ],
+       "The Fifth Race"
+      ],
+      "Season 2/Season 2 ep 17 Serpents Song.ia.mp4": [
+       [
+        2,
+        18
+       ],
+       "Serpent's Song"
+      ],
+      "Season 2/Season 2 ep 18 Holiday.ia.mp4": [
+       [
+        2,
+        17
+       ],
+       "Holiday"
+      ],
+      "Season 2/Season 2 ep 19 One False Step.ia.mp4": [
+       [
+        2,
+        19
+       ],
+       "One False Step"
+      ],
+      "Season 2/Season 2 ep 2 In The Line of Duty.ia.mp4": [
+       [
+        2,
+        2
+       ],
+       "In The Line of Duty"
+      ],
+      "Season 2/Season 2 ep 20 Show and Tell.ia.mp4": [
+       [
+        2,
+        20
+       ],
+       "Show and Tell"
+      ],
+      "Season 2/Season 2 ep 21 1969.ia.mp4": [
+       [
+        2,
+        21
+       ],
+       "1969"
+      ],
+      "Season 2/Season 2 ep 22 Out of Mind.ia.mp4": [
+       [
+        2,
+        22
+       ],
+       "Out of Mind"
+      ],
+      "Season 2/Season 2 ep 3 Prisoners.ia.mp4": [
+       [
+        2,
+        3
+       ],
+       "Prisoners"
+      ],
+      "Season 2/Season 2 ep 4 Gamekeeper.ia.mp4": [
+       [
+        2,
+        4
+       ],
+       "The Gamekeeper"
+      ],
+      "Season 2/Season 2 ep 5 Need.ia.mp4": [
+       [
+        2,
+        5
+       ],
+       "Need"
+      ],
+      "Season 2/Season 2 ep 6 Thors Chariot.ia.mp4": [
+       [
+        2,
+        6
+       ],
+       "Thor's Chariot"
+      ],
+      "Season 2/Season 2 ep 7 Message in Bottle.ia.mp4": [
+       [
+        2,
+        7
+       ],
+       "Message in a Bottle"
+      ],
+      "Season 2/Season 2 ep 8 Family.ia.mp4": [
+       [
+        2,
+        8
+       ],
+       "Family"
+      ],
+      "Season 2/Season 2 ep 9 Secrets.ia.mp4": [
+       [
+        2,
+        9
+       ],
+       "Secrets"
+      ]
+     }
+    },
+    {
+     "identifier": "season-3-ep-7-deadman-switch",
+     "file_regex": "^Season 3/.*\\.ia\\.mp4$",
+     "titles": {
+      "Season 3/Season 3 ep 10 Forever in a Day.ia.mp4": [
+       [
+        3,
+        10
+       ],
+       "Forever in a Day"
+      ],
+      "Season 3/Season 3 ep 11 Past and Present.ia.mp4": [
+       [
+        3,
+        11
+       ],
+       "Past and Present"
+      ],
+      "Season 3/Season 3 ep 12 Jolinars Memories.ia.mp4": [
+       [
+        3,
+        12
+       ],
+       "Jolinar's Memories"
+      ],
+      "Season 3/Season 3 ep 13 The Devil You Know.ia.mp4": [
+       [
+        3,
+        13
+       ],
+       "The Devil You Know"
+      ],
+      "Season 3/Season 3 ep 14 Foothold.ia.mp4": [
+       [
+        3,
+        14
+       ],
+       "Foothold"
+      ],
+      "Season 3/Season 3 ep 15 Pretense.ia.mp4": [
+       [
+        3,
+        15
+       ],
+       "Pretense"
+      ],
+      "Season 3/Season 3 ep 16 Urgo.ia.mp4": [
+       [
+        3,
+        16
+       ],
+       "Urgo"
+      ],
+      "Season 3/Season 3 ep 17 A Hundred Days.ia.mp4": [
+       [
+        3,
+        17
+       ],
+       "A Hundred Days"
+      ],
+      "Season 3/Season 3 ep 18 Shades of Grey.ia.mp4": [
+       [
+        3,
+        18
+       ],
+       "Shades of Grey"
+      ],
+      "Season 3/Season 3 ep 19 New Ground.ia.mp4": [
+       [
+        3,
+        19
+       ],
+       "New Ground"
+      ],
+      "Season 3/Season 3 ep 20 Maternal Instinct.ia.mp4": [
+       [
+        3,
+        20
+       ],
+       "Maternal Instinct"
+      ],
+      "Season 3/Season 3 ep 21 Crystal Skull.ia.mp4": [
+       [
+        3,
+        21
+       ],
+       "Crystal Skull"
+      ],
+      "Season 3/Season 3 ep 22 Nemesis.ia.mp4": [
+       [
+        3,
+        22
+       ],
+       "Nemesis"
+      ],
+      "Season 3/Season 3 ep 5 Learning Curve.ia.mp4": [
+       [
+        3,
+        5
+       ],
+       "Learning Curve"
+      ],
+      "Season 3/Season 3 ep 6 Point of View.ia.mp4": [
+       [
+        3,
+        6
+       ],
+       "Point of View"
+      ],
+      "Season 3/Season 3 ep 7 Deadman Switch.ia.mp4": [
+       [
+        3,
+        7
+       ],
+       "Deadman Switch"
+      ],
+      "Season 3/Season 3 ep 8 Demons.ia.mp4": [
+       [
+        3,
+        8
+       ],
+       "Demons"
+      ],
+      "Season 3/Season 3 ep 9 Rules of Engagement.ia.mp4": [
+       [
+        3,
+        9
+       ],
+       "Rules of Engagement"
+      ]
+     }
+    },
+    {
+     "identifier": "season-4-ep-8-the-first-ones",
+     "file_regex": "^Season 4/.*\\.ia\\.mp4$",
+     "titles": {
+      "Season 4/Season 4 ep 1 Small victories.ia.mp4": [
+       [
+        4,
+        1
+       ],
+       "Small Victories"
+      ],
+      "Season 4/Season 4 ep 10 Beneath the Surface.ia.mp4": [
+       [
+        4,
+        10
+       ],
+       "Beneath the Surface"
+      ],
+      "Season 4/Season 4 ep 11 Point of No Return.ia.mp4": [
+       [
+        4,
+        11
+       ],
+       "Point of No Return"
+      ],
+      "Season 4/Season 4 ep 12 Tangent.ia.mp4": [
+       [
+        4,
+        12
+       ],
+       "Tangent"
+      ],
+      "Season 4/Season 4 ep 13 Curse.ia.mp4": [
+       [
+        4,
+        13
+       ],
+       "The Curse"
+      ],
+      "Season 4/Season 4 ep 14 Serpents Venom.ia.mp4": [
+       [
+        4,
+        14
+       ],
+       "The Serpent's Venom"
+      ],
+      "Season 4/Season 4 ep 15 Chain Reaction.ia.mp4": [
+       [
+        4,
+        15
+       ],
+       "Chain Reaction"
+      ],
+      "Season 4/Season 4 ep 16 2010.ia.mp4": [
+       [
+        4,
+        16
+       ],
+       "2010"
+      ],
+      "Season 4/Season 4 ep 17 Absolute Power.ia.mp4": [
+       [
+        4,
+        17
+       ],
+       "Absolute Power"
+      ],
+      "Season 4/Season 4 ep 18 The Light.ia.mp4": [
+       [
+        4,
+        18
+       ],
+       "The Light"
+      ],
+      "Season 4/Season 4 ep 19 Prodigy.ia.mp4": [
+       [
+        4,
+        19
+       ],
+       "Prodigy"
+      ],
+      "Season 4/Season 4 ep 2 The Otherside.ia.mp4": [
+       [
+        4,
+        2
+       ],
+       "The Other Side"
+      ],
+      "Season 4/Season 4 ep 20 Entity.ia.mp4": [
+       [
+        4,
+        20
+       ],
+       "Entity"
+      ],
+      "Season 4/Season 4 ep 21 Double Jepordy.ia.mp4": [
+       [
+        4,
+        21
+       ],
+       "Double Jeopardy"
+      ],
+      "Season 4/Season 4 ep 22 Exodus.ia.mp4": [
+       [
+        4,
+        22
+       ],
+       "Exodus"
+      ],
+      "Season 4/Season 4 ep 3 Upgrades.ia.mp4": [
+       [
+        4,
+        3
+       ],
+       "Upgrades"
+      ],
+      "Season 4/Season 4 ep 4 Crossroads.ia.mp4": [
+       [
+        4,
+        4
+       ],
+       "Crossroads"
+      ],
+      "Season 4/Season 4 ep 5 Divide and Conquer.ia.mp4": [
+       [
+        4,
+        5
+       ],
+       "Divide and Conquer"
+      ],
+      "Season 4/Season 4 ep 6 Window Oppertunity.ia.mp4": [
+       [
+        4,
+        6
+       ],
+       "Window of Opportunity"
+      ],
+      "Season 4/Season 4 ep 7 Watergate.ia.mp4": [
+       [
+        4,
+        7
+       ],
+       "Watergate"
+      ],
+      "Season 4/Season 4 ep 8 The First ones.ia.mp4": [
+       [
+        4,
+        8
+       ],
+       "The First Ones"
+      ],
+      "Season 4/Season 4 ep 9 Scorched Earth.ia.mp4": [
+       [
+        4,
+        9
+       ],
+       "Scorched Earth"
+      ]
+     }
+    },
+    {
+     "identifier": "season-5-ep-18-the-warrior",
+     "file_regex": "^Season 5/.*\\.ia\\.mp4$",
+     "titles": {
+      "Season 5/Season 5 ep 1 Enemies.ia.mp4": [
+       [
+        5,
+        1
+       ],
+       "Enemies"
+      ],
+      "Season 5/Season 5 ep 10 2001.ia.mp4": [
+       [
+        5,
+        10
+       ],
+       "2001"
+      ],
+      "Season 5/Season 5 ep 11 Desperate Measures.ia.mp4": [
+       [
+        5,
+        11
+       ],
+       "Desperate Measures"
+      ],
+      "Season 5/Season 5 ep 12 Wormhole X-treme!.ia.mp4": [
+       [
+        5,
+        12
+       ],
+       "Wormhole X-treme!"
+      ],
+      "Season 5/Season 5 ep 13 Proving Ground.ia.mp4": [
+       [
+        5,
+        13
+       ],
+       "Proving Ground"
+      ],
+      "Season 5/Season 5 ep 14  48 Hours.ia.mp4": [
+       [
+        5,
+        14
+       ],
+       "48 Hours"
+      ],
+      "Season 5/Season 5 ep 15 Summit.ia.mp4": [
+       [
+        5,
+        15
+       ],
+       "Summit"
+      ],
+      "Season 5/Season 5 ep 16 Last Stand.ia.mp4": [
+       [
+        5,
+        16
+       ],
+       "Last Stand"
+      ],
+      "Season 5/Season 5 ep 17 Fail Safe.ia.mp4": [
+       [
+        5,
+        17
+       ],
+       "Fail Safe"
+      ],
+      "Season 5/Season 5 ep 18 The Warrior.ia.mp4": [
+       [
+        5,
+        18
+       ],
+       "The Warrior"
+      ],
+      "Season 5/Season 5 ep 19 Menace.ia.mp4": [
+       [
+        5,
+        19
+       ],
+       "Menace"
+      ],
+      "Season 5/Season 5 ep 2 Threshold.ia.mp4": [
+       [
+        5,
+        2
+       ],
+       "Threshold"
+      ],
+      "Season 5/Season 5 ep 20 The Sentinal.ia.mp4": [
+       [
+        5,
+        20
+       ],
+       "The Sentinel"
+      ],
+      "Season 5/Season 5 ep 21 Meridian.ia.mp4": [
+       [
+        5,
+        21
+       ],
+       "Meridian"
+      ],
+      "Season 5/Season 5 ep 22 Revelations.ia.mp4": [
+       [
+        5,
+        22
+       ],
+       "Revelations"
+      ],
+      "Season 5/Season 5 ep 3 Acension.ia.mp4": [
+       [
+        5,
+        3
+       ],
+       "Ascension"
+      ],
+      "Season 5/Season 5 ep 4 The Fifth Man.ia.mp4": [
+       [
+        5,
+        4
+       ],
+       "The Fifth Man"
+      ],
+      "Season 5/Season 5 ep 5 Red Sky.ia.mp4": [
+       [
+        5,
+        5
+       ],
+       "Red Sky"
+      ],
+      "Season 5/Season 5 ep 6 Rite of Passage.ia.mp4": [
+       [
+        5,
+        6
+       ],
+       "Rite of Passage"
+      ],
+      "Season 5/Season 5 ep 7 Beast of Burden.ia.mp4": [
+       [
+        5,
+        7
+       ],
+       "Beast of Burden"
+      ],
+      "Season 5/Season 5 ep 8 The Tomb.ia.mp4": [
+       [
+        5,
+        8
+       ],
+       "The Tomb"
+      ],
+      "Season 5/Season 5 ep 9 Between Two Fires.ia.mp4": [
+       [
+        5,
+        9
+       ],
+       "Between Two Fires"
+      ]
+     }
+    },
+    {
+     "identifier": "season-6-ep-16-metamorposis",
+     "file_regex": "^Season 6/.*\\.ia\\.mp4$",
+     "titles": {
+      "Season 6/Season 6 ep 1 Redemption part 1.ia.mp4": [
+       [
+        6,
+        1
+       ],
+       "Redemption, Part 1"
+      ],
+      "Season 6/Season 6 ep 10 Cure.ia.mp4": [
+       [
+        6,
+        10
+       ],
+       "Cure"
+      ],
+      "Season 6/Season 6 ep 11 Prometheus.ia.mp4": [
+       [
+        6,
+        11
+       ],
+       "Prometheus"
+      ],
+      "Season 6/Season 6 ep 12 Unnatural Selection.ia.mp4": [
+       [
+        6,
+        12
+       ],
+       "Unnatural Selection"
+      ],
+      "Season 6/Season 6 ep 13 Sight Unseen.ia.mp4": [
+       [
+        6,
+        13
+       ],
+       "Sight Unseen"
+      ],
+      "Season 6/Season 6 ep 14 Smoke and Mirrors.ia.mp4": [
+       [
+        6,
+        14
+       ],
+       "Smoke and Mirrors"
+      ],
+      "Season 6/Season 6 ep 15 Paradise Lost.ia.mp4": [
+       [
+        6,
+        15
+       ],
+       "Paradise Lost"
+      ],
+      "Season 6/Season 6 ep 16 Metamorposis.ia.mp4": [
+       [
+        6,
+        16
+       ],
+       "Metamorphosis"
+      ],
+      "Season 6/Season 6 ep 17 Disclosure.ia.mp4": [
+       [
+        6,
+        17
+       ],
+       "Disclosure"
+      ],
+      "Season 6/Season 6 ep 18 Forsaken.ia.mp4": [
+       [
+        6,
+        18
+       ],
+       "Forsaken"
+      ],
+      "Season 6/Season 6 ep 19 The Changeling.ia.mp4": [
+       [
+        6,
+        19
+       ],
+       "The Changeling"
+      ],
+      "Season 6/Season 6 ep 2 Redemption part 2.ia.mp4": [
+       [
+        6,
+        2
+       ],
+       "Redemption, Part 2"
+      ],
+      "Season 6/Season 6 ep 20 Memeto.ia.mp4": [
+       [
+        6,
+        20
+       ],
+       "Memento"
+      ],
+      "Season 6/Season 6 ep 21 Prophecy.ia.mp4": [
+       [
+        6,
+        21
+       ],
+       "Prophecy"
+      ],
+      "Season 6/Season 6 ep 22 Full Circle.ia.mp4": [
+       [
+        6,
+        22
+       ],
+       "Full Circle"
+      ],
+      "Season 6/Season 6 ep 3 Descent.ia.mp4": [
+       [
+        6,
+        3
+       ],
+       "Descent"
+      ],
+      "Season 6/Season 6 ep 4 Frozen.ia.mp4": [
+       [
+        6,
+        4
+       ],
+       "Frozen"
+      ],
+      "Season 6/Season 6 ep 5 Nightwalkers.ia.mp4": [
+       [
+        6,
+        5
+       ],
+       "Nightwalkers"
+      ],
+      "Season 6/Season 6 ep 6 Abyss.ia.mp4": [
+       [
+        6,
+        6
+       ],
+       "Abyss"
+      ],
+      "Season 6/Season 6 ep 7 Shadow Play.ia.mp4": [
+       [
+        6,
+        7
+       ],
+       "Shadow Play"
+      ],
+      "Season 6/Season 6 ep 8 The Other Guys.ia.mp4": [
+       [
+        6,
+        8
+       ],
+       "The Other Guys"
+      ],
+      "Season 6/Season 6 ep 9 Allegiance.ia.mp4": [
+       [
+        6,
+        9
+       ],
+       "Allegiance"
+      ]
+     }
+    },
+    {
+     "identifier": "season-7-ep-19-resurrection",
+     "file_regex": "^Season 7/.*\\.ia\\.mp4$",
+     "titles": {
+      "Season 7/Season 7 ep 1 Fallen.ia.mp4": [
+       [
+        7,
+        1
+       ],
+       "Fallen"
+      ],
+      "Season 7/Season 7 ep 10 Birthright.ia.mp4": [
+       [
+        7,
+        10
+       ],
+       "Birthright"
+      ],
+      "Season 7/Season 7 ep 11 Evolution part 1.ia.mp4": [
+       [
+        7,
+        11
+       ],
+       "Evolution, Part 1"
+      ],
+      "Season 7/Season 7 ep 12 Evolution part 2.ia.mp4": [
+       [
+        7,
+        12
+       ],
+       "Evolution, Part 2"
+      ],
+      "Season 7/Season 7 ep 13 Grace.ia.mp4": [
+       [
+        7,
+        13
+       ],
+       "Grace"
+      ],
+      "Season 7/Season 7 ep 14 Fallout.ia.mp4": [
+       [
+        7,
+        14
+       ],
+       "Fallout"
+      ],
+      "Season 7/Season 7 ep 15 Chimera.ia.mp4": [
+       [
+        7,
+        15
+       ],
+       "Chimera"
+      ],
+      "Season 7/Season 7 ep 16 Death Knell.ia.mp4": [
+       [
+        7,
+        16
+       ],
+       "Death Knell"
+      ],
+      "Season 7/Season 7 ep 17 Heroes part 1.ia.mp4": [
+       [
+        7,
+        17
+       ],
+       "Heroes, Part 1"
+      ],
+      "Season 7/Season 7 ep 18 Heroes part 2.ia.mp4": [
+       [
+        7,
+        18
+       ],
+       "Heroes, Part 2"
+      ],
+      "Season 7/Season 7 ep 19 Resurrection.ia.mp4": [
+       [
+        7,
+        19
+       ],
+       "Resurrection"
+      ],
+      "Season 7/Season 7 ep 2 Homecoming.ia.mp4": [
+       [
+        7,
+        2
+       ],
+       "Homecoming"
+      ],
+      "Season 7/Season 7 ep 20 Inauguration.ia.mp4": [
+       [
+        7,
+        20
+       ],
+       "Inauguration"
+      ],
+      "Season 7/Season 7 ep 21 Lost City.ia.mp4": [
+       [
+        7,
+        21
+       ],
+       "Lost City"
+      ],
+      "Season 7/Season 7 ep 3 Fragile Balance.ia.mp4": [
+       [
+        7,
+        3
+       ],
+       "Fragile Balance"
+      ],
+      "Season 7/Season 7 ep 4 Orpheus.ia.mp4": [
+       [
+        7,
+        4
+       ],
+       "Orpheus"
+      ],
+      "Season 7/Season 7 ep 5 Revisions.ia.mp4": [
+       [
+        7,
+        5
+       ],
+       "Revisions"
+      ],
+      "Season 7/Season 7 ep 6 Lifeboat.ia.mp4": [
+       [
+        7,
+        6
+       ],
+       "Lifeboat"
+      ],
+      "Season 7/Season 7 ep 7 Enemy Mine.ia.mp4": [
+       [
+        7,
+        7
+       ],
+       "Enemy Mine"
+      ],
+      "Season 7/Season 7 ep 8 Space Race.ia.mp4": [
+       [
+        7,
+        8
+       ],
+       "Space Race"
+      ],
+      "Season 7/Season 7 ep 9 Avenger 2.0.ia.mp4": [
+       [
+        7,
+        9
+       ],
+       "Avenger 2.0"
+      ]
+     }
+    }
+   ]
   }
  ]
 }

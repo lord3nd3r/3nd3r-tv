@@ -105,7 +105,7 @@ def score(f):
     return 4
 
 
-def pick_videos(meta):
+def pick_videos(meta, collapse=True):
     """Group an item's files into logical videos and pick the best MP4 for each."""
     groups, order = {}, []
     for f in meta.get("files", []):
@@ -140,7 +140,7 @@ def pick_videos(meta):
     multi = len(out) > 1
     for v in out:
         v["multi"] = multi
-    return collapse_alternates(out)
+    return collapse_alternates(out) if collapse else out
 
 
 EPISODE_RX = re.compile(r"(s\d+\s*e\d+|\bep?\.?\s*\d+|episode|\bpart\b|\bpt\.?\s*\d+|chapter|reel|vol)", re.I)
@@ -394,7 +394,7 @@ def build_series_channel(ch, defaults, refresh=False, log=print):
             if m.get("access-restricted-item") == "true":
                 log(f"  ! {ident} is access-restricted, skipped")
                 continue
-            vids = pick_videos(meta)
+            vids = pick_videos(meta, collapse=False)
             if "file_regex" in src:
                 rx = re.compile(src["file_regex"])
                 vids = [v for v in vids if rx.search(v["file"])]
