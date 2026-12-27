@@ -654,3 +654,12 @@ video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: con
   border-radius: 8px; padding: 8px 12px; font-size: 13px; font-weight: bold;
 }
 .auth-logout:hover { background: rgba(255, 79, 163, .14); }
+
+/* Keep mobile controls to 2 compact rows on 390px phones so reaction bar sits cleanly above */
+@media (max-width: 430px) {
+  .controls { gap: 4px; padding: 6px; }
+  .controls button, .controls .donate-ctl { padding: 6px 7px; font-size: 12px; min-width: 36px; min-height: 40px; }
+  .goto-ch input { width: 48px; min-height: 40px; font-size: 14px; }
+  .react-bar { bottom: calc(max(8px, env(safe-area-inset-bottom)) + 104px); }
+  .osd-bottom { padding-bottom: 158px; }
+}
