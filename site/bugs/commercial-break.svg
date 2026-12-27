@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="commercial-break channel emblem">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2158"/><stop offset="1" stop-color="#0e0a22"/></linearGradient>
+    <pattern id="sl" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="1.2" fill="#000" opacity=".22"/></pattern>
+    <clipPath id="cp"><rect x="3" y="3" width="58" height="58" rx="14"/></clipPath>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="14" fill="url(#bg)" stroke="#ffb23f" stroke-width="3"/>
+  <g clip-path="url(#cp)">
+    <rect x="3" y="3" width="58" height="5" fill="#ffb23f"/>
+    <path d="M14 28v10h6l14 8V20l-14 8z" fill="#ffe066"/><path d="M39 25q6 7 0 14M44 20q10 12 0 24" stroke="#3fe0c5" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <rect x="3" y="3" width="58" height="58" fill="url(#sl)"/>
+  </g>
+</svg>

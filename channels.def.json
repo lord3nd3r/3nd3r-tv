@@ -1,0 +1,433 @@
+{
+  "network": "3nd3r TV",
+  "epoch": 0,
+  "defaults": {
+    "target_hours": 8,
+    "min_seconds": 45,
+    "max_seconds": 14400,
+    "max_mb": 2500,
+    "exclude_title": "nude|naked|\\bsex\\b|sexy|porn|xxx|stag |erotic|molest|birth of a nation|fetish|burlesque queen|nudist|striptease|pin-?up|exploitation|adult|lesbian|gay |teenagers from|reefer|marijuana|satan|cheerleaders|home movie|intro|subrip|cropped|espacio|panorama ephemera|hormel|coney"
+  },
+  "channels": [
+    {
+      "number": 0,
+      "slug": "hearthside",
+      "name": "HEARTHSIDE",
+      "blurb": "The fire is always lit here. Crackling logs, glowing embers, and holiday fireplaces running around the clock, just like the local station used to leave on after sign-off.",
+      "target_hours": 8,
+      "min_seconds": 300,
+      "sources": [
+        {
+          "identifiers": [
+            "ChristmasYuleLog",
+            "fireplace",
+            "TheBestFireplaceVideo3HoursHD",
+            "Holliday_Fireplace",
+            "FireplaceForChristmas1HourAmbientalFireplaceFULLHD",
+            "ChristmasTreeAndFireplace",
+            "betv-16515bcm-fireplace-plain",
+            "yule_log",
+            "scm-5918-yulelogwithpianoinstrumentalchr",
+            "mrtvvt-Vermont_Yule_Log_With_Christmas_Music_-_Mad_River_Valley_TV",
+            "Metro_Cable_Yule_Log_2017",
+            "OPBYuleLog2002"
+          ]
+        },
+        {
+          "query": "mediatype:movies AND (title:\"yule log\" OR title:\"fireplace\")",
+          "rows": 40
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "slug": "saturday-morning",
+      "name": "SATURDAY MORNING",
+      "blurb": "Cereal bowl cartoons from the golden age of animation. Popeye, Betty Boop, Superman, and friends, back to back, no homework required.",
+      "target_hours": 8,
+      "max_seconds": 2400,
+      "sources": [
+        {
+          "query": "collection:classic_cartoons AND mediatype:movies",
+          "rows": 90,
+          "max_files": 12
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "slug": "slapstick",
+      "name": "SLAPSTICK",
+      "blurb": "Pies, pratfalls, and piano wire timing. Chaplin, Keaton, Laurel and Hardy, the Three Stooges, and the rest of the silent and early sound comedy crowd.",
+      "target_hours": 10,
+      "sources": [
+        {
+          "identifiers": [
+            "3stooges",
+            "charlie_chaplin_film_fest"
+          ]
+        },
+        {
+          "query": "mediatype:movies AND collection:(Comedy_Films OR silent_films) AND (subject:chaplin OR title:chaplin OR title:keaton OR title:\"laurel\" OR title:\"harold lloyd\" OR title:stooges)",
+          "rows": 40,
+          "max_files": 10
+        }
+      ],
+      "title_replace": [
+        [
+          "^3stooges ",
+          "Three Stooges: "
+        ]
+      ]
+    },
+    {
+      "number": 8,
+      "slug": "laugh-track",
+      "name": "LAUGH TRACK",
+      "blurb": "Classic television comedy from the days when the whole family gathered around one set. Lucy, Groucho, and friends from the public domain TV vault.",
+      "target_hours": 10,
+      "rewind": true,
+      "sources": [
+        {
+          "query": "collection:classic_tv AND licenseurl:*publicdomain* AND mediatype:movies AND (title:lucy OR title:groucho OR title:\"you bet your life\" OR title:gleason OR title:burns OR title:\"life of riley\" OR title:\"abbott\" OR title:\"beverly hillbillies\")",
+          "rows": 60,
+          "max_files": 12
+        }
+      ],
+      "title_replace": [
+        [
+          "_",
+          " "
+        ]
+      ]
+    },
+    {
+      "number": 13,
+      "slug": "computer-chronicles",
+      "name": "COMPUTER CHRONICLES",
+      "blurb": "Stewart Cheifet and friends explain the future, one beige box at a time. The long-running PBS series on everything from the Commodore 64 to the early internet.",
+      "target_hours": 12,
+      "rewind": true,
+      "min_seconds": 600,
+      "sources": [
+        {
+          "query": "collection:computerchronicles AND mediatype:movies",
+          "rows": 40
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "slug": "homeroom",
+      "name": "HOMEROOM",
+      "blurb": "The projector is warmed up and the filmstrip is threaded. Classroom films on health, posture, hygiene, science, and how to behave, straight from the school AV cart.",
+      "target_hours": 8,
+      "sources": [
+        {
+          "query": "collection:prelinger AND mediatype:movies AND subject:(health OR hygiene OR posture OR school OR education OR science)",
+          "rows": 70
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "slug": "manners-matter",
+      "name": "MANNERS MATTER",
+      "blurb": "Dating do's and don'ts, table manners, and how to be a good party guest. Social guidance films that told a generation exactly how to act.",
+      "target_hours": 6,
+      "sources": [
+        {
+          "query": "collection:prelinger AND mediatype:movies AND subject:(manners OR dating OR etiquette OR courtesy OR personality OR family)",
+          "rows": 60
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "slug": "commercial-break",
+      "name": "COMMERCIAL BREAK",
+      "blurb": "We'll be right back after these messages. Vintage TV commercials, toy ads, and campaign spots from the 1940s through the 1980s.",
+      "target_hours": 5,
+      "min_seconds": 8,
+      "max_seconds": 1800,
+      "sources": [
+        {
+          "identifiers": [
+            "ctvc",
+            "ClassicT1948",
+            "ClassicT1948_3",
+            "ClassicT1948_5",
+            "ClassicT1948_8",
+            "Televisi1960",
+            "Election_Ads",
+            "batteriesnotincluded_2009"
+          ]
+        },
+        {
+          "query": "mediatype:movies AND collection:classic_tv_commercials",
+          "rows": 30,
+          "max_files": 40
+        }
+      ],
+      "title_replace": [
+        [
+          "^ctvc ",
+          "Commercial: "
+        ],
+        [
+          "^ClassicT1948( \\d)?$",
+          "Classic Television Commercials\\1"
+        ]
+      ]
+    },
+    {
+      "number": 25,
+      "slug": "wild-kingdom",
+      "name": "WILD KINGDOM",
+      "blurb": "Nature films, national parks, and wildlife shorts. Pack a lunch and keep your hands inside the vehicle.",
+      "target_hours": 6,
+      "sources": [
+        {
+          "query": "collection:prelinger AND mediatype:movies AND subject:(wildlife OR animals OR nature OR birds OR parks)",
+          "rows": 60
+        },
+        {
+          "query": "collection:FedFlix AND mediatype:movies AND (title:wildlife OR title:national park OR title:forest)",
+          "rows": 20
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "slug": "newsreel",
+      "name": "NEWSREEL",
+      "blurb": "The news as it played before the feature. Universal Newsreels and government films covering the 1930s through the 1960s.",
+      "target_hours": 8,
+      "rewind": true,
+      "max_seconds": 3600,
+      "sources": [
+        {
+          "query": "collection:universal_newsreels AND mediatype:movies",
+          "rows": 80
+        }
+      ]
+    },
+    {
+      "number": 33,
+      "slug": "mission-control",
+      "name": "MISSION CONTROL",
+      "blurb": "Rockets, astronauts, and the race to the Moon. NASA films and space documentaries from the Mercury, Gemini, Apollo, and shuttle eras.",
+      "target_hours": 8,
+      "sources": [
+        {
+          "identifiers": [
+            "gov.archives.arc.1257628",
+            "Apollo1116mmOnboardFilm"
+          ],
+          "file_exclude": "subrip|cropped|-skv|Espacio|espanol"
+        },
+        {
+          "query": "collection:nasa AND mediatype:movies AND (title:apollo OR title:gemini OR title:mercury OR title:shuttle OR title:moon OR title:space)",
+          "rows": 60,
+          "file_exclude": "subrip|cropped|-skv|Espacio|espanol"
+        },
+        {
+          "query": "collection:prelinger AND mediatype:movies AND subject:(space OR rocket OR satellite)",
+          "rows": 20,
+          "file_exclude": "subrip|cropped|-skv|Espacio|espanol"
+        }
+      ],
+      "max_files_per_item": 3,
+      "title_replace": [
+        [
+          "^OW(\\d+)",
+          "Our World \\1"
+        ],
+        [
+          "^RW(\\d+)",
+          "Real World \\1"
+        ]
+      ]
+    },
+    {
+      "number": 40,
+      "slug": "starship",
+      "name": "STARSHIP",
+      "blurb": "Late night reruns from the final frontier. Star Trek: The Next Generation and Deep Space Nine episodes, beamed in from the archive for anyone still awake.",
+      "target_hours": 24,
+      "rewind": true,
+      "min_seconds": 1200,
+      "max_seconds": 7200,
+      "shuffle": false,
+      "sources": [
+        {
+          "identifier": "ST9_mp4",
+          "file_regex": "\\.ia\\.mp4$",
+          "title_regex": "ST9\\d+\\.(.*)\\.ia\\.mp4$"
+        }
+      ],
+      "title_replace": [
+        [
+          "^TNG-",
+          "TNG "
+        ],
+        [
+          "^DS9-",
+          "DS9 "
+        ],
+        [
+          "^VOY-",
+          "Voyager "
+        ],
+        [
+          "\\bs(\\d\\d)e(\\d\\d)",
+          "S\\1E\\2"
+        ]
+      ]
+    },
+    {
+      "number": 50,
+      "slug": "training-day",
+      "name": "TRAINING DAY",
+      "blurb": "Please direct your attention to the screen. Industrial, corporate, and employee training films that taught America how to work, sell, and stay safe on the job.",
+      "target_hours": 8,
+      "sources": [
+        {
+          "query": "collection:prelinger AND mediatype:movies AND subject:(training OR employee OR salesman OR sales OR industry OR business OR office)",
+          "rows": 70
+        }
+      ]
+    },
+    {
+      "number": 55,
+      "slug": "duck-and-cover",
+      "name": "DUCK AND COVER",
+      "blurb": "Civil defense films from the atomic age. Fallout shelters, air raid drills, and cheerful advice on surviving the unthinkable.",
+      "target_hours": 6,
+      "sources": [
+        {
+          "query": "collection:prelinger AND mediatype:movies AND subject:(civil defense OR atomic OR fallout OR nuclear)",
+          "rows": 70
+        }
+      ]
+    },
+    {
+      "number": 60,
+      "slug": "dusty-trail",
+      "name": "DUSTY TRAIL",
+      "blurb": "Saddle up. Public domain westerns and TV oaters, from the Lone Ranger and Bonanza to B-western features.",
+      "target_hours": 14,
+      "sources": [
+        {
+          "identifiers": [
+            "Bonanza_pd",
+            "theloneranger_201705"
+          ]
+        },
+        {
+          "query": "collection:feature_films AND mediatype:movies AND subject:western AND licenseurl:*publicdomain*",
+          "rows": 30
+        },
+        {
+          "query": "collection:classic_tv AND licenseurl:*publicdomain* AND mediatype:movies AND (title:western OR title:tumbleweed OR title:\"roy rogers\" OR title:hopalong OR title:cisco OR title:annie OR title:tate OR title:range)",
+          "rows": 30,
+          "max_files": 10
+        }
+      ]
+    },
+    {
+      "number": 61,
+      "slug": "whodunit",
+      "name": "WHODUNIT",
+      "blurb": "Detectives, shadows, and double crosses. Sherlock Holmes, Dragnet, and classic film noir mysteries.",
+      "target_hours": 14,
+      "sources": [
+        {
+          "identifiers": [
+            "SherlockHolmes1954"
+          ]
+        },
+        {
+          "query": "collection:classic_tv AND licenseurl:*publicdomain* AND mediatype:movies AND (title:sherlock OR title:dragnet OR title:detective OR title:\"boston blackie\" OR title:\"public defender\" OR title:\"martin kane\")",
+          "rows": 40,
+          "max_files": 12
+        },
+        {
+          "query": "collection:Film_Noir AND mediatype:movies AND licenseurl:*publicdomain*",
+          "rows": 20
+        }
+      ]
+    },
+    {
+      "number": 70,
+      "slug": "creature-feature",
+      "name": "CREATURE FEATURE",
+      "blurb": "Stay up late and lock the doors. Public domain horror, from haunted houses to monsters from the deep.",
+      "target_hours": 14,
+      "sources": [
+        {
+          "query": "collection:SciFi_Horror AND mediatype:movies AND licenseurl:*publicdomain* AND subject:horror",
+          "rows": 40,
+          "single": true
+        },
+        {
+          "query": "collection:feature_films AND mediatype:movies AND subject:horror AND licenseurl:*publicdomain*",
+          "rows": 40,
+          "single": true
+        }
+      ]
+    },
+    {
+      "number": 71,
+      "slug": "rocket-pictures",
+      "name": "ROCKET PICTURES",
+      "blurb": "Flying saucers, bug-eyed monsters, and cardboard spaceships. Public domain science fiction B-movies.",
+      "target_hours": 12,
+      "sources": [
+        {
+          "query": "collection:feature_films AND mediatype:movies AND subject:(\"science fiction\") AND licenseurl:*publicdomain*",
+          "rows": 40,
+          "single": true
+        },
+        {
+          "query": "collection:SciFi_Horror AND mediatype:movies AND licenseurl:*publicdomain* AND subject:(\"science fiction\")",
+          "rows": 30,
+          "single": true
+        }
+      ],
+      "exclude_title": "nude|naked|\\bsex\\b|sexy|porn|xxx|stag |erotic|molest|birth of a nation|fetish|burlesque queen|nudist|striptease|pin-?up|exploitation|adult|lesbian|gay |teenagers from|reefer|marijuana|satan|cheerleaders|home movie|intro|subrip|cropped|espacio|panorama ephemera|hormel|coney|living dead"
+    },
+    {
+      "number": 80,
+      "slug": "feature-presentation",
+      "name": "FEATURE PRESENTATION",
+      "blurb": "Tonight's movie, every night. Public domain feature films: dramas, comedies, and classics from Hollywood's vault.",
+      "target_hours": 20,
+      "min_seconds": 2400,
+      "sources": [
+        {
+          "query": "collection:feature_films AND mediatype:movies AND licenseurl:*publicdomain*",
+          "rows": 60,
+          "single": true
+        }
+      ]
+    },
+    {
+      "number": 90,
+      "slug": "travelogue",
+      "name": "TRAVELOGUE",
+      "blurb": "See the world from your armchair. Vintage travel films, scenic tours, and home movies from family road trips.",
+      "target_hours": 6,
+      "sources": [
+        {
+          "query": "collection:prelinger AND mediatype:movies AND subject:(travel OR tourism OR vacation)",
+          "rows": 60
+        },
+        {
+          "query": "collection:prelinger AND mediatype:movies AND title:\"roads to romance\"",
+          "rows": 20
+        }
+      ]
+    }
+  ]
+}

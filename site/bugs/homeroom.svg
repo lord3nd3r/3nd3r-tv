@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="homeroom channel emblem">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2158"/><stop offset="1" stop-color="#0e0a22"/></linearGradient>
+    <pattern id="sl" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="1.2" fill="#000" opacity=".22"/></pattern>
+    <clipPath id="cp"><rect x="3" y="3" width="58" height="58" rx="14"/></clipPath>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="14" fill="url(#bg)" stroke="#ffe066" stroke-width="3"/>
+  <g clip-path="url(#cp)">
+    <rect x="3" y="3" width="58" height="5" fill="#ffe066"/>
+    <path d="M32 18l20 8-20 8-20-8z" fill="#1a1236" stroke="#ffe066" stroke-width="2"/><path d="M22 30v8q10 6 20 0v-8" fill="none" stroke="#ffe066" stroke-width="2.5"/><path d="M50 27v12" stroke="#ff4fa3" stroke-width="2.5"/>
+    <rect x="3" y="3" width="58" height="58" fill="url(#sl)"/>
+  </g>
+</svg>

@@ -1,0 +1,139 @@
+#!/usr/bin/env python3
+"""Generate the 3nd3r TV logo, favicon, and per-channel emblem ("bug") SVGs.
+Run from the repo root: python3 tools/make_branding.py
+"""
+import os
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SITE = os.path.join(ROOT, "site")
+
+LOGO = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="3nd3r TV">
+  <defs>
+    <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b1d5c"/>
+      <stop offset="1" stop-color="#0d0a24"/>
+    </linearGradient>
+    <linearGradient id="bars" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff4fa3"/>
+      <stop offset=".25" stop-color="#ffb23f"/>
+      <stop offset=".5" stop-color="#3fe0c5"/>
+      <stop offset=".75" stop-color="#4f8cff"/>
+      <stop offset="1" stop-color="#b46bff"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff6d8"/>
+      <stop offset=".55" stop-color="#ffd166"/>
+      <stop offset=".56" stop-color="#f29a2e"/>
+      <stop offset="1" stop-color="#ffcf5a"/>
+    </linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000" opacity=".18"/>
+    </pattern>
+    <clipPath id="scrclip"><rect x="26" y="58" width="104" height="100" rx="12"/></clipPath>
+  </defs>
+  <g stroke="#c9c3e6" stroke-width="6" stroke-linecap="round">
+    <path d="M78 52 L40 12"/>
+    <path d="M92 52 L132 10"/>
+  </g>
+  <circle cx="38" cy="11" r="6" fill="#ff4fa3"/>
+  <circle cx="134" cy="9" r="6" fill="#3fe0c5"/>
+  <rect x="14" y="46" width="150" height="124" rx="18" fill="#3a2f6b" stroke="#8d82c9" stroke-width="4"/>
+  <rect x="26" y="58" width="104" height="100" rx="12" fill="url(#scr)" stroke="#15102e" stroke-width="3"/>
+  <g clip-path="url(#scrclip)">
+    <rect x="26" y="58" width="104" height="12" fill="url(#bars)" opacity=".9"/>
+    <text x="80" y="140" text-anchor="middle" font-family="'Arial Black', 'DejaVu Sans', sans-serif" font-weight="900" font-size="70" fill="#3fe0c5" transform="skewX(-8) translate(16 0)">3</text>
+    <rect x="26" y="58" width="104" height="100" fill="url(#scan)"/>
+  </g>
+  <g fill="#c9c3e6">
+    <circle cx="147" cy="80" r="7"/>
+    <circle cx="147" cy="104" r="7"/>
+  </g>
+  <rect x="140" y="124" width="14" height="26" rx="3" fill="#15102e"/>
+  <text x="186" y="138" font-family="'Arial Black', 'DejaVu Sans', sans-serif" font-weight="900" font-size="104" letter-spacing="-2" fill="#120c2b" transform="translate(5 6)">3ND3R</text>
+  <text x="186" y="138" font-family="'Arial Black', 'DejaVu Sans', sans-serif" font-weight="900" font-size="104" letter-spacing="-2" fill="url(#txt)" stroke="#120c2b" stroke-width="3">3ND3R</text>
+  <g transform="translate(540 62)">
+    <rect x="0" y="0" width="84" height="76" rx="10" fill="#ff4fa3" stroke="#120c2b" stroke-width="4"/>
+    <text x="42" y="56" text-anchor="middle" font-family="'Arial Black', 'DejaVu Sans', sans-serif" font-weight="900" font-size="50" fill="#fff6d8">TV</text>
+  </g>
+  <rect x="188" y="154" width="350" height="8" fill="url(#bars)"/>
+  <text x="190" y="186" font-family="'DejaVu Sans Mono', monospace" font-size="19" letter-spacing="4" fill="#9f96d6">ALWAYS ON &#183; FROM THE ARCHIVE</text>
+</svg>
+'''
+
+FAVICON = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b1d5c"/><stop offset="1" stop-color="#0d0a24"/></linearGradient>
+  </defs>
+  <g stroke="#c9c3e6" stroke-width="3" stroke-linecap="round"><path d="M26 16 L14 4"/><path d="M38 16 L50 4"/></g>
+  <circle cx="13" cy="4" r="3" fill="#ff4fa3"/><circle cx="51" cy="4" r="3" fill="#3fe0c5"/>
+  <rect x="3" y="14" width="58" height="46" rx="9" fill="#3a2f6b" stroke="#8d82c9" stroke-width="2"/>
+  <rect x="8" y="19" width="40" height="36" rx="6" fill="url(#s)"/>
+  <rect x="8" y="19" width="40" height="5" fill="#ffb23f"/>
+  <text x="28" y="50" text-anchor="middle" font-family="'Arial Black','DejaVu Sans',sans-serif" font-weight="900" font-size="30" fill="#3fe0c5">3</text>
+  <circle cx="54" cy="27" r="2.5" fill="#c9c3e6"/><circle cx="54" cy="35" r="2.5" fill="#c9c3e6"/>
+</svg>
+'''
+
+GLYPHS = {
+  "hearthside": '<path d="M32 14c2 8-6 10-6 18a10 10 0 0 0 20 0c0-5-3-7-4-11-2 3-3 4-5 5 1-5-2-8-5-12z" fill="#ffb23f"/><path d="M34 30c1 4-3 5-3 8a4 4 0 0 0 8 0c0-3-2-4-2-6z" fill="#fff1b8"/>',
+  "saturday-morning": '<path d="M32 12l5 12 13 1-10 8 3 13-11-7-11 7 3-13-10-8 13-1z" fill="#ffe066"/><circle cx="32" cy="33" r="4" fill="#ff4fa3"/>',
+  "slapstick": '<circle cx="32" cy="34" r="15" fill="#fff6d8"/><circle cx="26" cy="30" r="2.5" fill="#1a1236"/><circle cx="38" cy="30" r="2.5" fill="#1a1236"/><path d="M24 39q8 8 16 0" stroke="#1a1236" stroke-width="2.5" fill="none"/><path d="M17 24q15-12 30 0l-3-8h-24z" fill="#ff4fa3"/>',
+  "laugh-track": '<rect x="16" y="18" width="32" height="26" rx="4" fill="#c9c3e6"/><rect x="19" y="21" width="26" height="20" rx="2" fill="#1a1236"/><path d="M26 46h12M32 44v4" stroke="#c9c3e6" stroke-width="3"/><path d="M24 31q3-4 6 0M34 31q3-4 6 0" stroke="#3fe0c5" stroke-width="2" fill="none"/><path d="M26 35q6 5 12 0" stroke="#3fe0c5" stroke-width="2" fill="none"/>',
+  "computer-chronicles": '<rect x="15" y="15" width="34" height="26" rx="3" fill="#d8d2b0" stroke="#6b648f" stroke-width="2"/><rect x="19" y="19" width="26" height="18" fill="#0f2a24"/><path d="M22 24h10M22 28h16M22 32h7" stroke="#3fe0c5" stroke-width="2"/><path d="M12 44h40l-3 5H15z" fill="#b8b28f"/>',
+  "homeroom": '<path d="M32 18l20 8-20 8-20-8z" fill="#1a1236" stroke="#ffe066" stroke-width="2"/><path d="M22 30v8q10 6 20 0v-8" fill="none" stroke="#ffe066" stroke-width="2.5"/><path d="M50 27v12" stroke="#ff4fa3" stroke-width="2.5"/>',
+  "manners-matter": '<path d="M32 46s-15-9-15-19a8 8 0 0 1 15-4 8 8 0 0 1 15 4c0 10-15 19-15 19z" fill="#ff4fa3"/><path d="M20 20l4-6 4 6M36 20l4-6 4 6" stroke="#ffe066" stroke-width="2" fill="none"/>',
+  "commercial-break": '<path d="M14 28v10h6l14 8V20l-14 8z" fill="#ffe066"/><path d="M39 25q6 7 0 14M44 20q10 12 0 24" stroke="#3fe0c5" stroke-width="3" fill="none" stroke-linecap="round"/>',
+  "wild-kingdom": '<path d="M32 48V26" stroke="#8b5a2b" stroke-width="4"/><path d="M32 28c-10-2-14-10-12-16 8 0 13 6 12 16zM32 24c10-2 14-10 12-16-8 0-13 6-12 16zM32 36c-9 0-14-5-14-11 7-1 13 3 14 11zM32 34c9 0 14-5 14-11-7-1-13 3-14 11z" fill="#3fe0c5"/>',
+  "newsreel": '<circle cx="32" cy="32" r="17" fill="none" stroke="#fff6d8" stroke-width="3"/><ellipse cx="32" cy="32" rx="8" ry="17" fill="none" stroke="#fff6d8" stroke-width="2"/><path d="M15 32h34M18 24h28M18 40h28" stroke="#fff6d8" stroke-width="2"/>',
+  "mission-control": '<path d="M32 10c7 6 9 16 7 26h-14c-2-10 0-20 7-26z" fill="#fff6d8"/><circle cx="32" cy="24" r="3.5" fill="#4f8cff"/><path d="M25 32l-6 8h6zM39 32l6 8h-6z" fill="#ff4fa3"/><path d="M29 38h6l-3 10z" fill="#ffb23f"/>',
+  "starship": '<path d="M32 10l6 16 14 4-14 4-6 18-6-18-14-4 14-4z" fill="#9fd3ff"/><circle cx="46" cy="16" r="2.5" fill="#fff"/><circle cx="17" cy="44" r="2" fill="#fff"/>',
+  "training-day": '<rect x="17" y="14" width="30" height="38" rx="3" fill="#fff6d8"/><rect x="26" y="11" width="12" height="6" rx="2" fill="#8d82c9"/><path d="M22 26l3 3 5-6M22 35l3 3 5-6M34 27h9M34 36h9" stroke="#3a2f6b" stroke-width="2" fill="none"/>',
+  "duck-and-cover": '<path d="M32 12l16 6v12c0 10-7 17-16 21-9-4-16-11-16-21V18z" fill="#ffe066" stroke="#1a1236" stroke-width="2"/><circle cx="32" cy="30" r="7" fill="#1a1236"/><path d="M32 30l5-5" stroke="#ff4fa3" stroke-width="2"/>',
+  "dusty-trail": '<path d="M18 22q14 6 28 0l-2 6q-12 4-24 0z" fill="#c98a4b"/><path d="M24 16h16l2 8H22z" fill="#a86b34"/><path d="M14 30q18 10 36 0-2 12-18 12T14 30z" fill="#c98a4b"/>',
+  "whodunit": '<circle cx="28" cy="28" r="12" fill="none" stroke="#fff6d8" stroke-width="4"/><circle cx="28" cy="28" r="8" fill="#4f8cff" opacity=".45"/><path d="M37 37l11 11" stroke="#fff6d8" stroke-width="5" stroke-linecap="round"/>',
+  "creature-feature": '<path d="M18 40q0-22 14-22t14 22l-4-4-4 4-4-4-4 4-4-4-4 4z" fill="#b46bff"/><circle cx="27" cy="30" r="3" fill="#fff"/><circle cx="37" cy="30" r="3" fill="#fff"/><circle cx="27.5" cy="30.5" r="1.3" fill="#000"/><circle cx="37.5" cy="30.5" r="1.3" fill="#000"/>',
+  "rocket-pictures": '<ellipse cx="32" cy="32" rx="20" ry="6" fill="none" stroke="#3fe0c5" stroke-width="3" transform="rotate(-18 32 32)"/><circle cx="32" cy="30" r="10" fill="#ff4fa3"/><path d="M25 27q7-5 14 0" stroke="#ffd1e8" stroke-width="2" fill="none"/>',
+  "feature-presentation": '<rect x="14" y="22" width="36" height="26" rx="2" fill="#fff6d8"/><path d="M14 22l4-8 36 0-4 8z" fill="#1a1236" stroke="#fff6d8" stroke-width="1.5"/><path d="M20 14l4 8M28 14l4 8M36 14l4 8M44 14l4 8" stroke="#fff6d8" stroke-width="2"/><text x="32" y="41" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="11" fill="#1a1236">FILM</text>',
+  "travelogue": '<rect x="14" y="20" width="36" height="26" rx="4" fill="#c98a4b" stroke="#fff1b8" stroke-width="2"/><path d="M25 20v-4h14v4" stroke="#fff1b8" stroke-width="2" fill="none"/><path d="M32 20v26M14 33h36" stroke="#6b3f1d" stroke-width="2"/><circle cx="41" cy="40" r="4" fill="#3fe0c5"/>',
+}
+ACCENTS = {
+  "hearthside": "#ff7a3d", "saturday-morning": "#ffd23f", "slapstick": "#ff4fa3", "laugh-track": "#3fe0c5",
+  "computer-chronicles": "#6ee7a8", "homeroom": "#ffe066", "manners-matter": "#ff8fc7", "commercial-break": "#ffb23f",
+  "wild-kingdom": "#3fe0c5", "newsreel": "#c9c3e6", "mission-control": "#4f8cff", "starship": "#9fd3ff",
+  "training-day": "#f2c14e", "duck-and-cover": "#ffe066", "dusty-trail": "#e0a060", "whodunit": "#8fb4ff",
+  "creature-feature": "#b46bff", "rocket-pictures": "#3fe0c5", "feature-presentation": "#ff6b6b", "travelogue": "#f2c14e",
+}
+
+def bug(slug):
+    accent = ACCENTS.get(slug, "#c9c3e6")
+    glyph = GLYPHS.get(slug, '<text x="32" y="42" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="22" fill="#fff6d8">TV</text>')
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="{slug} channel emblem">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2158"/><stop offset="1" stop-color="#0e0a22"/></linearGradient>
+    <pattern id="sl" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="1.2" fill="#000" opacity=".22"/></pattern>
+    <clipPath id="cp"><rect x="3" y="3" width="58" height="58" rx="14"/></clipPath>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="14" fill="url(#bg)" stroke="{accent}" stroke-width="3"/>
+  <g clip-path="url(#cp)">
+    <rect x="3" y="3" width="58" height="5" fill="{accent}"/>
+    {glyph}
+    <rect x="3" y="3" width="58" height="58" fill="url(#sl)"/>
+  </g>
+</svg>
+'''
+
+def main():
+    os.makedirs(os.path.join(SITE, "bugs"), exist_ok=True)
+    with open(os.path.join(SITE, "logo.svg"), "w") as f:
+        f.write(LOGO)
+    with open(os.path.join(SITE, "favicon.svg"), "w") as f:
+        f.write(FAVICON)
+    for slug in GLYPHS:
+        with open(os.path.join(SITE, "bugs", slug + ".svg"), "w") as f:
+            f.write(bug(slug))
+    with open(os.path.join(SITE, "bugs", "default.svg"), "w") as f:
+        f.write(bug("default"))
+    print("wrote logo, favicon and", len(GLYPHS) + 1, "channel emblems")
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,10 @@
+[Unit]
+Description=Run the 3nd3r TV link check daily
+
+[Timer]
+OnCalendar=*-*-* 04:30:00
+RandomizedDelaySec=20m
+Persistent=true
+
+[Install]
+WantedBy=timers.target

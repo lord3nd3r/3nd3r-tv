@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>3nd3r TV</title>
+<meta name="description" content="3nd3r TV: a free, always-on retro cable network built from Internet Archive videos. Every channel runs on a fixed schedule, synced for every viewer.">
+<meta name="theme-color" content="#0d0a24">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<meta property="og:title" content="3nd3r TV">
+<meta property="og:description" content="Always-on retro cable TV built from the Internet Archive. Tune in.">
+<meta property="og:image" content="https://tv.3nd3r.net/og-image.png">
+<meta property="og:url" content="https://tv.3nd3r.net/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="mode-landing">
+
+<!-- Landing -->
+<section id="landing" class="landing">
+  <div class="landing-inner">
+    <img class="landing-logo" src="/logo.svg" alt="3nd3r TV">
+    <p class="tagline">Retro cable TV, rebuilt from the Internet Archive. Always on, always in sync.</p>
+    <div class="landing-stats" id="landingStats"></div>
+    <button id="tuneBtn" class="tune-btn" type="button">TUNE IN</button>
+    <p class="hint">or press any key</p>
+    <nav class="landing-channels" id="landingChannels" aria-label="Channels"></nav>
+    <p class="fineprint">Videos stream directly from <a href="https://archive.org" rel="noopener">archive.org</a>. 3nd3r TV is an independent fan project and is not affiliated with the Internet Archive.</p>
+  </div>
+</section>
+
+<!-- Player -->
+<main id="watch" class="watch" hidden>
+  <div class="screen" id="screen">
+    <video id="video" playsinline muted preload="auto"></video>
+    <canvas id="static" class="static" hidden></canvas>
+    <div id="staticLabel" class="static-label" hidden>SEARCHING FOR SIGNAL&hellip;</div>
+
+    <img id="bug" class="bug" src="/bugs/default.svg" alt="">
+
+    <div id="osd" class="osd">
+      <div class="osd-top">
+        <img class="osd-logo" src="/logo.svg" alt="3nd3r TV">
+        <div class="osd-clock" id="clock"></div>
+      </div>
+      <div class="osd-bottom">
+        <div class="osd-channel">
+          <img id="osdBug" class="osd-bug" src="/bugs/default.svg" alt="">
+          <div>
+            <div class="osd-ch" id="osdCh">CH 00</div>
+            <div class="osd-name" id="osdName"></div>
+          </div>
+        </div>
+        <div class="osd-prog">
+          <div class="osd-title" id="osdTitle"></div>
+          <div class="osd-meta"><span id="osdYear"></span> <span id="osdRewind" class="badge" hidden>REWIND</span> <span id="osdTimes"></span></div>
+          <div class="progress"><div id="osdProgress" class="progress-bar"></div></div>
+          <div class="osd-next" id="osdNext"></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="chanEntry" class="chan-entry" hidden></div>
+    <button id="unmuteHint" class="unmute-hint" type="button" hidden>🔇 TAP FOR SOUND</button>
+
+    <div class="controls" id="controls">
+      <button type="button" data-act="prev" title="Previous channel (Page Down / Arrow Down)" aria-label="Previous channel">CH&#9660;</button>
+      <button type="button" data-act="next" title="Next channel (Page Up / Arrow Up)" aria-label="Next channel">CH&#9650;</button>
+      <button type="button" data-act="mute" id="muteBtn" title="Mute / unmute (M)" aria-label="Mute or unmute">🔇</button>
+      <button type="button" data-act="info" title="Show info (I)" aria-label="Show program info">INFO</button>
+      <button type="button" data-act="guide" title="TV guide (G)" aria-label="TV guide">GUIDE</button>
+      <button type="button" data-act="list" title="Next 12 hours (L)" aria-label="Next 12 hours">LIST</button>
+      <button type="button" data-act="full" title="Fullscreen (F)" aria-label="Fullscreen">&#9974;</button>
+    </div>
+  </div>
+</main>
+
+<!-- Guide -->
+<section id="guide" class="guide" hidden aria-label="TV guide">
+  <header class="panel-head">
+    <img class="panel-logo" src="/logo.svg" alt="3nd3r TV">
+    <h2>TV GUIDE</h2>
+    <div class="guide-nav">
+      <button type="button" data-act="guide-left" aria-label="Earlier">&#9664;</button>
+      <button type="button" data-act="guide-now">NOW</button>
+      <button type="button" data-act="guide-right" aria-label="Later">&#9654;</button>
+    </div>
+    <button type="button" class="close" data-act="close" aria-label="Close guide">&times;</button>
+  </header>
+  <div class="guide-scroll" id="guideScroll">
+    <div class="guide-grid" id="guideGrid"></div>
+    <div class="now-line" id="nowLine"></div>
+  </div>
+  <footer class="panel-foot">
+    <span><kbd>&uarr;</kbd><kbd>&darr;</kbd> channel</span>
+    <span><kbd>&larr;</kbd><kbd>&rarr;</kbd> scroll time</span>
+    <span><kbd>0</kbd>-<kbd>9</kbd> channel number</span>
+    <span><kbd>Enter</kbd> tune</span>
+    <span><kbd>G</kbd> / <kbd>Esc</kbd> close</span>
+    <span>Times shown in your local time</span>
+  </footer>
+</section>
+
+<!-- Channel details / next 12 hours -->
+<section id="details" class="details" hidden aria-label="Channel details">
+  <header class="panel-head">
+    <img id="detBug" class="det-bug" src="/bugs/default.svg" alt="">
+    <div>
+      <div class="det-ch" id="detCh"></div>
+      <h2 id="detName"></h2>
+    </div>
+    <button type="button" class="close" data-act="close" aria-label="Close">&times;</button>
+  </header>
+  <div class="details-body">
+    <p class="det-blurb" id="detBlurb"></p>
+    <div class="det-now" id="detNow"></div>
+    <h3>NEXT 12 HOURS</h3>
+    <ol class="det-list" id="detList"></ol>
+    <p class="det-links"><a id="detLink" href="#">Channel link</a> &middot; <a id="detArchive" href="https://archive.org" rel="noopener">Now playing on archive.org</a></p>
+  </div>
+</section>
+
+<noscript>3nd3r TV needs JavaScript to work out what's on right now.</noscript>
+<script src="/app.js"></script>
+</body>
+</html>

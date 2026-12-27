@@ -1,0 +1,527 @@
+/* 3nd3r TV front end. Static site: everything is computed from channels.json and the wall clock. */
+(() => {
+  "use strict";
+
+  const ARCHIVE = "https://archive.org/download/";
+  const SLOT = 30 * 60;            // guide column = 30 minutes
+  const GUIDE_HOURS = 12;
+  const PX_PER_SEC = () => slotW() / SLOT;
+  const OSD_MS = 5000;
+  const STALL_MS = 15000;
+  const STATIC_MS = 900;
+
+  const $ = (id) => document.getElementById(id);
+  const video = $("video");
+  const screen = $("screen");
+
+  let data = null;
+  let channels = [];
+  let epoch = 0;
+  let cur = -1;              // index into channels
+  let lastCh = -1;
+  let tuned = false;
+  let loadedKey = null;      // program key currently loaded in <video>
+  let skip = null;           // { ch, failedIdx, playIdx, until } local skip after an error
+  let tuneTimer = null;
+  let osdTimer = null;
+  let entryBuf = "";
+  let entryTimer = null;
+  let lastProgress = { t: 0, at: Date.now() };
+  let guideStart = 0;
+  let wantSound = false;
+  try { wantSound = localStorage.getItem("3nd3r-tv-sound") === "1"; } catch (e) {}
+
+  // ---------- helpers ----------
+  const nowSec = () => Date.now() / 1000;
+
+  function videoUrl(p) {
+    return ARCHIVE + encodeURIComponent(p.id) + "/" + p.file.split("/").map(encodeURIComponent).join("/");
+  }
+  function bugUrl(ch) { return "/bugs/" + ch.slug + ".svg"; }
+  function fmtClock(sec) {
+    return new Date(sec * 1000).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+  }
+  function fmtDur(sec) {
+    sec = Math.round(sec);
+    const h = Math.floor(sec / 3600), m = Math.round((sec % 3600) / 60);
+    if (h && m) return h + " HR " + m + " MIN";
+    if (h) return h + " HR";
+    if (m) return m + " MIN";
+    return sec + " SEC";
+  }
+  function fmtMS(sec) {
+    sec = Math.max(0, Math.floor(sec));
+    const h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60), s = sec % 60;
+    const mm = h ? String(m).padStart(2, "0") : String(m);
+    return (h ? h + ":" : "") + mm + ":" + String(s).padStart(2, "0");
+  }
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  }
+  function slotW() { return parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--slot-w")) || 220; }
+  function labelW() { return parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--label-w")) || 230; }
+
+  // Where is the channel at time t (unix seconds)?
+  function locate(ch, t) {
+    const total = ch.duration;
+    let x = (t - epoch) % total;
+    if (x < 0) x += total;
+    const ps = ch.programs;
+    for (let i = 0; i < ps.length; i++) {
+      if (x < ps[i].duration) {
+        return { idx: i, offset: x, start: t - x, end: t - x + ps[i].duration, program: ps[i] };
+      }
+      x -= ps[i].duration;
+    }
+    return { idx: 0, offset: 0, start: t, end: t + ps[0].duration, program: ps[0] };
+  }
+
+  // Programs overlapping [from, to)
+  function lineup(ch, from, to) {
+    const out = [];
+    let pos = locate(ch, from);
+    let guard = 0;
+    while (pos.start < to && guard++ < 5000) {
+      out.push(pos);
+      pos = locate(ch, pos.end + 0.001);
+    }
+    return out;
+  }
+
+  // ---------- static ----------
+  const canvas = $("static");
+  const ctx = canvas.getContext("2d");
+  let staticRAF = null;
+  function drawStatic() {
+    const w = (canvas.width = 160), h = (canvas.height = 120);
+    const img = ctx.createImageData(w, h);
+    const d = img.data;
+    for (let i = 0; i < d.length; i += 4) {
+      const v = (Math.random() * 255) | 0;
+      d[i] = d[i + 1] = d[i + 2] = v; d[i + 3] = 255;
+    }
+    ctx.putImageData(img, 0, 0);
+    staticRAF = requestAnimationFrame(drawStatic);
+  }
+  function showStatic(label) {
+    canvas.hidden = false;
+    $("staticLabel").hidden = false;
+    $("staticLabel").textContent = label || "SEARCHING FOR SIGNAL\u2026";
+    if (!staticRAF) drawStatic();
+  }
+  function hideStatic() {
+    canvas.hidden = true;
+    $("staticLabel").hidden = true;
+    if (staticRAF) { cancelAnimationFrame(staticRAF); staticRAF = null; }
+  }
+
+  // ---------- OSD ----------
+  function showOsd(ms) {
+    screen.classList.add("show-osd");
+    clearTimeout(osdTimer);
+    osdTimer = setTimeout(() => { if (!guideOpen() && !detailsOpen()) screen.classList.remove("show-osd"); }, ms || OSD_MS);
+  }
+
+  // ---------- playback ----------
+  function currentTarget(ch) {
+    const t = nowSec();
+    const pos = locate(ch, t);
+    if (skip && skip.ch === ch.slug) {
+      if (t < skip.until && pos.idx === skip.failedIdx) {
+        const p = ch.programs[skip.playIdx];
+        return { program: p, idx: skip.playIdx, offset: Math.max(0, t - skip.startedAt), start: skip.startedAt, end: skip.until, skipped: true, scheduled: pos };
+      }
+      skip = null;
+    }
+    return pos;
+  }
+
+  function loadProgram(ch, target, force) {
+    const p = target.program;
+    const key = ch.slug + "|" + target.idx + "|" + p.id + "|" + p.file + (target.skipped ? "|skip" : "");
+    if (key === loadedKey && !force) return;
+    loadedKey = key;
+    video.src = videoUrl(p);
+    video.dataset.offset = String(target.offset);
+    video.load();
+    lastProgress = { t: 0, at: Date.now() };
+  }
+
+  function seekToSchedule() {
+    if (cur < 0) return;
+    const ch = channels[cur];
+    const target = currentTarget(ch);
+    const want = target.offset;
+    if (isFinite(video.duration) && video.duration > 0 && want > video.duration - 1) return;
+    if (Math.abs(video.currentTime - want) > 2.5) {
+      try { video.currentTime = want; } catch (e) {}
+    }
+  }
+
+  video.addEventListener("loadedmetadata", () => {
+    const off = parseFloat(video.dataset.offset || "0");
+    if (off > 0 && (!isFinite(video.duration) || off < video.duration - 1)) {
+      try { video.currentTime = off; } catch (e) {}
+    }
+    video.play().catch(() => {});
+  });
+  video.addEventListener("playing", () => {
+    if (!tuneTimer) hideStatic();
+    lastProgress.at = Date.now();
+  });
+  video.addEventListener("timeupdate", () => {
+    if (video.currentTime !== lastProgress.t) lastProgress = { t: video.currentTime, at: Date.now() };
+  });
+  video.addEventListener("error", () => { if (tuned && loadedKey) failCurrent("error"); });
+  video.addEventListener("ended", () => { loadedKey = null; tick(true); });
+
+  function failCurrent(reason) {
+    if (cur < 0) return;
+    const ch = channels[cur];
+    const t = nowSec();
+    const pos = locate(ch, t);
+    const failedIdx = skip && skip.ch === ch.slug ? skip.playIdx : pos.idx;
+    const n = ch.programs.length;
+    if (n < 2) { showStatic("NO SIGNAL"); return; }
+    let nextIdx = (failedIdx + 1) % n;
+    if (skip && skip.ch === ch.slug && skip.tries >= n - 1) { showStatic("NO SIGNAL"); return; }
+    const tries = skip && skip.ch === ch.slug ? skip.tries + 1 : 1;
+    skip = { ch: ch.slug, failedIdx: pos.idx, playIdx: nextIdx, startedAt: t, until: pos.end, tries };
+    console.warn("3nd3r TV: " + reason + " on", ch.programs[failedIdx].id, "- skipping to next item");
+    loadedKey = null;
+    showStatic("LOST SIGNAL \u2013 SKIPPING AHEAD\u2026");
+    clearTimeout(tuneTimer);
+    tuneTimer = setTimeout(() => { tuneTimer = null; tick(true); }, STATIC_MS);
+  }
+
+  function tick(force) {
+    if (!tuned || cur < 0 || tuneTimer) return;
+    const ch = channels[cur];
+    const target = currentTarget(ch);
+    loadProgram(ch, target, force);
+    if (!video.paused && video.readyState >= 1) seekToSchedule();
+    // stall detection
+    if (!video.paused && video.readyState >= 1 && Date.now() - lastProgress.at > STALL_MS) {
+      lastProgress.at = Date.now();
+      failCurrent("stall");
+      return;
+    }
+    if (video.paused && video.readyState >= 2 && !video.ended) video.play().catch(() => {});
+    updateOsd(ch, target);
+    if (detailsOpen()) renderDetails();
+    if (guideOpen()) updateNowLine();
+  }
+
+  function updateOsd(ch, target) {
+    const p = target.program;
+    $("clock").textContent = new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+    $("osdCh").textContent = "CH " + ch.number;
+    $("osdName").textContent = ch.name;
+    $("osdTitle").textContent = p.title;
+    $("osdYear").textContent = p.year || "";
+    $("osdRewind").hidden = !p.rewind;
+    const sched = target.scheduled || target;
+    $("osdTimes").textContent = fmtClock(sched.start) + " \u2013 " + fmtClock(sched.end);
+    const played = target.skipped ? Math.min(p.duration, nowSec() - target.startedAt) : target.offset;
+    $("osdProgress").style.width = Math.min(100, (played / p.duration) * 100).toFixed(2) + "%";
+    const nextPos = locate(ch, sched.end + 0.001);
+    $("osdNext").innerHTML = "<b>UP NEXT " + esc(fmtClock(nextPos.start)) + "</b> &nbsp;" + esc(nextPos.program.title);
+  }
+
+  // ---------- tuning ----------
+  function tune(i, opts) {
+    opts = opts || {};
+    if (i < 0) i = channels.length - 1;
+    if (i >= channels.length) i = 0;
+    const first = !tuned;
+    tuned = true;
+    document.body.classList.remove("mode-landing");
+    $("landing").hidden = true;
+    $("watch").hidden = false;
+    if (i === cur && !first && !opts.force) { showOsd(); return; }
+    if (cur >= 0) lastCh = cur;
+    cur = i;
+    skip = null;
+    loadedKey = null;
+    const ch = channels[cur];
+    $("bug").src = bugUrl(ch);
+    $("bug").onerror = () => { $("bug").src = "/bugs/default.svg"; };
+    $("osdBug").src = bugUrl(ch);
+    $("osdBug").onerror = () => { $("osdBug").src = "/bugs/default.svg"; };
+    document.title = ch.number + " " + ch.name + " \u2013 3nd3r TV";
+    const path = "/" + ch.slug;
+    if (location.pathname !== path) history[opts.replace ? "replaceState" : "pushState"]({ ch: ch.slug }, "", path);
+    video.pause();
+    showStatic("SEARCHING FOR SIGNAL\u2026");
+    showOsd();
+    clearTimeout(tuneTimer);
+    tuneTimer = setTimeout(() => { tuneTimer = null; tick(true); }, first ? 600 : STATIC_MS);
+    if (guideOpen()) { markGuideCurrent(); }
+    if (detailsOpen()) renderDetails();
+  }
+
+  function channelFromPath() {
+    const slug = decodeURIComponent(location.pathname.replace(/^\/+|\/+$/g, "")).toLowerCase();
+    if (!slug) return -1;
+    return channels.findIndex((c) => c.slug === slug || c.number === slug || String(parseInt(c.number, 10)) === slug);
+  }
+
+  // ---------- sound ----------
+  function setMuted(m) {
+    video.muted = m;
+    $("muteBtn").textContent = m ? "🔇" : "🔊";
+    $("unmuteHint").hidden = !m || !tuned;
+    try { localStorage.setItem("3nd3r-tv-sound", m ? "0" : "1"); } catch (e) {}
+  }
+  function toggleMute() { setMuted(!video.muted); showOsd(); }
+
+  // ---------- guide ----------
+  function guideOpen() { return !$("guide").hidden; }
+  function detailsOpen() { return !$("details").hidden; }
+
+  function openGuide() {
+    $("guide").hidden = false;
+    renderGuide();
+    screen.classList.add("show-osd");
+  }
+  function closeGuide() { $("guide").hidden = true; showOsd(); }
+  function toggleGuide() { guideOpen() ? closeGuide() : openGuide(); }
+
+  function renderGuide() {
+    const grid = $("guideGrid");
+    const now = nowSec();
+    guideStart = Math.floor(now / SLOT) * SLOT - SLOT; // start one slot before now
+    const slots = (GUIDE_HOURS * 3600) / SLOT + 1;
+    const end = guideStart + slots * SLOT;
+    grid.style.gridTemplateColumns = "var(--label-w) repeat(" + slots + ", var(--slot-w))";
+    grid.style.gridTemplateRows = "36px repeat(" + channels.length + ", var(--row-h))";
+    let html = '<div class="g-corner">CHANNEL</div>';
+    for (let s = 0; s < slots; s++) html += '<div class="g-time">' + esc(fmtClock(guideStart + s * SLOT)) + "</div>";
+    const pps = PX_PER_SEC();
+    channels.forEach((ch, ci) => {
+      const isCur = ci === cur;
+      html += '<div class="g-chan' + (isCur ? " current" : "") + '" data-ch="' + ci + '">' +
+        '<span class="num">' + esc(ch.number) + '</span><img src="' + bugUrl(ch) + '" alt="" onerror="this.src=\'/bugs/default.svg\'">' +
+        '<span class="nm">' + esc(ch.name) + "</span></div>";
+      html += '<div class="g-row' + (isCur ? " current" : "") + '" style="grid-column: 2 / span ' + slots + '">';
+      for (const pos of lineup(ch, guideStart, end)) {
+        const a = Math.max(pos.start, guideStart), b = Math.min(pos.end, end);
+        const left = (a - guideStart) * pps, width = (b - a) * pps - 3;
+        if (width < 4) continue;
+        const p = pos.program;
+        const on = pos.start <= now && now < pos.end;
+        html += '<div class="g-prog' + (on ? " on" : "") + '" data-ch="' + ci + '" style="left:' + left.toFixed(1) + "px;width:" + width.toFixed(1) + 'px" title="' + esc(p.title) + '">' +
+          '<span class="t">' + esc(p.title) + "</span>" +
+          '<span class="m">' + (p.year ? esc(p.year) + " " : "") + (p.rewind ? '<span class="badge">REWIND</span> ' : "") + esc(fmtDur(p.duration)) + "</span></div>";
+      }
+      html += "</div>";
+    });
+    grid.innerHTML = html;
+    updateNowLine();
+    scrollGuideToNow();
+  }
+  function updateNowLine() {
+    const x = labelW() + (nowSec() - guideStart) * PX_PER_SEC();
+    const line = $("nowLine");
+    line.style.left = x.toFixed(1) + "px";
+    line.style.height = $("guideGrid").offsetHeight + "px";
+  }
+  function scrollGuideToNow() {
+    const sc = $("guideScroll");
+    sc.scrollLeft = Math.max(0, (nowSec() - guideStart) * PX_PER_SEC() - 30);
+    const row = document.querySelector(".g-chan.current");
+    if (row) sc.scrollTop = Math.max(0, row.offsetTop - sc.clientHeight / 2);
+  }
+  function markGuideCurrent() {
+    document.querySelectorAll(".g-chan").forEach((el) => el.classList.toggle("current", +el.dataset.ch === cur));
+    document.querySelectorAll(".g-row").forEach((el, i) => el.classList.toggle("current", i === cur));
+  }
+
+  // ---------- details ----------
+  function openDetails() { $("details").hidden = false; renderDetails(); screen.classList.add("show-osd"); }
+  function closeDetails() { $("details").hidden = true; showOsd(); }
+  function toggleDetails() { detailsOpen() ? closeDetails() : openDetails(); }
+
+  function renderDetails() {
+    if (cur < 0) return;
+    const ch = channels[cur];
+    const now = nowSec();
+    const pos = locate(ch, now);
+    $("detBug").src = bugUrl(ch);
+    $("detCh").textContent = "CHANNEL " + ch.number;
+    $("detName").textContent = ch.name;
+    $("detBlurb").textContent = ch.blurb || "";
+    const p = pos.program;
+    $("detNow").innerHTML = '<div class="lbl">ON NOW' + (p.rewind ? ' <span class="badge">REWIND</span>' : "") + "</div>" +
+      '<div class="ttl">' + esc(p.title) + (p.year ? ' <span style="color:var(--muted);font-weight:normal">(' + esc(p.year) + ")</span>" : "") + "</div>" +
+      '<div class="progress"><div class="progress-bar" style="width:' + ((pos.offset / p.duration) * 100).toFixed(2) + '%"></div></div>' +
+      '<div class="tm"><span>' + fmtMS(pos.offset) + " elapsed</span><span>" + fmtMS(p.duration - pos.offset) + " left</span></div>";
+    const items = lineup(ch, now, now + 12 * 3600);
+    $("detList").innerHTML = items.map((it, i) => '<li class="' + (i === 0 ? "on" : "") + '"><span class="when">' +
+      (i === 0 ? "ON NOW" : esc(fmtClock(it.start))) + "</span><span>" + esc(it.program.title) +
+      (it.program.rewind ? ' <span class="badge">REWIND</span>' : "") + '</span><span class="dur">' + esc(fmtDur(it.program.duration)) + "</span></li>").join("");
+    $("detLink").href = "/" + ch.slug;
+    $("detLink").textContent = "tv.3nd3r.net/" + ch.slug;
+    $("detArchive").href = "https://archive.org/details/" + encodeURIComponent(p.id);
+  }
+
+  // ---------- number entry ----------
+  function pushDigit(d) {
+    entryBuf += d;
+    if (entryBuf.length > 3) entryBuf = d;
+    const el = $("chanEntry");
+    el.hidden = false;
+    el.textContent = entryBuf;
+    clearTimeout(entryTimer);
+    entryTimer = setTimeout(commitEntry, 1800);
+  }
+  function commitEntry() {
+    clearTimeout(entryTimer);
+    $("chanEntry").hidden = true;
+    if (!entryBuf) return;
+    const n = parseInt(entryBuf, 10);
+    entryBuf = "";
+    const i = channels.findIndex((c) => parseInt(c.number, 10) === n);
+    if (i >= 0) tune(i);
+    else { showOsd(); $("osdNext").textContent = "NO CHANNEL " + n; }
+  }
+
+  // ---------- input ----------
+  function startFromLanding() {
+    if (tuned) return;
+    const i = channelFromPath();
+    tune(i >= 0 ? i : 0, { replace: true });
+    setMuted(true);
+  }
+
+  document.addEventListener("keydown", (e) => {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    if (!tuned) { e.preventDefault(); startFromLanding(); return; }
+    const k = e.key;
+    if (/^[0-9]$/.test(k)) { pushDigit(k); return; }
+    switch (k) {
+      case "Enter": if (entryBuf) commitEntry(); else showOsd(); break;
+      case "ArrowUp": case "PageUp": case "ChannelUp": e.preventDefault(); tune(cur + 1); break;
+      case "ArrowDown": case "PageDown": case "ChannelDown": e.preventDefault(); tune(cur - 1); break;
+      case "ArrowRight": if (guideOpen()) $("guideScroll").scrollLeft += slotW(); break;
+      case "ArrowLeft": if (guideOpen()) $("guideScroll").scrollLeft -= slotW(); break;
+      case "g": case "G": toggleGuide(); break;
+      case "l": case "L": case "i": case "I": toggleDetails(); break;
+      case "m": case "M": toggleMute(); break;
+      case "f": case "F": toggleFull(); break;
+      case "Backspace": if (lastCh >= 0) tune(lastCh); break;
+      case "Escape":
+        if (guideOpen()) closeGuide();
+        else if (detailsOpen()) closeDetails();
+        else showOsd();
+        break;
+      default: showOsd();
+    }
+  });
+
+  function toggleFull() {
+    const el = document.documentElement;
+    if (!document.fullscreenElement) (el.requestFullscreen || el.webkitRequestFullscreen || (() => {})).call(el);
+    else (document.exitFullscreen || document.webkitExitFullscreen || (() => {})).call(document);
+  }
+
+  $("tuneBtn").addEventListener("click", startFromLanding);
+  $("landing").addEventListener("click", (e) => { if (!e.target.closest("a")) startFromLanding(); });
+  $("unmuteHint").addEventListener("click", (e) => { e.stopPropagation(); setMuted(false); });
+
+  let touchY = null;
+  screen.addEventListener("click", (e) => {
+    if (e.target.closest(".controls") || e.target.closest(".unmute-hint")) return;
+    if (guideOpen()) { closeGuide(); return; }
+    if (detailsOpen()) { closeDetails(); return; }
+    if (screen.classList.contains("show-osd")) screen.classList.remove("show-osd"); else showOsd();
+  });
+  screen.addEventListener("mousemove", () => { if (!screen.classList.contains("show-osd")) showOsd(); });
+  screen.addEventListener("touchstart", (e) => { touchY = e.touches[0].clientY; }, { passive: true });
+  screen.addEventListener("touchend", (e) => {
+    if (touchY === null) return;
+    const dy = e.changedTouches[0].clientY - touchY;
+    touchY = null;
+    if (Math.abs(dy) > 70 && !guideOpen() && !detailsOpen()) tune(dy < 0 ? cur + 1 : cur - 1);
+  }, { passive: true });
+
+  document.querySelectorAll("[data-act]").forEach((b) => b.addEventListener("click", (e) => {
+    e.stopPropagation();
+    switch (b.dataset.act) {
+      case "prev": tune(cur - 1); break;
+      case "next": tune(cur + 1); break;
+      case "mute": toggleMute(); break;
+      case "info": case "list": toggleDetails(); break;
+      case "guide": toggleGuide(); break;
+      case "full": toggleFull(); break;
+      case "close": if (guideOpen()) closeGuide(); if (detailsOpen()) closeDetails(); break;
+      case "guide-left": $("guideScroll").scrollLeft -= slotW() * 2; break;
+      case "guide-right": $("guideScroll").scrollLeft += slotW() * 2; break;
+      case "guide-now": scrollGuideToNow(); break;
+    }
+  }));
+
+  $("guideGrid").addEventListener("click", (e) => {
+    const el = e.target.closest("[data-ch]");
+    if (!el) return;
+    tune(+el.dataset.ch);
+    closeGuide();
+  });
+
+  window.addEventListener("popstate", () => {
+    const i = channelFromPath();
+    if (i >= 0) tune(i, { replace: true });
+  });
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) { loadedKey = null; tick(true); } });
+  window.addEventListener("resize", () => { if (guideOpen()) renderGuide(); });
+
+  // ---------- boot ----------
+  fetch("/channels.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => {
+    data = d;
+    channels = d.channels.filter((c) => c.programs && c.programs.length);
+    epoch = d.epoch || 0;
+    const hours = channels.reduce((a, c) => a + c.duration, 0) / 3600;
+    $("landingStats").innerHTML = "<span>" + channels.length + " channels</span><span>&#9679;</span><span>" +
+      Math.round(hours).toLocaleString() + " hours in rotation</span><span>&#9679;</span><span>24/7 synced schedule</span>";
+    $("landingChannels").innerHTML = channels.map((c) => '<a href="/' + esc(c.slug) + '"><span class="num">' + esc(c.number) +
+      '</span><img src="' + bugUrl(c) + '" alt="" onerror="this.src=\'/bugs/default.svg\'"><span class="nm">' + esc(c.name) + "</span></a>").join("");
+    $("landingChannels").addEventListener("click", (e) => {
+      const a = e.target.closest("a");
+      if (!a) return;
+      e.preventDefault();
+      const slug = a.getAttribute("href").slice(1);
+      const i = channels.findIndex((c) => c.slug === slug);
+      if (!tuned) { tuned = false; }
+      document.body.classList.remove("mode-landing");
+      $("landing").hidden = true;
+      $("watch").hidden = false;
+      tuned = true;
+      tune(i, { force: true });
+      setMuted(true);
+    });
+    // Deep link: go straight to the channel (muted autoplay is allowed).
+    const i = channelFromPath();
+    if (i >= 0) {
+      $("landing").hidden = true;
+      $("watch").hidden = false;
+      tuned = true;
+      tune(i, { replace: true, force: true });
+      setMuted(true);
+    }
+    setInterval(() => tick(false), 1000);
+    setInterval(() => { if (guideOpen()) renderGuide(); }, 5 * 60 * 1000);
+    // Debug/testing hook: lets a client report what it thinks is on.
+    window.tv3nd3r = {
+      channels: () => channels,
+      nowPlaying: (slug, t) => {
+        const ch = channels.find((c) => c.slug === slug) || channels[cur];
+        const pos = locate(ch, t == null ? nowSec() : t);
+        return { channel: ch.slug, index: pos.idx, id: pos.program.id, file: pos.program.file, title: pos.program.title, offset: +pos.offset.toFixed(2), start: pos.start, end: pos.end };
+      },
+      videoState: () => ({ src: video.currentSrc, currentTime: video.currentTime, paused: video.paused, muted: video.muted, readyState: video.readyState, error: video.error && video.error.code, skip }),
+    };
+  }).catch((err) => {
+    $("landingStats").textContent = "Could not load the channel lineup.";
+    console.error(err);
+  });
+})();
