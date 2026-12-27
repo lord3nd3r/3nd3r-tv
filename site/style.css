@@ -182,3 +182,23 @@ video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: con
   .osd-bottom { padding-bottom: 64px; }
   .bug { bottom: 18%; }
 }
+
+/* ---------- Pluto-style guide: player stays visible on top ---------- */
+.guide { top: 42vh; border-top: 2px solid var(--line); box-shadow: 0 -12px 40px rgba(0,0,0,.55); }
+.guide .panel-head { padding: 6px 14px; }
+.guide .panel-logo { width: 90px; }
+.guide-body { flex: 1; display: flex; min-height: 0; }
+.guide-cats { flex: none; width: 190px; overflow-y: auto; background: var(--panel); border-right: 2px solid var(--line); padding: 8px 6px; display: flex; flex-direction: column; gap: 4px; }
+.guide-cats button { text-align: left; background: transparent; color: var(--text); border: 1px solid transparent; border-radius: 8px; padding: 8px 10px; font: inherit; font-size: 13px; letter-spacing: 1px; cursor: pointer; display: flex; justify-content: space-between; gap: 8px; }
+.guide-cats button:hover, .guide-cats button:focus-visible { border-color: var(--amber); outline: none; }
+.guide-cats button.active { background: var(--panel2); color: var(--amber); box-shadow: inset 4px 0 0 var(--pink); }
+.guide-cats button .cnt { color: var(--muted); font-size: 11px; }
+.guide-body .guide-scroll { flex: 1; min-width: 0; }
+.g-cat { position: sticky; left: 0; z-index: 4; grid-column: 1 / -1; display: flex; align-items: center; padding: 4px 12px; background: #15103a; color: var(--teal); font-family: var(--disp); letter-spacing: 2px; font-size: 13px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.g-cat span { position: sticky; left: 12px; }
+@media (max-width: 720px) {
+  .guide { top: 34vh; }
+  .guide-cats { width: 118px; }
+  .guide-cats button { font-size: 11px; padding: 7px 6px; }
+  .guide .panel-foot { display: none; }
+}

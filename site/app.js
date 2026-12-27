@@ -287,23 +287,57 @@
   function closeGuide() { $("guide").hidden = true; showOsd(); }
   function toggleGuide() { guideOpen() ? closeGuide() : openGuide(); }
 
+  const CATEGORY_ORDER = ["Classic TV", "Cartoons", "Educational & Vintage", "Star Trek", "Doctor Who", "Stargate", "Sci-Fi Series", "Reality", "Movies", "Anime"];
+  let guideCat = null;
+  function catOf(ch) { return ch.category || "More"; }
+  function guideCategories() {
+    const present = [];
+    channels.forEach((c) => { const k = catOf(c); if (!present.includes(k)) present.push(k); });
+    present.sort((a, b) => {
+      const ia = CATEGORY_ORDER.indexOf(a), ib = CATEGORY_ORDER.indexOf(b);
+      return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib) || a.localeCompare(b);
+    });
+    return present;
+  }
+  function renderCats() {
+    const nav = $("guideCats");
+    const cats = guideCategories();
+    let html = '<button type="button" data-cat="" class="' + (guideCat ? "" : "active") + '">All<span class="cnt">' + channels.length + "</span></button>";
+    for (const k of cats) {
+      const n = channels.filter((c) => catOf(c) === k).length;
+      html += '<button type="button" data-cat="' + esc(k) + '" class="' + (guideCat === k ? "active" : "") + '">' + esc(k) + '<span class="cnt">' + n + "</span></button>";
+    }
+    nav.innerHTML = html;
+  }
+
   function renderGuide() {
     const grid = $("guideGrid");
     const now = nowSec();
     guideStart = Math.floor(now / SLOT) * SLOT - SLOT; // start one slot before now
     const slots = (GUIDE_HOURS * 3600) / SLOT + 1;
     const end = guideStart + slots * SLOT;
+    const groups = guideCategories();
+    const rows = [];
+    for (const k of groups) {
+      rows.push({ cat: k });
+      channels.forEach((ch, ci) => { if (catOf(ch) === k) rows.push({ ch, ci }); });
+    }
     grid.style.gridTemplateColumns = "var(--label-w) repeat(" + slots + ", var(--slot-w))";
-    grid.style.gridTemplateRows = "36px repeat(" + channels.length + ", var(--row-h))";
+    grid.style.gridTemplateRows = "36px " + rows.map((r) => (r.cat ? "28px" : "var(--row-h)")).join(" ");
     let html = '<div class="g-corner">CHANNEL</div>';
     for (let s = 0; s < slots; s++) html += '<div class="g-time">' + esc(fmtClock(guideStart + s * SLOT)) + "</div>";
     const pps = PX_PER_SEC();
-    channels.forEach((ch, ci) => {
+    for (const r of rows) {
+      if (r.cat) {
+        html += '<div class="g-cat" data-cat="' + esc(r.cat) + '"><span>' + esc(r.cat.toUpperCase()) + "</span></div>";
+        continue;
+      }
+      const ch = r.ch, ci = r.ci;
       const isCur = ci === cur;
       html += '<div class="g-chan' + (isCur ? " current" : "") + '" data-ch="' + ci + '">' +
         '<span class="num">' + esc(ch.number) + '</span><img src="' + bugUrl(ch) + '" alt="" onerror="this.src=\'/bugs/default.svg\'">' +
         '<span class="nm">' + esc(ch.name) + "</span></div>";
-      html += '<div class="g-row' + (isCur ? " current" : "") + '" style="grid-column: 2 / span ' + slots + '">';
+      html += '<div class="g-row' + (isCur ? " current" : "") + '" data-ch="' + ci + '" style="grid-column: 2 / span ' + slots + '">';
       for (const pos of lineup(ch, guideStart, end)) {
         const a = Math.max(pos.start, guideStart), b = Math.min(pos.end, end);
         const left = (a - guideStart) * pps, width = (b - a) * pps - 3;
@@ -315,8 +349,9 @@
           '<span class="m">' + (p.year ? esc(p.year) + " " : "") + (p.rewind ? '<span class="badge">REWIND</span> ' : "") + esc(fmtDur(p.duration)) + "</span></div>";
       }
       html += "</div>";
-    });
+    }
     grid.innerHTML = html;
+    renderCats();
     updateNowLine();
     scrollGuideToNow();
   }
@@ -334,7 +369,7 @@
   }
   function markGuideCurrent() {
     document.querySelectorAll(".g-chan").forEach((el) => el.classList.toggle("current", +el.dataset.ch === cur));
-    document.querySelectorAll(".g-row").forEach((el, i) => el.classList.toggle("current", i === cur));
+    document.querySelectorAll(".g-row").forEach((el) => el.classList.toggle("current", +el.dataset.ch === cur));
   }
 
   // ---------- details ----------
@@ -460,6 +495,16 @@
       case "guide-now": scrollGuideToNow(); break;
     }
   }));
+
+  $("guideCats").addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-cat]");
+    if (!b) return;
+    const k = b.dataset.cat;
+    const hdr = k ? Array.from(document.querySelectorAll(".g-cat")).find((el) => el.dataset.cat === k) : null;
+    if (hdr) $("guideScroll").scrollTop = Math.max(0, hdr.offsetTop - 36);
+    else $("guideScroll").scrollTop = 0;
+    document.querySelectorAll("#guideCats button").forEach((x) => x.classList.toggle("active", x.dataset.cat === k));
+  });
 
   $("guideGrid").addEventListener("click", (e) => {
     const el = e.target.closest("[data-ch]");

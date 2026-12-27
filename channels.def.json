@@ -37,7 +37,8 @@
      "query": "mediatype:movies AND (title:\"yule log\" OR title:\"fireplace\")",
      "rows": 40
     }
-   ]
+   ],
+   "category": "Classic TV"
   },
   {
    "number": 2,
@@ -52,7 +53,8 @@
      "rows": 90,
      "max_files": 12
     }
-   ]
+   ],
+   "category": "Cartoons"
   },
   {
    "number": 3,
@@ -93,7 +95,8 @@
       ]
      }
     }
-   ]
+   ],
+   "category": "Cartoons"
   },
   {
    "number": 4,
@@ -119,7 +122,8 @@
      "^3stooges ",
      "Three Stooges: "
     ]
-   ]
+   ],
+   "category": "Cartoons"
   },
   {
    "number": 8,
@@ -140,7 +144,8 @@
      "_",
      " "
     ]
-   ]
+   ],
+   "category": "Classic TV"
   },
   {
    "number": 13,
@@ -155,7 +160,8 @@
      "query": "collection:computerchronicles AND mediatype:movies",
      "rows": 40
     }
-   ]
+   ],
+   "category": "Educational & Vintage"
   },
   {
    "number": 15,
@@ -168,7 +174,8 @@
      "query": "collection:prelinger AND mediatype:movies AND subject:(health OR hygiene OR posture OR school OR education OR science)",
      "rows": 70
     }
-   ]
+   ],
+   "category": "Educational & Vintage"
   },
   {
    "number": 18,
@@ -181,7 +188,8 @@
      "query": "collection:prelinger AND mediatype:movies AND subject:(manners OR dating OR etiquette OR courtesy OR personality OR family)",
      "rows": 60
     }
-   ]
+   ],
+   "category": "Educational & Vintage"
   },
   {
    "number": 22,
@@ -219,7 +227,8 @@
      "^ClassicT1948( \\d)?$",
      "Classic Television Commercials\\1"
     ]
-   ]
+   ],
+   "category": "Educational & Vintage"
   },
   {
    "number": 25,
@@ -236,7 +245,8 @@
      "query": "collection:FedFlix AND mediatype:movies AND (title:wildlife OR title:national park OR title:forest)",
      "rows": 20
     }
-   ]
+   ],
+   "category": "Educational & Vintage"
   },
   {
    "number": 30,
@@ -251,7 +261,8 @@
      "query": "collection:universal_newsreels AND mediatype:movies",
      "rows": 80
     }
-   ]
+   ],
+   "category": "Educational & Vintage"
   },
   {
    "number": 33,
@@ -288,7 +299,8 @@
      "^RW(\\d+)",
      "Real World \\1"
     ]
-   ]
+   ],
+   "category": "Educational & Vintage"
   },
   {
    "number": 40,
@@ -301,7 +313,8 @@
      "query": "collection:prelinger AND mediatype:movies AND subject:(training OR employee OR salesman OR sales OR industry OR business OR office)",
      "rows": 70
     }
-   ]
+   ],
+   "category": "Educational & Vintage"
   },
   {
    "number": 42,
@@ -314,7 +327,8 @@
      "query": "collection:prelinger AND mediatype:movies AND subject:(civil defense OR atomic OR fallout OR nuclear)",
      "rows": 70
     }
-   ]
+   ],
+   "category": "Educational & Vintage"
   },
   {
    "number": 50,
@@ -340,7 +354,8 @@
      "^Times Arrow",
      "Time's Arrow"
     ]
-   ]
+   ],
+   "category": "Star Trek"
   },
   {
    "number": 51,
@@ -360,7 +375,8 @@
      "episode_regex": "VOY-s([0-9]{2})e([0-9]{2})(?:e[0-9]{2})?\\.(.+)\\.ia\\.mp4$",
      "title_prefix": "Star Trek: Voyager: "
     }
-   ]
+   ],
+   "category": "Star Trek"
   },
   {
    "number": 52,
@@ -380,7 +396,8 @@
      "episode_regex": "DS9-s([0-9]{2})e([0-9]{2})(?:e[0-9]{2})?\\.(.+)\\.ia\\.mp4$",
      "title_prefix": "Star Trek: Deep Space Nine: "
     }
-   ]
+   ],
+   "category": "Star Trek"
   },
   {
    "number": 55,
@@ -406,7 +423,8 @@
      " \\(([0-9])\\)$",
      ", Part \\1"
     ]
-   ]
+   ],
+   "category": "Star Trek"
   },
   {
    "number": 60,
@@ -430,7 +448,8 @@
      "rows": 30,
      "max_files": 10
     }
-   ]
+   ],
+   "category": "Classic TV"
   },
   {
    "number": 61,
@@ -453,7 +472,8 @@
      "query": "collection:Film_Noir AND mediatype:movies AND licenseurl:*publicdomain*",
      "rows": 20
     }
-   ]
+   ],
+   "category": "Classic TV"
   },
   {
    "number": 62,
@@ -660,7 +680,8 @@
      "file_exclude": "Unaired Pilot|Marco Polo - Intro|Marco Polo - End|Teaser|Disney Time|Doctor In Distress|K-9 & Company|Transmission Version|Shada \\[1992\\]|Mission to the Unknown \\(Recon\\)",
      "episode_regex": "S([0-9]{2})E([0-9]+(?:\\.[0-9]+)?)\\s*-?\\s*(.+?)(?:\\.ia)?\\.mp4$"
     }
-   ]
+   ],
+   "category": "Doctor Who"
   },
   {
    "number": 63,
@@ -832,7 +853,8 @@
       ]
      }
     }
-   ]
+   ],
+   "category": "Doctor Who"
   },
   {
    "number": 64,
@@ -863,7 +885,8 @@
      "file_regex": "\\.mp4$",
      "episode_regex": "S([0-9]{2})[Ee]([0-9]{2})\\s+(.+?)(?:\\.ia)?\\.mp4$"
     }
-   ]
+   ],
+   "category": "Doctor Who"
   },
   {
    "number": 65,
@@ -896,7 +919,8 @@
      "episode_regex": "S([0-9]{2}) - E([0-9]{2}) - (.+?)\\.ia\\.mp4$",
      "title_prefix": "K-9: "
     }
-   ]
+   ],
+   "category": "Doctor Who"
   },
   {
    "number": 66,
@@ -973,7 +997,8 @@
       ]
      }
     }
-   ]
+   ],
+   "category": "Doctor Who"
   },
   {
    "number": 67,
@@ -1007,7 +1032,8 @@
      "file_exclude": "Unaired",
      "episode_regex": "S(\\d{2})E(\\d{2}) - (.+?)\\.mp4$"
     }
-   ]
+   ],
+   "category": "Sci-Fi Series"
   },
   {
    "number": 68,
@@ -8917,7 +8943,8 @@
       ]
      }
     }
-   ]
+   ],
+   "category": "Reality"
   },
   {
    "number": 69,
@@ -9372,7 +9399,8 @@
       ]
      }
     }
-   ]
+   ],
+   "category": "Sci-Fi Series"
   },
   {
    "number": 70,
@@ -9391,7 +9419,8 @@
      "rows": 40,
      "single": true
     }
-   ]
+   ],
+   "category": "Movies"
   },
   {
    "number": 71,
@@ -9411,7 +9440,8 @@
      "single": true
     }
    ],
-   "exclude_title": "nude|naked|\\bsex\\b|sexy|porn|xxx|stag |erotic|molest|birth of a nation|fetish|burlesque queen|nudist|striptease|pin-?up|exploitation|adult|lesbian|gay |teenagers from|reefer|marijuana|satan|cheerleaders|home movie|intro|subrip|cropped|espacio|panorama ephemera|hormel|coney|living dead"
+   "exclude_title": "nude|naked|\\bsex\\b|sexy|porn|xxx|stag |erotic|molest|birth of a nation|fetish|burlesque queen|nudist|striptease|pin-?up|exploitation|adult|lesbian|gay |teenagers from|reefer|marijuana|satan|cheerleaders|home movie|intro|subrip|cropped|espacio|panorama ephemera|hormel|coney|living dead",
+   "category": "Movies"
   },
   {
    "number": 72,
@@ -10168,7 +10198,8 @@
      "suenos",
      "sueños"
     ]
-   ]
+   ],
+   "category": "Sci-Fi Series"
   },
   {
    "number": 80,
@@ -10183,7 +10214,8 @@
      "rows": 60,
      "single": true
     }
-   ]
+   ],
+   "category": "Movies"
   },
   {
    "number": 90,
@@ -10200,7 +10232,8 @@
      "query": "collection:prelinger AND mediatype:movies AND title:\"roads to romance\"",
      "rows": 20
     }
-   ]
+   ],
+   "category": "Educational & Vintage"
   },
   {
    "number": 73,
@@ -10879,7 +10912,8 @@
       ]
      }
     }
-   ]
+   ],
+   "category": "Sci-Fi Series"
   },
   {
    "number": 74,
@@ -10918,7 +10952,8 @@
      "Our Mrs Reynolds",
      "Our Mrs. Reynolds"
     ]
-   ]
+   ],
+   "category": "Sci-Fi Series"
   },
   {
    "number": 75,
@@ -11106,7 +11141,8 @@
       ]
      }
     }
-   ]
+   ],
+   "category": "Doctor Who"
   },
   {
    "number": 81,
@@ -12199,7 +12235,8 @@
       ]
      }
     }
-   ]
+   ],
+   "category": "Stargate"
   },
   {
    "number": 82,
@@ -12486,7 +12523,8 @@
       ]
      }
     }
-   ]
+   ],
+   "category": "Stargate"
   },
   {
    "number": 83,
@@ -12689,7 +12727,8 @@
       ]
      }
     }
-   ]
+   ],
+   "category": "Stargate"
   },
   {
    "number": 84,
@@ -12716,7 +12755,8 @@
       ]
      }
     }
-   ]
+   ],
+   "category": "Stargate"
   },
   {
    "number": 53,
@@ -12754,7 +12794,8 @@
      "Assignment - Earth",
      "Assignment: Earth"
     ]
-   ]
+   ],
+   "category": "Star Trek"
   },
   {
    "number": 54,
@@ -12887,7 +12928,8 @@
       ]
      }
     }
-   ]
+   ],
+   "category": "Star Trek"
   },
   {
    "number": 56,
@@ -13010,7 +13052,8 @@
       ]
      }
     }
-   ]
+   ],
+   "category": "Star Trek"
   },
   {
    "number": 57,
@@ -13036,7 +13079,8 @@
      "file_regex": "\\.mp4$",
      "episode_regex": "S(\\d{2})E(\\d{2}) - (.+?) (?:WEBRip|HDTV|WEB-DL|WEB)[^/]*\\.mp4$"
     }
-   ]
+   ],
+   "category": "Star Trek"
   }
  ]
 }

@@ -525,6 +525,7 @@ def main():
             "name": ch["name"],
             "blurb": ch.get("blurb", ""),
             "bug": "/bugs/" + ch["slug"] + ".svg",
+            "category": ch.get("category", ""),
             "duration": round(total, 2),
             "programs": programs,
         })
