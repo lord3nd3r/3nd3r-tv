@@ -622,6 +622,178 @@
    ]
   },
   {
+   "number": 63,
+   "slug": "doctor-who",
+   "name": "DOCTOR WHO",
+   "blurb": "Doctor Who from 2005 onward, series 1 through the 2025 season, with the Christmas and anniversary specials in broadcast order. The Ninth Doctor through the Fifteenth, all in one loop.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 300,
+   "max_seconds": 9000,
+   "title_prefix": "Doctor Who: ",
+   "title_replace": [
+    [
+     "Part ([0-9])$",
+     "Part \\1"
+    ],
+    [
+     " _ ",
+     " "
+    ],
+    [
+     "_",
+     " "
+    ],
+    [
+     "Lazarus Expirement",
+     "Lazarus Experiment"
+    ],
+    [
+     "Can You Hear ME",
+     "Can You Hear Me?"
+    ],
+    [
+     "Devils Chord",
+     "Devil's Chord"
+    ],
+    [
+     "Flux Chapter",
+     "Flux, Chapter"
+    ],
+    [
+     "Once, Upon Time",
+     "Once, Upon Time"
+    ],
+    [
+     " \\(1\\)$",
+     ", Part 1"
+    ]
+   ],
+   "sources": [
+    {
+     "identifier": "dr-who-2005",
+     "file_regex": "\\.mp4$",
+     "key_from_folder": "Series ([0-9]+)",
+     "episode_regex": "S([0-9]{1,2})E([0-9]{2}) - (.+?)(?:\\.ia)?\\.mp4$",
+     "titles": {
+      "Doctor Who S04E00 - Time Crash.mp4": [
+       [
+        4,
+        0.1
+       ],
+       "Time Crash"
+      ],
+      "Doctor Who S04E00 - Voyage of the Damned.ia.mp4": [
+       [
+        4,
+        0.2
+       ],
+       "Voyage of the Damned"
+      ],
+      "Doctor Who S07E00 - The Doctor, the Widow and the Wardrobe.ia.mp4": [
+       [
+        6,
+        99
+       ],
+       "The Doctor, the Widow and the Wardrobe"
+      ],
+      "Doctor Who S07E00 - The Snowmen.ia.mp4": [
+       [
+        7,
+        5.5
+       ],
+       "The Snowmen"
+      ],
+      "Doctor Who S07E00 - The Day of the Doctor.ia.mp4": [
+       [
+        7,
+        14
+       ],
+       "The Day of the Doctor"
+      ],
+      "Doctor Who S07E00 - The Time of the Doctor.ia.mp4": [
+       [
+        7,
+        15
+       ],
+       "The Time of the Doctor"
+      ],
+      "Doctor Who S09E00 - Last Christmas.ia.mp4": [
+       [
+        9,
+        0.5
+       ],
+       "Last Christmas"
+      ],
+      "Doctor Who S09E00 - The Husbands of River Song.ia.mp4": [
+       [
+        9,
+        13
+       ],
+       "The Husbands of River Song"
+      ],
+      "Doctor Who S10E00 - Twice Upon A Time.ia.mp4": [
+       [
+        10,
+        13
+       ],
+       "Twice Upon a Time"
+      ],
+      "Doctor Who S11E00 - Resolution.ia.mp4": [
+       [
+        11,
+        11
+       ],
+       "Resolution"
+      ],
+      "Doctor Who S13E00 - Revolution of the Daleks.ia.mp4": [
+       [
+        12,
+        11
+       ],
+       "Revolution of the Daleks"
+      ],
+      "Doctor Who S13E00 - Eve of the Daleks.ia.mp4": [
+       [
+        13,
+        7
+       ],
+       "Eve of the Daleks"
+      ],
+      "Doctor Who S13E00 - Legend of the Sea Devils.ia.mp4": [
+       [
+        13,
+        8
+       ],
+       "Legend of the Sea Devils"
+      ],
+      "Doctor Who S13E00 - The Power of the Doctor.ia.mp4": [
+       [
+        13,
+        9
+       ],
+       "The Power of the Doctor"
+      ]
+     }
+    },
+    {
+     "identifier": "doctor-who-the-giggle_202508",
+     "file_regex": "\\.ia\\.mp4$",
+     "titles": {
+      "Doctor Who_ The Giggle.ia.mp4": [
+       [
+        14,
+        3
+       ],
+       "The Giggle"
+      ]
+     }
+    }
+   ]
+  },
+  {
    "number": 70,
    "slug": "creature-feature",
    "name": "CREATURE FEATURE",
