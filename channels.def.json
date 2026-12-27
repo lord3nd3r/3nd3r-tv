@@ -8920,6 +8920,461 @@
    ]
   },
   {
+   "number": 69,
+   "slug": "warehouse-13",
+   "name": "WAREHOUSE 13",
+   "blurb": "Warehouse 13, the 2009-2014 Syfy series. All five seasons in order, from the two-hour pilot to the series finale.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 1200,
+   "max_seconds": 7200,
+   "title_prefix": "Warehouse 13: ",
+   "sources": [
+    {
+     "identifier": "warehouse-13-2009",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "Warehouse.13.S01.720p.x265-ZMNT/Warehouse.13.S01E01.720p.x265-ZMNT.mp4": [
+       [
+        1,
+        1
+       ],
+       "S01E01"
+      ],
+      "Warehouse.13.S01.720p.x265-ZMNT/Warehouse.13.S01E02.720p.x265-ZMNT.mp4": [
+       [
+        1,
+        2
+       ],
+       "S01E02"
+      ],
+      "Warehouse.13.S01.720p.x265-ZMNT/Warehouse.13.S01E03.720p.x265-ZMNT.mp4": [
+       [
+        1,
+        3
+       ],
+       "S01E03"
+      ],
+      "Warehouse.13.S01.720p.x265-ZMNT/Warehouse.13.S01E04.720p.x265-ZMNT.mp4": [
+       [
+        1,
+        4
+       ],
+       "S01E04"
+      ],
+      "Warehouse.13.S01.720p.x265-ZMNT/Warehouse.13.S01E05.720p.x265-ZMNT.mp4": [
+       [
+        1,
+        5
+       ],
+       "S01E05"
+      ],
+      "Warehouse.13.S01.720p.x265-ZMNT/Warehouse.13.S01E06.720p.x265-ZMNT.mp4": [
+       [
+        1,
+        6
+       ],
+       "S01E06"
+      ],
+      "Warehouse.13.S01.720p.x265-ZMNT/Warehouse.13.S01E07.720p.x265-ZMNT.mp4": [
+       [
+        1,
+        7
+       ],
+       "S01E07"
+      ],
+      "Warehouse.13.S01.720p.x265-ZMNT/Warehouse.13.S01E08.720p.x265-ZMNT.mp4": [
+       [
+        1,
+        8
+       ],
+       "S01E08"
+      ],
+      "Warehouse.13.S01.720p.x265-ZMNT/Warehouse.13.S01E09.720p.x265-ZMNT.mp4": [
+       [
+        1,
+        9
+       ],
+       "S01E09"
+      ],
+      "Warehouse.13.S01.720p.x265-ZMNT/Warehouse.13.S01E10.720p.x265-ZMNT.mp4": [
+       [
+        1,
+        10
+       ],
+       "S01E10"
+      ],
+      "Warehouse.13.S01.720p.x265-ZMNT/Warehouse.13.S01E11.720p.x265-ZMNT.mp4": [
+       [
+        1,
+        11
+       ],
+       "S01E11"
+      ],
+      "Warehouse.13.S01.720p.x265-ZMNT/Warehouse.13.S01E12.720p.x265-ZMNT.mp4": [
+       [
+        1,
+        12
+       ],
+       "S01E12"
+      ],
+      "Warehouse.13.S02.720p.x265-ZMNT/Warehouse.13.S02E01.720p.x265-ZMNT.mp4": [
+       [
+        2,
+        1
+       ],
+       "S02E01"
+      ],
+      "Warehouse.13.S02.720p.x265-ZMNT/Warehouse.13.S02E02.720p.x265-ZMNT.mp4": [
+       [
+        2,
+        2
+       ],
+       "S02E02"
+      ],
+      "Warehouse.13.S02.720p.x265-ZMNT/Warehouse.13.S02E03.720p.x265-ZMNT.mp4": [
+       [
+        2,
+        3
+       ],
+       "S02E03"
+      ],
+      "Warehouse.13.S02.720p.x265-ZMNT/Warehouse.13.S02E04.720p.x265-ZMNT.mp4": [
+       [
+        2,
+        4
+       ],
+       "S02E04"
+      ],
+      "Warehouse.13.S02.720p.x265-ZMNT/Warehouse.13.S02E05.720p.x265-ZMNT.mp4": [
+       [
+        2,
+        5
+       ],
+       "S02E05"
+      ],
+      "Warehouse.13.S02.720p.x265-ZMNT/Warehouse.13.S02E06.720p.x265-ZMNT.mp4": [
+       [
+        2,
+        6
+       ],
+       "S02E06"
+      ],
+      "Warehouse.13.S02.720p.x265-ZMNT/Warehouse.13.S02E07.720p.x265-ZMNT.mp4": [
+       [
+        2,
+        7
+       ],
+       "S02E07"
+      ],
+      "Warehouse.13.S02.720p.x265-ZMNT/Warehouse.13.S02E08.720p.x265-ZMNT.mp4": [
+       [
+        2,
+        8
+       ],
+       "S02E08"
+      ],
+      "Warehouse.13.S02.720p.x265-ZMNT/Warehouse.13.S02E09.720p.x265-ZMNT.mp4": [
+       [
+        2,
+        9
+       ],
+       "S02E09"
+      ],
+      "Warehouse.13.S02.720p.x265-ZMNT/Warehouse.13.S02E10.720p.x265-ZMNT.mp4": [
+       [
+        2,
+        10
+       ],
+       "S02E10"
+      ],
+      "Warehouse.13.S02.720p.x265-ZMNT/Warehouse.13.S02E11.720p.x265-ZMNT.mp4": [
+       [
+        2,
+        11
+       ],
+       "S02E11"
+      ],
+      "Warehouse.13.S02.720p.x265-ZMNT/Warehouse.13.S02E12.720p.x265-ZMNT.mp4": [
+       [
+        2,
+        12
+       ],
+       "S02E12"
+      ],
+      "Warehouse.13.S03.720p.x265-ZMNT/Warehouse.13.S03E01.720p.x265-ZMNT.mp4": [
+       [
+        3,
+        1
+       ],
+       "S03E01"
+      ],
+      "Warehouse.13.S03.720p.x265-ZMNT/Warehouse.13.S03E02.720p.x265-ZMNT.mp4": [
+       [
+        3,
+        2
+       ],
+       "S03E02"
+      ],
+      "Warehouse.13.S03.720p.x265-ZMNT/Warehouse.13.S03E03.720p.x265-ZMNT.mp4": [
+       [
+        3,
+        3
+       ],
+       "S03E03"
+      ],
+      "Warehouse.13.S03.720p.x265-ZMNT/Warehouse.13.S03E04.720p.x265-ZMNT.mp4": [
+       [
+        3,
+        4
+       ],
+       "S03E04"
+      ],
+      "Warehouse.13.S03.720p.x265-ZMNT/Warehouse.13.S03E05.720p.x265-ZMNT.mp4": [
+       [
+        3,
+        5
+       ],
+       "S03E05"
+      ],
+      "Warehouse.13.S03.720p.x265-ZMNT/Warehouse.13.S03E06.720p.x265-ZMNT.mp4": [
+       [
+        3,
+        6
+       ],
+       "S03E06"
+      ],
+      "Warehouse.13.S03.720p.x265-ZMNT/Warehouse.13.S03E07.720p.x265-ZMNT.mp4": [
+       [
+        3,
+        7
+       ],
+       "S03E07"
+      ],
+      "Warehouse.13.S03.720p.x265-ZMNT/Warehouse.13.S03E08.720p.x265-ZMNT.mp4": [
+       [
+        3,
+        8
+       ],
+       "S03E08"
+      ],
+      "Warehouse.13.S03.720p.x265-ZMNT/Warehouse.13.S03E09.720p.x265-ZMNT.mp4": [
+       [
+        3,
+        9
+       ],
+       "S03E09"
+      ],
+      "Warehouse.13.S03.720p.x265-ZMNT/Warehouse.13.S03E10.720p.x265-ZMNT.mp4": [
+       [
+        3,
+        10
+       ],
+       "S03E10"
+      ],
+      "Warehouse.13.S03.720p.x265-ZMNT/Warehouse.13.S03E11-E12.720p.x265-ZMNT.mp4": [
+       [
+        3,
+        11
+       ],
+       "S03E11-E12"
+      ],
+      "Warehouse.13.S03.720p.x265-ZMNT/Warehouse.13.S03E13.720p.x265-ZMNT.mp4": [
+       [
+        3,
+        13
+       ],
+       "S03E13"
+      ],
+      "Warehouse.13.S04.720p.x265-ZMNT/Warehouse.13.S04E01.720p.x265-ZMNT.mp4": [
+       [
+        4,
+        1
+       ],
+       "S04E01"
+      ],
+      "Warehouse.13.S04.720p.x265-ZMNT/Warehouse.13.S04E02.720p.x265-ZMNT.mp4": [
+       [
+        4,
+        2
+       ],
+       "S04E02"
+      ],
+      "Warehouse.13.S04.720p.x265-ZMNT/Warehouse.13.S04E03.720p.x265-ZMNT.mp4": [
+       [
+        4,
+        3
+       ],
+       "S04E03"
+      ],
+      "Warehouse.13.S04.720p.x265-ZMNT/Warehouse.13.S04E04.720p.x265-ZMNT.mp4": [
+       [
+        4,
+        4
+       ],
+       "S04E04"
+      ],
+      "Warehouse.13.S04.720p.x265-ZMNT/Warehouse.13.S04E05.720p.x265-ZMNT.mp4": [
+       [
+        4,
+        5
+       ],
+       "S04E05"
+      ],
+      "Warehouse.13.S04.720p.x265-ZMNT/Warehouse.13.S04E06.720p.x265-ZMNT.mp4": [
+       [
+        4,
+        6
+       ],
+       "S04E06"
+      ],
+      "Warehouse.13.S04.720p.x265-ZMNT/Warehouse.13.S04E07.720p.x265-ZMNT.mp4": [
+       [
+        4,
+        7
+       ],
+       "S04E07"
+      ],
+      "Warehouse.13.S04.720p.x265-ZMNT/Warehouse.13.S04E08.720p.x265-ZMNT.mp4": [
+       [
+        4,
+        8
+       ],
+       "S04E08"
+      ],
+      "Warehouse.13.S04.720p.x265-ZMNT/Warehouse.13.S04E09.720p.x265-ZMNT.mp4": [
+       [
+        4,
+        9
+       ],
+       "S04E09"
+      ],
+      "Warehouse.13.S04.720p.x265-ZMNT/Warehouse.13.S04E10.720p.x265-ZMNT.mp4": [
+       [
+        4,
+        10
+       ],
+       "S04E10"
+      ],
+      "Warehouse.13.S04.720p.x265-ZMNT/Warehouse.13.S04E11.720p.x265-ZMNT.mp4": [
+       [
+        4,
+        11
+       ],
+       "S04E11"
+      ],
+      "Warehouse.13.S04.720p.x265-ZMNT/Warehouse.13.S04E12.720p.x265-ZMNT.mp4": [
+       [
+        4,
+        12
+       ],
+       "S04E12"
+      ],
+      "Warehouse.13.S04.720p.x265-ZMNT/Warehouse.13.S04E13.720p.x265-ZMNT.mp4": [
+       [
+        4,
+        13
+       ],
+       "S04E13"
+      ],
+      "Warehouse.13.S04.720p.x265-ZMNT/Warehouse.13.S04E14.720p.x265-ZMNT.mp4": [
+       [
+        4,
+        14
+       ],
+       "S04E14"
+      ],
+      "Warehouse.13.S04.720p.x265-ZMNT/Warehouse.13.S04E15.720p.x265-ZMNT.mp4": [
+       [
+        4,
+        15
+       ],
+       "S04E15"
+      ],
+      "Warehouse.13.S04.720p.x265-ZMNT/Warehouse.13.S04E16.720p.x265-ZMNT.mp4": [
+       [
+        4,
+        16
+       ],
+       "S04E16"
+      ],
+      "Warehouse.13.S04.720p.x265-ZMNT/Warehouse.13.S04E17.720p.x265-ZMNT.mp4": [
+       [
+        4,
+        17
+       ],
+       "S04E17"
+      ],
+      "Warehouse.13.S04.720p.x265-ZMNT/Warehouse.13.S04E18.720p.x265-ZMNT.mp4": [
+       [
+        4,
+        18
+       ],
+       "S04E18"
+      ],
+      "Warehouse.13.S04.720p.x265-ZMNT/Warehouse.13.S04E19.720p.x265-ZMNT.mp4": [
+       [
+        4,
+        19
+       ],
+       "S04E19"
+      ],
+      "Warehouse.13.S04.720p.x265-ZMNT/Warehouse.13.S04E20.720p.x265-ZMNT.mp4": [
+       [
+        4,
+        20
+       ],
+       "S04E20"
+      ],
+      "Warehouse.13.S05.720p.x265-ZMNT/Warehouse.13.S05E01.720p.x265-ZMNT.mp4": [
+       [
+        5,
+        1
+       ],
+       "S05E01"
+      ],
+      "Warehouse.13.S05.720p.x265-ZMNT/Warehouse.13.S05E02.720p.x265-ZMNT.mp4": [
+       [
+        5,
+        2
+       ],
+       "S05E02"
+      ],
+      "Warehouse.13.S05.720p.x265-ZMNT/Warehouse.13.S05E03.720p.x265-ZMNT.mp4": [
+       [
+        5,
+        3
+       ],
+       "S05E03"
+      ],
+      "Warehouse.13.S05.720p.x265-ZMNT/Warehouse.13.S05E04.720p.x265-ZMNT.mp4": [
+       [
+        5,
+        4
+       ],
+       "S05E04"
+      ],
+      "Warehouse.13.S05.720p.x265-ZMNT/Warehouse.13.S05E05.720p.x265-ZMNT.mp4": [
+       [
+        5,
+        5
+       ],
+       "S05E05"
+      ],
+      "Warehouse.13.S05.720p.x265-ZMNT/Warehouse.13.S05E06.720p.x265-ZMNT.mp4": [
+       [
+        5,
+        6
+       ],
+       "S05E06"
+      ]
+     }
+    }
+   ]
+  },
+  {
    "number": 70,
    "slug": "creature-feature",
    "name": "CREATURE FEATURE",
