@@ -188,6 +188,8 @@ video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: con
 .guide .panel-head { padding: 6px 14px; }
 .guide .panel-logo { width: 90px; }
 .guide-body { flex: 1; display: flex; min-height: 0; }
+.guide-rail { flex: none; width: 190px; display: flex; flex-direction: column; min-height: 0; background: var(--panel); border-right: 2px solid var(--line); }
+.guide-rail .guide-cats { flex: 1; width: auto; min-height: 0; border-right: none; }
 .guide-cats { flex: none; width: 190px; overflow-y: auto; background: var(--panel); border-right: 2px solid var(--line); padding: 8px 6px; display: flex; flex-direction: column; gap: 4px; }
 .guide-cats button { text-align: left; background: transparent; color: var(--text); border: 1px solid transparent; border-radius: 8px; padding: 8px 10px; font: inherit; font-size: 13px; letter-spacing: 1px; cursor: pointer; display: flex; justify-content: space-between; gap: 8px; }
 .guide-cats button:hover, .guide-cats button:focus-visible { border-color: var(--amber); outline: none; }
@@ -198,7 +200,209 @@ video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: con
 .g-cat span { position: sticky; left: 12px; }
 @media (max-width: 720px) {
   .guide { top: 34vh; }
+  .guide-rail { width: 118px; }
   .guide-cats { width: 118px; }
   .guide-cats button { font-size: 11px; padding: 7px 6px; }
   .guide .panel-foot { display: none; }
+}
+
+/* ---------- Donate ---------- */
+.donate-btn {
+  display: inline-flex; align-items: center; gap: 6px; text-decoration: none; white-space: nowrap;
+  background: var(--panel2); color: var(--text); border: 1px solid var(--line); border-radius: 8px;
+  padding: 6px 12px; font-size: 14px; letter-spacing: 1px; cursor: pointer;
+}
+.donate-btn .heart, .rail-donate .heart { color: var(--pink); }
+.donate-btn:hover, .donate-btn:focus-visible { border-color: var(--pink); color: var(--pink); outline: none; }
+.landing-donate { margin: 22px 0 0; }
+.landing-donate .donate-btn { font-size: 13px; padding: 6px 16px; }
+.landing-donate + .fineprint { margin-top: 18px; }
+.controls .donate-ctl { padding: 8px 12px; font-size: 14px; min-width: 44px; justify-content: center; }
+.guide .donate-head { margin-left: 4px; font-size: 13px; }
+.rail-donate {
+  flex: none; display: block; text-align: center; text-decoration: none; margin: 4px 6px 8px; padding: 8px 6px;
+  border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; letter-spacing: 1px;
+}
+.rail-donate:hover, .rail-donate:focus-visible { color: var(--pink); outline: none; }
+@media (max-width: 720px) {
+  .controls { flex-wrap: wrap; justify-content: center; max-width: calc(100vw - 16px); }
+  .controls .donate-ctl { padding: 8px 9px; font-size: 13px; }
+  .guide .donate-head { font-size: 12px; padding: 6px 9px; }
+  .guide .panel-head { gap: 8px; padding: 6px 8px; }
+  .rail-donate { font-size: 11px; padding: 7px 4px; }
+}
+
+/* ---------- Mobile / tablet pass ---------- */
+.g-chan .np { display: none; }
+.goto-ch { display: none; }
+.donate-float { display: none; }
+.details .donate-head { margin-left: auto; }
+.details .donate-head + .close { margin-left: 8px; }
+
+@media (max-width: 1024px), (max-height: 520px) and (pointer: coarse) {
+  :root { --row-h: 64px; --label-w: 200px; --slot-w: 190px; }
+  html, body { overflow-x: hidden; max-width: 100%; }
+  button, a, input { touch-action: manipulation; }
+
+  /* Player: full width, 16:9, pinned to the top while the guide is open */
+  body:has(#guide:not([hidden])) .watch {
+    bottom: auto; height: auto; width: 100%; aspect-ratio: 16 / 9;
+    max-height: 60dvh;
+  }
+  body:has(#guide:not([hidden])) .guide { top: min(56.25vw, 60dvh); }
+  body:has(#guide:not([hidden])) .screen .osd-bottom { padding-bottom: 10px; }
+  body:has(#guide:not([hidden])) .controls { display: none; }
+  body:has(#guide:not([hidden])) .bug { bottom: 6%; }
+
+  /* Donate stays visible on the player */
+  .donate-float {
+    display: inline-flex; position: absolute; z-index: 9;
+    top: max(8px, env(safe-area-inset-top)); right: max(8px, env(safe-area-inset-right));
+    min-height: 36px; padding: 6px 10px; font-size: 12px;
+    background: rgba(13,10,36,.82);
+  }
+  .osd-top { padding-right: 110px; }
+  .chan-entry { top: 52px; }
+
+  /* Controls: always reachable on touch, 44px targets */
+  .controls {
+    opacity: 1; pointer-events: auto; flex-wrap: wrap; justify-content: center;
+    max-width: calc(100vw - 12px); bottom: max(8px, env(safe-area-inset-bottom));
+  }
+  .controls button, .controls .donate-ctl { min-height: 44px; min-width: 44px; padding: 8px 10px; font-size: 13px; }
+  .goto-ch { display: flex; gap: 4px; align-items: stretch; }
+  .goto-ch input {
+    width: 64px; min-height: 44px; font: inherit; font-size: 16px; text-align: center;
+    background: var(--bg); color: var(--amber); border: 1px solid var(--line); border-radius: 8px; padding: 4px;
+  }
+  .goto-ch input:focus { outline: none; border-color: var(--amber); }
+  .goto-ch button { background: var(--panel2); color: var(--text); border: 1px solid var(--line); border-radius: 8px; }
+
+  /* Guide header */
+  .guide .panel-head { gap: 8px; padding: 6px 8px; }
+  .panel-head .donate-head, .guide-nav button, .close { min-height: 44px; }
+  .guide-nav button { min-width: 44px; }
+  .guide .panel-logo { display: none; }
+  .guide .panel-foot { display: none; }
+
+  /* Category rail becomes a horizontal chip bar */
+  .guide-body { flex-direction: column; }
+  .guide-rail {
+    width: 100%; flex-direction: row; align-items: center; min-height: 0;
+    border-right: none; border-bottom: 2px solid var(--line);
+  }
+  .guide-rail .guide-cats, .guide-cats {
+    flex: 1; width: auto; min-width: 0; flex-direction: row; overflow-x: auto; overflow-y: hidden;
+    padding: 6px 8px; gap: 6px; -webkit-overflow-scrolling: touch; scrollbar-width: none;
+  }
+  .guide-cats::-webkit-scrollbar { display: none; }
+  .guide-cats button {
+    flex: none; min-height: 44px; white-space: nowrap; align-items: center;
+    border: 1px solid var(--line); border-radius: 22px; padding: 6px 14px; font-size: 13px;
+  }
+  .guide-cats button.active { box-shadow: inset 0 -3px 0 var(--pink); }
+  .rail-donate {
+    flex: none; margin: 0 8px 0 0; padding: 6px 10px; min-height: 44px; display: flex; align-items: center;
+    border-top: none; border-left: 1px solid var(--line); white-space: nowrap;
+  }
+
+  /* Rows: number, name and now playing, tappable */
+  .g-chan { flex-wrap: wrap; gap: 2px 8px; align-content: center; min-height: 44px; padding: 4px 8px; }
+  .g-chan img { width: 36px; height: 36px; }
+  .g-chan .num { font-size: 17px; min-width: 28px; }
+  .g-chan .nm { font-size: 12px; flex: 1; min-width: 0; }
+  .g-chan .np {
+    display: block; flex-basis: 100%; font-size: 11px; color: var(--muted);
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding-left: 0;
+  }
+  .g-chan .np::before { content: "NOW: "; color: var(--teal); }
+  .g-prog { min-height: 44px; }
+  .landing-channels a { min-height: 44px; }
+  .landing-channels { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+  .details { width: 100%; }
+}
+
+@media (max-width: 430px) {
+  :root { --label-w: 168px; }
+  .g-chan img { display: none; }
+  .controls button, .controls .donate-ctl { padding: 8px 8px; }
+}
+
+/* Landscape phones: put the 16:9 player beside the guide so the guide stays usable */
+@media (orientation: landscape) and (max-height: 520px) {
+  body:has(#guide:not([hidden])) .watch {
+    right: auto; bottom: 0; width: auto; height: 100%; aspect-ratio: 16 / 9; max-height: none;
+  }
+  body:has(#guide:not([hidden])) .guide { top: 0; left: calc(100dvh * 16 / 9); }
+  body:has(#guide:not([hidden])) .donate-float { right: auto; left: max(8px, env(safe-area-inset-left)); }
+  body:has(#guide:not([hidden])) .osd-top { padding-right: 18px; padding-left: 110px; }
+}
+
+/* Channel labels stay pinned while the timeline scrolls, even past the label column width */
+.g-chan { grid-column: 1 / -1; background: transparent; pointer-events: none; padding: 0; border-right: none; overflow: visible; }
+.g-chan.current { background: transparent; box-shadow: none; }
+.g-chan-in {
+  position: sticky; left: 0; width: var(--label-w); height: 100%; pointer-events: auto; cursor: pointer;
+  display: flex; align-items: center; gap: 10px; padding: 6px 10px; overflow: hidden;
+  background: var(--panel); border-right: 2px solid var(--line);
+}
+.g-chan.current .g-chan-in { background: var(--panel2); box-shadow: inset 4px 0 0 var(--pink); }
+
+@media (max-width: 1024px), (max-height: 520px) and (pointer: coarse) {
+  .g-chan-in { flex-wrap: wrap; gap: 2px 8px; align-content: center; padding: 4px 8px; }
+  .controls { width: max-content; }
+  .rail-donate { background: var(--panel); position: relative; z-index: 2; padding-left: 12px; }
+  .guide .panel-head h2 { font-size: 18px; letter-spacing: 2px; white-space: nowrap; }
+  .guide .panel-head h2::before { content: none; }
+}
+@media (max-width: 430px) {
+  .guide .panel-head h2 { font-size: 0; letter-spacing: 0; }
+  .guide .panel-head h2::after { content: "GUIDE"; font-size: 16px; letter-spacing: 2px; }
+  .g-chan-in img { display: none; }
+}
+
+/* Landscape phones/tablets: stack the player above a full-width guide */
+@media (orientation: landscape) and (max-height: 520px) {
+  body:has(#guide:not([hidden])) .watch {
+    right: 0; bottom: auto; width: 100%; height: 46dvh; aspect-ratio: auto; max-height: none;
+  }
+  body:has(#guide:not([hidden])) .guide { top: 46dvh; left: 0; }
+  body:has(#guide:not([hidden])) .donate-float { left: auto; right: max(8px, env(safe-area-inset-right)); }
+  body:has(#guide:not([hidden])) .osd-top { padding-left: 18px; padding-right: 110px; }
+  body:has(#guide:not([hidden])) .osd-bottom { padding-top: 6px; }
+  body:has(#guide:not([hidden])) .osd-next, body:has(#guide:not([hidden])) .osd-meta { display: none; }
+  .guide .panel-head { padding-top: 3px; padding-bottom: 3px; }
+}
+
+/* Small phones: keep the guide close button on screen; the header Donate covers donations */
+@media (max-width: 400px) {
+  .rail-donate { display: none; }
+  .guide .panel-head { gap: 4px; padding-left: 6px; padding-right: 6px; }
+  .guide-nav { gap: 4px; }
+  .guide-nav button { padding: 6px 8px; min-width: 40px; }
+  .guide .donate-head { padding: 6px 8px; font-size: 12px; }
+  .guide .close { margin-left: 0; padding: 6px 9px; }
+}
+@media (max-width: 1024px), (max-height: 520px) and (pointer: coarse) {
+  .rail-donate { box-shadow: -10px 0 10px var(--panel); }
+}
+@media (orientation: landscape) and (max-height: 520px) {
+  .rail-donate { display: none; }
+}
+
+/* Landing: keep the top reachable when the channel list is taller than the screen */
+.landing-inner { margin-top: auto; margin-bottom: auto; }
+.landing-donate { margin: 0 0 22px; }
+.landing-donate + .fineprint, .landing-channels + .fineprint { margin-top: 28px; }
+
+.landing { align-items: flex-start; }
+@media (orientation: landscape) and (max-height: 520px) {
+  body:has(#guide:not([hidden])) .watch { height: 40dvh; }
+  body:has(#guide:not([hidden])) .guide { top: 40dvh; }
+  .guide .panel-head { padding-top: 2px; padding-bottom: 2px; }
+  .guide-rail .guide-cats, .guide-cats { padding-top: 4px; padding-bottom: 4px; }
+}
+
+@media (max-width: 1024px), (max-height: 520px) and (pointer: coarse) {
+  .rail-donate { display: none; }
 }

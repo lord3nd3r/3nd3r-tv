@@ -318,6 +318,7 @@
     const end = guideStart + slots * SLOT;
     const groups = guideCategories();
     const rows = [];
+    let gridRow = 1;
     for (const k of groups) {
       rows.push({ cat: k });
       channels.forEach((ch, ci) => { if (catOf(ch) === k) rows.push({ ch, ci }); });
@@ -329,15 +330,18 @@
     const pps = PX_PER_SEC();
     for (const r of rows) {
       if (r.cat) {
+        gridRow++;
         html += '<div class="g-cat" data-cat="' + esc(r.cat) + '"><span>' + esc(r.cat.toUpperCase()) + "</span></div>";
         continue;
       }
       const ch = r.ch, ci = r.ci;
       const isCur = ci === cur;
-      html += '<div class="g-chan' + (isCur ? " current" : "") + '" data-ch="' + ci + '">' +
+      const np = locate(ch, now).program;
+      gridRow++;
+      html += '<div class="g-chan' + (isCur ? " current" : "") + '" data-ch="' + ci + '" style="grid-row:' + gridRow + '"><div class="g-chan-in">' +
         '<span class="num">' + esc(ch.number) + '</span><img src="' + bugUrl(ch) + '" alt="" onerror="this.src=\'/bugs/default.svg\'">' +
-        '<span class="nm">' + esc(ch.name) + "</span></div>";
-      html += '<div class="g-row' + (isCur ? " current" : "") + '" data-ch="' + ci + '" style="grid-column: 2 / span ' + slots + '">';
+        '<span class="nm">' + esc(ch.name) + '</span><span class="np">' + esc(np.title) + "</span></div></div>";
+      html += '<div class="g-row' + (isCur ? " current" : "") + '" data-ch="' + ci + '" style="grid-row:' + gridRow + ';grid-column: 2 / span ' + slots + '">';
       for (const pos of lineup(ch, guideStart, end)) {
         const a = Math.max(pos.start, guideStart), b = Math.min(pos.end, end);
         const left = (a - guideStart) * pps, width = (b - a) * pps - 3;
@@ -431,6 +435,8 @@
 
   document.addEventListener("keydown", (e) => {
     if (e.ctrlKey || e.metaKey || e.altKey) return;
+    // Keys pressed on a link (e.g. Donate) belong to the link, not channel tuning.
+    if (e.target && e.target.closest && e.target.closest("a[href], input, textarea, select")) return;
     if (!tuned) { e.preventDefault(); startFromLanding(); return; }
     const k = e.key;
     if (/^[0-9]$/.test(k)) { pushDigit(k); return; }
@@ -455,9 +461,20 @@
   });
 
   function toggleFull() {
+    const doc = document;
+    const fsEl = doc.fullscreenElement || doc.webkitFullscreenElement;
+    if (fsEl || video.webkitDisplayingFullscreen) {
+      if (fsEl) (doc.exitFullscreen || doc.webkitExitFullscreen || (() => {})).call(doc);
+      else if (video.webkitExitFullscreen) video.webkitExitFullscreen();
+      return;
+    }
     const el = document.documentElement;
-    if (!document.fullscreenElement) (el.requestFullscreen || el.webkitRequestFullscreen || (() => {})).call(el);
-    else (document.exitFullscreen || document.webkitExitFullscreen || (() => {})).call(document);
+    const req = el.requestFullscreen || el.webkitRequestFullscreen;
+    // iPhone Safari has no element fullscreen; fall back to the video's native player.
+    const iosVideo = () => { if (video.webkitEnterFullscreen) { try { video.webkitEnterFullscreen(); } catch (e) {} } };
+    if (req && (doc.fullscreenEnabled || doc.webkitFullscreenEnabled)) {
+      try { const r = req.call(el); if (r && r.catch) r.catch(iosVideo); } catch (e) { iosVideo(); }
+    } else iosVideo();
   }
 
   $("tuneBtn").addEventListener("click", startFromLanding);
@@ -511,7 +528,29 @@
     if (!el) return;
     tune(+el.dataset.ch);
     closeGuide();
+    revealPlayer();
   });
+
+  function revealPlayer() {
+    try { window.scrollTo(0, 0); } catch (e) {}
+    const w = $("watch");
+    if (w && w.scrollIntoView) { try { w.scrollIntoView({ block: "start" }); } catch (e) { w.scrollIntoView(); } }
+  }
+
+  // On-screen "go to channel" for touch devices.
+  $("gotoForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    const inp = $("gotoInput");
+    const n = parseInt(inp.value.replace(/\D/g, ""), 10);
+    inp.value = "";
+    inp.blur();
+    if (isNaN(n)) return;
+    const i = channels.findIndex((c) => parseInt(c.number, 10) === n);
+    if (i >= 0) { tune(i); revealPlayer(); }
+    else { showOsd(); $("osdNext").textContent = "NO CHANNEL " + n; }
+  });
+  $("gotoForm").addEventListener("click", (e) => e.stopPropagation());
 
   window.addEventListener("popstate", () => {
     const i = channelFromPath();
