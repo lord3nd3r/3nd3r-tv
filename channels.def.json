@@ -48369,6 +48369,3002 @@
     }
    ],
    "category": "Anime"
+  },
+  {
+   "number": 134,
+   "slug": "anime-fushigi-yuugi",
+   "name": "FUSHIGI YUUGI",
+   "blurb": "Fushigi Yuugi, the English dub. All 52 episodes in order.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 600,
+   "max_seconds": 3600,
+   "title_prefix": "Fushigi Yuugi: ",
+   "sources": [
+    {
+     "identifier": "fushigi-yuugi-1995-full-series-english-dub",
+     "titles": {
+      "Fushigi Yuugi Ep 1 Eng DUB.ia.mp4": [
+       [
+        1,
+        1
+       ],
+       "1"
+      ],
+      "Fushigi Yuugi Ep 2 Eng DUB.ia.mp4": [
+       [
+        1,
+        2
+       ],
+       "2"
+      ],
+      "Fushigi Yuugi Ep 3 Eng DUB.ia.mp4": [
+       [
+        1,
+        3
+       ],
+       "3"
+      ],
+      "Fushigi Yuugi Ep 4 Eng DUB.ia.mp4": [
+       [
+        1,
+        4
+       ],
+       "4"
+      ],
+      "Fushigi Yuugi Ep 5 Eng DUB.ia.mp4": [
+       [
+        1,
+        5
+       ],
+       "5"
+      ],
+      "Fushigi Yuugi Ep 6 Eng DUB.ia.mp4": [
+       [
+        1,
+        6
+       ],
+       "6"
+      ],
+      "Fushigi Yuugi Ep 7 Eng DUB.ia.mp4": [
+       [
+        1,
+        7
+       ],
+       "7"
+      ],
+      "Fushigi Yuugi Ep 8 Eng DUB.ia.mp4": [
+       [
+        1,
+        8
+       ],
+       "8"
+      ],
+      "Fushigi Yuugi Ep 9 Eng DUB.ia.mp4": [
+       [
+        1,
+        9
+       ],
+       "9"
+      ],
+      "Fushigi Yuugi Ep 10 Eng DUB.ia.mp4": [
+       [
+        1,
+        10
+       ],
+       "10"
+      ],
+      "Fushigi Yuugi Ep 11 Eng DUB.ia.mp4": [
+       [
+        1,
+        11
+       ],
+       "11"
+      ],
+      "Fushigi Yuugi Ep 12 Eng DUB.ia.mp4": [
+       [
+        1,
+        12
+       ],
+       "12"
+      ],
+      "Fushigi Yuugi Ep 13 Eng DUB.ia.mp4": [
+       [
+        1,
+        13
+       ],
+       "13"
+      ],
+      "Fushigi Yuugi Ep 14 Eng DUB.ia.mp4": [
+       [
+        1,
+        14
+       ],
+       "14"
+      ],
+      "Fushigi Yuugi Ep 15 Eng DUB.ia.mp4": [
+       [
+        1,
+        15
+       ],
+       "15"
+      ],
+      "Fushigi Yuugi Ep 16 Eng DUB.ia.mp4": [
+       [
+        1,
+        16
+       ],
+       "16"
+      ],
+      "Fushigi Yuugi Ep 17 Eng DUB.ia.mp4": [
+       [
+        1,
+        17
+       ],
+       "17"
+      ],
+      "Fushigi Yuugi Ep 18 Eng DUB.ia.mp4": [
+       [
+        1,
+        18
+       ],
+       "18"
+      ],
+      "Fushigi Yuugi Ep 19 Eng DUB.ia.mp4": [
+       [
+        1,
+        19
+       ],
+       "19"
+      ],
+      "Fushigi Yuugi Ep 20 Eng DUB.ia.mp4": [
+       [
+        1,
+        20
+       ],
+       "20"
+      ],
+      "Fushigi Yuugi Ep 21 Eng DUB.ia.mp4": [
+       [
+        1,
+        21
+       ],
+       "21"
+      ],
+      "Fushigi Yuugi Ep 22 Eng DUB.ia.mp4": [
+       [
+        1,
+        22
+       ],
+       "22"
+      ],
+      "Fushigi Yuugi Ep 23 Eng DUB.ia.mp4": [
+       [
+        1,
+        23
+       ],
+       "23"
+      ],
+      "Fushigi Yuugi Ep 24 Eng DUB.ia.mp4": [
+       [
+        1,
+        24
+       ],
+       "24"
+      ],
+      "Fushigi Yuugi Ep 25 Eng DUB.ia.mp4": [
+       [
+        1,
+        25
+       ],
+       "25"
+      ],
+      "Fushigi Yuugi Ep 26 Eng DUB.ia.mp4": [
+       [
+        1,
+        26
+       ],
+       "26"
+      ],
+      "Fushigi Yuugi Ep 27 Eng DUB.ia.mp4": [
+       [
+        1,
+        27
+       ],
+       "27"
+      ],
+      "Fushigi Yuugi Ep 28 Eng DUB.ia.mp4": [
+       [
+        1,
+        28
+       ],
+       "28"
+      ],
+      "Fushigi Yuugi Ep 29 Eng DUB.ia.mp4": [
+       [
+        1,
+        29
+       ],
+       "29"
+      ],
+      "Fushigi Yuugi Ep 30 Eng DUB.ia.mp4": [
+       [
+        1,
+        30
+       ],
+       "30"
+      ],
+      "Fushigi Yuugi Ep 31 Eng DUB.ia.mp4": [
+       [
+        1,
+        31
+       ],
+       "31"
+      ],
+      "Fushigi Yuugi Ep 32 Eng DUB.ia.mp4": [
+       [
+        1,
+        32
+       ],
+       "32"
+      ],
+      "Fushigi Yuugi Ep 33 Eng DUB.ia.mp4": [
+       [
+        1,
+        33
+       ],
+       "33"
+      ],
+      "Fushigi Yuugi Ep 34 Eng DUB.ia.mp4": [
+       [
+        1,
+        34
+       ],
+       "34"
+      ],
+      "Fushigi Yuugi Ep 35 Eng DUB.ia.mp4": [
+       [
+        1,
+        35
+       ],
+       "35"
+      ],
+      "Fushigi Yuugi Ep 36 Eng DUB.ia.mp4": [
+       [
+        1,
+        36
+       ],
+       "36"
+      ],
+      "Fushigi Yuugi Ep 37 Eng DUB.ia.mp4": [
+       [
+        1,
+        37
+       ],
+       "37"
+      ],
+      "Fushigi Yuugi Ep 38 Eng DUB.ia.mp4": [
+       [
+        1,
+        38
+       ],
+       "38"
+      ],
+      "Fushigi Yuugi Ep 39 Eng DUB.ia.mp4": [
+       [
+        1,
+        39
+       ],
+       "39"
+      ],
+      "Fushigi Yuugi Ep 40 Eng DUB.ia.mp4": [
+       [
+        1,
+        40
+       ],
+       "40"
+      ],
+      "Fushigi Yuugi Ep 41 Eng DUB.ia.mp4": [
+       [
+        1,
+        41
+       ],
+       "41"
+      ],
+      "Fushigi Yuugi Ep 42 Eng DUB.ia.mp4": [
+       [
+        1,
+        42
+       ],
+       "42"
+      ],
+      "Fushigi Yuugi Ep 43 Eng DUB.ia.mp4": [
+       [
+        1,
+        43
+       ],
+       "43"
+      ],
+      "Fushigi Yuugi Ep 44 Eng DUB.ia.mp4": [
+       [
+        1,
+        44
+       ],
+       "44"
+      ],
+      "Fushigi Yuugi Ep 45 Eng DUB.ia.mp4": [
+       [
+        1,
+        45
+       ],
+       "45"
+      ],
+      "Fushigi Yuugi Ep 46 Eng DUB.ia.mp4": [
+       [
+        1,
+        46
+       ],
+       "46"
+      ],
+      "Fushigi Yuugi Ep 47 Eng DUB.ia.mp4": [
+       [
+        1,
+        47
+       ],
+       "47"
+      ],
+      "Fushigi Yuugi Ep 48 Eng DUB.ia.mp4": [
+       [
+        1,
+        48
+       ],
+       "48"
+      ],
+      "Fushigi Yuugi Ep 49 Eng DUB.ia.mp4": [
+       [
+        1,
+        49
+       ],
+       "49"
+      ],
+      "Fushigi Yuugi Ep 50 Eng DUB.ia.mp4": [
+       [
+        1,
+        50
+       ],
+       "50"
+      ],
+      "Fushigi Yuugi Ep 51 Eng DUB.ia.mp4": [
+       [
+        1,
+        51
+       ],
+       "51"
+      ],
+      "Fushigi Yuugi Ep 52 Eng DUB.ia.mp4": [
+       [
+        1,
+        52
+       ],
+       "52"
+      ]
+     }
+    }
+   ],
+   "category": "Anime"
+  },
+  {
+   "number": 135,
+   "slug": "anime-gundam-wing",
+   "name": "GUNDAM WING",
+   "blurb": "Mobile Suit Gundam Wing, the English dub. All 49 episodes in order.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 600,
+   "max_seconds": 3600,
+   "title_prefix": "Gundam Wing: ",
+   "sources": [
+    {
+     "identifier": "20240812_20240812_2223",
+     "titles": {
+      "Mobile Suit Gundam Wing/01The Shooting Star She Saw.ia.mp4": [
+       [
+        1,
+        1
+       ],
+       "1 - The Shooting Star She Saw"
+      ],
+      "Mobile Suit Gundam Wing/02The Gundam Deathscythe.ia.mp4": [
+       [
+        1,
+        2
+       ],
+       "2 - The Gundam Deathscythe"
+      ],
+      "Mobile Suit Gundam Wing/03Five Gundams Confirmed.ia.mp4": [
+       [
+        1,
+        3
+       ],
+       "3 - Five Gundams Confirmed"
+      ],
+      "Mobile Suit Gundam Wing/04The Victoria Nightmare.ia.mp4": [
+       [
+        1,
+        4
+       ],
+       "4 - The Victoria Nightmare"
+      ],
+      "Mobile Suit Gundam Wing/05Relena's Secret.ia.mp4": [
+       [
+        1,
+        5
+       ],
+       "5 - Relena's Secret"
+      ],
+      "Mobile Suit Gundam Wing/06Party Night_.ia.mp4": [
+       [
+        1,
+        6
+       ],
+       "6 - Party Night"
+      ],
+      "Mobile Suit Gundam Wing/07Scenario for Bloodshed.ia.mp4": [
+       [
+        1,
+        7
+       ],
+       "7 - Scenario for Bloodshed"
+      ],
+      "Mobile Suit Gundam Wing/08The Treize Assassination.ia.mp4": [
+       [
+        1,
+        8
+       ],
+       "8 - The Treize Assassination"
+      ],
+      "Mobile Suit Gundam Wing/09Portrait of a Ruined Country.ia.mp4": [
+       [
+        1,
+        9
+       ],
+       "9 - Portrait of a Ruined Country"
+      ],
+      "Mobile Suit Gundam Wing/10Heero, Distracted by Defeat.ia.mp4": [
+       [
+        1,
+        10
+       ],
+       "10 - Heero, Distracted by Defeat"
+      ],
+      "Mobile Suit Gundam Wing/11The Whereabouts of Happiness.ia.mp4": [
+       [
+        1,
+        11
+       ],
+       "11 - The Whereabouts of Happiness"
+      ],
+      "Mobile Suit Gundam Wing/12Bewildered Warriors.ia.mp4": [
+       [
+        1,
+        12
+       ],
+       "12 - Bewildered Warriors"
+      ],
+      "Mobile Suit Gundam Wing/13Catherine's Tears.ia.mp4": [
+       [
+        1,
+        13
+       ],
+       "13 - Catherine's Tears"
+      ],
+      "Mobile Suit Gundam Wing/14The Order to Destroy 01.ia.mp4": [
+       [
+        1,
+        14
+       ],
+       "14 - The Order to Destroy 01"
+      ],
+      "Mobile Suit Gundam Wing/15To the Battleground Antarctica.ia.mp4": [
+       [
+        1,
+        15
+       ],
+       "15 - To the Battleground Antarctica"
+      ],
+      "Mobile Suit Gundam Wing/16The Sorrowful Battle.ia.mp4": [
+       [
+        1,
+        16
+       ],
+       "16 - The Sorrowful Battle"
+      ],
+      "Mobile Suit Gundam Wing/17Betrayed by Home, Far Away.ia.mp4": [
+       [
+        1,
+        17
+       ],
+       "17 - Betrayed by Home, Far Away"
+      ],
+      "Mobile Suit Gundam Wing/18Tallgeese Destroyed.ia.mp4": [
+       [
+        1,
+        18
+       ],
+       "18 - Tallgeese Destroyed"
+      ],
+      "Mobile Suit Gundam Wing/19Assault on Barge.ia.mp4": [
+       [
+        1,
+        19
+       ],
+       "19 - Assault on Barge"
+      ],
+      "Mobile Suit Gundam Wing/20The Lunar Base Infiltration.ia.mp4": [
+       [
+        1,
+        20
+       ],
+       "20 - The Lunar Base Infiltration"
+      ],
+      "Mobile Suit Gundam Wing/21Grief Stricken Quatre.ia.mp4": [
+       [
+        1,
+        21
+       ],
+       "21 - Grief Stricken Quatre"
+      ],
+      "Mobile Suit Gundam Wing/22The Fight for Independence.ia.mp4": [
+       [
+        1,
+        22
+       ],
+       "22 - The Fight for Independence"
+      ],
+      "Mobile Suit Gundam Wing/23Duo, the God of Death Once Again.ia.mp4": [
+       [
+        1,
+        23
+       ],
+       "23 - Duo, the God of Death Once Again"
+      ],
+      "Mobile Suit Gundam Wing/24The Gundam They Called Zero.ia.mp4": [
+       [
+        1,
+        24
+       ],
+       "24 - The Gundam They Called Zero"
+      ],
+      "Mobile Suit Gundam Wing/25Quatre VS Heero.ia.mp4": [
+       [
+        1,
+        25
+       ],
+       "25 - Quatre VS Heero"
+      ],
+      "Mobile Suit Gundam Wing/26The Eternal Flame of the Shooting Stars.ia.mp4": [
+       [
+        1,
+        26
+       ],
+       "26 - The Eternal Flame of the Shooting Stars"
+      ],
+      "Mobile Suit Gundam Wing/27The Locus of Victory and Defeat.ia.mp4": [
+       [
+        1,
+        27
+       ],
+       "27 - The Locus of Victory and Defeat"
+      ],
+      "Mobile Suit Gundam Wing/28Passing Destinies.ia.mp4": [
+       [
+        1,
+        28
+       ],
+       "28 - Passing Destinies"
+      ],
+      "Mobile Suit Gundam Wing/29The Heroine of the Battlefield.ia.mp4": [
+       [
+        1,
+        29
+       ],
+       "29 - The Heroine of the Battlefield"
+      ],
+      "Mobile Suit Gundam Wing/30The Reunion with Relena.ia.mp4": [
+       [
+        1,
+        30
+       ],
+       "30 - The Reunion with Relena"
+      ],
+      "Mobile Suit Gundam Wing/31The Glass Kingdom.ia.mp4": [
+       [
+        1,
+        31
+       ],
+       "31 - The Glass Kingdom"
+      ],
+      "Mobile Suit Gundam Wing/32The God of Death Meets Zero.ia.mp4": [
+       [
+        1,
+        32
+       ],
+       "32 - The God of Death Meets Zero"
+      ],
+      "Mobile Suit Gundam Wing/33The Lonely Battlefield.ia.mp4": [
+       [
+        1,
+        33
+       ],
+       "33 - The Lonely Battlefield"
+      ],
+      "Mobile Suit Gundam Wing/34And Its Name is Epyon.ia.mp4": [
+       [
+        1,
+        34
+       ],
+       "34 - And Its Name is Epyon"
+      ],
+      "Mobile Suit Gundam Wing/35The Return of Wufei.ia.mp4": [
+       [
+        1,
+        35
+       ],
+       "35 - The Return of Wufei"
+      ],
+      "Mobile Suit Gundam Wing/36Sanc Kingdom's Collapse.ia.mp4": [
+       [
+        1,
+        36
+       ],
+       "36 - Sanc Kingdom's Collapse"
+      ],
+      "Mobile Suit Gundam Wing/37Zero VS Epyon.ia.mp4": [
+       [
+        1,
+        37
+       ],
+       "37 - Zero VS Epyon"
+      ],
+      "Mobile Suit Gundam Wing/38The Birth of Queen Relena.ia.mp4": [
+       [
+        1,
+        38
+       ],
+       "38 - The Birth of Queen Relena"
+      ],
+      "Mobile Suit Gundam Wing/39Trowa's Return to the Battlefield.ia.mp4": [
+       [
+        1,
+        39
+       ],
+       "39 - Trowa's Return to the Battlefield"
+      ],
+      "Mobile Suit Gundam Wing/40A New Leader.ia.mp4": [
+       [
+        1,
+        40
+       ],
+       "40 - A New Leader"
+      ],
+      "Mobile Suit Gundam Wing/41Crossfire at Barge.ia.mp4": [
+       [
+        1,
+        41
+       ],
+       "41 - Crossfire at Barge"
+      ],
+      "Mobile Suit Gundam Wing/42Battleship Libra.ia.mp4": [
+       [
+        1,
+        42
+       ],
+       "42 - Battleship Libra"
+      ],
+      "Mobile Suit Gundam Wing/43Target.. Earth.ia.mp4": [
+       [
+        1,
+        43
+       ],
+       "43 - Target.. Earth"
+      ],
+      "Mobile Suit Gundam Wing/44Go Forth, Gundam Team.ia.mp4": [
+       [
+        1,
+        44
+       ],
+       "44 - Go Forth, Gundam Team"
+      ],
+      "Mobile Suit Gundam Wing/45Signs of the Final Battle.ia.mp4": [
+       [
+        1,
+        45
+       ],
+       "45 - Signs of the Final Battle"
+      ],
+      "Mobile Suit Gundam Wing/46Milliardo's Decision.ia.mp4": [
+       [
+        1,
+        46
+       ],
+       "46 - Milliardo's Decision"
+      ],
+      "Mobile Suit Gundam Wing/47Collision in Space.ia.mp4": [
+       [
+        1,
+        47
+       ],
+       "47 - Collision in Space"
+      ],
+      "Mobile Suit Gundam Wing/48Takeoff into Confusion.ia.mp4": [
+       [
+        1,
+        48
+       ],
+       "48 - Takeoff into Confusion"
+      ],
+      "Mobile Suit Gundam Wing/49The Final Victor.ia.mp4": [
+       [
+        1,
+        49
+       ],
+       "49 - The Final Victor"
+      ]
+     }
+    }
+   ],
+   "category": "Anime"
+  },
+  {
+   "number": 136,
+   "slug": "anime-astro-boy-2003",
+   "name": "ASTRO BOY (2003)",
+   "blurb": "Astro Boy, the 2003 series in English. All 50 episodes in order.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 600,
+   "max_seconds": 3600,
+   "title_prefix": "Astro Boy (2003): ",
+   "sources": [
+    {
+     "identifier": "ila-astro-boy-2003",
+     "titles": {
+      "[ILA] Astro Boy 2003 - 01.mp4": [
+       [
+        1,
+        1
+       ],
+       "1"
+      ],
+      "[ILA] Astro Boy 2003 - 02.mp4": [
+       [
+        1,
+        2
+       ],
+       "2"
+      ],
+      "[ILA] Astro Boy 2003 - 03.mp4": [
+       [
+        1,
+        3
+       ],
+       "3"
+      ],
+      "[ILA] Astro Boy 2003 - 04.mp4": [
+       [
+        1,
+        4
+       ],
+       "4"
+      ],
+      "[ILA] Astro Boy 2003 - 05.mp4": [
+       [
+        1,
+        5
+       ],
+       "5"
+      ],
+      "[ILA] Astro Boy 2003 - 06.mp4": [
+       [
+        1,
+        6
+       ],
+       "6"
+      ],
+      "[ILA] Astro Boy 2003 - 07.mp4": [
+       [
+        1,
+        7
+       ],
+       "7"
+      ],
+      "[ILA] Astro Boy 2003 - 08.mp4": [
+       [
+        1,
+        8
+       ],
+       "8"
+      ],
+      "[ILA] Astro Boy 2003 - 09.mp4": [
+       [
+        1,
+        9
+       ],
+       "9"
+      ],
+      "[ILA] Astro Boy 2003 - 10.mp4": [
+       [
+        1,
+        10
+       ],
+       "10"
+      ],
+      "[ILA] Astro Boy 2003 - 11.mp4": [
+       [
+        1,
+        11
+       ],
+       "11"
+      ],
+      "[ILA] Astro Boy 2003 - 12.mp4": [
+       [
+        1,
+        12
+       ],
+       "12"
+      ],
+      "[ILA] Astro Boy 2003 - 13.mp4": [
+       [
+        1,
+        13
+       ],
+       "13"
+      ],
+      "[ILA] Astro Boy 2003 - 14.mp4": [
+       [
+        1,
+        14
+       ],
+       "14"
+      ],
+      "[ILA] Astro Boy 2003 - 15.mp4": [
+       [
+        1,
+        15
+       ],
+       "15"
+      ],
+      "[ILA] Astro Boy 2003 - 16.mp4": [
+       [
+        1,
+        16
+       ],
+       "16"
+      ],
+      "[ILA] Astro Boy 2003 - 17.mp4": [
+       [
+        1,
+        17
+       ],
+       "17"
+      ],
+      "[ILA] Astro Boy 2003 - 18.mp4": [
+       [
+        1,
+        18
+       ],
+       "18"
+      ],
+      "[ILA] Astro Boy 2003 - 19.mp4": [
+       [
+        1,
+        19
+       ],
+       "19"
+      ],
+      "[ILA] Astro Boy 2003 - 20.mp4": [
+       [
+        1,
+        20
+       ],
+       "20"
+      ],
+      "[ILA] Astro Boy 2003 - 21.mp4": [
+       [
+        1,
+        21
+       ],
+       "21"
+      ],
+      "[ILA] Astro Boy 2003 - 22.mp4": [
+       [
+        1,
+        22
+       ],
+       "22"
+      ],
+      "[ILA] Astro Boy 2003 - 23.mp4": [
+       [
+        1,
+        23
+       ],
+       "23"
+      ],
+      "[ILA] Astro Boy 2003 - 24.mp4": [
+       [
+        1,
+        24
+       ],
+       "24"
+      ],
+      "[ILA] Astro Boy 2003 - 25.mp4": [
+       [
+        1,
+        25
+       ],
+       "25"
+      ],
+      "[ILA] Astro Boy 2003 - 26.mp4": [
+       [
+        1,
+        26
+       ],
+       "26"
+      ],
+      "[ILA] Astro Boy 2003 - 27.mp4": [
+       [
+        1,
+        27
+       ],
+       "27"
+      ],
+      "[ILA] Astro Boy 2003 - 28.mp4": [
+       [
+        1,
+        28
+       ],
+       "28"
+      ],
+      "[ILA] Astro Boy 2003 - 29.mp4": [
+       [
+        1,
+        29
+       ],
+       "29"
+      ],
+      "[ILA] Astro Boy 2003 - 30.mp4": [
+       [
+        1,
+        30
+       ],
+       "30"
+      ],
+      "[ILA] Astro Boy 2003 - 31.mp4": [
+       [
+        1,
+        31
+       ],
+       "31"
+      ],
+      "[ILA] Astro Boy 2003 - 32.mp4": [
+       [
+        1,
+        32
+       ],
+       "32"
+      ],
+      "[ILA] Astro Boy 2003 - 33.mp4": [
+       [
+        1,
+        33
+       ],
+       "33"
+      ],
+      "[ILA] Astro Boy 2003 - 34.mp4": [
+       [
+        1,
+        34
+       ],
+       "34"
+      ],
+      "[ILA] Astro Boy 2003 - 35.mp4": [
+       [
+        1,
+        35
+       ],
+       "35"
+      ],
+      "[ILA] Astro Boy 2003 - 36.mp4": [
+       [
+        1,
+        36
+       ],
+       "36"
+      ],
+      "[ILA] Astro Boy 2003 - 37.mp4": [
+       [
+        1,
+        37
+       ],
+       "37"
+      ],
+      "[ILA] Astro Boy 2003 - 38.mp4": [
+       [
+        1,
+        38
+       ],
+       "38"
+      ],
+      "[ILA] Astro Boy 2003 - 39.mp4": [
+       [
+        1,
+        39
+       ],
+       "39"
+      ],
+      "[ILA] Astro Boy 2003 - 40.mp4": [
+       [
+        1,
+        40
+       ],
+       "40"
+      ],
+      "[ILA] Astro Boy 2003 - 41.mp4": [
+       [
+        1,
+        41
+       ],
+       "41"
+      ],
+      "[ILA] Astro Boy 2003 - 42.mp4": [
+       [
+        1,
+        42
+       ],
+       "42"
+      ],
+      "[ILA] Astro Boy 2003 - 43.mp4": [
+       [
+        1,
+        43
+       ],
+       "43"
+      ],
+      "[ILA] Astro Boy 2003 - 44.mp4": [
+       [
+        1,
+        44
+       ],
+       "44"
+      ],
+      "[ILA] Astro Boy 2003 - 45.mp4": [
+       [
+        1,
+        45
+       ],
+       "45"
+      ],
+      "[ILA] Astro Boy 2003 - 46.mp4": [
+       [
+        1,
+        46
+       ],
+       "46"
+      ],
+      "[ILA] Astro Boy 2003 - 47.mp4": [
+       [
+        1,
+        47
+       ],
+       "47"
+      ],
+      "[ILA] Astro Boy 2003 - 48.mp4": [
+       [
+        1,
+        48
+       ],
+       "48"
+      ],
+      "[ILA] Astro Boy 2003 - 49.mp4": [
+       [
+        1,
+        49
+       ],
+       "49"
+      ],
+      "[ILA] Astro Boy 2003 - 50.mp4": [
+       [
+        1,
+        50
+       ],
+       "50"
+      ]
+     }
+    }
+   ],
+   "category": "Anime"
+  },
+  {
+   "number": 137,
+   "slug": "anime-gigantor",
+   "name": "THE NEW ADVENTURES OF GIGANTOR",
+   "blurb": "The New Adventures of Gigantor (1980), the English dub. The episodes in order.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 600,
+   "max_seconds": 3600,
+   "title_prefix": "Gigantor: ",
+   "sources": [
+    {
+     "identifier": "the-new-adventures-of-gigantor",
+     "titles": {
+      "The New Adventures of Gigantor 01 - The Plot to Steal the Sun.mp4": [
+       [
+        1,
+        1
+       ],
+       "1 - The Plot to Steal the Sun"
+      ],
+      "The New Adventures of Gigantor 02 - Hands of the Enemy.mp4": [
+       [
+        1,
+        2
+       ],
+       "2 - Hands of the Enemy"
+      ],
+      "The New Adventures of Gigantor 03 - Deadly Doctor Doom.mp4": [
+       [
+        1,
+        3
+       ],
+       "3 - Deadly Doctor Doom"
+      ],
+      "The New Adventures of Gigantor 05 - The Phantom Robot.mp4": [
+       [
+        1,
+        5
+       ],
+       "5 - The Phantom Robot"
+      ],
+      "The New Adventures of Gigantor 06 - Monster of the Deep.mp4": [
+       [
+        1,
+        6
+       ],
+       "6 - Monster of the Deep"
+      ],
+      "The New Adventures of Gigantor 07 - The Crashing Satellite.mp4": [
+       [
+        1,
+        7
+       ],
+       "7 - The Crashing Satellite"
+      ],
+      "The New Adventures of Gigantor 08 - The Dreaded Double Robot.mp4": [
+       [
+        1,
+        8
+       ],
+       "8 - The Dreaded Double Robot"
+      ],
+      "The New Adventures of Gigantor 09 - Menace from Space.mp4": [
+       [
+        1,
+        9
+       ],
+       "9 - Menace from Space"
+      ],
+      "The New Adventures of Gigantor 10 - Bitter Revenge.mp4": [
+       [
+        1,
+        10
+       ],
+       "10 - Bitter Revenge"
+      ],
+      "The New Adventures of Gigantor 11 - The Invisible Enemy.mp4": [
+       [
+        1,
+        11
+       ],
+       "11 - The Invisible Enemy"
+      ],
+      "The New Adventures of Gigantor 12 - The Robot Runners.mp4": [
+       [
+        1,
+        12
+       ],
+       "12 - The Robot Runners"
+      ],
+      "The New Adventures of Gigantor 13 - Will the Real Gigantor Please Stand Up.mp4": [
+       [
+        1,
+        13
+       ],
+       "13 - Will the Real Gigantor Please Stand Up"
+      ],
+      "The New Adventures of Gigantor 14 - The Abominable Iceman.mp4": [
+       [
+        1,
+        14
+       ],
+       "14 - The Abominable Iceman"
+      ],
+      "The New Adventures of Gigantor 15 - The Dragon Master.mp4": [
+       [
+        1,
+        15
+       ],
+       "15 - The Dragon Master"
+      ],
+      "The New Adventures of Gigantor 16 - The Guardian of Evil.mp4": [
+       [
+        1,
+        16
+       ],
+       "16 - The Guardian of Evil"
+      ],
+      "The New Adventures of Gigantor 17 - The Manta Marauders.mp4": [
+       [
+        1,
+        17
+       ],
+       "17 - The Manta Marauders"
+      ],
+      "The New Adventures of Gigantor 18 - The Pirate Submarine.mp4": [
+       [
+        1,
+        18
+       ],
+       "18 - The Pirate Submarine"
+      ],
+      "The New Adventures of Gigantor 19 - The Sting of the Scorpion.mp4": [
+       [
+        1,
+        19
+       ],
+       "19 - The Sting of the Scorpion"
+      ],
+      "The New Adventures of Gigantor 20 - The Fearsome Pharaoh.mp4": [
+       [
+        1,
+        20
+       ],
+       "20 - The Fearsome Pharaoh"
+      ],
+      "The New Adventures of Gigantor 21 - The Shrinking Ray.mp4": [
+       [
+        1,
+        21
+       ],
+       "21 - The Shrinking Ray"
+      ],
+      "The New Adventures of Gigantor 22 - Kid Warriors.mp4": [
+       [
+        1,
+        22
+       ],
+       "22 - Kid Warriors"
+      ],
+      "The New Adventures of Gigantor 23 - Red Devil.mp4": [
+       [
+        1,
+        23
+       ],
+       "23 - Red Devil"
+      ],
+      "The New Adventures of Gigantor 24 - The Fiery Robosaurus.mp4": [
+       [
+        1,
+        24
+       ],
+       "24 - The Fiery Robosaurus"
+      ],
+      "The New Adventures of Gigantor 25 - Invaders from Space.mp4": [
+       [
+        1,
+        25
+       ],
+       "25 - Invaders from Space"
+      ],
+      "The New Adventures of Gigantor 26 - The Master of Space.mp4": [
+       [
+        1,
+        26
+       ],
+       "26 - The Master of Space"
+      ],
+      "The New Adventures of Gigantor 27 - The Great Garkonga.mp4": [
+       [
+        1,
+        27
+       ],
+       "27 - The Great Garkonga"
+      ],
+      "The New Adventures of Gigantor 28 - The Pritheum Plot.mp4": [
+       [
+        1,
+        28
+       ],
+       "28 - The Pritheum Plot"
+      ],
+      "The New Adventures of Gigantor 29 - The Crusader Robot.mp4": [
+       [
+        1,
+        29
+       ],
+       "29 - The Crusader Robot"
+      ],
+      "The New Adventures of Gigantor 30 - The Scheme to Scorch the West.mp4": [
+       [
+        1,
+        30
+       ],
+       "30 - The Scheme to Scorch the West"
+      ],
+      "The New Adventures of Gigantor 31 - The Doomsday Comet.mp4": [
+       [
+        1,
+        31
+       ],
+       "31 - The Doomsday Comet"
+      ],
+      "The New Adventures of Gigantor 33 - The Final Battle.mp4": [
+       [
+        1,
+        33
+       ],
+       "33 - The Final Battle"
+      ],
+      "The New Adventures of Gigantor 36 - Robot on a Rampage.mp4": [
+       [
+        1,
+        36
+       ],
+       "36 - Robot on a Rampage"
+      ],
+      "The New Adventures of Gigantor 38 - The Awesome Alpha-Bot.mp4": [
+       [
+        1,
+        38
+       ],
+       "38 - The Awesome Alpha-Bot"
+      ],
+      "The New Adventures of Gigantor 39 - The Boy from Second Earth.mp4": [
+       [
+        1,
+        39
+       ],
+       "39 - The Boy from Second Earth"
+      ],
+      "The New Adventures of Gigantor 40 - The Black Hole.mp4": [
+       [
+        1,
+        40
+       ],
+       "40 - The Black Hole"
+      ],
+      "The New Adventures of Gigantor 41 - The Queen of Time.mp4": [
+       [
+        1,
+        41
+       ],
+       "41 - The Queen of Time"
+      ],
+      "The New Adventures of Gigantor 42 - The Curse of Dracula.mp4": [
+       [
+        1,
+        42
+       ],
+       "42 - The Curse of Dracula"
+      ],
+      "The New Adventures of Gigantor 43 - Z is for Zombie.mp4": [
+       [
+        1,
+        43
+       ],
+       "43 - Z is for Zombie"
+      ],
+      "The New Adventures of Gigantor 44 - The Ghastly Ghost.mp4": [
+       [
+        1,
+        44
+       ],
+       "44 - The Ghastly Ghost"
+      ],
+      "The New Adventures of Gigantor 45 - Skeemers Demons.mp4": [
+       [
+        1,
+        45
+       ],
+       "45 - Skeemers Demons"
+      ],
+      "The New Adventures of Gigantor 46 - Trapped in the Past.mp4": [
+       [
+        1,
+        46
+       ],
+       "46 - Trapped in the Past"
+      ],
+      "The New Adventures of Gigantor 47 - Gigantor for Sale.mp4": [
+       [
+        1,
+        47
+       ],
+       "47 - Gigantor for Sale"
+      ],
+      "The New Adventures of Gigantor 48 - The Space Fortress.mp4": [
+       [
+        1,
+        48
+       ],
+       "48 - The Space Fortress"
+      ],
+      "The New Adventures of Gigantor 49 - The Friend Turned Enemy.mp4": [
+       [
+        1,
+        49
+       ],
+       "49 - The Friend Turned Enemy"
+      ],
+      "The New Adventures of Gigantor 50 - The Battle to Save the Earth.mp4": [
+       [
+        1,
+        50
+       ],
+       "50 - The Battle to Save the Earth"
+      ],
+      "The New Adventures of Gigantor 51 - The Sun That Never Shines.mp4": [
+       [
+        1,
+        51
+       ],
+       "51 - The Sun That Never Shines"
+      ]
+     }
+    }
+   ],
+   "category": "Anime"
+  },
+  {
+   "number": 138,
+   "slug": "anime-macross",
+   "name": "MACROSS",
+   "blurb": "Macross, the ADV English dub. All 36 episodes in order.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 600,
+   "max_seconds": 3600,
+   "title_prefix": "Macross: ",
+   "sources": [
+    {
+     "identifier": "Macross-ADV-480i",
+     "titles": {
+      "01. Booby Trap.mp4": [
+       [
+        1,
+        1
+       ],
+       "1 - Booby Trap"
+      ],
+      "02. Countdown.mp4": [
+       [
+        1,
+        2
+       ],
+       "2 - Countdown"
+      ],
+      "03. Space Fold.mp4": [
+       [
+        1,
+        3
+       ],
+       "3 - Space Fold"
+      ],
+      "04. Lynn Minmay.mp4": [
+       [
+        1,
+        4
+       ],
+       "4 - Lynn Minmay"
+      ],
+      "05. Transformation.mp4": [
+       [
+        1,
+        5
+       ],
+       "5 - Transformation"
+      ],
+      "06. Daedalus Attack.mp4": [
+       [
+        1,
+        6
+       ],
+       "6 - Daedalus Attack"
+      ],
+      "07. Bye-Bye Mars.mp4": [
+       [
+        1,
+        7
+       ],
+       "7 - Bye-Bye Mars"
+      ],
+      "08. Longest Birthday.mp4": [
+       [
+        1,
+        8
+       ],
+       "8 - Longest Birthday"
+      ],
+      "09. Miss Macross.mp4": [
+       [
+        1,
+        9
+       ],
+       "9 - Miss Macross"
+      ],
+      "10. Blind Game.mp4": [
+       [
+        1,
+        10
+       ],
+       "10 - Blind Game"
+      ],
+      "11. First Contact.mp4": [
+       [
+        1,
+        11
+       ],
+       "11 - First Contact"
+      ],
+      "12. Big Escape.mp4": [
+       [
+        1,
+        12
+       ],
+       "12 - Big Escape"
+      ],
+      "13. Blue Wind.mp4": [
+       [
+        1,
+        13
+       ],
+       "13 - Blue Wind"
+      ],
+      "14. Global's Report.mp4": [
+       [
+        1,
+        14
+       ],
+       "14 - Global's Report"
+      ],
+      "15. Chinatown.mp4": [
+       [
+        1,
+        15
+       ],
+       "15 - Chinatown"
+      ],
+      "16. Kung Fu Dandy.mp4": [
+       [
+        1,
+        16
+       ],
+       "16 - Kung Fu Dandy"
+      ],
+      "17. Phantasm.mp4": [
+       [
+        1,
+        17
+       ],
+       "17 - Phantasm"
+      ],
+      "18. Pineapple Salad.mp4": [
+       [
+        1,
+        18
+       ],
+       "18 - Pineapple Salad"
+      ],
+      "19. Burst Point.mp4": [
+       [
+        1,
+        19
+       ],
+       "19 - Burst Point"
+      ],
+      "20. Paradise Lost.mp4": [
+       [
+        1,
+        20
+       ],
+       "20 - Paradise Lost"
+      ],
+      "21. Micro Cosmos.mp4": [
+       [
+        1,
+        21
+       ],
+       "21 - Micro Cosmos"
+      ],
+      "22. Love Concert.mp4": [
+       [
+        1,
+        22
+       ],
+       "22 - Love Concert"
+      ],
+      "23. Drop Out.mp4": [
+       [
+        1,
+        23
+       ],
+       "23 - Drop Out"
+      ],
+      "24. Goodbye Girl.mp4": [
+       [
+        1,
+        24
+       ],
+       "24 - Goodbye Girl"
+      ],
+      "25. Virgin Road.mp4": [
+       [
+        1,
+        25
+       ],
+       "25 - Virgin Road"
+      ],
+      "26. Messenger.mp4": [
+       [
+        1,
+        26
+       ],
+       "26 - Messenger"
+      ],
+      "27. Love Flows By.mp4": [
+       [
+        1,
+        27
+       ],
+       "27 - Love Flows By"
+      ],
+      "28. My Album.mp4": [
+       [
+        1,
+        28
+       ],
+       "28 - My Album"
+      ],
+      "29. Lonely Song.mp4": [
+       [
+        1,
+        29
+       ],
+       "29 - Lonely Song"
+      ],
+      "30. Viva Maria.mp4": [
+       [
+        1,
+        30
+       ],
+       "30 - Viva Maria"
+      ],
+      "31. Satan's Dolls.mp4": [
+       [
+        1,
+        31
+       ],
+       "31 - Satan's Dolls"
+      ],
+      "32. Broken Heart.mp4": [
+       [
+        1,
+        32
+       ],
+       "32 - Broken Heart"
+      ],
+      "33. Rainy Night.mp4": [
+       [
+        1,
+        33
+       ],
+       "33 - Rainy Night"
+      ],
+      "34. Private Time.mp4": [
+       [
+        1,
+        34
+       ],
+       "34 - Private Time"
+      ],
+      "35. Romanesque.mp4": [
+       [
+        1,
+        35
+       ],
+       "35 - Romanesque"
+      ],
+      "36. Farewell to Tenderness.mp4": [
+       [
+        1,
+        36
+       ],
+       "36 - Farewell to Tenderness"
+      ]
+     }
+    }
+   ],
+   "category": "Anime"
+  },
+  {
+   "number": 139,
+   "slug": "anime-death-note",
+   "name": "DEATH NOTE",
+   "blurb": "Death Note, the English dub. All 37 episodes in order.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 600,
+   "max_seconds": 3600,
+   "title_prefix": "Death Note: ",
+   "sources": [
+    {
+     "identifier": "death-note-complete-2006-2007",
+     "titles": {
+      "E01 - Rebirth.mp4": [
+       [
+        1,
+        1
+       ],
+       "1 - Rebirth"
+      ],
+      "E02 - Confrontation.mp4": [
+       [
+        1,
+        2
+       ],
+       "2 - Confrontation"
+      ],
+      "E03 - Dealings.mp4": [
+       [
+        1,
+        3
+       ],
+       "3 - Dealings"
+      ],
+      "E04 - Pursuit.mp4": [
+       [
+        1,
+        4
+       ],
+       "4 - Pursuit"
+      ],
+      "E05 - Tactics.mp4": [
+       [
+        1,
+        5
+       ],
+       "5 - Tactics"
+      ],
+      "E06 - Unraveling.mp4": [
+       [
+        1,
+        6
+       ],
+       "6 - Unraveling"
+      ],
+      "E07 - Overcast.mp4": [
+       [
+        1,
+        7
+       ],
+       "7 - Overcast"
+      ],
+      "E08 - Glare.mp4": [
+       [
+        1,
+        8
+       ],
+       "8 - Glare"
+      ],
+      "E09 - Encounter.mp4": [
+       [
+        1,
+        9
+       ],
+       "9 - Encounter"
+      ],
+      "E10 - Doubt.mp4": [
+       [
+        1,
+        10
+       ],
+       "10 - Doubt"
+      ],
+      "E11 - Assault.mp4": [
+       [
+        1,
+        11
+       ],
+       "11 - Assault"
+      ],
+      "E12 - Love.mp4": [
+       [
+        1,
+        12
+       ],
+       "12 - Love"
+      ],
+      "E13 - Confession.mp4": [
+       [
+        1,
+        13
+       ],
+       "13 - Confession"
+      ],
+      "E14 - Friend.mp4": [
+       [
+        1,
+        14
+       ],
+       "14 - Friend"
+      ],
+      "E15 - Wager.mp4": [
+       [
+        1,
+        15
+       ],
+       "15 - Wager"
+      ],
+      "E16 - Decision.mp4": [
+       [
+        1,
+        16
+       ],
+       "16 - Decision"
+      ],
+      "E17 - Execution.mp4": [
+       [
+        1,
+        17
+       ],
+       "17 - Execution"
+      ],
+      "E18 - Ally.mp4": [
+       [
+        1,
+        18
+       ],
+       "18 - Ally"
+      ],
+      "E19 - Matsuda.mp4": [
+       [
+        1,
+        19
+       ],
+       "19 - Matsuda"
+      ],
+      "E20 - Makeshift.mp4": [
+       [
+        1,
+        20
+       ],
+       "20 - Makeshift"
+      ],
+      "E21 - Performance.mp4": [
+       [
+        1,
+        21
+       ],
+       "21 - Performance"
+      ],
+      "E22 - Guidance.mp4": [
+       [
+        1,
+        22
+       ],
+       "22 - Guidance"
+      ],
+      "E23 - Frenzy.mp4": [
+       [
+        1,
+        23
+       ],
+       "23 - Frenzy"
+      ],
+      "E24 - Revival.mp4": [
+       [
+        1,
+        24
+       ],
+       "24 - Revival"
+      ],
+      "E25 - Silence.mp4": [
+       [
+        1,
+        25
+       ],
+       "25 - Silence"
+      ],
+      "E26 - Renewal.mp4": [
+       [
+        1,
+        26
+       ],
+       "26 - Renewal"
+      ],
+      "E27 - Abduction.mp4": [
+       [
+        1,
+        27
+       ],
+       "27 - Abduction"
+      ],
+      "E28 - Impatience.mp4": [
+       [
+        1,
+        28
+       ],
+       "28 - Impatience"
+      ],
+      "E29 - Father.mp4": [
+       [
+        1,
+        29
+       ],
+       "29 - Father"
+      ],
+      "E30 - Justice.mp4": [
+       [
+        1,
+        30
+       ],
+       "30 - Justice"
+      ],
+      "E31 - Transfer.mp4": [
+       [
+        1,
+        31
+       ],
+       "31 - Transfer"
+      ],
+      "E32 - Selection.mp4": [
+       [
+        1,
+        32
+       ],
+       "32 - Selection"
+      ],
+      "E33 - Scorn.mp4": [
+       [
+        1,
+        33
+       ],
+       "33 - Scorn"
+      ],
+      "E34 - Vigilance.mp4": [
+       [
+        1,
+        34
+       ],
+       "34 - Vigilance"
+      ],
+      "E35 - Malice.mp4": [
+       [
+        1,
+        35
+       ],
+       "35 - Malice"
+      ],
+      "E36 - 1.28.mp4": [
+       [
+        1,
+        36
+       ],
+       "36 - 1.28"
+      ],
+      "E37 - New World.mp4": [
+       [
+        1,
+        37
+       ],
+       "37 - New World"
+      ]
+     }
+    }
+   ],
+   "category": "Anime"
+  },
+  {
+   "number": 140,
+   "slug": "anime-cowboy-bebop",
+   "name": "COWBOY BEBOP",
+   "blurb": "Cowboy Bebop, the English dub. The sessions in order, then the special Mish-Mash Blues.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 600,
+   "max_seconds": 9000,
+   "title_prefix": "Cowboy Bebop: ",
+   "sources": [
+    {
+     "identifier": "cowboy-bebop-full-series",
+     "titles": {
+      "Cowboy Bebop - S01E01 - Asteroid Blues.mp4": [
+       [
+        1,
+        1
+       ],
+       "1 - Asteroid Blues"
+      ],
+      "Cowboy Bebop - S01E02 - Stray Dog Strut.mp4": [
+       [
+        1,
+        2
+       ],
+       "2 - Stray Dog Strut"
+      ],
+      "Cowboy Bebop - S01E03 - Honky Tonk Women.mp4": [
+       [
+        1,
+        3
+       ],
+       "3 - Honky Tonk Women"
+      ],
+      "Cowboy Bebop - S01E04 - Gateway Shuffle.mp4": [
+       [
+        1,
+        4
+       ],
+       "4 - Gateway Shuffle"
+      ],
+      "Cowboy Bebop - S01E05 - Ballad Of Fallen Angels.mp4": [
+       [
+        1,
+        5
+       ],
+       "5 - Ballad Of Fallen Angels"
+      ],
+      "Cowboy Bebop - S01E06 - Sympathy For The Devil.mp4": [
+       [
+        1,
+        6
+       ],
+       "6 - Sympathy For The Devil"
+      ],
+      "Cowboy Bebop - S01E07 - Heavy Metal Queen.mp4": [
+       [
+        1,
+        7
+       ],
+       "7 - Heavy Metal Queen"
+      ],
+      "Cowboy Bebop - S01E08 - Waltz For Venus.mp4": [
+       [
+        1,
+        8
+       ],
+       "8 - Waltz For Venus"
+      ],
+      "Cowboy Bebop - S01E09 - Jamming With Edward.mp4": [
+       [
+        1,
+        9
+       ],
+       "9 - Jamming With Edward"
+      ],
+      "Cowboy Bebop - S01E10 - Ganymede Elegy.mp4": [
+       [
+        1,
+        10
+       ],
+       "10 - Ganymede Elegy"
+      ],
+      "Cowboy Bebop - S01E11 - Toys In The Attic.mp4": [
+       [
+        1,
+        11
+       ],
+       "11 - Toys In The Attic"
+      ],
+      "Cowboy Bebop - S01E12 - Jupiter Jazz (Part 1).mp4": [
+       [
+        1,
+        12
+       ],
+       "12 - Jupiter Jazz (Part 1)"
+      ],
+      "Cowboy Bebop - S01E13 - Jupiter Jazz (Part 2).mp4": [
+       [
+        1,
+        13
+       ],
+       "13 - Jupiter Jazz (Part 2)"
+      ],
+      "Cowboy Bebop - S01E15 - My Funny Valentine.mp4": [
+       [
+        1,
+        15
+       ],
+       "15 - My Funny Valentine"
+      ],
+      "Cowboy Bebop - S01E16 - Black Dog Serenade.mp4": [
+       [
+        1,
+        16
+       ],
+       "16 - Black Dog Serenade"
+      ],
+      "Cowboy Bebop - S01E18 - Speak Like A Child.mp4": [
+       [
+        1,
+        18
+       ],
+       "18 - Speak Like A Child"
+      ],
+      "Cowboy Bebop - S01E19 - Wild Horses.mp4": [
+       [
+        1,
+        19
+       ],
+       "19 - Wild Horses"
+      ],
+      "Cowboy Bebop - S01E20 - Pierrot Le Fou.mp4": [
+       [
+        1,
+        20
+       ],
+       "20 - Pierrot Le Fou"
+      ],
+      "Cowboy Bebop - S01E21 - Boogie-Woogie Feng-Shui.mp4": [
+       [
+        1,
+        21
+       ],
+       "21 - Boogie-Woogie Feng-Shui"
+      ],
+      "Cowboy Bebop - S01E23 - Brain Scratch.mp4": [
+       [
+        1,
+        23
+       ],
+       "23 - Brain Scratch"
+      ],
+      "Cowboy Bebop - S01E24 - Hard Luck Woman.mp4": [
+       [
+        1,
+        24
+       ],
+       "24 - Hard Luck Woman"
+      ],
+      "Cowboy Bebop - S01E25 - The Real Folk Blues (Part 1).mp4": [
+       [
+        1,
+        25
+       ],
+       "25 - The Real Folk Blues (Part 1)"
+      ],
+      "Cowboy Bebop - S00E01 - Mish-Mash Blues.mp4": [
+       [
+        9,
+        1
+       ],
+       "Special: Mish-Mash Blues"
+      ]
+     }
+    }
+   ],
+   "category": "Anime"
+  },
+  {
+   "number": 141,
+   "slug": "anime-saint-seiya",
+   "name": "SAINT SEIYA",
+   "blurb": "Saint Seiya, the ADV English dub. Episodes 1-60 in order.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 600,
+   "max_seconds": 3600,
+   "title_prefix": "Saint Seiya: ",
+   "sources": [
+    {
+     "identifier": "saint-seiya-adv-dub",
+     "titles": {
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 1 English Dubbed Online - Saint Se.mp4": [
+       [
+        1,
+        1
+       ],
+       "1"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 10 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        10
+       ],
+       "10"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 11 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        11
+       ],
+       "11"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 12 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        12
+       ],
+       "12"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 13 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        13
+       ],
+       "13"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 14 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        14
+       ],
+       "14"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 15 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        15
+       ],
+       "15"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 16 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        16
+       ],
+       "16"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 17 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        17
+       ],
+       "17"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 18 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        18
+       ],
+       "18"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 19 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        19
+       ],
+       "19"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 2 English Dubbed Online - Saint Se.mp4": [
+       [
+        1,
+        2
+       ],
+       "2"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 20 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        20
+       ],
+       "20"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 21 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        21
+       ],
+       "21"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 22 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        22
+       ],
+       "22"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 23 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        23
+       ],
+       "23"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 24 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        24
+       ],
+       "24"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 25 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        25
+       ],
+       "25"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 26 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        26
+       ],
+       "26"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 27 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        27
+       ],
+       "27"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 28 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        28
+       ],
+       "28"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 29 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        29
+       ],
+       "29"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 3 English Dubbed Online - Saint Se.mp4": [
+       [
+        1,
+        3
+       ],
+       "3"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 30 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        30
+       ],
+       "30"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 31 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        31
+       ],
+       "31"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 32 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        32
+       ],
+       "32"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 33 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        33
+       ],
+       "33"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 34 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        34
+       ],
+       "34"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 35 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        35
+       ],
+       "35"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 36 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        36
+       ],
+       "36"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 37 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        37
+       ],
+       "37"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 38 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        38
+       ],
+       "38"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 39 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        39
+       ],
+       "39"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 4 English Dubbed Online - Saint Se.mp4": [
+       [
+        1,
+        4
+       ],
+       "4"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 40 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        40
+       ],
+       "40"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 41 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        41
+       ],
+       "41"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 42 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        42
+       ],
+       "42"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 43 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        43
+       ],
+       "43"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 44 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        44
+       ],
+       "44"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 45 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        45
+       ],
+       "45"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 46 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        46
+       ],
+       "46"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 47 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        47
+       ],
+       "47"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 48 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        48
+       ],
+       "48"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 49 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        49
+       ],
+       "49"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 5 English Dubbed Online - Saint Se.mp4": [
+       [
+        1,
+        5
+       ],
+       "5"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 50 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        50
+       ],
+       "50"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 51 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        51
+       ],
+       "51"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 52 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        52
+       ],
+       "52"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 53 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        53
+       ],
+       "53"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 54 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        54
+       ],
+       "54"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 55 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        55
+       ],
+       "55"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 56 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        56
+       ],
+       "56"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 57 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        57
+       ],
+       "57"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 58 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        58
+       ],
+       "58"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 59 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        59
+       ],
+       "59"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 6 English Dubbed Online - Saint Se.mp4": [
+       [
+        1,
+        6
+       ],
+       "6"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 60 English Dubbed Online - Saint S.mp4": [
+       [
+        1,
+        60
+       ],
+       "60"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 7 English Dubbed Online - Saint Se.mp4": [
+       [
+        1,
+        7
+       ],
+       "7"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 8 English Dubbed Online - Saint Se.mp4": [
+       [
+        1,
+        8
+       ],
+       "8"
+      ],
+      "Saint Seiya ADV Films Dub/Saint Seiya Episode 9 English Dubbed Online - Saint Se.mp4": [
+       [
+        1,
+        9
+       ],
+       "9"
+      ]
+     }
+    }
+   ],
+   "category": "Anime"
+  },
+  {
+   "number": 142,
+   "slug": "anime-gundam-seed",
+   "name": "GUNDAM SEED",
+   "blurb": "Mobile Suit Gundam SEED, the Ocean English dub. All 48 episodes in order.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 600,
+   "max_seconds": 3600,
+   "title_prefix": "Gundam SEED: ",
+   "sources": [
+    {
+     "identifier": "mobile-suit-gundam-seed-ocean-dub",
+     "titles": {
+      "Mobile Suit Gundam SEED Phase 01 - False Peace (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        1
+       ],
+       "1 - False Peace"
+      ],
+      "Mobile Suit Gundam SEED Phase 02 - Its Name is Gundam (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        2
+       ],
+       "2 - Its Name is Gundam"
+      ],
+      "Mobile Suit Gundam SEED Phase 03 - Collapsing Land (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        3
+       ],
+       "3 - Collapsing Land"
+      ],
+      "Mobile Suit Gundam SEED Phase 04 - Silent Run (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        4
+       ],
+       "4 - Silent Run"
+      ],
+      "Mobile Suit Gundam SEED Phase 05 - Phase Shift Down (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        5
+       ],
+       "5 - Phase Shift Down"
+      ],
+      "Mobile Suit Gundam SEED Phase 06 - The Vanishing Gundam (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        6
+       ],
+       "6 - The Vanishing Gundam"
+      ],
+      "Mobile Suit Gundam SEED Phase 07 - The Scar of Space (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        7
+       ],
+       "7 - The Scar of Space"
+      ],
+      "Mobile Suit Gundam SEED Phase 08 - Songstress of the Enemy Forces (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        8
+       ],
+       "8 - Songstress of the Enemy Forces"
+      ],
+      "Mobile Suit Gundam SEED Phase 09 - The Fading Light (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        9
+       ],
+       "9 - The Fading Light"
+      ],
+      "Mobile Suit Gundam SEED Phase 10 - Crossroads (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        10
+       ],
+       "10 - Crossroads"
+      ],
+      "Mobile Suit Gundam SEED Phase 11 - The Awakening Sword (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        11
+       ],
+       "11 - The Awakening Sword"
+      ],
+      "Mobile Suit Gundam SEED Phase 12 - Flay's Decision (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        12
+       ],
+       "12 - Flay's Decision"
+      ],
+      "Mobile Suit Gundam SEED Phase 13 - Stars Falling in Space (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        13
+       ],
+       "13 - Stars Falling in Space"
+      ],
+      "Mobile Suit Gundam SEED Phase 14 - Respective Solitudes (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        14
+       ],
+       "14 - Respective Solitudes"
+      ],
+      "Mobile Suit Gundam SEED Phase 15 - Burning Sandstorm (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        15
+       ],
+       "15 - Burning Sandstorm"
+      ],
+      "Mobile Suit Gundam SEED Phase 16 - Cagalli Returns (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        16
+       ],
+       "16 - Cagalli Returns"
+      ],
+      "Mobile Suit Gundam SEED Phase 17 - Payback (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        17
+       ],
+       "17 - Payback"
+      ],
+      "Mobile Suit Gundam SEED Phase 18 - Fangs of the Enemy (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        18
+       ],
+       "18 - Fangs of the Enemy"
+      ],
+      "Mobile Suit Gundam SEED Phase 19 - On a Calm Day  (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        19
+       ],
+       "19 - On a Calm Day"
+      ],
+      "Mobile Suit Gundam SEED Phase 20 - Beyond the Clouds of Sand (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        20
+       ],
+       "20 - Beyond the Clouds of Sand"
+      ],
+      "Mobile Suit Gundam SEED Phase 21 - The Sea Dyed Red (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        21
+       ],
+       "21 - The Sea Dyed Red"
+      ],
+      "Mobile Suit Gundam SEED Phase 22 - Fateful Encounter (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        22
+       ],
+       "22 - Fateful Encounter"
+      ],
+      "Mobile Suit Gundam SEED Phase 23 - War For Two (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        23
+       ],
+       "23 - War For Two"
+      ],
+      "Mobile Suit Gundam SEED Phase 24 - Land of Peace (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        24
+       ],
+       "24 - Land of Peace"
+      ],
+      "Mobile Suit Gundam SEED Phase 25 - Endless Rondo (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        25
+       ],
+       "25 - Endless Rondo"
+      ],
+      "Mobile Suit Gundam SEED Phase 26 - Kira (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        26
+       ],
+       "26 - Kira"
+      ],
+      "Mobile Suit Gundam SEED Phase 27 - Turning Point (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        27
+       ],
+       "27 - Turning Point"
+      ],
+      "Mobile Suit Gundam SEED Phase 28 - Flashing Blades (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        28
+       ],
+       "28 - Flashing Blades"
+      ],
+      "Mobile Suit Gundam SEED Phase 29 - Grieving Skies (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        29
+       ],
+       "29 - Grieving Skies"
+      ],
+      "Mobile Suit Gundam SEED Phase 30 - In the Promised Land (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        30
+       ],
+       "30 - In the Promised Land"
+      ],
+      "Mobile Suit Gundam SEED Phase 31 - Gathering Darkness (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        31
+       ],
+       "31 - Gathering Darkness"
+      ],
+      "Mobile Suit Gundam SEED Phase 32 - Seen and Unseen (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        32
+       ],
+       "32 - Seen and Unseen"
+      ],
+      "Mobile Suit Gundam SEED Phase 33 - The Descending Sword (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        33
+       ],
+       "33 - The Descending Sword"
+      ],
+      "Mobile Suit Gundam SEED Phase 34 - In the Name of Justice (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        34
+       ],
+       "34 - In the Name of Justice"
+      ],
+      "Mobile Suit Gundam SEED Phase 35 - Divine Thunder (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        35
+       ],
+       "35 - Divine Thunder"
+      ],
+      "Mobile Suit Gundam SEED Phase 36 - Decisive Fire (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        36
+       ],
+       "36 - Decisive Fire"
+      ],
+      "Mobile Suit Gundam SEED Phase 37 - Athrun (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        37
+       ],
+       "37 - Athrun"
+      ],
+      "Mobile Suit Gundam SEED Phase 38 - Into the Dawn Skies (1920x1080 H264 AC3) v3.mp4": [
+       [
+        1,
+        38
+       ],
+       "38 - Into the Dawn Skies"
+      ],
+      "Mobile Suit Gundam SEED Phase 39 - Trembling World (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        39
+       ],
+       "39 - Trembling World"
+      ],
+      "Mobile Suit Gundam SEED Phase 40 - Lacus Strikes (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        40
+       ],
+       "40 - Lacus Strikes"
+      ],
+      "Mobile Suit Gundam SEED Phase 41 - What Stands in the Way (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        41
+       ],
+       "41 - What Stands in the Way"
+      ],
+      "Mobile Suit Gundam SEED Phase 42 - Spiral of Encounters (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        42
+       ],
+       "42 - Spiral of Encounters"
+      ],
+      "Mobile Suit Gundam SEED Phase 43 - The Opening Door (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        43
+       ],
+       "43 - The Opening Door"
+      ],
+      "Mobile Suit Gundam SEED Phase 44 - A Place for the Soul (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        44
+       ],
+       "44 - A Place for the Soul"
+      ],
+      "Mobile Suit Gundam SEED Phase 45 - The Nightmare Reborn (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        45
+       ],
+       "45 - The Nightmare Reborn"
+      ],
+      "Mobile Suit Gundam SEED Phase 46 - Day of Wrath (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        46
+       ],
+       "46 - Day of Wrath"
+      ],
+      "Mobile Suit Gundam SEED Phase 47 - The Final Light (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        47
+       ],
+       "47 - The Final Light"
+      ],
+      "Mobile Suit Gundam SEED Phase 48 - To an Endless Future (1920x1080 H264 AC3).mp4": [
+       [
+        1,
+        48
+       ],
+       "48 - To an Endless Future"
+      ]
+     }
+    }
+   ],
+   "category": "Anime"
   }
  ]
 }
