@@ -12888,6 +12888,129 @@
      }
     }
    ]
+  },
+  {
+   "number": 56,
+   "slug": "star-trek-movies",
+   "name": "STAR TREK MOVIES",
+   "blurb": "The Star Trek movies in release order, from The Motion Picture (1979) through Star Trek Beyond (2016).",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 3000,
+   "max_seconds": 12000,
+   "sources": [
+    {
+     "identifier": "star-trek-x-nemesis-2002",
+     "file_regex": "\\.ia\\.mp4$",
+     "titles": {
+      "Star Trek movies/Star Trek - The Motion Picture (1979).ia.mp4": [
+       [
+        1,
+        1
+       ],
+       "Star Trek: The Motion Picture (1979)"
+      ],
+      "Star Trek movies/Star Trek II - The Wrath of Khan (1982).ia.mp4": [
+       [
+        2,
+        1
+       ],
+       "Star Trek II: The Wrath of Khan (1982)"
+      ],
+      "Star Trek movies/Star Trek III - The Search For Spock (1984).ia.mp4": [
+       [
+        3,
+        1
+       ],
+       "Star Trek III: The Search for Spock (1984)"
+      ],
+      "Star Trek movies/Star Trek IV - The Voyage Home (1986).ia.mp4": [
+       [
+        4,
+        1
+       ],
+       "Star Trek IV: The Voyage Home (1986)"
+      ],
+      "Star Trek movies/Star Trek V - The Final Frontier (1989).ia.mp4": [
+       [
+        5,
+        1
+       ],
+       "Star Trek V: The Final Frontier (1989)"
+      ],
+      "Star Trek movies/Star Trek VI - The Undiscovered Country (1991).ia.mp4": [
+       [
+        6,
+        1
+       ],
+       "Star Trek VI: The Undiscovered Country (1991)"
+      ],
+      "Star Trek movies/Star Trek - Generations (1994).ia.mp4": [
+       [
+        7,
+        1
+       ],
+       "Star Trek Generations (1994)"
+      ],
+      "Star Trek movies/Star Trek VIII - First Contact (1996).ia.mp4": [
+       [
+        8,
+        1
+       ],
+       "Star Trek: First Contact (1996)"
+      ],
+      "Star Trek movies/Star Trek - Insurrection (1998).ia.mp4": [
+       [
+        9,
+        1
+       ],
+       "Star Trek: Insurrection (1998)"
+      ],
+      "Star Trek movies/Star Trek X - Nemesis (2002).ia.mp4": [
+       [
+        10,
+        1
+       ],
+       "Star Trek: Nemesis (2002)"
+      ],
+      "Star Trek movies/Star Trek (2009).ia.mp4": [
+       [
+        11,
+        1
+       ],
+       "Star Trek (2009)"
+      ],
+      "Star Trek movies/Star Trek - Into Darkness (2013).ia.mp4": [
+       [
+        12,
+        1
+       ],
+       "Star Trek Into Darkness (2013)"
+      ]
+     }
+    },
+    {
+     "identifier": "sijjhub-media-7634278287-1794776696",
+     "titles": {
+      "Star_Trek_Beyond_2016_720p_7634278287.ia.mp4": [
+       [
+        13,
+        1
+       ],
+       "Star Trek Beyond (2016)"
+      ],
+      "Star_Trek_Beyond_2016_720p_7634278287.mp4": [
+       [
+        13,
+        1
+       ],
+       "Star Trek Beyond (2016)"
+      ]
+     }
+    }
+   ]
   }
  ]
 }
