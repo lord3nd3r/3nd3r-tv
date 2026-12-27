@@ -8,6 +8,7 @@ const crypto = require("node:crypto");
 const { DatabaseSync } = require("node:sqlite");
 const { WebSocketServer } = require("ws");
 const { IrcRelay } = require("./irc-relay");
+const { getProviderConfig, listConfiguredProviders, buildAuthorizeUrl, exchangeCodeForProfile } = require("./oauth");
 
 const PORT = parseInt(process.env.PORT || "8790", 10);
 const HOST = process.env.HOST || "127.0.0.1";
@@ -57,6 +58,33 @@ db.exec(`
     expires_at INTEGER
   );
   CREATE INDEX IF NOT EXISTS idx_bans_kv ON chat_bans(kind, value);
+
+  CREATE TABLE IF NOT EXISTS users (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    provider TEXT NOT NULL,
+    provider_id TEXT NOT NULL,
+    nick TEXT NOT NULL,
+    nick_lower TEXT NOT NULL UNIQUE,
+    avatar_url TEXT NOT NULL DEFAULT '',
+    created_at INTEGER NOT NULL,
+    updated_at INTEGER NOT NULL,
+    UNIQUE(provider, provider_id)
+  );
+
+  CREATE TABLE IF NOT EXISTS sessions (
+    token_hash TEXT PRIMARY KEY,
+    user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    created_at INTEGER NOT NULL,
+    expires_at INTEGER NOT NULL
+  );
+  CREATE INDEX IF NOT EXISTS idx_sessions_exp ON sessions(expires_at);
+
+  CREATE TABLE IF NOT EXISTS user_favorites (
+    user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    channel TEXT NOT NULL,
+    created_at INTEGER NOT NULL,
+    PRIMARY KEY (user_id, channel)
+  );
 `);
 
 const stmtGetCounts = db.prepare("SELECT emoji, count FROM reaction_counts WHERE channel = ?");
@@ -70,7 +98,7 @@ const stmtInsertChat = db.prepare(`
   VALUES (?, ?, ?, ?, ?, ?, ?, 0)
 `);
 const stmtRecentChat = db.prepare(`
-  SELECT id, channel, nick, source, text, created_at
+  SELECT id, channel, nick, user_id, source, text, created_at
   FROM chat_messages
   WHERE channel = ? AND deleted = 0
   ORDER BY id DESC
@@ -105,6 +133,107 @@ const stmtListBans = db.prepare(`
 `);
 const stmtDeleteBanById = db.prepare("DELETE FROM chat_bans WHERE id = ?");
 const stmtDeleteBanByKV = db.prepare("DELETE FROM chat_bans WHERE kind = ? AND value = ?");
+
+// User, session & favorites statements
+const stmtFindUserByProvider = db.prepare("SELECT id, provider, provider_id, nick, avatar_url FROM users WHERE provider = ? AND provider_id = ?");
+const stmtFindUserByNick = db.prepare("SELECT id, nick FROM users WHERE nick_lower = ?");
+const stmtInsertUser = db.prepare(`
+  INSERT INTO users (provider, provider_id, nick, nick_lower, avatar_url, created_at, updated_at)
+  VALUES (?, ?, ?, ?, ?, ?, ?)
+`);
+const stmtUpdateUserAvatar = db.prepare("UPDATE users SET avatar_url = ?, updated_at = ? WHERE id = ?");
+const stmtUpdateUserNick = db.prepare("UPDATE users SET nick = ?, nick_lower = ?, updated_at = ? WHERE id = ?");
+const stmtInsertSession = db.prepare("INSERT INTO sessions (token_hash, user_id, created_at, expires_at) VALUES (?, ?, ?, ?)");
+const stmtFindSession = db.prepare(`
+  SELECT s.token_hash, s.expires_at, u.id AS user_id, u.provider, u.nick, u.avatar_url
+  FROM sessions s JOIN users u ON u.id = s.user_id
+  WHERE s.token_hash = ? AND s.expires_at > ?
+`);
+const stmtDeleteSession = db.prepare("DELETE FROM sessions WHERE token_hash = ?");
+const stmtPruneSessions = db.prepare("DELETE FROM sessions WHERE expires_at <= ?");
+const stmtGetUserFavs = db.prepare("SELECT channel FROM user_favorites WHERE user_id = ? ORDER BY created_at ASC");
+const stmtClearUserFavs = db.prepare("DELETE FROM user_favorites WHERE user_id = ?");
+const stmtInsertUserFav = db.prepare("INSERT OR IGNORE INTO user_favorites (user_id, channel, created_at) VALUES (?, ?, ?)");
+
+const SESSION_TTL_MS = 30 * 24 * 3600 * 1000;
+const oauthStates = new Map();
+setInterval(() => {
+  const now = Date.now();
+  for (const [k, v] of oauthStates) if (v.exp <= now) oauthStates.delete(k);
+  try { stmtPruneSessions.run(now); } catch {}
+}, 300_000).unref();
+
+function parseCookies(req) {
+  const out = {};
+  const hdr = req.headers.cookie;
+  if (!hdr) return out;
+  for (const part of hdr.split(";")) {
+    const eq = part.indexOf("=");
+    if (eq < 0) continue;
+    const k = part.slice(0, eq).trim();
+    const v = part.slice(eq + 1).trim();
+    if (k) out[k] = decodeURIComponent(v);
+  }
+  return out;
+}
+
+function hashToken(raw) {
+  return crypto.createHash("sha256").update(raw).digest("hex");
+}
+
+function getSessionUser(req) {
+  const cookies = parseCookies(req);
+  const raw = cookies.tv3_sid;
+  if (!raw || raw.length < 32) return null;
+  const row = stmtFindSession.get(hashToken(raw), Date.now());
+  if (!row) return null;
+  return { id: row.user_id, provider: row.provider, nick: row.nick, avatarUrl: row.avatar_url || "", tokenHash: row.token_hash };
+}
+
+function createSessionCookie(userId, secure) {
+  const raw = crypto.randomBytes(32).toString("base64url");
+  const now = Date.now();
+  stmtInsertSession.run(hashToken(raw), userId, now, now + SESSION_TTL_MS);
+  const parts = [
+    "tv3_sid=" + encodeURIComponent(raw),
+    "Path=/",
+    "HttpOnly",
+    "SameSite=Lax",
+    "Max-Age=" + Math.floor(SESSION_TTL_MS / 1000),
+  ];
+  if (secure) parts.push("Secure");
+  return parts.join("; ");
+}
+
+function clearSessionCookie(secure) {
+  const parts = ["tv3_sid=", "Path=/", "HttpOnly", "SameSite=Lax", "Max-Age=0"];
+  if (secure) parts.push("Secure");
+  return parts.join("; ");
+}
+
+function pickUniqueNick(suggested) {
+  const base = (sanitizeNick(suggested) || "viewer").slice(0, 16);
+  if (!stmtFindUserByNick.get(base.toLowerCase())) return base;
+  for (let i = 2; i < 1000; i++) {
+    const cand = (base.slice(0, 16) + i).slice(0, 20);
+    if (!stmtFindUserByNick.get(cand.toLowerCase())) return cand;
+  }
+  return "user_" + crypto.randomBytes(3).toString("hex");
+}
+
+function upsertOAuthUser(provider, profile) {
+  const now = Date.now();
+  const existing = stmtFindUserByProvider.get(provider, profile.providerId);
+  if (existing) {
+    if (profile.avatarUrl && profile.avatarUrl !== existing.avatar_url) {
+      stmtUpdateUserAvatar.run(profile.avatarUrl, now, existing.id);
+    }
+    return { id: existing.id, provider, nick: existing.nick, avatarUrl: profile.avatarUrl || existing.avatar_url };
+  }
+  const nick = pickUniqueNick(profile.suggestedNick);
+  const info = stmtInsertUser.run(provider, profile.providerId, nick, nick.toLowerCase(), profile.avatarUrl || "", now, now);
+  return { id: Number(info.lastInsertRowid), provider, nick, avatarUrl: profile.avatarUrl || "" };
+}
 
 // Load valid channel slugs + numbers
 let validChannels = new Map(); // slug -> { slug, number, name }
@@ -155,6 +284,7 @@ function getRecentChat(channel, limit = CHAT_HISTORY_LIMIT) {
     id: r.id,
     channel: r.channel,
     nick: r.nick,
+    verified: !!r.user_id,
     source: r.source,
     text: r.text,
     createdAt: r.created_at,
@@ -396,11 +526,112 @@ const server = http.createServer(async (req, res) => {
     if (req.method === "GET" && p === "/api/health") {
       return sendJson(res, 200, {
         ok: true,
-        phase: 2,
+        phase: 3,
+        oauthProviders: listConfiguredProviders().map((x) => x.id),
         uptime: Math.floor(process.uptime()),
         channels: validChannels.size,
         ircRelayEnabled: ircRelay.enabled,
       });
+    }
+
+    // ---------- Phase 3: Optional OAuth & account sync ----------
+    const isSecure = req.headers["x-forwarded-proto"] === "https" || (process.env.PUBLIC_ORIGIN || "").startsWith("https://");
+
+    if (req.method === "GET" && p === "/api/me") {
+      const user = getSessionUser(req);
+      const favorites = user ? stmtGetUserFavs.all(user.id).map((r) => r.channel) : [];
+      return sendJson(res, 200, {
+        providers: listConfiguredProviders(),
+        user: user ? { id: user.id, provider: user.provider, nick: user.nick, avatarUrl: user.avatarUrl } : null,
+        favorites,
+      });
+    }
+
+    if (req.method === "PUT" && p === "/api/me/favorites") {
+      const user = getSessionUser(req);
+      if (!user) return sendJson(res, 401, { error: "Sign in required" });
+      let body;
+      try { body = await readJsonBody(req, 16384); } catch (err) { return sendJson(res, 400, { error: err.message }); }
+      const list = Array.isArray(body.favorites) ? body.favorites : [];
+      const clean = [];
+      const seen = new Set();
+      for (const s of list) {
+        const slug = typeof s === "string" ? s.trim().toLowerCase() : "";
+        if (isValidChannel(slug) && !seen.has(slug)) { seen.add(slug); clean.push(slug); }
+      }
+      const now = Date.now();
+      stmtClearUserFavs.run(user.id);
+      for (const slug of clean) stmtInsertUserFav.run(user.id, slug, now);
+      return sendJson(res, 200, { ok: true, favorites: clean });
+    }
+
+    if (req.method === "POST" && p === "/api/me/nick") {
+      const user = getSessionUser(req);
+      if (!user) return sendJson(res, 401, { error: "Sign in required" });
+      let body;
+      try { body = await readJsonBody(req, 2048); } catch (err) { return sendJson(res, 400, { error: err.message }); }
+      const nick = sanitizeNick(body.nick);
+      if (!nick) return sendJson(res, 400, { error: "Nick must be 2-20 letters, numbers, _ or -." });
+      const taken = stmtFindUserByNick.get(nick.toLowerCase());
+      if (taken && taken.id !== user.id) return sendJson(res, 409, { error: "That nick is already reserved." });
+      stmtUpdateUserNick.run(nick, nick.toLowerCase(), Date.now(), user.id);
+      return sendJson(res, 200, { ok: true, nick });
+    }
+
+    if (req.method === "POST" && p === "/api/auth/logout") {
+      const user = getSessionUser(req);
+      if (user) stmtDeleteSession.run(user.tokenHash);
+      res.writeHead(200, {
+        "Content-Type": "application/json; charset=utf-8",
+        "Set-Cookie": clearSessionCookie(isSecure),
+        "Cache-Control": "no-store",
+      });
+      res.end(JSON.stringify({ ok: true }));
+      return;
+    }
+
+    const authStartMatch = req.method === "GET" && /^\/api\/auth\/(github|discord|google)$/.exec(p);
+    if (authStartMatch) {
+      const cfg = getProviderConfig(authStartMatch[1]);
+      if (!cfg) return sendJson(res, 404, { error: "Provider not configured" });
+      const ret = url.searchParams.get("returnTo") || "/";
+      const safeReturn = /^\/[a-zA-Z0-9_\/-]*$/.test(ret) ? ret : "/";
+      const state = crypto.randomBytes(24).toString("base64url");
+      oauthStates.set(state, { provider: cfg.name, returnTo: safeReturn, exp: Date.now() + 600_000 });
+      const stateCookie = ["tv3_ost=" + encodeURIComponent(state), "Path=/api/auth/", "HttpOnly", "SameSite=Lax", "Max-Age=600", ...(isSecure ? ["Secure"] : [])].join("; ");
+      res.writeHead(302, { Location: buildAuthorizeUrl(cfg, state), "Set-Cookie": stateCookie, "Cache-Control": "no-store" });
+      res.end();
+      return;
+    }
+
+    const authCbMatch = req.method === "GET" && /^\/api\/auth\/(github|discord|google)\/callback$/.exec(p);
+    if (authCbMatch) {
+      const provider = authCbMatch[1];
+      const cfg = getProviderConfig(provider);
+      if (!cfg) return sendJson(res, 404, { error: "Provider not configured" });
+      const state = url.searchParams.get("state") || "";
+      const code = url.searchParams.get("code") || "";
+      const cookies = parseCookies(req);
+      const entry = oauthStates.get(state);
+      oauthStates.delete(state);
+      if (!entry || entry.provider !== provider || entry.exp < Date.now() || cookies.tv3_ost !== state || !code) {
+        res.writeHead(302, { Location: "/?auth_error=invalid_state" });
+        res.end();
+        return;
+      }
+      try {
+        const profile = await exchangeCodeForProfile(cfg, code);
+        const user = upsertOAuthUser(provider, profile);
+        const sessCookie = createSessionCookie(user.id, isSecure);
+        const clearSt = ["tv3_ost=", "Path=/api/auth/", "HttpOnly", "SameSite=Lax", "Max-Age=0", ...(isSecure ? ["Secure"] : [])].join("; ");
+        res.writeHead(302, { Location: entry.returnTo || "/", "Set-Cookie": [sessCookie, clearSt], "Cache-Control": "no-store" });
+        res.end();
+      } catch (err) {
+        console.warn("OAuth callback error (" + provider + "):", err.message);
+        res.writeHead(302, { Location: "/?auth_error=oauth_failed" });
+        res.end();
+      }
+      return;
     }
 
     if (req.method === "GET" && p === "/api/reactions") {
@@ -543,6 +774,7 @@ wss.on("connection", (ws, req) => {
   ws.channel = null;
   ws.nick = null;
   ws.clientIp = getClientIp(req);
+  ws.user = getSessionUser(req);
   ws.on("pong", () => { ws.isAlive = true; });
   ws.on("message", (raw) => {
     let msg;
@@ -565,10 +797,23 @@ wss.on("connection", (ws, req) => {
         ws.send(JSON.stringify({ type: "chat_error", error: "Invalid channel." }));
         return;
       }
-      const nick = sanitizeNick(msg.nick);
-      if (!nick) {
-        ws.send(JSON.stringify({ type: "chat_error", error: "Pick a nick (2-20 letters, numbers, _ or -)." }));
-        return;
+      let nick;
+      let userId = null;
+      if (ws.user) {
+        const fresh = stmtFindUserByNick.get(ws.user.nick.toLowerCase());
+        nick = fresh ? fresh.nick : ws.user.nick;
+        userId = ws.user.id;
+      } else {
+        nick = sanitizeNick(msg.nick);
+        if (!nick) {
+          ws.send(JSON.stringify({ type: "chat_error", error: "Pick a nick (2-20 letters, numbers, _ or -)." }));
+          return;
+        }
+        const reserved = stmtFindUserByNick.get(nick.toLowerCase());
+        if (reserved) {
+          ws.send(JSON.stringify({ type: "chat_error", error: "That nick is reserved by a signed-in user. Pick another nick or sign in." }));
+          return;
+        }
       }
       ws.nick = nick;
 
@@ -605,11 +850,12 @@ wss.on("connection", (ws, req) => {
       lastMsgByClient.set(clientId, { text, at: now });
       if (lastMsgByClient.size > 5000) lastMsgByClient.clear();
 
-      const info = stmtInsertChat.run(ch, nick, null, "web", text, ws.clientIp, now);
+      const info = stmtInsertChat.run(ch, nick, userId, "web", text, ws.clientIp, now);
       const chatMsg = {
         id: Number(info.lastInsertRowid),
         channel: ch,
         nick,
+        verified: !!userId,
         source: "web",
         text,
         createdAt: now,

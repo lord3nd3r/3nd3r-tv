@@ -54,8 +54,96 @@
     clientId = "c_" + Math.random().toString(36).slice(2, 10);
   }
 
+  // ---------- Phase 3: Optional OAuth state & favorite sync ----------
+  let authProviders = [];
+  let authUser = null;
+
   function saveFavs() {
-    try { localStorage.setItem(FAVS_KEY, JSON.stringify(Array.from(favs))); } catch (e) {}
+    const arr = Array.from(favs);
+    try { localStorage.setItem(FAVS_KEY, JSON.stringify(arr)); } catch (e) {}
+    if (authUser) {
+      fetch("/api/me/favorites", {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ favorites: arr }),
+      }).catch(() => {});
+    }
+  }
+
+  function updateAuthUI() {
+    const showBtn = authProviders.length > 0 || !!authUser;
+    const label = authUser ? "✓ " + authUser.nick : "Sign in";
+    for (const id of ["landingAuthBtn", "guideAuthBtn", "chatAuthBtn"]) {
+      const b = $(id);
+      if (!b) continue;
+      b.hidden = !showBtn;
+      b.textContent = label;
+      b.classList.toggle("signed-in", !!authUser);
+    }
+    if (authUser) {
+      chatNick = authUser.nick;
+      updateChatHeader();
+    }
+  }
+
+  function openAuthModal() {
+    if (!authProviders.length && !authUser) return;
+    const modal = $("authModal");
+    const provBox = $("authProviders");
+    const acctBox = $("authAccount");
+    const msgEl = $("authMsg");
+    if (msgEl) msgEl.hidden = true;
+    if (authUser) {
+      $("authTitle").textContent = "ACCOUNT";
+      $("authSub").textContent = "Your favorites sync across devices and your chat nick is reserved.";
+      provBox.hidden = true;
+      acctBox.hidden = false;
+      $("authUserBadge").textContent = "Signed in as " + authUser.nick + " (" + authUser.provider + ")";
+      $("authNickInput").value = authUser.nick;
+    } else {
+      $("authTitle").textContent = "SIGN IN (OPTIONAL)";
+      $("authSub").textContent = "Everything on 3nd3r TV works without an account. Signing in syncs your favorites across devices and reserves your chat nick.";
+      acctBox.hidden = true;
+      provBox.hidden = false;
+      const ret = encodeURIComponent(location.pathname || "/");
+      provBox.innerHTML = authProviders.map((pr) =>
+        '<a class="auth-prov-link" href="/api/auth/' + esc(pr.id) + '?returnTo=' + ret + '">Continue with ' + esc(pr.label) + "</a>"
+      ).join("");
+    }
+    modal.hidden = false;
+  }
+  function closeAuthModal() { const m = $("authModal"); if (m) m.hidden = true; }
+
+  function loadAuthState() {
+    fetch("/api/me", { cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => {
+        if (!d) return;
+        authProviders = Array.isArray(d.providers) ? d.providers : [];
+        authUser = d.user || null;
+        if (authUser && Array.isArray(d.favorites)) {
+          let changed = false;
+          for (const slug of d.favorites) {
+            if (!favs.has(slug)) { favs.add(slug); changed = true; }
+          }
+          const merged = Array.from(favs);
+          try { localStorage.setItem(FAVS_KEY, JSON.stringify(merged)); } catch (e) {}
+          if (merged.length !== d.favorites.length) {
+            fetch("/api/me/favorites", {
+              method: "PUT",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ favorites: merged }),
+            }).catch(() => {});
+          }
+          if (changed) {
+            syncFavUI();
+            if (guideOpen()) renderGuide();
+            if (window._renderLandingChannels) window._renderLandingChannels();
+          }
+        }
+        updateAuthUI();
+      })
+      .catch(() => {});
   }
   function isFav(slug) { return favs.has(slug); }
   function toggleFav(slug) {
@@ -168,7 +256,7 @@
     box.innerHTML = chatMsgs.map((m) => {
       const ts = new Date(m.createdAt).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
       return '<div class="chat-row" data-mid="' + m.id + '"><span class="chat-ts">' + esc(ts) + '</span>' +
-        (m.source === "irc" ? '<span class="chat-irc">IRC</span>' : "") +
+        (m.source === "irc" ? '<span class="chat-irc">IRC</span>' : "") + (m.verified ? '<span class="chat-verified" title="Signed-in user">&#10003;</span>' : "") +
         '<span class="chat-nick" style="color:' + nickColor(m.nick) + '">' + esc(m.nick) + '</span>' +
         '<span class="chat-txt">' + esc(m.text) + "</span></div>";
     }).join("");
@@ -818,6 +906,7 @@
         if (guideOpen()) closeGuide();
         else if (detailsOpen()) closeDetails();
         else if (chatOpen()) closeChat();
+        else if (!$("authModal").hidden) closeAuthModal();
         else showOsd();
         break;
       default: showOsd();
@@ -871,6 +960,8 @@
       case "fav": if (cur >= 0) toggleFav(channels[cur].slug); break;
       case "chat": toggleChat(); break;
       case "close-chat": closeChat(); break;
+      case "auth": openAuthModal(); break;
+      case "close-auth": closeAuthModal(); break;
       case "info": case "list": toggleDetails(); break;
       case "guide": toggleGuide(); break;
       case "full": toggleFull(); break;
@@ -904,6 +995,33 @@
     e.preventDefault();
     saveNick($("chatNickInput").value);
   });
+  $("authModal").addEventListener("click", (e) => { if (e.target === $("authModal")) closeAuthModal(); });
+  $("authNickForm").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const msgEl = $("authMsg");
+    try {
+      const r = await fetch("/api/me/nick", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ nick: $("authNickInput").value }),
+      });
+      const d = await r.json();
+      if (!r.ok) { msgEl.textContent = d.error || "Could not update nick."; msgEl.hidden = false; return; }
+      authUser.nick = d.nick;
+      chatNick = d.nick;
+      updateAuthUI();
+      msgEl.textContent = "Saved reserved nick: " + d.nick;
+      msgEl.hidden = false;
+    } catch { msgEl.textContent = "Network error."; msgEl.hidden = false; }
+  });
+  $("authLogoutBtn").addEventListener("click", async () => {
+    await fetch("/api/auth/logout", { method: "POST" }).catch(() => {});
+    authUser = null;
+    updateAuthUI();
+    closeAuthModal();
+    if (ws) { try { ws.close(); } catch {} }
+  });
+
   $("chatForm").addEventListener("submit", (e) => {
     e.preventDefault();
     sendChatMessage($("chatInput").value);
@@ -980,6 +1098,7 @@
     window._renderLandingChannels();
     renderResumePrompt();
     connectWS();
+    loadAuthState();
     $("landingChannels").addEventListener("click", (e) => {
       const a = e.target.closest("a");
       if (!a) return;
@@ -1017,6 +1136,7 @@
       favorites: () => Array.from(favs),
       reactions: () => ({ ...reactCounts }),
       chatMessages: () => chatMsgs.slice(),
+      authState: () => ({ providers: authProviders, user: authUser }),
     };
   }).catch((err) => {
     $("landingStats").textContent = "Could not load the channel lineup.";

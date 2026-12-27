@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://tv.3nd3r.net/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/style.css?v=6">
+<link rel="stylesheet" href="/style.css?v=7">
 </head>
 <body class="mode-landing">
 
@@ -28,7 +28,7 @@
     <button id="tuneBtn" class="tune-btn" type="button">TUNE IN</button>
     <div id="resumeBox" class="resume-box" hidden></div>
     <p class="hint">or press any key</p>
-    <p class="landing-donate"><a class="donate-btn" href="https://3nd3r.net/donate" target="_blank" rel="noopener"><span class="heart" aria-hidden="true">&#9829;</span> Donate</a></p>
+    <p class="landing-donate"><button type="button" id="landingAuthBtn" class="auth-btn" data-act="auth" hidden>Sign in</button> <a class="donate-btn" href="https://3nd3r.net/donate" target="_blank" rel="noopener"><span class="heart" aria-hidden="true">&#9829;</span> Donate</a></p>
     <nav class="landing-channels" id="landingChannels" aria-label="Channels"></nav>
     <p class="fineprint">Videos stream directly from <a href="https://archive.org" rel="noopener">archive.org</a>. 3nd3r TV is an independent fan project and is not affiliated with the Internet Archive.</p>
   </div>
@@ -108,6 +108,7 @@
       <button type="button" data-act="guide-now">NOW</button>
       <button type="button" data-act="guide-right" aria-label="Later">&#9654;</button>
     </div>
+    <button type="button" id="guideAuthBtn" class="auth-btn auth-head" data-act="auth" hidden>Sign in</button>
     <a class="donate-btn donate-head" href="https://3nd3r.net/donate" target="_blank" rel="noopener" title="Support 3nd3r TV"><span class="heart" aria-hidden="true">&#9829;</span> Donate</a>
     <button type="button" class="close" data-act="close" aria-label="Close guide">&times;</button>
   </header>
@@ -164,6 +165,7 @@
     </div>
     <span class="chat-viewers" id="chatViewers" title="Watching this channel">● 1</span>
     <button type="button" class="chat-nick-pill" id="chatNickBtn" title="Change your chat nick">Set nick</button>
+    <button type="button" class="auth-btn auth-mini" id="chatAuthBtn" data-act="auth" hidden>Sign in</button>
     <button type="button" class="close" data-act="close-chat" aria-label="Close chat">&times;</button>
   </header>
   <form id="chatNickBar" class="chat-nick-bar" hidden autocomplete="off">
@@ -179,7 +181,31 @@
   </form>
 </section>
 
+<!-- Optional OAuth Sign-In Modal (hidden when no providers are configured) -->
+<div id="authModal" class="auth-modal" hidden role="dialog" aria-modal="true" aria-label="Sign in">
+  <div class="auth-card">
+    <div class="auth-card-head">
+      <h3 id="authTitle">SIGN IN (OPTIONAL)</h3>
+      <button type="button" class="close" data-act="close-auth" aria-label="Close">&times;</button>
+    </div>
+    <p class="auth-sub" id="authSub">Everything on 3nd3r TV works without an account. Signing in syncs your favorites across devices and reserves your chat nick.</p>
+    <div id="authProviders" class="auth-providers"></div>
+    <div id="authAccount" class="auth-account" hidden>
+      <div class="auth-user-line"><span id="authUserBadge"></span></div>
+      <form id="authNickForm" class="auth-nick-form" autocomplete="off">
+        <label for="authNickInput">Reserved chat nick:</label>
+        <div class="auth-nick-row">
+          <input id="authNickInput" type="text" maxlength="20" placeholder="Your nick">
+          <button type="submit">SAVE</button>
+        </div>
+      </form>
+      <div id="authMsg" class="auth-msg" hidden></div>
+      <button type="button" id="authLogoutBtn" class="auth-logout">Sign out</button>
+    </div>
+  </div>
+</div>
+
 <noscript>3nd3r TV needs JavaScript to work out what's on right now.</noscript>
-<script src="/app.js?v=8"></script>
+<script src="/app.js?v=9"></script>
 </body>
 </html>
