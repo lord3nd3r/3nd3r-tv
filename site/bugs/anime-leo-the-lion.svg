@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="anime-leo-the-lion channel emblem">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b45309"/><stop offset="1" stop-color="#1f0f02"/></linearGradient>
+    <pattern id="sl" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="1.2" fill="#000" opacity=".22"/></pattern>
+    <clipPath id="cp"><rect x="3" y="3" width="58" height="58" rx="14"/></clipPath>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="14" fill="url(#bg)" stroke="#fde68a" stroke-width="3"/>
+  <g clip-path="url(#cp)">
+    <rect x="3" y="3" width="58" height="5" fill="#fde68a"/>
+    <circle cx="32" cy="29" r="16" fill="#d97706"/>
+    <circle cx="32" cy="30" r="10" fill="#fcd34d"/>
+    <path d="M20 16l4 6M44 16l-4 6" stroke="#d97706" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="28" cy="29" r="1.6" fill="#1f2937"/>
+    <circle cx="36" cy="29" r="1.6" fill="#1f2937"/>
+    <path d="M30 33h4l-2 2z" fill="#92400e"/>
+    <path d="M28 37c2.5 2 5.5 2 8 0" stroke="#1f2937" stroke-width="1.1" fill="none"/>
+    <text x="32" y="57.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="6.2" letter-spacing=".4" fill="#fde68a">LEO THE LION</text>
+    <rect x="3" y="3" width="58" height="58" fill="url(#sl)"/>
+  </g>
+</svg>
