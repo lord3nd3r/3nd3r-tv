@@ -976,6 +976,40 @@
    ]
   },
   {
+   "number": 67,
+   "slug": "dark-angel",
+   "name": "DARK ANGEL",
+   "blurb": "Dark Angel, the 2000-2002 Fox series. All 42 episodes of both seasons in order, starting with the two-hour pilot.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 1200,
+   "max_seconds": 7200,
+   "title_prefix": "Dark Angel: ",
+   "title_replace": [
+    [
+     "C R E A M",
+     "C.R.E.A.M."
+    ],
+    [
+     "411 on the DL",
+     "411 on the DL"
+    ]
+   ],
+   "sources": [
+    {
+     "identifiers": [
+      "das1_20241125",
+      "das2_20241124"
+     ],
+     "file_regex": "\\.mp4$",
+     "file_exclude": "Unaired",
+     "episode_regex": "S(\\d{2})E(\\d{2}) - (.+?)\\.mp4$"
+    }
+   ]
+  },
+  {
    "number": 70,
    "slug": "creature-feature",
    "name": "CREATURE FEATURE",
