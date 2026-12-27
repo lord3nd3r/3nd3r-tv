@@ -201,7 +201,7 @@
     loadProgram(ch, target, force);
     if (!video.paused && video.readyState >= 1) seekToSchedule();
     // stall detection
-    if (!video.paused && video.readyState >= 1 && Date.now() - lastProgress.at > STALL_MS) {
+    if (!document.hidden && !video.paused && video.readyState >= 1 && Date.now() - lastProgress.at > STALL_MS) {
       lastProgress.at = Date.now();
       failCurrent("stall");
       return;
@@ -472,7 +472,12 @@
     const i = channelFromPath();
     if (i >= 0) tune(i, { replace: true });
   });
-  document.addEventListener("visibilitychange", () => { if (!document.hidden) { loadedKey = null; tick(true); } });
+  // Coming back to the tab: keep the loaded video, just resync to the schedule.
+  // (Browsers pause or throttle background media, so reset the stall clock first.)
+  document.addEventListener("visibilitychange", () => {
+    lastProgress.at = Date.now();
+    if (!document.hidden) tick(false);
+  });
   window.addEventListener("resize", () => { if (guideOpen()) renderGuide(); });
 
   // ---------- boot ----------
