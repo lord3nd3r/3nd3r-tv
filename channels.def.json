@@ -927,6 +927,83 @@
      "title_prefix": "K-9: "
     }
    ]
+  },
+  {
+   "number": 66,
+   "slug": "class",
+   "name": "CLASS",
+   "blurb": "Class, the 2016 Doctor Who spin-off set at Coal Hill Academy. All eight episodes in order.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 600,
+   "max_seconds": 5400,
+   "title_prefix": "Class: ",
+   "sources": [
+    {
+     "identifier": "class_2016",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "Episode 1 - For Tonight We Might Die.mp4": [
+       [
+        1,
+        1
+       ],
+       "For Tonight We Might Die"
+      ],
+      "Episode 2 - The Coach with the Dragon Tattoo.mp4": [
+       [
+        1,
+        2
+       ],
+       "The Coach with the Dragon Tattoo"
+      ],
+      "Episode 3 - Nightvisiting.mp4": [
+       [
+        1,
+        3
+       ],
+       "Nightvisiting"
+      ],
+      "Episode 4 - Co-owner of a Lonely Heart.mp4": [
+       [
+        1,
+        4
+       ],
+       "Co-Owner of a Lonely Heart"
+      ],
+      "Episode 5 - Brave-ish Heart.mp4": [
+       [
+        1,
+        5
+       ],
+       "Brave-ish Heart"
+      ],
+      "Episode 6 - Detained.mp4": [
+       [
+        1,
+        6
+       ],
+       "Detained"
+      ],
+      "Episode 7 - The Metaphysical Engine or What Quill Did.mp4": [
+       [
+        1,
+        7
+       ],
+       "The Metaphysical Engine, or What Quill Did"
+      ],
+      "Episode 8 - The Lost.mp4": [
+       [
+        1,
+        8
+       ],
+       "The Lost"
+      ]
+     }
+    }
+   ]
   }
  ]
 }

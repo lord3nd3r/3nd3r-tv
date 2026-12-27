@@ -95,6 +95,7 @@ GLYPHS = {
   "doctor-who": '<circle cx="32" cy="32" r="19" fill="none" stroke="#ffb23f" stroke-width="2" stroke-dasharray="4 3"/><circle cx="32" cy="32" r="13" fill="none" stroke="#3fe0c5" stroke-width="2"/><path d="M32 17v30M19 32h26" stroke="#fff6d8" stroke-width="1.5" opacity=".7"/><circle cx="32" cy="32" r="5" fill="#ff4fa3"/><circle cx="32" cy="32" r="2" fill="#fff"/>',
   "torchwood": '<path d="M32 10l17 6v13c0 11-7 19-17 23-10-4-17-12-17-23V16z" fill="#1d1a3a" stroke="#ff4fa3" stroke-width="2"/><text x="32" y="41" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="24" fill="#fff6d8">T</text><path d="M22 20h20" stroke="#3fe0c5" stroke-width="2"/>',
   "k-9": '<ellipse cx="20" cy="30" rx="7" ry="13" fill="#8d99a6" stroke="#d7dee6" stroke-width="1.5"/><ellipse cx="44" cy="30" rx="7" ry="13" fill="#8d99a6" stroke="#d7dee6" stroke-width="1.5"/><rect x="22" y="16" width="20" height="30" rx="8" fill="#c9d2db" stroke="#6b7785" stroke-width="1.5"/><circle cx="28" cy="28" r="3" fill="#ff3b3b"/><circle cx="36" cy="28" r="3" fill="#ff3b3b"/><rect x="27" y="37" width="10" height="3" rx="1.5" fill="#3a4350"/><path d="M32 16V9" stroke="#d7dee6" stroke-width="2"/><circle cx="32" cy="8" r="2.5" fill="#3fe0c5"/>',
+  "class": '<rect x="12" y="14" width="40" height="28" rx="2" fill="#1f4d3a" stroke="#d9c27a" stroke-width="2"/><path d="M18 22h20M18 28h14M18 34h18" stroke="#f4f1e4" stroke-width="2" stroke-linecap="round"/><path d="M40 40l8 8" stroke="#d9c27a" stroke-width="3" stroke-linecap="round"/><circle cx="46" cy="20" r="4" fill="#c0392b"/>',
   "training-day": '<rect x="17" y="14" width="30" height="38" rx="3" fill="#fff6d8"/><rect x="26" y="11" width="12" height="6" rx="2" fill="#8d82c9"/><path d="M22 26l3 3 5-6M22 35l3 3 5-6M34 27h9M34 36h9" stroke="#3a2f6b" stroke-width="2" fill="none"/>',
   "duck-and-cover": '<path d="M32 12l16 6v12c0 10-7 17-16 21-9-4-16-11-16-21V18z" fill="#ffe066" stroke="#1a1236" stroke-width="2"/><circle cx="32" cy="30" r="7" fill="#1a1236"/><path d="M32 30l5-5" stroke="#ff4fa3" stroke-width="2"/>',
   "dusty-trail": '<path d="M18 22q14 6 28 0l-2 6q-12 4-24 0z" fill="#c98a4b"/><path d="M24 16h16l2 8H22z" fill="#a86b34"/><path d="M14 30q18 10 36 0-2 12-18 12T14 30z" fill="#c98a4b"/>',
@@ -113,6 +114,7 @@ ACCENTS = {
   "doctor-who": "#ffb23f",
   "torchwood": "#ff4fa3",
   "k-9": "#9fb3c8",
+  "class": "#d9c27a",
   "training-day": "#f2c14e", "duck-and-cover": "#ffe066", "dusty-trail": "#e0a060", "whodunit": "#8fb4ff",
   "creature-feature": "#b46bff", "rocket-pictures": "#3fe0c5", "feature-presentation": "#ff6b6b", "travelogue": "#f2c14e",
 }
