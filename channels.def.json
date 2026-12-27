@@ -13081,6 +13081,4463 @@
     }
    ],
    "category": "Star Trek"
+  },
+  {
+   "number": 100,
+   "slug": "anime-dragon-ball-z",
+   "name": "DRAGON BALL Z",
+   "blurb": "Dragon Ball Z in the Ocean dub, episodes 1-276, followed by the Funimation English TV broadcasts of Dragon Ball, Dragon Ball Z and Dragon Ball GT, then the DBZ movies and specials.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 600,
+   "max_seconds": 7200,
+   "title_prefix": "",
+   "sources": [
+    {
+     "identifier": "dragon-ball-z-ocean-dub-mastered-complete",
+     "titles": {
+      "001 - The Arrival of Raditz.ia.mp4": [
+       [
+        1,
+        1
+       ],
+       "Dragon Ball Z 1 (Ocean dub): The Arrival of Raditz"
+      ],
+      "002 - The World's Strongest Team.ia.mp4": [
+       [
+        1,
+        2
+       ],
+       "Dragon Ball Z 2 (Ocean dub): The World's Strongest Team"
+      ],
+      "003 - Gohan's Hidden Powers (Uncut).ia.mp4": [
+       [
+        1,
+        3
+       ],
+       "Dragon Ball Z 3 (Ocean dub): Gohan's Hidden Powers (Uncut)"
+      ],
+      "004 - Goku's Unusual Journey.ia.mp4": [
+       [
+        1,
+        4
+       ],
+       "Dragon Ball Z 4 (Ocean dub): Goku's Unusual Journey"
+      ],
+      "005 - Gohan's Metamorphosis.ia.mp4": [
+       [
+        1,
+        5
+       ],
+       "Dragon Ball Z 5 (Ocean dub): Gohan's Metamorphosis"
+      ],
+      "006 - Gohan Makes a Friend.ia.mp4": [
+       [
+        1,
+        6
+       ],
+       "Dragon Ball Z 6 (Ocean dub): Gohan Makes a Friend"
+      ],
+      "007 - Trouble on Arlia.ia.mp4": [
+       [
+        1,
+        7
+       ],
+       "Dragon Ball Z 7 (Ocean dub): Trouble on Arlia"
+      ],
+      "008 - Home for infinite Losers.ia.mp4": [
+       [
+        1,
+        8
+       ],
+       "Dragon Ball Z 8 (Ocean dub): Home for infinite Losers"
+      ],
+      "009 - Princess Snake's Hospitality.ia.mp4": [
+       [
+        1,
+        9
+       ],
+       "Dragon Ball Z 9 (Ocean dub): Princess Snake's Hospitality"
+      ],
+      "010 - Escape from Piccolo.ia.mp4": [
+       [
+        1,
+        10
+       ],
+       "Dragon Ball Z 10 (Ocean dub): Escape from Piccolo"
+      ],
+      "011 - Showdown in the Past.ia.mp4": [
+       [
+        1,
+        11
+       ],
+       "Dragon Ball Z 11 (Ocean dub): Showdown in the Past"
+      ],
+      "012 - The End of Snakeway.ia.mp4": [
+       [
+        1,
+        12
+       ],
+       "Dragon Ball Z 12 (Ocean dub): The End of Snakeway"
+      ],
+      "013 - A Fight Against Gravity. Catch Bubbles!.ia.mp4": [
+       [
+        1,
+        13
+       ],
+       "Dragon Ball Z 13 (Ocean dub): A Fight Against Gravity. Catch Bubbles!"
+      ],
+      "014 - The Legend of the Saiyans.ia.mp4": [
+       [
+        1,
+        14
+       ],
+       "Dragon Ball Z 14 (Ocean dub): The Legend of the Saiyans"
+      ],
+      "015 - A Black Day for Planet Earth.ia.mp4": [
+       [
+        1,
+        15
+       ],
+       "Dragon Ball Z 15 (Ocean dub): A Black Day for Planet Earth"
+      ],
+      "016 - The Battle Begins.Goku Where Are Youi.ia.mp4": [
+       [
+        1,
+        16
+       ],
+       "Dragon Ball Z 16 (Ocean dub): The Battle Begins.Goku Where Are Youi"
+      ],
+      "017 - The Saibamen Strike.ia.mp4": [
+       [
+        1,
+        17
+       ],
+       "Dragon Ball Z 17 (Ocean dub): The Saibamen Strike"
+      ],
+      "018 - Nappa the Invincible.ia.mp4": [
+       [
+        1,
+        18
+       ],
+       "Dragon Ball Z 18 (Ocean dub): Nappa the Invincible"
+      ],
+      "019 - Tien Goes All Out!.ia.mp4": [
+       [
+        1,
+        19
+       ],
+       "Dragon Ball Z 19 (Ocean dub): Tien Goes All Out!"
+      ],
+      "020 - Time's Up.ia.mp4": [
+       [
+        1,
+        20
+       ],
+       "Dragon Ball Z 20 (Ocean dub): Time's Up"
+      ],
+      "021 - The Return of Goku.ia.mp4": [
+       [
+        1,
+        21
+       ],
+       "Dragon Ball Z 21 (Ocean dub): The Return of Goku"
+      ],
+      "022 - Goku Strikes Back.ia.mp4": [
+       [
+        1,
+        22
+       ],
+       "Dragon Ball Z 22 (Ocean dub): Goku Strikes Back"
+      ],
+      "023 - Goku vs Vegeta. A Saiyan Duel.ia.mp4": [
+       [
+        1,
+        23
+       ],
+       "Dragon Ball Z 23 (Ocean dub): Goku vs Vegeta. A Saiyan Duel"
+      ],
+      "024 - Vegeta. Saiyan Style!.ia.mp4": [
+       [
+        1,
+        24
+       ],
+       "Dragon Ball Z 24 (Ocean dub): Vegeta. Saiyan Style!"
+      ],
+      "025 - Stop Vegeta Now!.ia.mp4": [
+       [
+        1,
+        25
+       ],
+       "Dragon Ball Z 25 (Ocean dub): Stop Vegeta Now!"
+      ],
+      "026 - The Battle Ends.ia.mp4": [
+       [
+        1,
+        26
+       ],
+       "Dragon Ball Z 26 (Ocean dub): The Battle Ends"
+      ],
+      "027 - A New Goal Namek.ia.mp4": [
+       [
+        1,
+        27
+       ],
+       "Dragon Ball Z 27 (Ocean dub): A New Goal Namek"
+      ],
+      "028 - Journey to Namek.ia.mp4": [
+       [
+        1,
+        28
+       ],
+       "Dragon Ball Z 28 (Ocean dub): Journey to Namek"
+      ],
+      "029 - Friends or Foes.ia.mp4": [
+       [
+        1,
+        29
+       ],
+       "Dragon Ball Z 29 (Ocean dub): Friends or Foes"
+      ],
+      "030 - Hunt for a Dragon Ball.ia.mp4": [
+       [
+        1,
+        30
+       ],
+       "Dragon Ball Z 30 (Ocean dub): Hunt for a Dragon Ball"
+      ],
+      "031 - Who's Who.ia.mp4": [
+       [
+        1,
+        31
+       ],
+       "Dragon Ball Z 31 (Ocean dub): Who's Who"
+      ],
+      "032 - Touchdown on Namek.ia.mp4": [
+       [
+        1,
+        32
+       ],
+       "Dragon Ball Z 32 (Ocean dub): Touchdown on Namek"
+      ],
+      "033 - Face-Off on Namek.ia.mp4": [
+       [
+        1,
+        33
+       ],
+       "Dragon Ball Z 33 (Ocean dub): Face-Off on Namek"
+      ],
+      "034 - The Ruthless Frieza.ia.mp4": [
+       [
+        1,
+        34
+       ],
+       "Dragon Ball Z 34 (Ocean dub): The Ruthless Frieza"
+      ],
+      "035 - The Nameks Vs. Frieza.ia.mp4": [
+       [
+        1,
+        35
+       ],
+       "Dragon Ball Z 35 (Ocean dub): The Nameks Vs. Frieza"
+      ],
+      "036 - Escape from Dodoria.ia.mp4": [
+       [
+        1,
+        36
+       ],
+       "Dragon Ball Z 36 (Ocean dub): Escape from Dodoria"
+      ],
+      "037 - Secrets Revealed.ia.mp4": [
+       [
+        1,
+        37
+       ],
+       "Dragon Ball Z 37 (Ocean dub): Secrets Revealed"
+      ],
+      "038 - A Collision Course.ia.mp4": [
+       [
+        1,
+        38
+       ],
+       "Dragon Ball Z 38 (Ocean dub): A Collision Course"
+      ],
+      "039 - Stay Away from Frieza.ia.mp4": [
+       [
+        1,
+        39
+       ],
+       "Dragon Ball Z 39 (Ocean dub): Stay Away from Frieza"
+      ],
+      "040 - Zarbon Transformed.ia.mp4": [
+       [
+        1,
+        40
+       ],
+       "Dragon Ball Z 40 (Ocean dub): Zarbon Transformed"
+      ],
+      "041 - The Eldest Namek.ia.mp4": [
+       [
+        1,
+        41
+       ],
+       "Dragon Ball Z 41 (Ocean dub): The Eldest Namek"
+      ],
+      "042 - Get Vegeta.ia.mp4": [
+       [
+        1,
+        42
+       ],
+       "Dragon Ball Z 42 (Ocean dub): Get Vegeta"
+      ],
+      "043 - Vegeta Revived.ia.mp4": [
+       [
+        1,
+        43
+       ],
+       "Dragon Ball Z 43 (Ocean dub): Vegeta Revived"
+      ],
+      "044 - A Heavy Burden.ia.mp4": [
+       [
+        1,
+        44
+       ],
+       "Dragon Ball Z 44 (Ocean dub): A Heavy Burden"
+      ],
+      "045 - Immortality Denied.ia.mp4": [
+       [
+        1,
+        45
+       ],
+       "Dragon Ball Z 45 (Ocean dub): Immortality Denied"
+      ],
+      "046 - Big Trouble for Bulma.ia.mp4": [
+       [
+        1,
+        46
+       ],
+       "Dragon Ball Z 46 (Ocean dub): Big Trouble for Bulma"
+      ],
+      "047 - Scramble for the Dragon Balls.ia.mp4": [
+       [
+        1,
+        47
+       ],
+       "Dragon Ball Z 47 (Ocean dub): Scramble for the Dragon Balls"
+      ],
+      "048 - Arrival of the Ginyu Force.ia.mp4": [
+       [
+        1,
+        48
+       ],
+       "Dragon Ball Z 48 (Ocean dub): Arrival of the Ginyu Force"
+      ],
+      "049 - Elite Fighters of the Universe.ia.mp4": [
+       [
+        1,
+        49
+       ],
+       "Dragon Ball Z 49 (Ocean dub): Elite Fighters of the Universe"
+      ],
+      "050 - Time Tricks and Body Binds.ia.mp4": [
+       [
+        1,
+        50
+       ],
+       "Dragon Ball Z 50 (Ocean dub): Time Tricks and Body Binds"
+      ],
+      "051 - No Refuge from Recoome.ia.mp4": [
+       [
+        1,
+        51
+       ],
+       "Dragon Ball Z 51 (Ocean dub): No Refuge from Recoome"
+      ],
+      "052 - Enter Goku.ia.mp4": [
+       [
+        1,
+        52
+       ],
+       "Dragon Ball Z 52 (Ocean dub): Enter Goku"
+      ],
+      "053 - Goku...Super Saiyan.ia.mp4": [
+       [
+        1,
+        53
+       ],
+       "Dragon Ball Z 53 (Ocean dub): Goku...Super Saiyan"
+      ],
+      "054 - Ginyu Assault.ia.mp4": [
+       [
+        1,
+        54
+       ],
+       "Dragon Ball Z 54 (Ocean dub): Ginyu Assault"
+      ],
+      "055 - Incredible Force.ia.mp4": [
+       [
+        1,
+        55
+       ],
+       "Dragon Ball Z 55 (Ocean dub): Incredible Force"
+      ],
+      "056 - Frieza Approaches.ia.mp4": [
+       [
+        1,
+        56
+       ],
+       "Dragon Ball Z 56 (Ocean dub): Frieza Approaches"
+      ],
+      "057 - Goku is Ginyu and Ginyu is Goku.ia.mp4": [
+       [
+        1,
+        57
+       ],
+       "Dragon Ball Z 57 (Ocean dub): Goku is Ginyu and Ginyu is Goku"
+      ],
+      "058 - Calling the Eternal Dragon.ia.mp4": [
+       [
+        1,
+        58
+       ],
+       "Dragon Ball Z 58 (Ocean dub): Calling the Eternal Dragon"
+      ],
+      "059 - Gohan Defeat Your Dad!.ia.mp4": [
+       [
+        1,
+        59
+       ],
+       "Dragon Ball Z 59 (Ocean dub): Gohan Defeat Your Dad!"
+      ],
+      "060 - Captain Ginyu. The Frog.ia.mp4": [
+       [
+        1,
+        60
+       ],
+       "Dragon Ball Z 60 (Ocean dub): Captain Ginyu. The Frog"
+      ],
+      "061 - Password is Porunga.ia.mp4": [
+       [
+        1,
+        61
+       ],
+       "Dragon Ball Z 61 (Ocean dub): Password is Porunga"
+      ],
+      "062 - Piccolo's Return.ia.mp4": [
+       [
+        1,
+        62
+       ],
+       "Dragon Ball Z 62 (Ocean dub): Piccolo's Return"
+      ],
+      "063 - The Fusion.ia.mp4": [
+       [
+        1,
+        63
+       ],
+       "Dragon Ball Z 63 (Ocean dub): The Fusion"
+      ],
+      "064 - Fighting Power,  One Million.ia.mp4": [
+       [
+        1,
+        64
+       ],
+       "Dragon Ball Z 64 (Ocean dub): Fighting Power, One Million"
+      ],
+      "065a - Gohan Attacks.ia.mp4": [
+       [
+        1,
+        65
+       ],
+       "Dragon Ball Z 65a (Ocean dub): Gohan Attacks"
+      ],
+      "065b - Piccolo the Super Namek.ia.mp4": [
+       [
+        1,
+        65.5
+       ],
+       "Dragon Ball Z 65b (Ocean dub): Piccolo the Super Namek"
+      ],
+      "066 - Deja Vu.ia.mp4": [
+       [
+        1,
+        66
+       ],
+       "Dragon Ball Z 66 (Ocean dub): Deja Vu"
+      ],
+      "067 - Frieza's Second Transformation.ia.mp4": [
+       [
+        1,
+        67
+       ],
+       "Dragon Ball Z 67 (Ocean dub): Frieza's Second Transformation"
+      ],
+      "068 - Another Transformation.ia.mp4": [
+       [
+        1,
+        68
+       ],
+       "Dragon Ball Z 68 (Ocean dub): Another Transformation"
+      ],
+      "069 - Dende's Demise.ia.mp4": [
+       [
+        1,
+        69
+       ],
+       "Dragon Ball Z 69 (Ocean dub): Dende's Demise"
+      ],
+      "070 - The Renewed Goku.ia.mp4": [
+       [
+        1,
+        70
+       ],
+       "Dragon Ball Z 70 (Ocean dub): The Renewed Goku"
+      ],
+      "071 - The End of Vegeta.ia.mp4": [
+       [
+        1,
+        71
+       ],
+       "Dragon Ball Z 71 (Ocean dub): The End of Vegeta"
+      ],
+      "072 - The Ultimate Battle.ia.mp4": [
+       [
+        1,
+        72
+       ],
+       "Dragon Ball Z 72 (Ocean dub): The Ultimate Battle"
+      ],
+      "073 - Clash of the Super Powers.ia.mp4": [
+       [
+        1,
+        73
+       ],
+       "Dragon Ball Z 73 (Ocean dub): Clash of the Super Powers"
+      ],
+      "074 - Frieza's Boast.ia.mp4": [
+       [
+        1,
+        74
+       ],
+       "Dragon Ball Z 74 (Ocean dub): Frieza's Boast"
+      ],
+      "075 - Bold and Fearless.ia.mp4": [
+       [
+        1,
+        75
+       ],
+       "Dragon Ball Z 75 (Ocean dub): Bold and Fearless"
+      ],
+      "076 - Embodiment of Fire.ia.mp4": [
+       [
+        1,
+        76
+       ],
+       "Dragon Ball Z 76 (Ocean dub): Embodiment of Fire"
+      ],
+      "077 - Trump Card.ia.mp4": [
+       [
+        1,
+        77
+       ],
+       "Dragon Ball Z 77 (Ocean dub): Trump Card"
+      ],
+      "078 - Keep the Chance Alive!!.ia.mp4": [
+       [
+        1,
+        78
+       ],
+       "Dragon Ball Z 78 (Ocean dub): Keep the Chance Alive!!"
+      ],
+      "079 - Power of the Spirit.ia.mp4": [
+       [
+        1,
+        79
+       ],
+       "Dragon Ball Z 79 (Ocean dub): Power of the Spirit"
+      ],
+      "080 - Transformed at Last.ia.mp4": [
+       [
+        1,
+        80
+       ],
+       "Dragon Ball Z 80 (Ocean dub): Transformed at Last"
+      ],
+      "081 - Explosion of Anger.ia.mp4": [
+       [
+        1,
+        81
+       ],
+       "Dragon Ball Z 81 (Ocean dub): Explosion of Anger"
+      ],
+      "082 - Namek's Destruction.ia.mp4": [
+       [
+        1,
+        82
+       ],
+       "Dragon Ball Z 82 (Ocean dub): Namek's Destruction"
+      ],
+      "083 - A Final Attack.ia.mp4": [
+       [
+        1,
+        83
+       ],
+       "Dragon Ball Z 83 (Ocean dub): A Final Attack"
+      ],
+      "084 - Approaching Destruction.ia.mp4": [
+       [
+        1,
+        84
+       ],
+       "Dragon Ball Z 84 (Ocean dub): Approaching Destruction"
+      ],
+      "085 - Gohan Returns.ia.mp4": [
+       [
+        1,
+        85
+       ],
+       "Dragon Ball Z 85 (Ocean dub): Gohan Returns"
+      ],
+      "086 - The Last Wish.ia.mp4": [
+       [
+        1,
+        86
+       ],
+       "Dragon Ball Z 86 (Ocean dub): The Last Wish"
+      ],
+      "087 - Duel on a Vanishing Planet.ia.mp4": [
+       [
+        1,
+        87
+       ],
+       "Dragon Ball Z 87 (Ocean dub): Duel on a Vanishing Planet"
+      ],
+      "088 - Pathos of Frieza.ia.mp4": [
+       [
+        1,
+        88
+       ],
+       "Dragon Ball Z 88 (Ocean dub): Pathos of Frieza"
+      ],
+      "089 - Frieza Defeated.ia.mp4": [
+       [
+        1,
+        89
+       ],
+       "Dragon Ball Z 89 (Ocean dub): Frieza Defeated"
+      ],
+      "090 - Mighty Blast of Rage.ia.mp4": [
+       [
+        1,
+        90
+       ],
+       "Dragon Ball Z 90 (Ocean dub): Mighty Blast of Rage"
+      ],
+      "091 - Namek's Explosion. Goku's End.ia.mp4": [
+       [
+        1,
+        91
+       ],
+       "Dragon Ball Z 91 (Ocean dub): Namek's Explosion. Goku's End"
+      ],
+      "092 - Goku's Alive.ia.mp4": [
+       [
+        1,
+        92
+       ],
+       "Dragon Ball Z 92 (Ocean dub): Goku's Alive"
+      ],
+      "093 - The Heavens Tremble.ia.mp4": [
+       [
+        1,
+        93
+       ],
+       "Dragon Ball Z 93 (Ocean dub): The Heavens Tremble"
+      ],
+      "094 - Black Fog of Terror.ia.mp4": [
+       [
+        1,
+        94
+       ],
+       "Dragon Ball Z 94 (Ocean dub): Black Fog of Terror"
+      ],
+      "095 - Battle in Kami's Lookout.ia.mp4": [
+       [
+        1,
+        95
+       ],
+       "Dragon Ball Z 95 (Ocean dub): Battle in Kami's Lookout"
+      ],
+      "096 - Fight with Piccolo.ia.mp4": [
+       [
+        1,
+        96
+       ],
+       "Dragon Ball Z 96 (Ocean dub): Fight with Piccolo"
+      ],
+      "097 - Call for Restoration.ia.mp4": [
+       [
+        1,
+        97
+       ],
+       "Dragon Ball Z 97 (Ocean dub): Call for Restoration"
+      ],
+      "098 - Suicidal Course.ia.mp4": [
+       [
+        1,
+        98
+       ],
+       "Dragon Ball Z 98 (Ocean dub): Suicidal Course"
+      ],
+      "099 - Extreme Measures.ia.mp4": [
+       [
+        1,
+        99
+       ],
+       "Dragon Ball Z 99 (Ocean dub): Extreme Measures"
+      ],
+      "100 - The World Awakens.ia.mp4": [
+       [
+        1,
+        100
+       ],
+       "Dragon Ball Z 100 (Ocean dub): The World Awakens"
+      ],
+      "101 - Brief Chance for Victory.ia.mp4": [
+       [
+        1,
+        101
+       ],
+       "Dragon Ball Z 101 (Ocean dub): Brief Chance for Victory"
+      ],
+      "102 - Krillin's Proposal.ia.mp4": [
+       [
+        1,
+        102
+       ],
+       "Dragon Ball Z 102 (Ocean dub): Krillin's Proposal"
+      ],
+      "103 -  Frieza's Counterattack.ia.mp4": [
+       [
+        1,
+        103
+       ],
+       "Dragon Ball Z 103 (Ocean dub): Frieza's Counterattack"
+      ],
+      "104 - The Mysterious Youth.ia.mp4": [
+       [
+        1,
+        104
+       ],
+       "Dragon Ball Z 104 (Ocean dub): The Mysterious Youth"
+      ],
+      "105 - Another Super Saiyan.ia.mp4": [
+       [
+        1,
+        105
+       ],
+       "Dragon Ball Z 105 (Ocean dub): Another Super Saiyan"
+      ],
+      "106 - Welcome Back Goku.ia.mp4": [
+       [
+        1,
+        106
+       ],
+       "Dragon Ball Z 106 (Ocean dub): Welcome Back Goku"
+      ],
+      "107 - Mystery Revealed.ia.mp4": [
+       [
+        1,
+        107
+       ],
+       "Dragon Ball Z 107 (Ocean dub): Mystery Revealed"
+      ],
+      "108 - Goku's Special Technique.ia.mp4": [
+       [
+        1,
+        108
+       ],
+       "Dragon Ball Z 108 (Ocean dub): Goku's Special Technique"
+      ],
+      "109 - Z Warriors Prepare.ia.mp4": [
+       [
+        1,
+        109
+       ],
+       "Dragon Ball Z 109 (Ocean dub): Z Warriors Prepare"
+      ],
+      "110 - Goku's Ordeal.ia.mp4": [
+       [
+        1,
+        110
+       ],
+       "Dragon Ball Z 110 (Ocean dub): Goku's Ordeal"
+      ],
+      "111 - The Androids Appear.ia.mp4": [
+       [
+        1,
+        111
+       ],
+       "Dragon Ball Z 111 (Ocean dub): The Androids Appear"
+      ],
+      "112 - A Handy Trick.ia.mp4": [
+       [
+        1,
+        112
+       ],
+       "Dragon Ball Z 112 (Ocean dub): A Handy Trick"
+      ],
+      "113 - Double Trouble for Goku.ia.mp4": [
+       [
+        1,
+        113
+       ],
+       "Dragon Ball Z 113 (Ocean dub): Double Trouble for Goku"
+      ],
+      "114 - Upgrade to Super Saiyan.ia.mp4": [
+       [
+        1,
+        114
+       ],
+       "Dragon Ball Z 114 (Ocean dub): Upgrade to Super Saiyan"
+      ],
+      "115 - The Secret of Dr. Gero.ia.mp4": [
+       [
+        1,
+        115
+       ],
+       "Dragon Ball Z 115 (Ocean dub): The Secret of Dr. Gero"
+      ],
+      "116 - More Androids!.ia.mp4": [
+       [
+        1,
+        116
+       ],
+       "Dragon Ball Z 116 (Ocean dub): More Androids!"
+      ],
+      "117 - Follow Dr. Gero.ia.mp4": [
+       [
+        1,
+        117
+       ],
+       "Dragon Ball Z 117 (Ocean dub): Follow Dr. Gero"
+      ],
+      "118 - Nightmare Comes True.ia.mp4": [
+       [
+        1,
+        118
+       ],
+       "Dragon Ball Z 118 (Ocean dub): Nightmare Comes True"
+      ],
+      "119 - Goku's Assassin.ia.mp4": [
+       [
+        1,
+        119
+       ],
+       "Dragon Ball Z 119 (Ocean dub): Goku's Assassin"
+      ],
+      "120 - Deadly Beauty.ia.mp4": [
+       [
+        1,
+        120
+       ],
+       "Dragon Ball Z 120 (Ocean dub): Deadly Beauty"
+      ],
+      "121 - No Match for the Androids.ia.mp4": [
+       [
+        1,
+        121
+       ],
+       "Dragon Ball Z 121 (Ocean dub): No Match for the Androids"
+      ],
+      "122 - Last Ditch Effort.ia.mp4": [
+       [
+        1,
+        122
+       ],
+       "Dragon Ball Z 122 (Ocean dub): Last Ditch Effort"
+      ],
+      "123 - Closing In.ia.mp4": [
+       [
+        1,
+        123
+       ],
+       "Dragon Ball Z 123 (Ocean dub): Closing In"
+      ],
+      "124 - Unwelcome Discovery.ia.mp4": [
+       [
+        1,
+        124
+       ],
+       "Dragon Ball Z 124 (Ocean dub): Unwelcome Discovery"
+      ],
+      "125 - Seized with Fear.ia.mp4": [
+       [
+        1,
+        125
+       ],
+       "Dragon Ball Z 125 (Ocean dub): Seized with Fear"
+      ],
+      "126 - The Reunion.ia.mp4": [
+       [
+        1,
+        126
+       ],
+       "Dragon Ball Z 126 (Ocean dub): The Reunion"
+      ],
+      "127 - Borrowed Powers.ia.mp4": [
+       [
+        1,
+        127
+       ],
+       "Dragon Ball Z 127 (Ocean dub): Borrowed Powers"
+      ],
+      "128 - His Name is Cell.ia.mp4": [
+       [
+        1,
+        128
+       ],
+       "Dragon Ball Z 128 (Ocean dub): His Name is Cell"
+      ],
+      "129 - Piccolo's Folly.ia.mp4": [
+       [
+        1,
+        129
+       ],
+       "Dragon Ball Z 129 (Ocean dub): Piccolo's Folly"
+      ],
+      "130 - Laboratory Basement.ia.mp4": [
+       [
+        1,
+        130
+       ],
+       "Dragon Ball Z 130 (Ocean dub): Laboratory Basement"
+      ],
+      "131 - Our Hero Awakes.ia.mp4": [
+       [
+        1,
+        131
+       ],
+       "Dragon Ball Z 131 (Ocean dub): Our Hero Awakes"
+      ],
+      "132 - Time Chamber.ia.mp4": [
+       [
+        1,
+        132
+       ],
+       "Dragon Ball Z 132 (Ocean dub): Time Chamber"
+      ],
+      "133 - The Monster is Coming.ia.mp4": [
+       [
+        1,
+        133
+       ],
+       "Dragon Ball Z 133 (Ocean dub): The Monster is Coming"
+      ],
+      "134 - He's Here.ia.mp4": [
+       [
+        1,
+        134
+       ],
+       "Dragon Ball Z 134 (Ocean dub): He's Here"
+      ],
+      "135 - Up to Piccolo.ia.mp4": [
+       [
+        1,
+        135
+       ],
+       "Dragon Ball Z 135 (Ocean dub): Up to Piccolo"
+      ],
+      "136 - Silent Warrior.ia.mp4": [
+       [
+        1,
+        136
+       ],
+       "Dragon Ball Z 136 (Ocean dub): Silent Warrior"
+      ],
+      "137 - Say Goodbye, 17.ia.mp4": [
+       [
+        1,
+        137
+       ],
+       "Dragon Ball Z 137 (Ocean dub): Say Goodbye, 17"
+      ],
+      "138 - Sacrifice.ia.mp4": [
+       [
+        1,
+        138
+       ],
+       "Dragon Ball Z 138 (Ocean dub): Sacrifice"
+      ],
+      "139 - Saiyans Emerge.ia.mp4": [
+       [
+        1,
+        139
+       ],
+       "Dragon Ball Z 139 (Ocean dub): Saiyans Emerge"
+      ],
+      "140 - Super Vegeta.ia.mp4": [
+       [
+        1,
+        140
+       ],
+       "Dragon Ball Z 140 (Ocean dub): Super Vegeta"
+      ],
+      "141 - Bow to the Prince.ia.mp4": [
+       [
+        1,
+        141
+       ],
+       "Dragon Ball Z 141 (Ocean dub): Bow to the Prince"
+      ],
+      "142 - Hour of Temptation.ia.mp4": [
+       [
+        1,
+        142
+       ],
+       "Dragon Ball Z 142 (Ocean dub): Hour of Temptation"
+      ],
+      "143 - Krillin's Decision.ia.mp4": [
+       [
+        1,
+        143
+       ],
+       "Dragon Ball Z 143 (Ocean dub): Krillin's Decision"
+      ],
+      "144 - The Last Defense.ia.mp4": [
+       [
+        1,
+        144
+       ],
+       "Dragon Ball Z 144 (Ocean dub): The Last Defense"
+      ],
+      "145 - Cell is Complete.ia.mp4": [
+       [
+        1,
+        145
+       ],
+       "Dragon Ball Z 145 (Ocean dub): Cell is Complete"
+      ],
+      "146 - Vegeta Must Pay.ia.mp4": [
+       [
+        1,
+        146
+       ],
+       "Dragon Ball Z 146 (Ocean dub): Vegeta Must Pay"
+      ],
+      "147 - Trunks Ascends.ia.mp4": [
+       [
+        1,
+        147
+       ],
+       "Dragon Ball Z 147 (Ocean dub): Trunks Ascends"
+      ],
+      "148 - Saving Throw.ia.mp4": [
+       [
+        1,
+        148
+       ],
+       "Dragon Ball Z 148 (Ocean dub): Saving Throw"
+      ],
+      "149 - Ghosts from Tomorrow.ia.mp4": [
+       [
+        1,
+        149
+       ],
+       "Dragon Ball Z 149 (Ocean dub): Ghosts from Tomorrow"
+      ],
+      "150 - The Cell Games.ia.mp4": [
+       [
+        1,
+        150
+       ],
+       "Dragon Ball Z 150 (Ocean dub): The Cell Games"
+      ],
+      "151 - What is the Tournament.ia.mp4": [
+       [
+        1,
+        151
+       ],
+       "Dragon Ball Z 151 (Ocean dub): What is the Tournament"
+      ],
+      "152 - The Doomsday Broadcast.ia.mp4": [
+       [
+        1,
+        152
+       ],
+       "Dragon Ball Z 152 (Ocean dub): The Doomsday Broadcast"
+      ],
+      "153 - Meet Me in the Ring.ia.mp4": [
+       [
+        1,
+        153
+       ],
+       "Dragon Ball Z 153 (Ocean dub): Meet Me in the Ring"
+      ],
+      "154 - No Worries Here.ia.mp4": [
+       [
+        1,
+        154
+       ],
+       "Dragon Ball Z 154 (Ocean dub): No Worries Here"
+      ],
+      "155 - A Girl Named Lime.ia.mp4": [
+       [
+        1,
+        155
+       ],
+       "Dragon Ball Z 155 (Ocean dub): A Girl Named Lime"
+      ],
+      "156 - Memories of Gohan.ia.mp4": [
+       [
+        1,
+        156
+       ],
+       "Dragon Ball Z 156 (Ocean dub): Memories of Gohan"
+      ],
+      "157 - A New Guardian.ia.mp4": [
+       [
+        1,
+        157
+       ],
+       "Dragon Ball Z 157 (Ocean dub): A New Guardian"
+      ],
+      "158 - Dende's Dragon.ia.mp4": [
+       [
+        1,
+        158
+       ],
+       "Dragon Ball Z 158 (Ocean dub): Dende's Dragon"
+      ],
+      "159 - The Puzzle of General Tao.ia.mp4": [
+       [
+        1,
+        159
+       ],
+       "Dragon Ball Z 159 (Ocean dub): The Puzzle of General Tao"
+      ],
+      "160 - The Games Begin.ia.mp4": [
+       [
+        1,
+        160
+       ],
+       "Dragon Ball Z 160 (Ocean dub): The Games Begin"
+      ],
+      "161 - Losers Fight First.ia.mp4": [
+       [
+        1,
+        161
+       ],
+       "Dragon Ball Z 161 (Ocean dub): Losers Fight First"
+      ],
+      "162 - Goku vs. Cell.ia.mp4": [
+       [
+        1,
+        162
+       ],
+       "Dragon Ball Z 162 (Ocean dub): Goku vs. Cell"
+      ],
+      "163 - Cell's Bag of Tricks.ia.mp4": [
+       [
+        1,
+        163
+       ],
+       "Dragon Ball Z 163 (Ocean dub): Cell's Bag of Tricks"
+      ],
+      "164 - No More Rules.ia.mp4": [
+       [
+        1,
+        164
+       ],
+       "Dragon Ball Z 164 (Ocean dub): No More Rules"
+      ],
+      "165 - The Fight is Over.ia.mp4": [
+       [
+        1,
+        165
+       ],
+       "Dragon Ball Z 165 (Ocean dub): The Fight is Over"
+      ],
+      "166 - Faith in a Boy.ia.mp4": [
+       [
+        1,
+        166
+       ],
+       "Dragon Ball Z 166 (Ocean dub): Faith in a Boy"
+      ],
+      "167 - Gohan's Desperate Plea.ia.mp4": [
+       [
+        1,
+        167
+       ],
+       "Dragon Ball Z 167 (Ocean dub): Gohan's Desperate Plea"
+      ],
+      "168 - Android Explosion.ia.mp4": [
+       [
+        1,
+        168
+       ],
+       "Dragon Ball Z 168 (Ocean dub): Android Explosion"
+      ],
+      "169 - Cell Jr's Attack!.ia.mp4": [
+       [
+        1,
+        169
+       ],
+       "Dragon Ball Z 169 (Ocean dub): Cell Jr's Attack!"
+      ],
+      "170 - The Unleashing.ia.mp4": [
+       [
+        1,
+        170
+       ],
+       "Dragon Ball Z 170 (Ocean dub): The Unleashing"
+      ],
+      "171 - The Unstoppable Gohan.ia.mp4": [
+       [
+        1,
+        171
+       ],
+       "Dragon Ball Z 171 (Ocean dub): The Unstoppable Gohan"
+      ],
+      "172 - Cell's Mighty Breakdown.ia.mp4": [
+       [
+        1,
+        172
+       ],
+       "Dragon Ball Z 172 (Ocean dub): Cell's Mighty Breakdown"
+      ],
+      "173 - A Hero's Farewell!.ia.mp4": [
+       [
+        1,
+        173
+       ],
+       "Dragon Ball Z 173 (Ocean dub): A Hero's Farewell!"
+      ],
+      "174 - Cell Returns!.ia.mp4": [
+       [
+        1,
+        174
+       ],
+       "Dragon Ball Z 174 (Ocean dub): Cell Returns!"
+      ],
+      "175 - The Horror Won't End.ia.mp4": [
+       [
+        1,
+        175
+       ],
+       "Dragon Ball Z 175 (Ocean dub): The Horror Won't End"
+      ],
+      "176 - Save the World.ia.mp4": [
+       [
+        1,
+        176
+       ],
+       "Dragon Ball Z 176 (Ocean dub): Save the World"
+      ],
+      "177 - Goku's Noble Decision.ia.mp4": [
+       [
+        1,
+        177
+       ],
+       "Dragon Ball Z 177 (Ocean dub): Goku's Noble Decision"
+      ],
+      "178 - One More Wish.ia.mp4": [
+       [
+        1,
+        178
+       ],
+       "Dragon Ball Z 178 (Ocean dub): One More Wish"
+      ],
+      "179 - Free the Future.ia.mp4": [
+       [
+        1,
+        179
+       ],
+       "Dragon Ball Z 179 (Ocean dub): Free the Future"
+      ],
+      "180 - Warriors of the Dead.ia.mp4": [
+       [
+        1,
+        180
+       ],
+       "Dragon Ball Z 180 (Ocean dub): Warriors of the Dead"
+      ],
+      "181 - Tournament Begins!.ia.mp4": [
+       [
+        1,
+        181
+       ],
+       "Dragon Ball Z 181 (Ocean dub): Tournament Begins!"
+      ],
+      "182 - Water Fight.ia.mp4": [
+       [
+        1,
+        182
+       ],
+       "Dragon Ball Z 182 (Ocean dub): Water Fight"
+      ],
+      "183 - Final Round.ia.mp4": [
+       [
+        1,
+        183
+       ],
+       "Dragon Ball Z 183 (Ocean dub): Final Round"
+      ],
+      "184 - Goku vs. Pikkon.ia.mp4": [
+       [
+        1,
+        184
+       ],
+       "Dragon Ball Z 184 (Ocean dub): Goku vs. Pikkon"
+      ],
+      "185 - Gohan Goes to High School.ia.mp4": [
+       [
+        1,
+        185
+       ],
+       "Dragon Ball Z 185 (Ocean dub): Gohan Goes to High School"
+      ],
+      "186 - I am Saiyaman.ia.mp4": [
+       [
+        1,
+        186
+       ],
+       "Dragon Ball Z 186 (Ocean dub): I am Saiyaman"
+      ],
+      "187 - Gohan's First Date.ia.mp4": [
+       [
+        1,
+        187
+       ],
+       "Dragon Ball Z 187 (Ocean dub): Gohan's First Date"
+      ],
+      "188 - Rescue Videl.ia.mp4": [
+       [
+        1,
+        188
+       ],
+       "Dragon Ball Z 188 (Ocean dub): Rescue Videl"
+      ],
+      "189 - Blackmail.ia.mp4": [
+       [
+        1,
+        189
+       ],
+       "Dragon Ball Z 189 (Ocean dub): Blackmail"
+      ],
+      "190 - I'll Fight Too!.ia.mp4": [
+       [
+        1,
+        190
+       ],
+       "Dragon Ball Z 190 (Ocean dub): I'll Fight Too!"
+      ],
+      "191 - The Newest Super Saiyan.ia.mp4": [
+       [
+        1,
+        191
+       ],
+       "Dragon Ball Z 191 (Ocean dub): The Newest Super Saiyan"
+      ],
+      "192 - Take Flight Videl.ia.mp4": [
+       [
+        1,
+        192
+       ],
+       "Dragon Ball Z 192 (Ocean dub): Take Flight Videl"
+      ],
+      "193 - Gather for the Tournament.ia.mp4": [
+       [
+        1,
+        193
+       ],
+       "Dragon Ball Z 193 (Ocean dub): Gather for the Tournament"
+      ],
+      "194 - Camera Shy.ia.mp4": [
+       [
+        1,
+        194
+       ],
+       "Dragon Ball Z 194 (Ocean dub): Camera Shy"
+      ],
+      "195 - The World Tournament.ia.mp4": [
+       [
+        1,
+        195
+       ],
+       "Dragon Ball Z 195 (Ocean dub): The World Tournament"
+      ],
+      "196 - Trunks vs. Goten.ia.mp4": [
+       [
+        1,
+        196
+       ],
+       "Dragon Ball Z 196 (Ocean dub): Trunks vs. Goten"
+      ],
+      "197 - Best of the Boys.ia.mp4": [
+       [
+        1,
+        197
+       ],
+       "Dragon Ball Z 197 (Ocean dub): Best of the Boys"
+      ],
+      "198 - Big Trouble, Little Trunks.ia.mp4": [
+       [
+        1,
+        198
+       ],
+       "Dragon Ball Z 198 (Ocean dub): Big Trouble, Little Trunks"
+      ],
+      "199 - Who Will Fight Who.ia.mp4": [
+       [
+        1,
+        199
+       ],
+       "Dragon Ball Z 199 (Ocean dub): Who Will Fight Who"
+      ],
+      "200 - Forfeit of Piccolo!.ia.mp4": [
+       [
+        1,
+        200
+       ],
+       "Dragon Ball Z 200 (Ocean dub): Forfeit of Piccolo!"
+      ],
+      "201 - A Dark and Secret Power.ia.mp4": [
+       [
+        1,
+        201
+       ],
+       "Dragon Ball Z 201 (Ocean dub): A Dark and Secret Power"
+      ],
+      "202 - Videl is Crushed.ia.mp4": [
+       [
+        1,
+        202
+       ],
+       "Dragon Ball Z 202 (Ocean dub): Videl is Crushed"
+      ],
+      "203 - Identities Revealed.ia.mp4": [
+       [
+        1,
+        203
+       ],
+       "Dragon Ball Z 203 (Ocean dub): Identities Revealed"
+      ],
+      "204 - Energy Drain.ia.mp4": [
+       [
+        1,
+        204
+       ],
+       "Dragon Ball Z 204 (Ocean dub): Energy Drain"
+      ],
+      "205 - The Wizard's Curse.ia.mp4": [
+       [
+        1,
+        205
+       ],
+       "Dragon Ball Z 205 (Ocean dub): The Wizard's Curse"
+      ],
+      "206 - King of the Demons.ia.mp4": [
+       [
+        1,
+        206
+       ],
+       "Dragon Ball Z 206 (Ocean dub): King of the Demons"
+      ],
+      "207 - Vegeta Attacks.ia.mp4": [
+       [
+        1,
+        207
+       ],
+       "Dragon Ball Z 207 (Ocean dub): Vegeta Attacks"
+      ],
+      "208 - Next Up, Goku.ia.mp4": [
+       [
+        1,
+        208
+       ],
+       "Dragon Ball Z 208 (Ocean dub): Next Up, Goku"
+      ],
+      "209 - Battle Supreme.ia.mp4": [
+       [
+        1,
+        209
+       ],
+       "Dragon Ball Z 209 (Ocean dub): Battle Supreme"
+      ],
+      "210 - Eighteen Unmasks.ia.mp4": [
+       [
+        1,
+        210
+       ],
+       "Dragon Ball Z 210 (Ocean dub): Eighteen Unmasks"
+      ],
+      "211 - Pay to Win.ia.mp4": [
+       [
+        1,
+        211
+       ],
+       "Dragon Ball Z 211 (Ocean dub): Pay to Win"
+      ],
+      "212 - Heart of a Villain.ia.mp4": [
+       [
+        1,
+        212
+       ],
+       "Dragon Ball Z 212 (Ocean dub): Heart of a Villain"
+      ],
+      "213 - The Dark Prince Returns.ia.mp4": [
+       [
+        1,
+        213
+       ],
+       "Dragon Ball Z 213 (Ocean dub): The Dark Prince Returns"
+      ],
+      "214 - Vegeta's Pride.ia.mp4": [
+       [
+        1,
+        214
+       ],
+       "Dragon Ball Z 214 (Ocean dub): Vegeta's Pride"
+      ],
+      "215 - The Long Awaited Fight.ia.mp4": [
+       [
+        1,
+        215
+       ],
+       "Dragon Ball Z 215 (Ocean dub): The Long Awaited Fight"
+      ],
+      "216 - Magic Ball of Buu.ia.mp4": [
+       [
+        1,
+        216
+       ],
+       "Dragon Ball Z 216 (Ocean dub): Magic Ball of Buu"
+      ],
+      "217 - Buu is Hatched!.ia.mp4": [
+       [
+        1,
+        217
+       ],
+       "Dragon Ball Z 217 (Ocean dub): Buu is Hatched!"
+      ],
+      "218 - The Losses Begin.ia.mp4": [
+       [
+        1,
+        218
+       ],
+       "Dragon Ball Z 218 (Ocean dub): The Losses Begin"
+      ],
+      "219 - The Terror of Majin Buu.ia.mp4": [
+       [
+        1,
+        219
+       ],
+       "Dragon Ball Z 219 (Ocean dub): The Terror of Majin Buu"
+      ],
+      "220 - Meal Time.ia.mp4": [
+       [
+        1,
+        220
+       ],
+       "Dragon Ball Z 220 (Ocean dub): Meal Time"
+      ],
+      "221 - The Warrior's Decision.ia.mp4": [
+       [
+        1,
+        221
+       ],
+       "Dragon Ball Z 221 (Ocean dub): The Warrior's Decision"
+      ],
+      "222 - Final Atonement.ia.mp4": [
+       [
+        1,
+        222
+       ],
+       "Dragon Ball Z 222 (Ocean dub): Final Atonement"
+      ],
+      "223 - Evil Lives On.ia.mp4": [
+       [
+        1,
+        223
+       ],
+       "Dragon Ball Z 223 (Ocean dub): Evil Lives On"
+      ],
+      "224 - Find the Dragon Balls.ia.mp4": [
+       [
+        1,
+        224
+       ],
+       "Dragon Ball Z 224 (Ocean dub): Find the Dragon Balls"
+      ],
+      "225 - Revival.ia.mp4": [
+       [
+        1,
+        225
+       ],
+       "Dragon Ball Z 225 (Ocean dub): Revival"
+      ],
+      "226 - Global Announcement.ia.mp4": [
+       [
+        1,
+        226
+       ],
+       "Dragon Ball Z 226 (Ocean dub): Global Announcement"
+      ],
+      "227 - Learn to Fuse.ia.mp4": [
+       [
+        1,
+        227
+       ],
+       "Dragon Ball Z 227 (Ocean dub): Learn to Fuse"
+      ],
+      "228 - The Z Sword.ia.mp4": [
+       [
+        1,
+        228
+       ],
+       "Dragon Ball Z 228 (Ocean dub): The Z Sword"
+      ],
+      "229 - Race to Capsule Corp.ia.mp4": [
+       [
+        1,
+        229
+       ],
+       "Dragon Ball Z 229 (Ocean dub): Race to Capsule Corp"
+      ],
+      "230 - Super Saiyan 3!.ia.mp4": [
+       [
+        1,
+        230
+       ],
+       "Dragon Ball Z 230 (Ocean dub): Super Saiyan 3!"
+      ],
+      "231 - Buu's Mutiny.ia.mp4": [
+       [
+        1,
+        231
+       ],
+       "Dragon Ball Z 231 (Ocean dub): Buu's Mutiny"
+      ],
+      "232 - The Fusion Dance.ia.mp4": [
+       [
+        1,
+        232
+       ],
+       "Dragon Ball Z 232 (Ocean dub): The Fusion Dance"
+      ],
+      "233 - Goku's Time is Up.ia.mp4": [
+       [
+        1,
+        233
+       ],
+       "Dragon Ball Z 233 (Ocean dub): Goku's Time is Up"
+      ],
+      "234 - Return  to the  Other World.mp4": [
+       [
+        1,
+        234
+       ],
+       "Dragon Ball Z 234 (Ocean dub): Return to the Other World"
+      ],
+      "235 - Out From the Broken Sword.ia.mp4": [
+       [
+        1,
+        235
+       ],
+       "Dragon Ball Z 235 (Ocean dub): Out From the Broken Sword"
+      ],
+      "236 - Gotenks is Born.ia.mp4": [
+       [
+        1,
+        236
+       ],
+       "Dragon Ball Z 236 (Ocean dub): Gotenks is Born"
+      ],
+      "237 - Unlikely Friendship.ia.mp4": [
+       [
+        1,
+        237
+       ],
+       "Dragon Ball Z 237 (Ocean dub): Unlikely Friendship"
+      ],
+      "238 - I Kill No More.ia.mp4": [
+       [
+        1,
+        238
+       ],
+       "Dragon Ball Z 238 (Ocean dub): I Kill No More"
+      ],
+      "239 - The Evil of Men.ia.mp4": [
+       [
+        1,
+        239
+       ],
+       "Dragon Ball Z 239 (Ocean dub): The Evil of Men"
+      ],
+      "240 - Buu Against Buu.ia.mp4": [
+       [
+        1,
+        240
+       ],
+       "Dragon Ball Z 240 (Ocean dub): Buu Against Buu"
+      ],
+      "241 - Empty Planet.ia.mp4": [
+       [
+        1,
+        241
+       ],
+       "Dragon Ball Z 241 (Ocean dub): Empty Planet"
+      ],
+      "242 - Time Struggle.ia.mp4": [
+       [
+        1,
+        242
+       ],
+       "Dragon Ball Z 242 (Ocean dub): Time Struggle"
+      ],
+      "243 - Super Moves of Gotenks.ia.mp4": [
+       [
+        1,
+        243
+       ],
+       "Dragon Ball Z 243 (Ocean dub): Super Moves of Gotenks"
+      ],
+      "244 - Trapped in Forever.ia.mp4": [
+       [
+        1,
+        244
+       ],
+       "Dragon Ball Z 244 (Ocean dub): Trapped in Forever"
+      ],
+      "245 - Feeding Frenzy.ia.mp4": [
+       [
+        1,
+        245
+       ],
+       "Dragon Ball Z 245 (Ocean dub): Feeding Frenzy"
+      ],
+      "246 - Gotenks is Awesome.ia.mp4": [
+       [
+        1,
+        246
+       ],
+       "Dragon Ball Z 246 (Ocean dub): Gotenks is Awesome"
+      ],
+      "247 - Unlucky Break.ia.mp4": [
+       [
+        1,
+        247
+       ],
+       "Dragon Ball Z 247 (Ocean dub): Unlucky Break"
+      ],
+      "248 - A Whole New Gohan.ia.mp4": [
+       [
+        1,
+        248
+       ],
+       "Dragon Ball Z 248 (Ocean dub): A Whole New Gohan"
+      ],
+      "249 - Search for Survivors.ia.mp4": [
+       [
+        1,
+        249
+       ],
+       "Dragon Ball Z 249 (Ocean dub): Search for Survivors"
+      ],
+      "250 - Majin Buu Transforms.ia.mp4": [
+       [
+        1,
+        250
+       ],
+       "Dragon Ball Z 250 (Ocean dub): Majin Buu Transforms"
+      ],
+      "251 - The Old Kai's Weapon.ia.mp4": [
+       [
+        1,
+        251
+       ],
+       "Dragon Ball Z 251 (Ocean dub): The Old Kai's Weapon"
+      ],
+      "252 - Ready to Fuse.ia.mp4": [
+       [
+        1,
+        252
+       ],
+       "Dragon Ball Z 252 (Ocean dub): Ready to Fuse"
+      ],
+      "253 - Union of Rivals.ia.mp4": [
+       [
+        1,
+        253
+       ],
+       "Dragon Ball Z 253 (Ocean dub): Union of Rivals"
+      ],
+      "254 - Meet Vegito.ia.mp4": [
+       [
+        1,
+        254
+       ],
+       "Dragon Ball Z 254 (Ocean dub): Meet Vegito"
+      ],
+      "255 - Rip in the Universe.ia.mp4": [
+       [
+        1,
+        255
+       ],
+       "Dragon Ball Z 255 (Ocean dub): Rip in the Universe"
+      ],
+      "256 - Vegito...Downsized.ia.mp4": [
+       [
+        1,
+        256
+       ],
+       "Dragon Ball Z 256 (Ocean dub): Vegito...Downsized"
+      ],
+      "257 - The Incredible Fighting Candy.ia.mp4": [
+       [
+        1,
+        257
+       ],
+       "Dragon Ball Z 257 (Ocean dub): The Incredible Fighting Candy"
+      ],
+      "258 - The Innards of Buu.ia.mp4": [
+       [
+        1,
+        258
+       ],
+       "Dragon Ball Z 258 (Ocean dub): The Innards of Buu"
+      ],
+      "259 - Mind Trap.ia.mp4": [
+       [
+        1,
+        259
+       ],
+       "Dragon Ball Z 259 (Ocean dub): Mind Trap"
+      ],
+      "260 - Deadly Vision.ia.mp4": [
+       [
+        1,
+        260
+       ],
+       "Dragon Ball Z 260 (Ocean dub): Deadly Vision"
+      ],
+      "261 - Evil Kid Buu!.ia.mp4": [
+       [
+        1,
+        261
+       ],
+       "Dragon Ball Z 261 (Ocean dub): Evil Kid Buu!"
+      ],
+      "262 - End of Earth.ia.mp4": [
+       [
+        1,
+        262
+       ],
+       "Dragon Ball Z 262 (Ocean dub): End of Earth"
+      ],
+      "263 - True Saiyans Fight Alone.ia.mp4": [
+       [
+        1,
+        263
+       ],
+       "Dragon Ball Z 263 (Ocean dub): True Saiyans Fight Alone"
+      ],
+      "264 - Battle for the Universe Begins.ia.mp4": [
+       [
+        1,
+        264
+       ],
+       "Dragon Ball Z 264 (Ocean dub): Battle for the Universe Begins"
+      ],
+      "265 - Vegeta's Respect.ia.mp4": [
+       [
+        1,
+        265
+       ],
+       "Dragon Ball Z 265 (Ocean dub): Vegeta's Respect"
+      ],
+      "266 - Minute of Desperation.ia.mp4": [
+       [
+        1,
+        266
+       ],
+       "Dragon Ball Z 266 (Ocean dub): Minute of Desperation"
+      ],
+      "267 - Old Buu Emerges.ia.mp4": [
+       [
+        1,
+        267
+       ],
+       "Dragon Ball Z 267 (Ocean dub): Old Buu Emerges"
+      ],
+      "268 - Earth Reborn.ia.mp4": [
+       [
+        1,
+        268
+       ],
+       "Dragon Ball Z 268 (Ocean dub): Earth Reborn"
+      ],
+      "269 - Call to Action.ia.mp4": [
+       [
+        1,
+        269
+       ],
+       "Dragon Ball Z 269 (Ocean dub): Call to Action"
+      ],
+      "270 - People of Earth Unite.ia.mp4": [
+       [
+        1,
+        270
+       ],
+       "Dragon Ball Z 270 (Ocean dub): People of Earth Unite"
+      ],
+      "271 - Spirit Bomb Triumphant.ia.mp4": [
+       [
+        1,
+        271
+       ],
+       "Dragon Ball Z 271 (Ocean dub): Spirit Bomb Triumphant"
+      ],
+      "272 - Celebrations with Majin Buu.ia.mp4": [
+       [
+        1,
+        272
+       ],
+       "Dragon Ball Z 272 (Ocean dub): Celebrations with Majin Buu"
+      ],
+      "273 - He's Always Late.ia.mp4": [
+       [
+        1,
+        273
+       ],
+       "Dragon Ball Z 273 (Ocean dub): He's Always Late"
+      ],
+      "274 - Granddaughter Pan.ia.mp4": [
+       [
+        1,
+        274
+       ],
+       "Dragon Ball Z 274 (Ocean dub): Granddaughter Pan"
+      ],
+      "275 - Buu's Reincarnation.ia.mp4": [
+       [
+        1,
+        275
+       ],
+       "Dragon Ball Z 275 (Ocean dub): Buu's Reincarnation"
+      ],
+      "276 - Goku's Next Journey.ia.mp4": [
+       [
+        1,
+        276
+       ],
+       "Dragon Ball Z 276 (Ocean dub): Goku's Next Journey"
+      ]
+     }
+    },
+    {
+     "identifier": "tc-som-dragon-ball-z-gt-funi-english-broadcasts-collection-v2-toonami-cn-tv3",
+     "titles": {
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 001 (Toonami) [wonderfly].mp4": [
+       [
+        2,
+        1
+       ],
+       "Dragon Ball 1 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 002 (Toonami) [wonderfly].mp4": [
+       [
+        2,
+        2
+       ],
+       "Dragon Ball 2 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 003 (Toonami) [wonderfly].mp4": [
+       [
+        2,
+        3
+       ],
+       "Dragon Ball 3 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 004 (Toonami) [wonderfly].mp4": [
+       [
+        2,
+        4
+       ],
+       "Dragon Ball 4 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 005 (Toonami) [wonderfly].mp4": [
+       [
+        2,
+        5
+       ],
+       "Dragon Ball 5 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 006 (Toonami) [wonderfly].mp4": [
+       [
+        2,
+        6
+       ],
+       "Dragon Ball 6 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 007 (Toonami) [C][comacinema].mp4": [
+       [
+        2,
+        7
+       ],
+       "Dragon Ball 7 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 008 (Toonami) [C][comacinema].mp4": [
+       [
+        2,
+        8
+       ],
+       "Dragon Ball 8 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 009 (Toonami) [C][comacinema].mp4": [
+       [
+        2,
+        9
+       ],
+       "Dragon Ball 9 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 010 (Toonami) [wonderfly].mp4": [
+       [
+        2,
+        10
+       ],
+       "Dragon Ball 10 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 011 (Toonami) [wonderfly].mp4": [
+       [
+        2,
+        11
+       ],
+       "Dragon Ball 11 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 012 (Toonami) [wonderfly].mp4": [
+       [
+        2,
+        12
+       ],
+       "Dragon Ball 12 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 013 (Toonami) [wonderfly].mp4": [
+       [
+        2,
+        13
+       ],
+       "Dragon Ball 13 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 014 (Toonami) [wonderfly].mp4": [
+       [
+        2,
+        14
+       ],
+       "Dragon Ball 14 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 015 (Toonami) [wonderfly].mp4": [
+       [
+        2,
+        15
+       ],
+       "Dragon Ball 15 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 016 (Toonami) [wonderfly].mp4": [
+       [
+        2,
+        16
+       ],
+       "Dragon Ball 16 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 017 (Toonami) [wonderfly].mp4": [
+       [
+        2,
+        17
+       ],
+       "Dragon Ball 17 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 018 (Toonami) [wonderfly].mp4": [
+       [
+        2,
+        18
+       ],
+       "Dragon Ball 18 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 019 (Toonami) [wonderfly].mp4": [
+       [
+        2,
+        19
+       ],
+       "Dragon Ball 19 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 020 (Toonami) [wonderfly].mp4": [
+       [
+        2,
+        20
+       ],
+       "Dragon Ball 20 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 021 (Toonami) [wonderfly].mp4": [
+       [
+        2,
+        21
+       ],
+       "Dragon Ball 21 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 022 (Toonami) [wonderfly].mp4": [
+       [
+        2,
+        22
+       ],
+       "Dragon Ball 22 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 023 (Toonami) [wonderfly].mp4": [
+       [
+        2,
+        23
+       ],
+       "Dragon Ball 23 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 024 (Toonami) [wonderfly].mp4": [
+       [
+        2,
+        24
+       ],
+       "Dragon Ball 24 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 025 (Toonami) [wonderfly].mp4": [
+       [
+        2,
+        25
+       ],
+       "Dragon Ball 25 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 026 (Toonami) [wonderfly].mp4": [
+       [
+        2,
+        26
+       ],
+       "Dragon Ball 26 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 027 (Toonami) [wonderfly].mp4": [
+       [
+        2,
+        27
+       ],
+       "Dragon Ball 27 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 028 (Toonami) [wonderfly].mp4": [
+       [
+        2,
+        28
+       ],
+       "Dragon Ball 28 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 035 (Toonami Super Saturday) [C][TC].mp4": [
+       [
+        2,
+        35
+       ],
+       "Dragon Ball 35 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 036 (Toonami Super Saturday) [C][TC].mp4": [
+       [
+        2,
+        36
+       ],
+       "Dragon Ball 36 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 050 (Toonami) [C][TTA].mp4": [
+       [
+        2,
+        50
+       ],
+       "Dragon Ball 50 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 051 (Toonami) (TIH)[VHSArchive].mp4": [
+       [
+        2,
+        51
+       ],
+       "Dragon Ball 51 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 052 (Toonami) (TIH)[C][Knightwatcher89].ia.mp4": [
+       [
+        2,
+        52
+       ],
+       "Dragon Ball 52 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 060 (Toonami) [C][CartoonArchive].mp4": [
+       [
+        2,
+        60
+       ],
+       "Dragon Ball 60 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 061 (Toonami) [C][NostalgiaRewind].mp4": [
+       [
+        2,
+        61
+       ],
+       "Dragon Ball 61 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 063 (Toonami) [Existent2020].mp4": [
+       [
+        2,
+        63
+       ],
+       "Dragon Ball 63 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 064 (Toonami) [Existent2020].mp4": [
+       [
+        2,
+        64
+       ],
+       "Dragon Ball 64 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 065 (Toonami) [Existent2020].mp4": [
+       [
+        2,
+        65
+       ],
+       "Dragon Ball 65 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 072 (SVES) [C][wjbraden].mp4": [
+       [
+        2,
+        72
+       ],
+       "Dragon Ball 72 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 073 (Toonami) [C][Existent2020].mp4": [
+       [
+        2,
+        73
+       ],
+       "Dragon Ball 73 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 083 (SVES) [C][JonnJonzz01].mp4": [
+       [
+        2,
+        83
+       ],
+       "Dragon Ball 83 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 084 (Toonami) [P][C][MilkDestroyer].mp4": [
+       [
+        2,
+        84
+       ],
+       "Dragon Ball 84 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 085 (Toonami) [P][C][MilkDestroyer].mp4": [
+       [
+        2,
+        85
+       ],
+       "Dragon Ball 85 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 086 (Toonami) [P][C][MilkDestroyer].mp4": [
+       [
+        2,
+        86
+       ],
+       "Dragon Ball 86 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 089 (Toonami) [C][TimePodArchive].mp4": [
+       [
+        2,
+        89
+       ],
+       "Dragon Ball 89 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 090 (Toonami) [C][TimePodArchive].mp4": [
+       [
+        2,
+        90
+       ],
+       "Dragon Ball 90 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 091 (Toonami) [P][C][TimePodArchive].mp4": [
+       [
+        2,
+        91
+       ],
+       "Dragon Ball 91 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 093 (Toonami) [P][C][wjbraden].mp4": [
+       [
+        2,
+        93
+       ],
+       "Dragon Ball 93 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 094 (Toonami) [P][C][wjbraden].mp4": [
+       [
+        2,
+        94
+       ],
+       "Dragon Ball 94 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 102 (Toonami) [Existent2020].ia.mp4": [
+       [
+        2,
+        102
+       ],
+       "Dragon Ball 102 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 103 (Toonami) [Existent2020].ia.mp4": [
+       [
+        2,
+        103
+       ],
+       "Dragon Ball 103 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 104 (Toonami) [Existent2020].ia.mp4": [
+       [
+        2,
+        104
+       ],
+       "Dragon Ball 104 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 107 (Toonami) [C][thebib62].mp4": [
+       [
+        2,
+        107
+       ],
+       "Dragon Ball 107 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 112 (Toonami)[C][RetroCCN].mp4": [
+       [
+        2,
+        112
+       ],
+       "Dragon Ball 112 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 114 (Toonami) [ToonamiRecording].mp4": [
+       [
+        2,
+        114
+       ],
+       "Dragon Ball 114 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 133 (Toonami) [C][Existent2020].mp4": [
+       [
+        2,
+        133
+       ],
+       "Dragon Ball 133 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 134 (Toonami) [C][Existent2020].mp4": [
+       [
+        2,
+        134
+       ],
+       "Dragon Ball 134 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 135 (Toonami) [C][Existent2020].mp4": [
+       [
+        2,
+        135
+       ],
+       "Dragon Ball 135 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 139 (Toonami) [C][TimePodArchive].mp4": [
+       [
+        2,
+        139
+       ],
+       "Dragon Ball 139 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 140 (Toonami) [C][TimePodArchive].mp4": [
+       [
+        2,
+        140
+       ],
+       "Dragon Ball 140 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 141 (Toonami) [P][C][TimePodArchive].mp4": [
+       [
+        2,
+        141
+       ],
+       "Dragon Ball 141 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 142 (Toonami) [C][TimePodArchive].mp4": [
+       [
+        2,
+        142
+       ],
+       "Dragon Ball 142 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 143 (Toonami) [C][TimePodArchive].mp4": [
+       [
+        2,
+        143
+       ],
+       "Dragon Ball 143 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball/Dragon Ball - 144 (Toonami) [C][TimePodArchive].mp4": [
+       [
+        2,
+        144
+       ],
+       "Dragon Ball 144 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 001 (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        1
+       ],
+       "Dragon Ball Z 1 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 002 (Toonami) [P][C][RetroCCN].mp4": [
+       [
+        3,
+        2
+       ],
+       "Dragon Ball Z 2 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 003 (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        3
+       ],
+       "Dragon Ball Z 3 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 004 (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        4
+       ],
+       "Dragon Ball Z 4 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 005 (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        5
+       ],
+       "Dragon Ball Z 5 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 006 (Toonami Midnight Run) [RetroCCN].mp4": [
+       [
+        3,
+        6
+       ],
+       "Dragon Ball Z 6 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 007 (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        7
+       ],
+       "Dragon Ball Z 7 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 008 (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        8
+       ],
+       "Dragon Ball Z 8 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 009 (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        9
+       ],
+       "Dragon Ball Z 9 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 010 (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        10
+       ],
+       "Dragon Ball Z 10 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 011 (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        11
+       ],
+       "Dragon Ball Z 11 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 012 (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        12
+       ],
+       "Dragon Ball Z 12 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 013 (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        13
+       ],
+       "Dragon Ball Z 13 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 015 (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        15
+       ],
+       "Dragon Ball Z 15 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 016 (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        16
+       ],
+       "Dragon Ball Z 16 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 017 (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        17
+       ],
+       "Dragon Ball Z 17 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 018 (Toonami) (DBZ20XL)[XAlucarDX454].mp4": [
+       [
+        3,
+        18
+       ],
+       "Dragon Ball Z 18 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 019 (Toonami) (DBZ20XL)[XAlucarDX454].mp4": [
+       [
+        3,
+        19
+       ],
+       "Dragon Ball Z 19 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 020 (Toonami) (DBZ20XL)[C][RetroCCN].mp4": [
+       [
+        3,
+        20
+       ],
+       "Dragon Ball Z 20 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 021 (Toonami) (DBZ20XL)[XAlucarDX454].mp4": [
+       [
+        3,
+        21
+       ],
+       "Dragon Ball Z 21 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 022 (Toonami) (DBZ20XL)[C][RetroCCN].mp4": [
+       [
+        3,
+        22
+       ],
+       "Dragon Ball Z 22 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 023 (Toonami) (DBZ20XL)[C][RetroCCN].mp4": [
+       [
+        3,
+        23
+       ],
+       "Dragon Ball Z 23 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 024 (Toonami) (DBZ20XL)[C][RetroCCN].mp4": [
+       [
+        3,
+        24
+       ],
+       "Dragon Ball Z 24 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 025 (Toonami) (DBZ20XL)[C][RetroCCN].mp4": [
+       [
+        3,
+        25
+       ],
+       "Dragon Ball Z 25 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 026 (Toonami) (DBZ20XL)[C][RetroCCN].mp4": [
+       [
+        3,
+        26
+       ],
+       "Dragon Ball Z 26 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 027 (Toonami) (DBZ20XL)[C][RetroCCN].mp4": [
+       [
+        3,
+        27
+       ],
+       "Dragon Ball Z 27 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 028 (Toonami) (DBZ20XL)[C][RetroCCN].mp4": [
+       [
+        3,
+        28
+       ],
+       "Dragon Ball Z 28 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 029 (FOX) [C][Arian].mp4": [
+       [
+        3,
+        29
+       ],
+       "Dragon Ball Z 29 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 030 (Toonami) (DBZ20XL)[C][RetroCCN].mp4": [
+       [
+        3,
+        30
+       ],
+       "Dragon Ball Z 30 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 031 (Toonami) (DBZ20XL)[C][RetroCCN].mp4": [
+       [
+        3,
+        31
+       ],
+       "Dragon Ball Z 31 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 032 (Toonami) (DBZ20XL)[C][RetroCCN].mp4": [
+       [
+        3,
+        32
+       ],
+       "Dragon Ball Z 32 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 033 (Toonami) (DBZ20XL)[C][RetroCCN].mp4": [
+       [
+        3,
+        33
+       ],
+       "Dragon Ball Z 33 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 034 (Toonami) (DBZ20XL)[C][Tagomi].mp4": [
+       [
+        3,
+        34
+       ],
+       "Dragon Ball Z 34 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 035 (Toonami) (DBZ20XL)[C][Tagomi].mp4": [
+       [
+        3,
+        35
+       ],
+       "Dragon Ball Z 35 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 036 (Toonami) (DBZ20XL)[Tagomi].mp4": [
+       [
+        3,
+        36
+       ],
+       "Dragon Ball Z 36 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 037 (Toonami) (DBZ20XL)[C][Tagomi].mp4": [
+       [
+        3,
+        37
+       ],
+       "Dragon Ball Z 37 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 038 (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        38
+       ],
+       "Dragon Ball Z 38 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 039 (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        39
+       ],
+       "Dragon Ball Z 39 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 040 (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        40
+       ],
+       "Dragon Ball Z 40 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 041 (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        41
+       ],
+       "Dragon Ball Z 41 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 042 (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        42
+       ],
+       "Dragon Ball Z 42 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 043 (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        43
+       ],
+       "Dragon Ball Z 43 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 044 (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        44
+       ],
+       "Dragon Ball Z 44 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 045 (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        45
+       ],
+       "Dragon Ball Z 45 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 046 (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        46
+       ],
+       "Dragon Ball Z 46 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 047 (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        47
+       ],
+       "Dragon Ball Z 47 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 048 (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        48
+       ],
+       "Dragon Ball Z 48 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 049 (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        49
+       ],
+       "Dragon Ball Z 49 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 050 (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        50
+       ],
+       "Dragon Ball Z 50 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 051 (Toonami UK) [C][xoxDANoxo].mp4": [
+       [
+        3,
+        51
+       ],
+       "Dragon Ball Z 51 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 052 (Toonami Midnight Run) [C][PTSamurai777].mp4": [
+       [
+        3,
+        52
+       ],
+       "Dragon Ball Z 52 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 053 (Toonami Midnight Run) [C][PTSamurai777].mp4": [
+       [
+        3,
+        53
+       ],
+       "Dragon Ball Z 53 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 054 (Toonami) (Z-Day)[C][marktrade].mp4": [
+       [
+        3,
+        54
+       ],
+       "Dragon Ball Z 54 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 055 (Toonami) (Z-Day)[C][marktrade].mp4": [
+       [
+        3,
+        55
+       ],
+       "Dragon Ball Z 55 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 056 (Toonami) [C][marktrade].mp4": [
+       [
+        3,
+        56
+       ],
+       "Dragon Ball Z 56 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 057 (071) (Toonami) [C][marktrade].mp4": [
+       [
+        3,
+        57
+       ],
+       "Dragon Ball Z 57 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 058 (072) (Toonami UK) [C][xoxDANoxo].mp4": [
+       [
+        3,
+        58
+       ],
+       "Dragon Ball Z 58 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 059 (073) (Toonami) [C][marktrade].mp4": [
+       [
+        3,
+        59
+       ],
+       "Dragon Ball Z 59 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 060 (074) (Toonami) [C][marktrade].mp4": [
+       [
+        3,
+        60
+       ],
+       "Dragon Ball Z 60 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 061 (075) (Toonami) [C][marktrade].mp4": [
+       [
+        3,
+        61
+       ],
+       "Dragon Ball Z 61 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 062 (076) (Toonami) [C][marktrade].mp4": [
+       [
+        3,
+        62
+       ],
+       "Dragon Ball Z 62 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 063 (077) (Toonami) [C][marktrade].mp4": [
+       [
+        3,
+        63
+       ],
+       "Dragon Ball Z 63 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 064 (078) (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        64
+       ],
+       "Dragon Ball Z 64 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 065 (080) (Toonami) [C][marktrade].mp4": [
+       [
+        3,
+        65
+       ],
+       "Dragon Ball Z 65 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 066 (081) (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        66
+       ],
+       "Dragon Ball Z 66 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 067 (082) (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        67
+       ],
+       "Dragon Ball Z 67 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 068 (083) (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        68
+       ],
+       "Dragon Ball Z 68 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 069 (084) (Toonami) [C][marktrade].mp4": [
+       [
+        3,
+        69
+       ],
+       "Dragon Ball Z 69 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 070 (085) (Toonami) [C][marktrade].mp4": [
+       [
+        3,
+        70
+       ],
+       "Dragon Ball Z 70 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 071 (086) (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        71
+       ],
+       "Dragon Ball Z 71 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 072 (087) (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        72
+       ],
+       "Dragon Ball Z 72 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 073 (088) (CN) [C][RetroCCN].mp4": [
+       [
+        3,
+        73
+       ],
+       "Dragon Ball Z 73 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 074 (089) (TV3) [DragoonClawNZ].mp4": [
+       [
+        3,
+        74
+       ],
+       "Dragon Ball Z 74 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 075 (090) (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        75
+       ],
+       "Dragon Ball Z 75 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 076 (091) (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        76
+       ],
+       "Dragon Ball Z 76 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 077 (092) (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        77
+       ],
+       "Dragon Ball Z 77 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 078 (093) (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        78
+       ],
+       "Dragon Ball Z 78 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 079 (094) (Toonami Midnight Run) [C][Arian].mp4": [
+       [
+        3,
+        79
+       ],
+       "Dragon Ball Z 79 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 080 (095) (CN) [C][RetroCCN].mp4": [
+       [
+        3,
+        80
+       ],
+       "Dragon Ball Z 80 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 081 (096) (CN) [C][RetroCCN].mp4": [
+       [
+        3,
+        81
+       ],
+       "Dragon Ball Z 81 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 082 (097) (CN) [C][RetroCCN].mp4": [
+       [
+        3,
+        82
+       ],
+       "Dragon Ball Z 82 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 083 (098) (CN) [C][RetroCCN].mp4": [
+       [
+        3,
+        83
+       ],
+       "Dragon Ball Z 83 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 084 (099) (Toonami Midnight Run) [C][Arian].mp4": [
+       [
+        3,
+        84
+       ],
+       "Dragon Ball Z 84 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 085 (100) (CN) [C][RetroCCN].mp4": [
+       [
+        3,
+        85
+       ],
+       "Dragon Ball Z 85 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 086 (101) (Toonami UK) [C][xoxDANoxo].mp4": [
+       [
+        3,
+        86
+       ],
+       "Dragon Ball Z 86 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 087 (102) (CN) [C][RetroCCN].mp4": [
+       [
+        3,
+        87
+       ],
+       "Dragon Ball Z 87 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 088 (103) (CN) [C][RetroCCN].mp4": [
+       [
+        3,
+        88
+       ],
+       "Dragon Ball Z 88 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 089 (104) (CN) [C][RetroCCN].mp4": [
+       [
+        3,
+        89
+       ],
+       "Dragon Ball Z 89 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 090 (105) (CN) [C][RetroCCN].mp4": [
+       [
+        3,
+        90
+       ],
+       "Dragon Ball Z 90 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 091 (106) (Toonami Midnight Run) [C][Arian].mp4": [
+       [
+        3,
+        91
+       ],
+       "Dragon Ball Z 91 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 092 (107) (CN) [C][RetroCCN].mp4": [
+       [
+        3,
+        92
+       ],
+       "Dragon Ball Z 92 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 093 (108) (Toonami) (Full Cycle)[C][RetroCCN].mp4": [
+       [
+        3,
+        93
+       ],
+       "Dragon Ball Z 93 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 094 (109) (Toonami) (NYE)[C][RetroCCN].mp4": [
+       [
+        3,
+        94
+       ],
+       "Dragon Ball Z 94 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 095 (110) (Toonami Rising Sun)[C][RetroCCN].mp4": [
+       [
+        3,
+        95
+       ],
+       "Dragon Ball Z 95 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 096 (111) (Toonami Rising Sun)[C][RetroCCN].mp4": [
+       [
+        3,
+        96
+       ],
+       "Dragon Ball Z 96 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 097 (112) (Toonami Rising Sun)[C][RetroCCN].mp4": [
+       [
+        3,
+        97
+       ],
+       "Dragon Ball Z 97 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 098 (113) (Toonami) (NYE)[C][RetroCCN].mp4": [
+       [
+        3,
+        98
+       ],
+       "Dragon Ball Z 98 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 099 (114) (Toonami) (NYE)[C][RetroCCN].mp4": [
+       [
+        3,
+        99
+       ],
+       "Dragon Ball Z 99 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 100 (115) (Toonami Rising Sun)[C][Arian].mp4": [
+       [
+        3,
+        100
+       ],
+       "Dragon Ball Z 100 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 101 (116) (Toonami Rising Sun)[C][Arian].mp4": [
+       [
+        3,
+        101
+       ],
+       "Dragon Ball Z 101 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 102 (117) (Toonami) [C][ToonamiRecording].mp4": [
+       [
+        3,
+        102
+       ],
+       "Dragon Ball Z 102 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 103 (118) (Toonami UK) [C][xoxDANoxo].mp4": [
+       [
+        3,
+        103
+       ],
+       "Dragon Ball Z 103 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 104 (119) (Toonami UK) [C][xoxDANoxo].mp4": [
+       [
+        3,
+        104
+       ],
+       "Dragon Ball Z 104 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 105 (120) (Toonami UK) [C][xoxDANoxo].mp4": [
+       [
+        3,
+        105
+       ],
+       "Dragon Ball Z 105 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 106 (121) (Toonami UK) [C][xoxDANoxo].mp4": [
+       [
+        3,
+        106
+       ],
+       "Dragon Ball Z 106 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 107 (122) (Toonami UK) [C][xoxDANoxo].mp4": [
+       [
+        3,
+        107
+       ],
+       "Dragon Ball Z 107 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 108 (123) (Toonami) [C][ToonamiRecording].mp4": [
+       [
+        3,
+        108
+       ],
+       "Dragon Ball Z 108 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 109 (124) (Toonami) [C][ToonamiRecording].mp4": [
+       [
+        3,
+        109
+       ],
+       "Dragon Ball Z 109 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 110 (125) (TV3) [DragoonClawNZ].mp4": [
+       [
+        3,
+        110
+       ],
+       "Dragon Ball Z 110 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 111 (126) (Toonami) [C][Existent2020].mp4": [
+       [
+        3,
+        111
+       ],
+       "Dragon Ball Z 111 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 112 (127) (Toonami) [C][Existent2020].mp4": [
+       [
+        3,
+        112
+       ],
+       "Dragon Ball Z 112 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 113 (128) (Toonami) [C][Existent2020].mp4": [
+       [
+        3,
+        113
+       ],
+       "Dragon Ball Z 113 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 114 (129) (Toonami) [C][Existent2020].mp4": [
+       [
+        3,
+        114
+       ],
+       "Dragon Ball Z 114 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 115 (130) (TV3) [P][No NEP][DragoonClawNZ].mp4": [
+       [
+        3,
+        115
+       ],
+       "Dragon Ball Z 115 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 116 (131) (TV3) [P][DragoonClawNZ].mp4": [
+       [
+        3,
+        116
+       ],
+       "Dragon Ball Z 116 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 117 (132) (YTV) [P][No NEP][Arian].mp4": [
+       [
+        3,
+        117
+       ],
+       "Dragon Ball Z 117 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 118 (133) (TV3) [DragoonClawNZ].mp4": [
+       [
+        3,
+        118
+       ],
+       "Dragon Ball Z 118 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 119 (134) (YTV) [P][No NEP][Arian].mp4": [
+       [
+        3,
+        119
+       ],
+       "Dragon Ball Z 119 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 120 (135) (TV3) [P][DragoonClawNZ].mp4": [
+       [
+        3,
+        120
+       ],
+       "Dragon Ball Z 120 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 121 (136) (Toonami) [C][comacinema].mp4": [
+       [
+        3,
+        121
+       ],
+       "Dragon Ball Z 121 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 122 (137) (Toonami) [C][comacinema].mp4": [
+       [
+        3,
+        122
+       ],
+       "Dragon Ball Z 122 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 123 (138) (Toonami) [C][comacinema].mp4": [
+       [
+        3,
+        123
+       ],
+       "Dragon Ball Z 123 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 124 (139) (Toonami) [C][comacinema].mp4": [
+       [
+        3,
+        124
+       ],
+       "Dragon Ball Z 124 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 125 (140) (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        125
+       ],
+       "Dragon Ball Z 125 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 126 (141) (Toonami) [TC].mp4": [
+       [
+        3,
+        126
+       ],
+       "Dragon Ball Z 126 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 127 (142) (Toonami) [P][TC].mp4": [
+       [
+        3,
+        127
+       ],
+       "Dragon Ball Z 127 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 128 (143) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        128
+       ],
+       "Dragon Ball Z 128 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 129 (144) (Toonami) [AMC].mp4": [
+       [
+        3,
+        129
+       ],
+       "Dragon Ball Z 129 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 130 (145) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        130
+       ],
+       "Dragon Ball Z 130 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 131 (146) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        131
+       ],
+       "Dragon Ball Z 131 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 132 (147) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        132
+       ],
+       "Dragon Ball Z 132 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 133 (148) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        133
+       ],
+       "Dragon Ball Z 133 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 134 (149) (Toonami) [AMC].mp4": [
+       [
+        3,
+        134
+       ],
+       "Dragon Ball Z 134 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 135 (150) (Toonami) [AMC].mp4": [
+       [
+        3,
+        135
+       ],
+       "Dragon Ball Z 135 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 136 (151) (Toonami) [TC].mp4": [
+       [
+        3,
+        136
+       ],
+       "Dragon Ball Z 136 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 137 (152) (Toonami Midnight Run) [P][C][RetroCCN].mp4": [
+       [
+        3,
+        137
+       ],
+       "Dragon Ball Z 137 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 138 (153) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        138
+       ],
+       "Dragon Ball Z 138 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 139 (154) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        139
+       ],
+       "Dragon Ball Z 139 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 140 (155) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        140
+       ],
+       "Dragon Ball Z 140 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 141 (156) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        141
+       ],
+       "Dragon Ball Z 141 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 142 (157) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        142
+       ],
+       "Dragon Ball Z 142 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 143 (158) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        143
+       ],
+       "Dragon Ball Z 143 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 144 (159) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        144
+       ],
+       "Dragon Ball Z 144 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 145 (160) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        145
+       ],
+       "Dragon Ball Z 145 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 146 (161) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        146
+       ],
+       "Dragon Ball Z 146 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 147 (162) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        147
+       ],
+       "Dragon Ball Z 147 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 148 (163) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        148
+       ],
+       "Dragon Ball Z 148 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 149 (164) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        149
+       ],
+       "Dragon Ball Z 149 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 150 (165) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        150
+       ],
+       "Dragon Ball Z 150 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 151 (166) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        151
+       ],
+       "Dragon Ball Z 151 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 152 (167) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        152
+       ],
+       "Dragon Ball Z 152 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 153 (168) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        153
+       ],
+       "Dragon Ball Z 153 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 154 (169) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        154
+       ],
+       "Dragon Ball Z 154 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 155 (170) (Toonami) [TC].mp4": [
+       [
+        3,
+        155
+       ],
+       "Dragon Ball Z 155 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 158 (173) (Toonami) [C][comacinema].mp4": [
+       [
+        3,
+        158
+       ],
+       "Dragon Ball Z 158 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 159 (174) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        159
+       ],
+       "Dragon Ball Z 159 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 160 (175) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        160
+       ],
+       "Dragon Ball Z 160 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 161 (176) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        161
+       ],
+       "Dragon Ball Z 161 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 162 (177) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        162
+       ],
+       "Dragon Ball Z 162 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 163 (178) (Toonami) [TC].mp4": [
+       [
+        3,
+        163
+       ],
+       "Dragon Ball Z 163 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 164 (179) (Toonami) [TC].mp4": [
+       [
+        3,
+        164
+       ],
+       "Dragon Ball Z 164 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 165 (180) (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        165
+       ],
+       "Dragon Ball Z 165 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 166 (181) (Toonami) [TC].mp4": [
+       [
+        3,
+        166
+       ],
+       "Dragon Ball Z 166 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 167 (182) (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        167
+       ],
+       "Dragon Ball Z 167 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 168 (183) (Toonami) [AMC].mp4": [
+       [
+        3,
+        168
+       ],
+       "Dragon Ball Z 168 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 169 (184) (Toonami) [AMC].mp4": [
+       [
+        3,
+        169
+       ],
+       "Dragon Ball Z 169 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 170 (185) (Toonami) [C][Ty0005 & CNF1].mp4": [
+       [
+        3,
+        170
+       ],
+       "Dragon Ball Z 170 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 171 (186) (Toonami) [C][Ty0005 & CNF1].mp4": [
+       [
+        3,
+        171
+       ],
+       "Dragon Ball Z 171 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 172 (187) (Toonami Midnight Run) [C][Arian].mp4": [
+       [
+        3,
+        172
+       ],
+       "Dragon Ball Z 172 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 173 (188) (Toonami) [AMC].mp4": [
+       [
+        3,
+        173
+       ],
+       "Dragon Ball Z 173 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 174 (189) (Toonami Midnight Run) [C][Arian].mp4": [
+       [
+        3,
+        174
+       ],
+       "Dragon Ball Z 174 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 175 (190) (Toonami) [AMC].mp4": [
+       [
+        3,
+        175
+       ],
+       "Dragon Ball Z 175 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 176 (191) (Toonami) [AMC].mp4": [
+       [
+        3,
+        176
+       ],
+       "Dragon Ball Z 176 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 177 (192) (Toonami) [AMC].mp4": [
+       [
+        3,
+        177
+       ],
+       "Dragon Ball Z 177 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 178 (193) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        178
+       ],
+       "Dragon Ball Z 178 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 179 (194) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        179
+       ],
+       "Dragon Ball Z 179 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 180 (195) (TV3) [P][No NEP][DragoonClawNZ].mp4": [
+       [
+        3,
+        180
+       ],
+       "Dragon Ball Z 180 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 182 (197) (TV3) [P][No NEP][DragoonClawNZ].mp4": [
+       [
+        3,
+        182
+       ],
+       "Dragon Ball Z 182 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 183 (198) (TV3) [P][No NEP][DragoonClawNZ].mp4": [
+       [
+        3,
+        183
+       ],
+       "Dragon Ball Z 183 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 184 (199) (Toonami) [C][TTA].mp4": [
+       [
+        3,
+        184
+       ],
+       "Dragon Ball Z 184 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 185 (200) (TV3) [P][No NEP][DragoonClawNZ].mp4": [
+       [
+        3,
+        185
+       ],
+       "Dragon Ball Z 185 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 186 (201) (TV3) [P][No NEP][DragoonClawNZ].mp4": [
+       [
+        3,
+        186
+       ],
+       "Dragon Ball Z 186 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 187 (202) (TV3) [P][No NEP][DragoonClawNZ].mp4": [
+       [
+        3,
+        187
+       ],
+       "Dragon Ball Z 187 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 188 (203) (TV3) [No NEP][DragoonClawNZ].mp4": [
+       [
+        3,
+        188
+       ],
+       "Dragon Ball Z 188 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 189 (204) (TV3) [P][No NEP][DragoonClawNZ].mp4": [
+       [
+        3,
+        189
+       ],
+       "Dragon Ball Z 189 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 190 (205) (TV3) [P][No NEP][DragoonClawNZ].mp4": [
+       [
+        3,
+        190
+       ],
+       "Dragon Ball Z 190 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 191 (206) (Toonami) [C][theVHSfiles].mp4": [
+       [
+        3,
+        191
+       ],
+       "Dragon Ball Z 191 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 192 (207) (Toonami) [C][theVHSfiles].mp4": [
+       [
+        3,
+        192
+       ],
+       "Dragon Ball Z 192 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 193 (208) (TV3) [P][No NEP][DragoonClawNZ].mp4": [
+       [
+        3,
+        193
+       ],
+       "Dragon Ball Z 193 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 194 (209) (TV3) [P][No NEP][DragoonClawNZ].mp4": [
+       [
+        3,
+        194
+       ],
+       "Dragon Ball Z 194 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 195 (210) (TV3) [P][No NEP][DragoonClawNZ].mp4": [
+       [
+        3,
+        195
+       ],
+       "Dragon Ball Z 195 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 196 (211) (TV3) [P][No NEP][DragoonClawNZ].mp4": [
+       [
+        3,
+        196
+       ],
+       "Dragon Ball Z 196 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 197 (212) (TV3) [P][No NEP][DragoonClawNZ].mp4": [
+       [
+        3,
+        197
+       ],
+       "Dragon Ball Z 197 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 198 (213) (TV3) [P][No NEP][DragoonClawNZ].mp4": [
+       [
+        3,
+        198
+       ],
+       "Dragon Ball Z 198 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 199 (214) (TV3) [DragoonClawNZ].mp4": [
+       [
+        3,
+        199
+       ],
+       "Dragon Ball Z 199 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 200 (215) (TV3) [P][No NEP][DragoonClawNZ].mp4": [
+       [
+        3,
+        200
+       ],
+       "Dragon Ball Z 200 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 201 (216) (TV3) [P][No NEP][DragoonClawNZ].mp4": [
+       [
+        3,
+        201
+       ],
+       "Dragon Ball Z 201 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 202 (217) (TV3) [P][DragoonClawNZ].mp4": [
+       [
+        3,
+        202
+       ],
+       "Dragon Ball Z 202 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 203 (218) (TV3) [P][No NEP][DragoonClawNZ].mp4": [
+       [
+        3,
+        203
+       ],
+       "Dragon Ball Z 203 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 204 (219) (TV3) [P][DragoonClawNZ].mp4": [
+       [
+        3,
+        204
+       ],
+       "Dragon Ball Z 204 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 205 (220) (TV3) [P][No NEP][DragoonClawNZ].mp4": [
+       [
+        3,
+        205
+       ],
+       "Dragon Ball Z 205 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 206 (221) (TV3) [P][No NEP][DragoonClawNZ].mp4": [
+       [
+        3,
+        206
+       ],
+       "Dragon Ball Z 206 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 207 (222) (TV3) [P][No NEP][DragoonClawNZ].mp4": [
+       [
+        3,
+        207
+       ],
+       "Dragon Ball Z 207 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 208 (223) (TV3) [P][No NEP][DragoonClawNZ].mp4": [
+       [
+        3,
+        208
+       ],
+       "Dragon Ball Z 208 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 209 (224) (TV3) [P][DragoonClawNZ].mp4": [
+       [
+        3,
+        209
+       ],
+       "Dragon Ball Z 209 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 210 (225) (TV3) [P][No NEP][DragoonClawNZ].mp4": [
+       [
+        3,
+        210
+       ],
+       "Dragon Ball Z 210 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 211 (226) (Toonami Midnight Run) [P][C][ginonni0820].mp4": [
+       [
+        3,
+        211
+       ],
+       "Dragon Ball Z 211 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 212 (227) (Toonami Midnight Run) [P][C][ginonni0820].mp4": [
+       [
+        3,
+        212
+       ],
+       "Dragon Ball Z 212 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 213 (228) (Toonami Midnight Run) [P][C][ginonni0820].mp4": [
+       [
+        3,
+        213
+       ],
+       "Dragon Ball Z 213 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 214 (229) (Toonami Midnight Run) [C][ginonni0820].mp4": [
+       [
+        3,
+        214
+       ],
+       "Dragon Ball Z 214 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 215 (230) (Toonami Midnight Run) [P][C][ginonni0820].mp4": [
+       [
+        3,
+        215
+       ],
+       "Dragon Ball Z 215 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 216 (231) (Toonami Midnight Run) [C][ginonni0820].mp4": [
+       [
+        3,
+        216
+       ],
+       "Dragon Ball Z 216 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 217 (232) (Toonami) [GoldKingofDreams].ia.mp4": [
+       [
+        3,
+        217
+       ],
+       "Dragon Ball Z 217 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 218 (233) (Toonami) [P][GoldKingofDreams].ia.mp4": [
+       [
+        3,
+        218
+       ],
+       "Dragon Ball Z 218 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 219 (234) (Toonami) [wonder-inc].mp4": [
+       [
+        3,
+        219
+       ],
+       "Dragon Ball Z 219 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 220 (235) (Toonami) [P][wonder-inc].mp4": [
+       [
+        3,
+        220
+       ],
+       "Dragon Ball Z 220 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 221 (236) (Toonami) [RetroCCN].mp4": [
+       [
+        3,
+        221
+       ],
+       "Dragon Ball Z 221 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 222 (237) (Toonami) [P][RetroCCN].mp4": [
+       [
+        3,
+        222
+       ],
+       "Dragon Ball Z 222 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 224 (239) (Toonami) (TIH)[C][VHSArchive].mp4": [
+       [
+        3,
+        224
+       ],
+       "Dragon Ball Z 224 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 225 (240) (Toonami) [C][GrgakGames].mp4": [
+       [
+        3,
+        225
+       ],
+       "Dragon Ball Z 225 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 229 (244) (Toonami) [P][C][RetroCCN].mp4": [
+       [
+        3,
+        229
+       ],
+       "Dragon Ball Z 229 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 230 (245) (Toonami) [P][C][RetroCCN].mp4": [
+       [
+        3,
+        230
+       ],
+       "Dragon Ball Z 230 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 231 (246) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        231
+       ],
+       "Dragon Ball Z 231 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 232 (247) (Toonami Midnight Run) [C][RetroCCN].mp4": [
+       [
+        3,
+        232
+       ],
+       "Dragon Ball Z 232 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 233 (248) (Toonami) [P][C][RetroCCN].mp4": [
+       [
+        3,
+        233
+       ],
+       "Dragon Ball Z 233 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 234 (249) (Toonami) [C][MilkDestroyer].mp4": [
+       [
+        3,
+        234
+       ],
+       "Dragon Ball Z 234 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 235 (250) (Toonami) [P][C][RetroCCN].mp4": [
+       [
+        3,
+        235
+       ],
+       "Dragon Ball Z 235 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 236 (251) (Toonami Midnight Run) [P][C][RetroCCN].mp4": [
+       [
+        3,
+        236
+       ],
+       "Dragon Ball Z 236 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 237 (252) (Toonami) [P][C][RetroCCN].mp4": [
+       [
+        3,
+        237
+       ],
+       "Dragon Ball Z 237 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 238 (253) (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        238
+       ],
+       "Dragon Ball Z 238 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 239 (254) (Toonami) [C][TimePodArchive].mp4": [
+       [
+        3,
+        239
+       ],
+       "Dragon Ball Z 239 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 240 (255) (Toonami) [C][TimePodArchive].mp4": [
+       [
+        3,
+        240
+       ],
+       "Dragon Ball Z 240 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 241 (256) (Toonami) [C][TimePodArchive].mp4": [
+       [
+        3,
+        241
+       ],
+       "Dragon Ball Z 241 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 242 (257) (Toonami AUS) [C][Flemishdog].mp4": [
+       [
+        3,
+        242
+       ],
+       "Dragon Ball Z 242 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 243 (258) (Toonami AUS) [Flemishdog].mp4": [
+       [
+        3,
+        243
+       ],
+       "Dragon Ball Z 243 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 244 (259) (Toonami AUS) [Flemishdog].mp4": [
+       [
+        3,
+        244
+       ],
+       "Dragon Ball Z 244 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 245 (260) (Toonami AUS) [Flemishdog].mp4": [
+       [
+        3,
+        245
+       ],
+       "Dragon Ball Z 245 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 246 (261) (Toonami) [C][TimePodArchive].mp4": [
+       [
+        3,
+        246
+       ],
+       "Dragon Ball Z 246 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 247 (262) (Toonami AUS) [C][Flemishdog].mp4": [
+       [
+        3,
+        247
+       ],
+       "Dragon Ball Z 247 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 248 (263) (Toonami AUS) [C][Flemishdog].mp4": [
+       [
+        3,
+        248
+       ],
+       "Dragon Ball Z 248 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 249 (264) (Toonami) [C][CartoonArchive].mp4": [
+       [
+        3,
+        249
+       ],
+       "Dragon Ball Z 249 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 250 (265) (Toonami) [C][CartoonArchive].mp4": [
+       [
+        3,
+        250
+       ],
+       "Dragon Ball Z 250 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 251 (266) (Toonami AUS) [C][Flemishdog].mp4": [
+       [
+        3,
+        251
+       ],
+       "Dragon Ball Z 251 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 252 (267) (Toonami AUS) [C][Flemishdog].mp4": [
+       [
+        3,
+        252
+       ],
+       "Dragon Ball Z 252 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 253 (268) (Toonami AUS) [Flemishdog].mp4": [
+       [
+        3,
+        253
+       ],
+       "Dragon Ball Z 253 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 254 (269) (Toonami AUS) [Flemishdog].mp4": [
+       [
+        3,
+        254
+       ],
+       "Dragon Ball Z 254 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 255 (270) (TV3) [C][DragoonClawNZ].mp4": [
+       [
+        3,
+        255
+       ],
+       "Dragon Ball Z 255 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 256 (271) (Toonami AUS) [C][Flemishdog].mp4": [
+       [
+        3,
+        256
+       ],
+       "Dragon Ball Z 256 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 257 (272) (Toonami AUS) [Flemishdog].mp4": [
+       [
+        3,
+        257
+       ],
+       "Dragon Ball Z 257 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 258 (273) (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        258
+       ],
+       "Dragon Ball Z 258 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 259 (274) (TV3) [C][DragoonClawNZ].mp4": [
+       [
+        3,
+        259
+       ],
+       "Dragon Ball Z 259 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 260 (275) (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        260
+       ],
+       "Dragon Ball Z 260 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 261 (276) (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        261
+       ],
+       "Dragon Ball Z 261 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 262 (277) (Toonami) [P][C][RetroCCN].mp4": [
+       [
+        3,
+        262
+       ],
+       "Dragon Ball Z 262 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 263 (278) (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        263
+       ],
+       "Dragon Ball Z 263 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 264 (279) (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        264
+       ],
+       "Dragon Ball Z 264 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 265 (280) (TV3) [P][C][No NEP][DragoonClawNZ].mp4": [
+       [
+        3,
+        265
+       ],
+       "Dragon Ball Z 265 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 266 (281) (TV3) [P][C][DragoonClawNZ].mp4": [
+       [
+        3,
+        266
+       ],
+       "Dragon Ball Z 266 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 267 (282) (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        267
+       ],
+       "Dragon Ball Z 267 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 268 (283) (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        268
+       ],
+       "Dragon Ball Z 268 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 269 (284) (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        269
+       ],
+       "Dragon Ball Z 269 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 270 (285) (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        270
+       ],
+       "Dragon Ball Z 270 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 271 (286) (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        271
+       ],
+       "Dragon Ball Z 271 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 272 (287) (Toonami) [P][C][RetroCCN].mp4": [
+       [
+        3,
+        272
+       ],
+       "Dragon Ball Z 272 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 273 (288) (Toonami) [C][wonder-inc].mp4": [
+       [
+        3,
+        273
+       ],
+       "Dragon Ball Z 273 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 274 (289) (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        274
+       ],
+       "Dragon Ball Z 274 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 275 (290) (Toonami) [C][RetroCCN].mp4": [
+       [
+        3,
+        275
+       ],
+       "Dragon Ball Z 275 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball Z/Dragon Ball Z - 276 (291) (TV3) [C][DragoonClawNZ].mp4": [
+       [
+        3,
+        276
+       ],
+       "Dragon Ball Z 276 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball GT/Dragon Ball GT - 001 (Nicktoons) [C][Arian].mp4": [
+       [
+        4,
+        1
+       ],
+       "Dragon Ball GT 1 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball GT/Dragon Ball GT - 002 (Nicktoons) [C][Arian].mp4": [
+       [
+        4,
+        2
+       ],
+       "Dragon Ball GT 2 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball GT/Dragon Ball GT - 003 (Nicktoons) [C][Arian].mp4": [
+       [
+        4,
+        3
+       ],
+       "Dragon Ball GT 3 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball GT/Dragon Ball GT - 004 (Nicktoons) [C][Arian].mp4": [
+       [
+        4,
+        4
+       ],
+       "Dragon Ball GT 4 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball GT/Dragon Ball GT - 005 (Nicktoons) [C][Arian].mp4": [
+       [
+        4,
+        5
+       ],
+       "Dragon Ball GT 5 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball GT/Dragon Ball GT - 006 (Nicktoons) [C][Arian].mp4": [
+       [
+        4,
+        6
+       ],
+       "Dragon Ball GT 6 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball GT/Dragon Ball GT - 007 (Nicktoons) [C][Arian].mp4": [
+       [
+        4,
+        7
+       ],
+       "Dragon Ball GT 7 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball GT/Dragon Ball GT - 009 (Toonami) [C][JonnJonzz01].mp4": [
+       [
+        4,
+        9
+       ],
+       "Dragon Ball GT 9 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball GT/Dragon Ball GT - 010 (Toonami) [C][JonnJonzz01].mp4": [
+       [
+        4,
+        10
+       ],
+       "Dragon Ball GT 10 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball GT/Dragon Ball GT - 019 (Toonami) [C][wjbraden].mp4": [
+       [
+        4,
+        19
+       ],
+       "Dragon Ball GT 19 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball GT/Dragon Ball GT - 030A (Toonami) [P][C][Captain B Z].mp4": [
+       [
+        4,
+        30
+       ],
+       "Dragon Ball GT 30A (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Dragon Ball GT/Dragon Ball GT - 035 (Toonami) [P][NostalgiaMemories].mp4": [
+       [
+        4,
+        35
+       ],
+       "Dragon Ball GT 35 (Funimation TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Movies and Specials/Dragon Ball Z - M1 (Toonami) [C][RetroCCN].mp4": [
+       [
+        9,
+        1
+       ],
+       "Dragon Ball Z Movie 1: Dead Zone (TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Movies and Specials/Dragon Ball Z - M2 (Toonami) [C][TC].mp4": [
+       [
+        9,
+        2
+       ],
+       "Dragon Ball Z Movie 2: The World's Strongest (TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Movies and Specials/Dragon Ball Z - M3 (Toonami) [C][RetroCCN].mp4": [
+       [
+        9,
+        3
+       ],
+       "Dragon Ball Z Movie 3: The Tree of Might (TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Movies and Specials/Dragon Ball Z - M4 (Toonami) [C][Captain B Z].mp4": [
+       [
+        9,
+        4
+       ],
+       "Dragon Ball Z Movie 4: Lord Slug (TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Movies and Specials/Dragon Ball Z - M5 (Toonami) [ToonamiRecording].mp4": [
+       [
+        9,
+        5
+       ],
+       "Dragon Ball Z Movie 5: Cooler's Revenge (TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Movies and Specials/Dragon Ball Z - M6 (Toonami} [C][ZeroCool].mp4": [
+       [
+        9,
+        6
+       ],
+       "Dragon Ball Z Movie 6: The Return of Cooler (TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Movies and Specials/Dragon Ball Z - M7 (Nicktoons) [C_P].mp4": [
+       [
+        9,
+        7
+       ],
+       "Dragon Ball Z Movie 7: Super Android 13! (TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Movies and Specials/Dragon Ball Z - M10 (Nicktoons) [C_P].mp4": [
+       [
+        9,
+        8
+       ],
+       "Dragon Ball Z Movie 10: Broly - Second Coming (TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Movies and Specials/Dragon Ball Z - M12 (Toonami) [TC].mp4": [
+       [
+        9,
+        9
+       ],
+       "Dragon Ball Z Movie 12: Fusion Reborn (TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Movies and Specials/Dragon Ball Z - M13 (Nicktoons) [C_P].mp4": [
+       [
+        9,
+        10
+       ],
+       "Dragon Ball Z Movie 13: Wrath of the Dragon (TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Movies and Specials/Dragon Ball Z - SP1 (Nicktoons) [Lucas & JySzE].mp4": [
+       [
+        9,
+        11
+       ],
+       "Dragon Ball Z Special: Bardock - The Father of Goku (TV broadcast)"
+      ],
+      "[TC] [SoM] Dragon Ball-Z-GT FUNi English Broadcasts Collection - Toonami, CN, TV3/Movies and Specials/Dragon Ball Z - SP2 (Nicktoons) [Lucas & JySzE].mp4": [
+       [
+        9,
+        12
+       ],
+       "Dragon Ball Z Special: The History of Trunks (TV broadcast)"
+      ]
+     }
+    }
+   ],
+   "category": "Anime"
   }
  ]
 }
