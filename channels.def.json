@@ -9414,6 +9414,763 @@
    "exclude_title": "nude|naked|\\bsex\\b|sexy|porn|xxx|stag |erotic|molest|birth of a nation|fetish|burlesque queen|nudist|striptease|pin-?up|exploitation|adult|lesbian|gay |teenagers from|reefer|marijuana|satan|cheerleaders|home movie|intro|subrip|cropped|espacio|panorama ephemera|hormel|coney|living dead"
   },
   {
+   "number": 72,
+   "slug": "eureka",
+   "name": "EUREKA",
+   "blurb": "Eureka, the 2006-2012 Syfy series about a small Oregon town full of geniuses. All five seasons in order, from the pilot to the series finale.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 1200,
+   "max_seconds": 7200,
+   "title_prefix": "Eureka: ",
+   "sources": [
+    {
+     "identifier": "eureka_2006",
+     "file_regex": "^Eureka/.*\\.mp4$",
+     "titles": {
+      "Eureka/S01/Eureka S01E01.ia.mp4": [
+       [
+        1,
+        1
+       ],
+       "Pilot"
+      ],
+      "Eureka/S01/Eureka S01E01.mp4": [
+       [
+        1,
+        1
+       ],
+       "Pilot"
+      ],
+      "Eureka/S01/Eureka S01E02.ia.mp4": [
+       [
+        1,
+        2
+       ],
+       "Many Happy Returns"
+      ],
+      "Eureka/S01/Eureka S01E02.mp4": [
+       [
+        1,
+        2
+       ],
+       "Many Happy Returns"
+      ],
+      "Eureka/S01/Eureka S01E03.ia.mp4": [
+       [
+        1,
+        3
+       ],
+       "Before I Forget"
+      ],
+      "Eureka/S01/Eureka S01E03.mp4": [
+       [
+        1,
+        3
+       ],
+       "Before I Forget"
+      ],
+      "Eureka/S01/Eureka S01E04.ia.mp4": [
+       [
+        1,
+        4
+       ],
+       "Alienated"
+      ],
+      "Eureka/S01/Eureka S01E04.mp4": [
+       [
+        1,
+        4
+       ],
+       "Alienated"
+      ],
+      "Eureka/S01/Eureka S01E05.ia.mp4": [
+       [
+        1,
+        5
+       ],
+       "Invincible"
+      ],
+      "Eureka/S01/Eureka S01E05.mp4": [
+       [
+        1,
+        5
+       ],
+       "Invincible"
+      ],
+      "Eureka/S01/Eureka S01E06.ia.mp4": [
+       [
+        1,
+        6
+       ],
+       "Dr. Nobel"
+      ],
+      "Eureka/S01/Eureka S01E06.mp4": [
+       [
+        1,
+        6
+       ],
+       "Dr. Nobel"
+      ],
+      "Eureka/S01/Eureka S01E07.ia.mp4": [
+       [
+        1,
+        7
+       ],
+       "Blink"
+      ],
+      "Eureka/S01/Eureka S01E07.mp4": [
+       [
+        1,
+        7
+       ],
+       "Blink"
+      ],
+      "Eureka/S01/Eureka S01E08.ia.mp4": [
+       [
+        1,
+        8
+       ],
+       "Right as Raynes"
+      ],
+      "Eureka/S01/Eureka S01E08.mp4": [
+       [
+        1,
+        8
+       ],
+       "Right as Raynes"
+      ],
+      "Eureka/S01/Eureka S01E09.ia.mp4": [
+       [
+        1,
+        9
+       ],
+       "Primal"
+      ],
+      "Eureka/S01/Eureka S01E09.mp4": [
+       [
+        1,
+        9
+       ],
+       "Primal"
+      ],
+      "Eureka/S01/Eureka S01E10.ia.mp4": [
+       [
+        1,
+        10
+       ],
+       "Purple Haze"
+      ],
+      "Eureka/S01/Eureka S01E10.mp4": [
+       [
+        1,
+        10
+       ],
+       "Purple Haze"
+      ],
+      "Eureka/S01/Eureka S01E11.ia.mp4": [
+       [
+        1,
+        11
+       ],
+       "H.O.U.S.E. Rules"
+      ],
+      "Eureka/S01/Eureka S01E11.mp4": [
+       [
+        1,
+        11
+       ],
+       "H.O.U.S.E. Rules"
+      ],
+      "Eureka/S01/Eureka S01E12.ia.mp4": [
+       [
+        1,
+        12
+       ],
+       "Once in a Lifetime"
+      ],
+      "Eureka/S01/Eureka S01E12.mp4": [
+       [
+        1,
+        12
+       ],
+       "Once in a Lifetime"
+      ],
+      "Eureka/S02/Eureka S02E01.ia.mp4": [
+       [
+        2,
+        1
+       ],
+       "Phoenix Rising"
+      ],
+      "Eureka/S02/Eureka S02E01.mp4": [
+       [
+        2,
+        1
+       ],
+       "Phoenix Rising"
+      ],
+      "Eureka/S02/Eureka S02E02.ia.mp4": [
+       [
+        2,
+        2
+       ],
+       "Try, Try Again"
+      ],
+      "Eureka/S02/Eureka S02E02.mp4": [
+       [
+        2,
+        2
+       ],
+       "Try, Try Again"
+      ],
+      "Eureka/S02/Eureka S02E03.ia.mp4": [
+       [
+        2,
+        3
+       ],
+       "Unpredictable"
+      ],
+      "Eureka/S02/Eureka S02E03.mp4": [
+       [
+        2,
+        3
+       ],
+       "Unpredictable"
+      ],
+      "Eureka/S02/Eureka S02E04.ia.mp4": [
+       [
+        2,
+        4
+       ],
+       "Games People Play"
+      ],
+      "Eureka/S02/Eureka S02E04.mp4": [
+       [
+        2,
+        4
+       ],
+       "Games People Play"
+      ],
+      "Eureka/S02/Eureka S02E05.ia.mp4": [
+       [
+        2,
+        5
+       ],
+       "Duck, Duck Goose"
+      ],
+      "Eureka/S02/Eureka S02E05.mp4": [
+       [
+        2,
+        5
+       ],
+       "Duck, Duck Goose"
+      ],
+      "Eureka/S02/Eureka S02E06.ia.mp4": [
+       [
+        2,
+        6
+       ],
+       "Noche de suenos (Night of Dreams)"
+      ],
+      "Eureka/S02/Eureka S02E06.mp4": [
+       [
+        2,
+        6
+       ],
+       "Noche de suenos (Night of Dreams)"
+      ],
+      "Eureka/S02/Eureka S02E07.ia.mp4": [
+       [
+        2,
+        7
+       ],
+       "Family Reunion"
+      ],
+      "Eureka/S02/Eureka S02E07.mp4": [
+       [
+        2,
+        7
+       ],
+       "Family Reunion"
+      ],
+      "Eureka/S02/Eureka S02E08.ia.mp4": [
+       [
+        2,
+        8
+       ],
+       "E=MC..."
+      ],
+      "Eureka/S02/Eureka S02E08.mp4": [
+       [
+        2,
+        8
+       ],
+       "E=MC..."
+      ],
+      "Eureka/S02/Eureka S02E09.ia.mp4": [
+       [
+        2,
+        9
+       ],
+       "Sight Unseen"
+      ],
+      "Eureka/S02/Eureka S02E09.mp4": [
+       [
+        2,
+        9
+       ],
+       "Sight Unseen"
+      ],
+      "Eureka/S02/Eureka S02E10.ia.mp4": [
+       [
+        2,
+        10
+       ],
+       "God Is in the Details"
+      ],
+      "Eureka/S02/Eureka S02E10.mp4": [
+       [
+        2,
+        10
+       ],
+       "God Is in the Details"
+      ],
+      "Eureka/S02/Eureka S02E11.ia.mp4": [
+       [
+        2,
+        11
+       ],
+       "Maneater"
+      ],
+      "Eureka/S02/Eureka S02E11.mp4": [
+       [
+        2,
+        11
+       ],
+       "Maneater"
+      ],
+      "Eureka/S02/Eureka S02E12.ia.mp4": [
+       [
+        2,
+        12
+       ],
+       "All That Glitters"
+      ],
+      "Eureka/S02/Eureka S02E12.mp4": [
+       [
+        2,
+        12
+       ],
+       "All That Glitters"
+      ],
+      "Eureka/S02/Eureka S02E13.ia.mp4": [
+       [
+        2,
+        13
+       ],
+       "A Night at Global Dynamics"
+      ],
+      "Eureka/S02/Eureka S02E13.mp4": [
+       [
+        2,
+        13
+       ],
+       "A Night at Global Dynamics"
+      ],
+      "Eureka/S03/Eureka - S03E01. Episode 1.mp4": [
+       [
+        3,
+        1
+       ],
+       "Bad to the Drone"
+      ],
+      "Eureka/S03/Eureka - S03E02. Episode 2.mp4": [
+       [
+        3,
+        2
+       ],
+       "What About Bob"
+      ],
+      "Eureka/S03/Eureka - S03E03. Episode 3.mp4": [
+       [
+        3,
+        3
+       ],
+       "Best in Faux"
+      ],
+      "Eureka/S03/Eureka - S03E04. Episode 4.mp4": [
+       [
+        3,
+        4
+       ],
+       "I Do Over"
+      ],
+      "Eureka/S03/Eureka - S03E05. Episode 5.mp4": [
+       [
+        3,
+        5
+       ],
+       "Show Me the Mummy"
+      ],
+      "Eureka/S03/Eureka - S03E06. Episode 6.mp4": [
+       [
+        3,
+        6
+       ],
+       "Phased and Confused"
+      ],
+      "Eureka/S03/Eureka - S03E07. Episode 7.mp4": [
+       [
+        3,
+        7
+       ],
+       "Here Come the Suns"
+      ],
+      "Eureka/S03/Eureka - S03E08. Episode 8.mp4": [
+       [
+        3,
+        8
+       ],
+       "From Fear to Eternity"
+      ],
+      "Eureka/S03/Eureka - S03E09. Episode 9.mp4": [
+       [
+        3,
+        9
+       ],
+       "Welcome Back, Carter"
+      ],
+      "Eureka/S03/Eureka - S03E10. Episode 10.mp4": [
+       [
+        3,
+        10
+       ],
+       "Your Face or Mine"
+      ],
+      "Eureka/S03/Eureka - S03E11. Episode 11.mp4": [
+       [
+        3,
+        11
+       ],
+       "Insane in the P-Brane"
+      ],
+      "Eureka/S03/Eureka - S03E12. Episode 12.mp4": [
+       [
+        3,
+        12
+       ],
+       "It's Not Easy Being Green"
+      ],
+      "Eureka/S03/Eureka - S03E13. Episode 13.mp4": [
+       [
+        3,
+        13
+       ],
+       "If You Build It..."
+      ],
+      "Eureka/S03/Eureka - S03E14. Episode 14.mp4": [
+       [
+        3,
+        14
+       ],
+       "Ship Happens"
+      ],
+      "Eureka/S03/Eureka - S03E15. Episode 15.mp4": [
+       [
+        3,
+        15
+       ],
+       "Shower the People"
+      ],
+      "Eureka/S03/Eureka - S03E16. Episode 16.mp4": [
+       [
+        3,
+        16
+       ],
+       "You Don't Know Jack"
+      ],
+      "Eureka/S03/Eureka - S03E17. Episode 17.mp4": [
+       [
+        3,
+        17
+       ],
+       "Have an Ice Day"
+      ],
+      "Eureka/S03/Eureka - S03E18. Episode 18.mp4": [
+       [
+        3,
+        18
+       ],
+       "What Goes Around Comes Around"
+      ],
+      "Eureka/S04/Eureka - S04E01. Episode 1.mp4": [
+       [
+        4,
+        1
+       ],
+       "Founders Day"
+      ],
+      "Eureka/S04/Eureka - S04E02. Episode 2.mp4": [
+       [
+        4,
+        2
+       ],
+       "A New World"
+      ],
+      "Eureka/S04/Eureka - S04E03. Episode 3.mp4": [
+       [
+        4,
+        3
+       ],
+       "All the Rage"
+      ],
+      "Eureka/S04/Eureka - S04E04. Episode 4.mp4": [
+       [
+        4,
+        4
+       ],
+       "The Story of O2"
+      ],
+      "Eureka/S04/Eureka - S04E05. Episode 5.mp4": [
+       [
+        4,
+        5
+       ],
+       "Crossing Over"
+      ],
+      "Eureka/S04/Eureka - S04E06. Episode 6.mp4": [
+       [
+        4,
+        6
+       ],
+       "Momstrosity"
+      ],
+      "Eureka/S04/Eureka - S04E07. Episode 7.mp4": [
+       [
+        4,
+        7
+       ],
+       "Stoned"
+      ],
+      "Eureka/S04/Eureka - S04E08. Episode 8.mp4": [
+       [
+        4,
+        8
+       ],
+       "The Ex-Files"
+      ],
+      "Eureka/S04/Eureka - S04E09. Episode 9.mp4": [
+       [
+        4,
+        9
+       ],
+       "I'll Be Seeing You"
+      ],
+      "Eureka/S04/Eureka - S04E10. Episode 10.mp4": [
+       [
+        4,
+        10
+       ],
+       "Oh Little Town"
+      ],
+      "Eureka/S04/Eureka - S04E11. Episode 11.mp4": [
+       [
+        4,
+        11
+       ],
+       "Liftoff"
+      ],
+      "Eureka/S04/Eureka - S04E12. Episode 12.mp4": [
+       [
+        4,
+        12
+       ],
+       "Reprise"
+      ],
+      "Eureka/S04/Eureka - S04E13. Episode 13.mp4": [
+       [
+        4,
+        13
+       ],
+       "Glimpse"
+      ],
+      "Eureka/S04/Eureka - S04E14. Episode 14.mp4": [
+       [
+        4,
+        14
+       ],
+       "Up in the Air"
+      ],
+      "Eureka/S04/Eureka - S04E15. Episode 15.mp4": [
+       [
+        4,
+        15
+       ],
+       "Omega Girls"
+      ],
+      "Eureka/S04/Eureka - S04E16. Episode 16.mp4": [
+       [
+        4,
+        16
+       ],
+       "Of Mites and Men"
+      ],
+      "Eureka/S04/Eureka - S04E17. Episode 17.mp4": [
+       [
+        4,
+        17
+       ],
+       "Clash of the Titans"
+      ],
+      "Eureka/S04/Eureka - S04E18. Episode 18.mp4": [
+       [
+        4,
+        18
+       ],
+       "This One Time at Space Camp"
+      ],
+      "Eureka/S04/Eureka - S04E19. Episode 19.mp4": [
+       [
+        4,
+        19
+       ],
+       "One Small Step"
+      ],
+      "Eureka/S04/Eureka - S04E20. Episode 20.mp4": [
+       [
+        4,
+        20
+       ],
+       "One Giant Leap"
+      ],
+      "Eureka/S04/Eureka - S04E21. Episode 21.mp4": [
+       [
+        4,
+        21
+       ],
+       "Do You See What I See"
+      ],
+      "Eureka/S05/Eureka - S05E01. Episode 1.mp4": [
+       [
+        5,
+        1
+       ],
+       "Lost"
+      ],
+      "Eureka/S05/Eureka - S05E02. Episode 2.mp4": [
+       [
+        5,
+        2
+       ],
+       "The Real Thing"
+      ],
+      "Eureka/S05/Eureka - S05E03. Episode 3.mp4": [
+       [
+        5,
+        3
+       ],
+       "Force Quit"
+      ],
+      "Eureka/S05/Eureka - S05E04. Episode 4.mp4": [
+       [
+        5,
+        4
+       ],
+       "Friendly Fire"
+      ],
+      "Eureka/S05/Eureka - S05E05. Episode 5.mp4": [
+       [
+        5,
+        5
+       ],
+       "Jack of All Trades"
+      ],
+      "Eureka/S05/Eureka - S05E06. Episode 6.mp4": [
+       [
+        5,
+        6
+       ],
+       "Worst Case Scenario"
+      ],
+      "Eureka/S05/Eureka - S05E07. Episode 7.mp4": [
+       [
+        5,
+        7
+       ],
+       "Ex-Machina"
+      ],
+      "Eureka/S05/Eureka - S05E08. Episode 8.mp4": [
+       [
+        5,
+        8
+       ],
+       "In Too Deep"
+      ],
+      "Eureka/S05/Eureka - S05E09. Episode 9.mp4": [
+       [
+        5,
+        9
+       ],
+       "Smarter Carter"
+      ],
+      "Eureka/S05/Eureka - S05E10. Episode 10.mp4": [
+       [
+        5,
+        10
+       ],
+       "The Honeymooners"
+      ],
+      "Eureka/S05/Eureka - S05E11. Episode 11.mp4": [
+       [
+        5,
+        11
+       ],
+       "Mirror, Mirror"
+      ],
+      "Eureka/S05/Eureka - S05E12. Episode 12.mp4": [
+       [
+        5,
+        12
+       ],
+       "Double Take"
+      ],
+      "Eureka/S05/Eureka - S05E13. Episode 13.mp4": [
+       [
+        5,
+        13
+       ],
+       "Just Another Day"
+      ]
+     }
+    }
+   ],
+   "title_replace": [
+    [
+     "^Dr Nobel$",
+     "Dr. Nobel"
+    ],
+    [
+     "^H O U S E Rules$",
+     "H.O.U.S.E. Rules"
+    ],
+    [
+     "^E=MC$",
+     "E=MC..."
+    ],
+    [
+     "^If You Build It$",
+     "If You Build It..."
+    ],
+    [
+     "suenos",
+     "sueños"
+    ]
+   ]
+  },
+  {
    "number": 80,
    "slug": "feature-presentation",
    "name": "FEATURE PRESENTATION",
