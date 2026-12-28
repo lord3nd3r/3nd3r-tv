@@ -492,7 +492,7 @@
   // Where is the channel at time t (unix seconds)?
   function locate(ch, t) {
     const total = ch.duration;
-    let x = (t - epoch) % total;
+    let x = (t - epoch + (ch.offset || 0)) % total;
     if (x < 0) x += total;
     const ps = ch.programs;
     for (let i = 0; i < ps.length; i++) {
@@ -551,6 +551,56 @@
   }
 
   // ---------- playback ----------
+  // When a file ends before its scheduled slot does, play the next program
+  // straight away instead of reloading the finished file from the start.
+  // early = { ch, fromIdx, playIdx, startedAt }
+  let early = null;
+
+  function earlyTarget(ch, t, pos) {
+    if (!early || early.ch !== ch.slug) return null;
+    const n = ch.programs.length;
+    for (let guard = 0; guard < n; guard++) {
+      const p = ch.programs[early.playIdx];
+      const off = Math.max(0, t - early.startedAt);
+      // If this next program has itself finished, keep moving forward.
+      if (off >= p.duration - 0.35 && n > 1) {
+        early = { ch: ch.slug, fromIdx: early.fromIdx, playIdx: (early.playIdx + 1) % n, startedAt: t };
+        continue;
+      }
+      if (pos.idx === early.fromIdx) {
+        return { program: p, idx: early.playIdx, offset: off, start: early.startedAt, end: early.startedAt + p.duration, early: true, scheduled: pos };
+      }
+      // Schedule has reached the program we started early. Keep our timeline
+      // until the schedule catches up, so we do not jump back to its start.
+      if (pos.idx === early.playIdx) {
+        if (pos.offset + 1.5 < off) {
+          return { program: p, idx: early.playIdx, offset: off, start: early.startedAt, end: early.startedAt + p.duration, early: true, scheduled: pos };
+        }
+        early = null;
+        return null;
+      }
+      early = null;
+      return null;
+    }
+    early = null;
+    return null;
+  }
+
+  function advanceAfterEnd(ch, finishedIdx) {
+    const n = ch.programs.length;
+    if (n < 2) return;
+    early = { ch: ch.slug, fromIdx: finishedIdx, playIdx: (finishedIdx + 1) % n, startedAt: nowSec() };
+    skip = null;
+    loadedKey = null;
+  }
+
+  function loadedIndex() {
+    if (!loadedKey) return null;
+    const parts = String(loadedKey).split("|");
+    const idx = parseInt(parts[1], 10);
+    return Number.isFinite(idx) ? idx : null;
+  }
+
   function currentTarget(ch) {
     const t = nowSec();
     const pos = locate(ch, t);
@@ -561,6 +611,8 @@
       }
       skip = null;
     }
+    const adv = earlyTarget(ch, t, pos);
+    if (adv) return adv;
     return pos;
   }
 
@@ -580,7 +632,16 @@
     const ch = channels[cur];
     const target = currentTarget(ch);
     const want = target.offset;
-    if (isFinite(video.duration) && video.duration > 0 && want > video.duration - 1) return;
+    if (isFinite(video.duration) && video.duration > 0 && want > video.duration - 1) {
+      // Scheduled position is past the real end of this file. Move on.
+      const fin = loadedIndex();
+      if (fin != null && fin === target.idx && !target.early) {
+        advanceAfterEnd(ch, fin);
+        loadedKey = null;
+        tick(true);
+      }
+      return;
+    }
     if (Math.abs(video.currentTime - want) > 2.5) {
       try { video.currentTime = want; } catch (e) {}
     }
@@ -588,6 +649,18 @@
 
   video.addEventListener("loadedmetadata", () => {
     const off = parseFloat(video.dataset.offset || "0");
+    if (off > 0 && isFinite(video.duration) && video.duration > 0 && off >= video.duration - 1) {
+      // This file is already over at the scheduled position. Do not restart it.
+      if (cur >= 0) {
+        const ch = channels[cur];
+        const fin = loadedIndex();
+        if (fin != null) {
+          advanceAfterEnd(ch, fin);
+          tick(true);
+          return;
+        }
+      }
+    }
     if (off > 0 && (!isFinite(video.duration) || off < video.duration - 1)) {
       try { video.currentTime = off; } catch (e) {}
     }
@@ -601,7 +674,21 @@
     if (video.currentTime !== lastProgress.t) lastProgress = { t: video.currentTime, at: Date.now() };
   });
   video.addEventListener("error", () => { if (tuned && loadedKey) failCurrent("error"); });
-  video.addEventListener("ended", () => { loadedKey = null; tick(true); });
+  video.addEventListener("ended", () => {
+    if (tuned && cur >= 0) {
+      const ch = channels[cur];
+      const fin = loadedIndex();
+      const sched = locate(ch, nowSec());
+      // If the schedule is still on the program that just ended, go to the next one.
+      if (fin != null && (sched.idx === fin || (early && early.ch === ch.slug && early.playIdx === fin) || (skip && skip.ch === ch.slug && skip.playIdx === fin))) {
+        advanceAfterEnd(ch, fin);
+        tick(true);
+        return;
+      }
+    }
+    loadedKey = null;
+    tick(true);
+  });
 
   function failCurrent(reason) {
     if (cur < 0) return;
@@ -670,6 +757,7 @@
     if (cur >= 0) lastCh = cur;
     cur = i;
     skip = null;
+    early = null;
     loadedKey = null;
     const ch = channels[cur];
     $("bug").src = bugUrl(ch);
