@@ -8,6 +8,8 @@
   const PX_PER_SEC = () => slotW() / SLOT;
   const OSD_MS = 5000;
   const STALL_MS = 15000;
+  const LOAD_STALL_MS = 60000;     // still opening or buffering a file: archive.org can be slow
+  const OPEN_STALL_MS = 90000;     // no metadata at all yet
   const STATIC_MS = 900;
 
   const $ = (id) => document.getElementById(id);
@@ -27,6 +29,8 @@
   let entryBuf = "";
   let entryTimer = null;
   let lastProgress = { t: 0, at: Date.now() };
+  let loadStartedAt = Date.now();  // when the current file was assigned to <video>
+  let playedSinceLoad = false;     // has currentTime advanced since this file was loaded?
   let guideStart = 0;
   let wantSound = false;
   try { wantSound = localStorage.getItem("3nd3r-tv-sound") === "1"; } catch (e) {}
@@ -625,6 +629,8 @@
     video.dataset.offset = String(target.offset);
     video.load();
     lastProgress = { t: 0, at: Date.now() };
+    loadStartedAt = Date.now();
+    playedSinceLoad = false;
   }
 
   function seekToSchedule() {
@@ -671,7 +677,16 @@
     lastProgress.at = Date.now();
   });
   video.addEventListener("timeupdate", () => {
-    if (video.currentTime !== lastProgress.t) lastProgress = { t: video.currentTime, at: Date.now() };
+    if (video.currentTime !== lastProgress.t) {
+      lastProgress = { t: video.currentTime, at: Date.now() };
+      playedSinceLoad = true;
+    }
+  });
+  // Data still arriving while the file opens, seeks, or buffers is progress too.
+  ["loadedmetadata", "loadeddata", "canplay", "seeked", "progress"].forEach((ev) => {
+    video.addEventListener(ev, () => {
+      if (!playedSinceLoad || video.readyState < 3) lastProgress.at = Date.now();
+    });
   });
   video.addEventListener("error", () => { if (tuned && loadedKey) failCurrent("error"); });
   video.addEventListener("ended", () => {
@@ -715,8 +730,17 @@
     const target = currentTarget(ch);
     loadProgram(ch, target, force);
     if (!video.paused && video.readyState >= 1) seekToSchedule();
-    // stall detection
-    if (!document.hidden && !video.paused && video.readyState >= 1 && Date.now() - lastProgress.at > STALL_MS) {
+    // stall detection. Time spent opening or buffering a file (before it has
+    // played, or while it has too little data) is not a stall unless it drags
+    // on past LOAD_STALL_MS. A file that never gets metadata is given OPEN_STALL_MS.
+    if (!document.hidden && loadedKey && video.readyState < 1 && !video.error && Date.now() - loadStartedAt > OPEN_STALL_MS) {
+      loadStartedAt = Date.now();
+      failCurrent("stall");
+      return;
+    }
+    const buffering = !playedSinceLoad || video.readyState < 3 || video.seeking;
+    const stallLimit = buffering ? LOAD_STALL_MS : STALL_MS;
+    if (!document.hidden && !video.paused && video.readyState >= 1 && Date.now() - lastProgress.at > stallLimit) {
       lastProgress.at = Date.now();
       failCurrent("stall");
       return;
