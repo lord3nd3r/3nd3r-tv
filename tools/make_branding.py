@@ -152,6 +152,7 @@ GLYPHS = {
   'clarissa-explains-it-all': '<path d="M12 15h40a5 5 0 015 5v22a5 5 0 01-5 5H30l-12 10v-10h-6a5 5 0 01-5-5V20a5 5 0 015-5z" fill="#ff70c8"/><text x="32" y="38" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="21" fill="#17122e">C!</text>',
   'salute-your-shorts': '<path d="M16 19h32l5 30-17 4-4-15-4 15-17-4z" fill="#54d6a0" stroke="#c6ffe8" stroke-width="1.5"/><path d="M16 25h32" stroke="#17122e" stroke-width="3"/><path d="M32 25v11" stroke="#17122e" stroke-width="2"/>',
   'charmed': '<circle cx="32" cy="23" r="13" fill="none" stroke="#f1dcff" stroke-width="3"/><circle cx="23" cy="38" r="13" fill="none" stroke="#f1dcff" stroke-width="3"/><circle cx="41" cy="38" r="13" fill="none" stroke="#f1dcff" stroke-width="3"/><circle cx="32" cy="33" r="3" fill="#c792ff"/>',
+  'buffy-the-vampire-slayer': '<circle cx="42" cy="22" r="12" fill="#ffe8a3"/><path d="M17 49l25-31 5 4-24 33z" fill="#b87943" stroke="#fff6d8" stroke-width="1.5"/><path d="M15 51l-3 6 7-4z" fill="#fff6d8"/>',
 }
 ACCENTS = {
   'mtv-originals': '#b4ff39',
@@ -213,6 +214,7 @@ ACCENTS = {
   'clarissa-explains-it-all': '#ff70c8',
   'salute-your-shorts': '#54d6a0',
   'charmed': '#c792ff',
+  'buffy-the-vampire-slayer': '#ff5c8a',
 }
 
 def bug(slug):
