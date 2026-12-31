@@ -84634,6 +84634,454 @@
      }
     }
    ]
+  },
+  {
+   "number": 94,
+   "slug": "roswell",
+   "name": "ROSWELL",
+   "blurb": "Roswell, the 1999-2002 series about teenage aliens living in New Mexico. Seasons 1-3, 61 episodes in order.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 1200,
+   "max_seconds": 9000,
+   "title_prefix": "Roswell: ",
+   "category": "Sci-Fi Series",
+   "sources": [
+    {
+     "identifier": "Torrenty.toRoswellRestorationProjectRestoredHQDVDRipKel163",
+     "titles": {
+      "Roswell.S01.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s01e01.Pilot.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        1,
+        1
+       ],
+       "S01E01 Pilot"
+      ],
+      "Roswell.S01.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s01e02.The.Morning.After.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        1,
+        2
+       ],
+       "S01E02 The Morning After"
+      ],
+      "Roswell.S01.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s01e03.Monsters.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        1,
+        3
+       ],
+       "S01E03 Monsters"
+      ],
+      "Roswell.S01.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s01e04.Leaving.Normal.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        1,
+        4
+       ],
+       "S01E04 Leaving Normal"
+      ],
+      "Roswell.S01.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s01e05.Missing.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        1,
+        5
+       ],
+       "S01E05 Missing"
+      ],
+      "Roswell.S01.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s01e06.285.South.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        1,
+        6
+       ],
+       "S01E06 285 South"
+      ],
+      "Roswell.S01.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s01e07.River.Dog.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        1,
+        7
+       ],
+       "S01E07 River Dog"
+      ],
+      "Roswell.S01.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s01e08.Blood.Brother.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        1,
+        8
+       ],
+       "S01E08 Blood Brother"
+      ],
+      "Roswell.S01.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s01e09.Heat.Wave.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        1,
+        9
+       ],
+       "S01E09 Heat Wave"
+      ],
+      "Roswell.S01.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s01e10.The.Balance.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        1,
+        10
+       ],
+       "S01E10 The Balance"
+      ],
+      "Roswell.S01.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s01e11.The.Toy.House.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        1,
+        11
+       ],
+       "S01E11 Toy House"
+      ],
+      "Roswell.S01.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s01e12.Into.The.Woods.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        1,
+        12
+       ],
+       "S01E12 Into the Woods"
+      ],
+      "Roswell.S01.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s01e13.The.Convention.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        1,
+        13
+       ],
+       "S01E13 The Convention"
+      ],
+      "Roswell.S01.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s01e14.Blind.Date.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        1,
+        14
+       ],
+       "S01E14 Blind Date"
+      ],
+      "Roswell.S01.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s01e15.Independence.Day.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        1,
+        15
+       ],
+       "S01E15 Independence Day"
+      ],
+      "Roswell.S01.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s01e16.Sexual.Healing.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        1,
+        16
+       ],
+       "S01E16 Sexual Healing"
+      ],
+      "Roswell.S01.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s01e17.Crazy.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        1,
+        17
+       ],
+       "S01E17 Crazy"
+      ],
+      "Roswell.S01.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s01e18.Tess.Lies.and.Videotape.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        1,
+        18
+       ],
+       "S01E18 Tess, Lies and Videotape"
+      ],
+      "Roswell.S01.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s01e19.Four.Square.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        1,
+        19
+       ],
+       "S01E19 Four Square"
+      ],
+      "Roswell.S01.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s01e20.Max.to.the.Max.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        1,
+        20
+       ],
+       "S01E20 Max to the Max"
+      ],
+      "Roswell.S01.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s01e21.The.White.Room.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        1,
+        21
+       ],
+       "S01E21 The White Room"
+      ],
+      "Roswell.S01.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s01e22.Destiny.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        1,
+        22
+       ],
+       "S01E22 Destiny"
+      ],
+      "Roswell.S02.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s02e01.Skin.and.Bones.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        2,
+        1
+       ],
+       "S02E01 Skin and Bones"
+      ],
+      "Roswell.S02.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s02e02.Ask.Not.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        2,
+        2
+       ],
+       "S02E02 Ask Not"
+      ],
+      "Roswell.S02.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s02e03.Surprise.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        2,
+        3
+       ],
+       "S02E03 Surprise"
+      ],
+      "Roswell.S02.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s02e04.Summer.of.47.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        2,
+        4
+       ],
+       "S02E04 Summer of '47"
+      ],
+      "Roswell.S02.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s02e05.The.End.Of.The.World.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        2,
+        5
+       ],
+       "S02E05 The End of the World"
+      ],
+      "Roswell.S02.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s02e06.Harvest.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        2,
+        6
+       ],
+       "S02E06 Harvest"
+      ],
+      "Roswell.S02.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s02e07.Wipeout.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        2,
+        7
+       ],
+       "S02E07 Wipeout!"
+      ],
+      "Roswell.S02.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s02e08.Meet.the.Dupes.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        2,
+        8
+       ],
+       "S02E08 Meet the Dupes"
+      ],
+      "Roswell.S02.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s02e09.Max.in.the.City.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        2,
+        9
+       ],
+       "S02E09 Max in the City"
+      ],
+      "Roswell.S02.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s02e10.A.Roswell.Christmas.Carol.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        2,
+        10
+       ],
+       "S02E10 A Roswell Christmas Carol"
+      ],
+      "Roswell.S02.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s02e11.To.Serve.and.Protect.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        2,
+        11
+       ],
+       "S02E11 To Serve and Protect"
+      ],
+      "Roswell.S02.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s02e12.We.Are.Family.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        2,
+        12
+       ],
+       "S02E12 We Are Family"
+      ],
+      "Roswell.S02.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s02e13.Disturbing.Behaviour.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        2,
+        13
+       ],
+       "S02E13 Disturbing Behavior"
+      ],
+      "Roswell.S02.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s02e14.How.the.Other.Half.Lives.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        2,
+        14
+       ],
+       "S02E14 How the Other Half Lives"
+      ],
+      "Roswell.S02.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s02e15.Viva.Las.Vegas.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        2,
+        15
+       ],
+       "S02E15 Viva Las Vegas"
+      ],
+      "Roswell.S02.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s02e16.Heart.of.Mine.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        2,
+        16
+       ],
+       "S02E16 Heart of Mine"
+      ],
+      "Roswell.S02.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s02e17.Cry.Your.Name.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        2,
+        17
+       ],
+       "S02E17 Cry Your Name"
+      ],
+      "Roswell.S02.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s02e18.Its.Too.Late.and.Its.Too.Bad.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        2,
+        18
+       ],
+       "S02E18 It's Too Late and It's Too Bad"
+      ],
+      "Roswell.S02.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s02e19.Baby.Its.You.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        2,
+        19
+       ],
+       "S02E19 Baby, It's You"
+      ],
+      "Roswell.S02.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s02e20.Off.the.Menu.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        2,
+        20
+       ],
+       "S02E20 Off the Menu"
+      ],
+      "Roswell.S02.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s02e21.The.Departure.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        2,
+        21
+       ],
+       "S02E21 The Departure"
+      ],
+      "Roswell.S03.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s03e01.Busted.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        3,
+        1
+       ],
+       "S03E01 Busted"
+      ],
+      "Roswell.S03.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s03e02.Michael.the.Guys.and.the.Great.Snapple.Caper.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        3,
+        2
+       ],
+       "S03E02 Michael, The Guys and The Great Snapple Caper"
+      ],
+      "Roswell.S03.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s03e03.Significant.Others.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        3,
+        3
+       ],
+       "S03E03 Significant Others"
+      ],
+      "Roswell.S03.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s03e04.Secrets.and.Lies.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        3,
+        4
+       ],
+       "S03E04 Secrets and Lies"
+      ],
+      "Roswell.S03.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s03e05.Control.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        3,
+        5
+       ],
+       "S03E05 Control"
+      ],
+      "Roswell.S03.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s03e06.To.Have.and.To.Hold.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        3,
+        6
+       ],
+       "S03E06 To Have and To Hold"
+      ],
+      "Roswell.S03.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s03e07.Interruptus.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        3,
+        7
+       ],
+       "S03E07 Interruptus"
+      ],
+      "Roswell.S03.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s03e08.Behind.the.Music.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        3,
+        8
+       ],
+       "S03E08 Behind the Music"
+      ],
+      "Roswell.S03.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s03e09.Samuel.Rising.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        3,
+        9
+       ],
+       "S03E09 Samuel Rising"
+      ],
+      "Roswell.S03.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s03e10.A.Tale.of.Two.Parties.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        3,
+        10
+       ],
+       "S03E10 A Tale of Two Parties"
+      ],
+      "Roswell.S03.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s03e11.I.Married.an.Alien.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        3,
+        11
+       ],
+       "S03E11 I Married an Alien"
+      ],
+      "Roswell.S03.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s03e12.Ch.Ch.Changes.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        3,
+        12
+       ],
+       "S03E12 Ch-Ch-Changes"
+      ],
+      "Roswell.S03.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s03e13.Panacea.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        3,
+        13
+       ],
+       "S03E13 Panacea"
+      ],
+      "Roswell.S03.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s03e14.Chant.Down.Babylon.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        3,
+        14
+       ],
+       "S03E14 Chant Down Babylon"
+      ],
+      "Roswell.S03.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s03e15.Who.Died.and.Made.You.King.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        3,
+        15
+       ],
+       "S03E15 Who Died and Made You King?"
+      ],
+      "Roswell.S03.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s03e16.Crash.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        3,
+        16
+       ],
+       "S03E16 Crash"
+      ],
+      "Roswell.S03.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s03e17.Four.Aliens.and.a.Baby.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        3,
+        17
+       ],
+       "S03E17 Four Aliens and a Baby"
+      ],
+      "Roswell.S03.HQDVDRip.x264.AC3.Restored-ss-&-Kel163/Roswell.s03e18.Graduation.HQDVDRip.x264.AC3.Restored-ss-&-Kel163.mp4": [
+       [
+        3,
+        18
+       ],
+       "S03E18 Graduation"
+      ]
+     }
+    }
+   ]
   }
  ]
 }

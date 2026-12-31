@@ -154,6 +154,7 @@ GLYPHS = {
   'charmed': '<circle cx="32" cy="23" r="13" fill="none" stroke="#f1dcff" stroke-width="3"/><circle cx="23" cy="38" r="13" fill="none" stroke="#f1dcff" stroke-width="3"/><circle cx="41" cy="38" r="13" fill="none" stroke="#f1dcff" stroke-width="3"/><circle cx="32" cy="33" r="3" fill="#c792ff"/>',
   'buffy-the-vampire-slayer': '<circle cx="42" cy="22" r="12" fill="#ffe8a3"/><path d="M17 49l25-31 5 4-24 33z" fill="#b87943" stroke="#fff6d8" stroke-width="1.5"/><path d="M15 51l-3 6 7-4z" fill="#fff6d8"/>',
   'angel': '<path d="M29 35C18 35 10 27 9 15c9 5 15 10 20 20zM35 35c11 0 19-8 20-20-9 5-15 10-20 20z" fill="#e8f0ff"/><path d="M20 17c12 11 12 25 0 36V17z" fill="#8fb7ff"/><path d="M44 17C32 28 32 42 44 53V17z" fill="#8fb7ff"/><path d="M9 18l9 13 4-2-3 8 8 0-10 5c-5-7-8-15-8-24zM55 18l-9 13-4-2 3 8-8 0 10 5c5-7 8-15 8-24z" fill="#e8f0ff"/>',
+  'roswell': '<path d="M32 12c-20 0-22 16-16 27 5 10 12 15 16 15s11-5 16-15c6-11 4-27-16-27z" fill="#7dff9b"/><path d="M18 28c8 0 12 4 12 10-8 0-12-4-12-10zM46 28c-8 0-12 4-12 10 8 0 12-4 12-10z" fill="#10201b"/>',
 }
 ACCENTS = {
   'mtv-originals': '#b4ff39',
@@ -217,6 +218,7 @@ ACCENTS = {
   'charmed': '#c792ff',
   'buffy-the-vampire-slayer': '#ff5c8a',
   'angel': '#8fb7ff',
+  'roswell': '#7dff9b',
 }
 
 def bug(slug):
