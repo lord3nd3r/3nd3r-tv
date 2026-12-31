@@ -257,6 +257,8 @@ function loadChannels() {
   }
 }
 loadChannels();
+// Reload when channels.json changes so new channels work without a restart.
+fs.watchFile(CHANNELS_JSON, { interval: 10000 }, () => loadChannels());
 
 function isValidChannel(slug) {
   if (typeof slug !== "string" || !/^[a-z0-9][a-z0-9-]{0,63}$/.test(slug)) return false;
