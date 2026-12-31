@@ -151,6 +151,7 @@ GLYPHS = {
   'pete-and-pete': '<circle cx="22" cy="24" r="6" fill="#ffb15c"/><path d="M14 50V38q0-7 8-7t8 7v12z" fill="#ff6565"/><circle cx="41" cy="18" r="7" fill="#ffb15c"/><path d="M32 50V33q0-8 9-8t10 8v17z" fill="#5ec8ff"/><path d="M19 30l3 10 4-10M37 26l4 12 5-12" fill="none" stroke="#fff6d8" stroke-width="2"/>',
   'clarissa-explains-it-all': '<path d="M12 15h40a5 5 0 015 5v22a5 5 0 01-5 5H30l-12 10v-10h-6a5 5 0 01-5-5V20a5 5 0 015-5z" fill="#ff70c8"/><text x="32" y="38" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="21" fill="#17122e">C!</text>',
   'salute-your-shorts': '<path d="M16 19h32l5 30-17 4-4-15-4 15-17-4z" fill="#54d6a0" stroke="#c6ffe8" stroke-width="1.5"/><path d="M16 25h32" stroke="#17122e" stroke-width="3"/><path d="M32 25v11" stroke="#17122e" stroke-width="2"/>',
+  'charmed': '<circle cx="32" cy="23" r="13" fill="none" stroke="#f1dcff" stroke-width="3"/><circle cx="23" cy="38" r="13" fill="none" stroke="#f1dcff" stroke-width="3"/><circle cx="41" cy="38" r="13" fill="none" stroke="#f1dcff" stroke-width="3"/><circle cx="32" cy="33" r="3" fill="#c792ff"/>',
 }
 ACCENTS = {
   'mtv-originals': '#b4ff39',
@@ -211,6 +212,7 @@ ACCENTS = {
   'pete-and-pete': '#ff6565',
   'clarissa-explains-it-all': '#ff70c8',
   'salute-your-shorts': '#54d6a0',
+  'charmed': '#c792ff',
 }
 
 def bug(slug):
