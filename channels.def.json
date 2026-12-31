@@ -103856,6 +103856,1461 @@
      }
     }
    ]
+  },
+  {
+   "number": 146,
+   "slug": "home-improvement",
+   "name": "HOME IMPROVEMENT",
+   "blurb": "Tim Allen stars as Tim Taylor, host of Tool Time, whose do-it-yourself projects always need more power. Home Improvement (1991-1999), all eight seasons in order.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 1000,
+   "max_seconds": 3600,
+   "title_prefix": "",
+   "category": "Classic TV",
+   "sources": [
+    {
+     "identifier": "home-improvement-tv-series",
+     "file_regex": "^(?:Home\\ Improvement\\ S01E01\\ Pilot\\.ia\\.mp4|Home\\ Improvement\\ S01E02\\ Mow\\ Better\\ Blues\\.ia\\.mp4|Home\\ Improvement\\ S01E03\\ Off\\ Sides\\.ia\\.mp4|Home\\ Improvement\\ S01E04\\ Satellite\\ On\\ A\\ Hot\\ Tim's\\ Roof\\.ia\\.mp4|Home\\ Improvement\\ S01E05\\ Wild\\ Kingdom\\.ia\\.mp4|Home\\ Improvement\\ S01E06\\ Adventures\\ In\\ Fine\\ Dining\\.ia\\.mp4|Home\\ Improvement\\ S01E07\\ Nothing\\ More\\ Than\\ Feelings\\.ia\\.mp4|Home\\ Improvement\\ S01E08\\ Flying\\ Sauces\\.ia\\.mp4|Home\\ Improvement\\ S01E09\\ Bubble\\ Bubble\\ Toil\\ And\\ Trouble\\.ia\\.mp4|Home\\ Improvement\\ S01E10\\ Reach\\ Out\\ And\\ Teach\\ Someone\\.ia\\.mp4|Home\\ Improvement\\ S01E11\\ Look\\ Who's\\ Not\\ Talking\\.ia\\.mp4|Home\\ Improvement\\ S01E12\\ Yule\\ Better\\ Watch\\ Out\\.ia\\.mp4|Home\\ Improvement\\ S01E13\\ Up\\ Your\\ Alley\\.ia\\.mp4|Home\\ Improvement\\ S01E14\\ For\\ Whom\\ The\\ Belch\\ Tolls\\.ia\\.mp4|Home\\ Improvement\\ S01E15\\ Forever\\ Jung\\.ia\\.mp4|Home\\ Improvement\\ S01E16\\ Jill's\\ Birthday\\.ia\\.mp4|Home\\ Improvement\\ S01E17\\ What\\ About\\ Bob\\.ia\\.mp4|Home\\ Improvement\\ S01E18\\ Baby\\ It's\\ Cold\\ Outside\\.ia\\.mp4|Home\\ Improvement\\ S01E19\\ Unchained\\ Malady\\.ia\\.mp4|Home\\ Improvement\\ S01E20\\ Birds\\ Of\\ A\\ Feather\\ Flock\\ To\\ Taylor\\.ia\\.mp4|Home\\ Improvement\\ S01E21\\ A\\ Battle\\ Of\\ Wheels\\.ia\\.mp4|Home\\ Improvement\\ S01E22\\ Luck\\ Be\\ A\\ Taylor\\ Tonight\\.ia\\.mp4|Home\\ Improvement\\ S01E23\\ Al's\\ Fair\\ In\\ Love\\ And\\ War\\.ia\\.mp4|Home\\ Improvement\\ S02E01\\ Read\\ My\\ Hips\\.ia\\.mp4|Home\\ Improvement\\ S02E02\\ Rites\\ And\\ Wrongs\\ Of\\ Passage\\.ia\\.mp4|Home\\ Improvement\\ S02E03\\ Overactive\\ Glance\\.ia\\.mp4|Home\\ Improvement\\ S02E24\\ Birth\\ Of\\ A\\ Hot\\ Rod\\.ia\\.mp4|Home\\ Improvement\\ S03E14\\ Dream\\ On\\.ia\\.mp4|Home\\ Improvement\\ S03E15\\ Reel\\ Men\\.ia\\.mp4|Home\\ Improvement\\ S03E16\\ The\\ Colonel\\.ia\\.mp4|Home\\ Improvement\\ S03E17\\ Room\\ For\\ Change\\.ia\\.mp4|Home\\ Improvement\\ S03E18\\ The\\ Eve\\ Of\\ Construction\\.ia\\.mp4|Home\\ Improvement\\ S03E19\\ Too\\ Many\\ Cooks\\.ia\\.mp4|Home\\ Improvement\\ S03E20\\ It\\ Was\\ The\\ Best\\ Of\\ Tims\\ It\\ Was\\ The\\ Worst\\ Of\\ Tims\\.ia\\.mp4|Home\\ Improvement\\ S03E22\\ Swing\\ Time\\.ia\\.mp4|Home\\ Improvement\\ S03E23\\ What\\ You\\ See\\ Is\\ What\\ You\\ Get\\.ia\\.mp4|Home\\ Improvement\\ S03E24\\ Reality\\ Bytes\\.ia\\.mp4|Home\\ Improvement\\ S03E25\\ The\\ Great\\ Race\\ II\\.ia\\.mp4|Home\\ Improvement\\ S04E01\\ Back\\ In\\ The\\ Saddle\\ Shoes\\ Again\\.ia\\.mp4|Home\\ Improvement\\ S04E02\\ Don't\\ Tell\\ Momma\\.ia\\.mp4|Home\\ Improvement\\ S04E03\\ Death\\ Begins\\ At\\ Forty\\.ia\\.mp4|Home\\ Improvement\\ S04E04\\ The\\ Eyes\\ Don't\\ Have\\ It\\.ia\\.mp4|Home\\ Improvement\\ S04E05\\ He\\ Ain't\\ Heavy\\ He's\\ Just\\ Irresponsible\\.ia\\.mp4|Home\\ Improvement\\ S04E06\\ Borland\\ Ambition\\.ia\\.mp4|Home\\ Improvement\\ S04E08\\ Quibbling\\ Siblings\\.ia\\.mp4|Home\\ Improvement\\ S04E09\\ My\\ Dinner\\ With\\ Wilson\\.ia\\.mp4|Home\\ Improvement\\ S04E24\\ Sisters\\ And\\ Brothers\\.ia\\.mp4|Home\\ Improvement\\ S05E19\\ Eye\\ On\\ Tim\\.ia\\.mp4|Home\\ Improvement\\ S07E03\\ Room\\ At\\ The\\ Top\\.ia\\.mp4|Home\\ Improvement\\ S07E04\\ Pump\\ You\\ Up\\.ia\\.mp4|Home\\ Improvement\\ S07E05\\ A\\ Night\\ To\\ Dismember\\.ia\\.mp4|Home\\ Improvement\\ S07E06\\ The\\ Niece\\.ia\\.mp4|Home\\ Improvement\\ S07E07\\ Jill's\\ Passion\\.ia\\.mp4|Home\\ Improvement\\ S07E08\\ Losing\\ My\\ Religion\\.ia\\.mp4|Home\\ Improvement\\ S07E10\\ The\\ Dating\\ Game\\.ia\\.mp4|Home\\ Improvement\\ S07E12\\ The\\ Old\\ College\\ Try\\.ia\\.mp4|Home\\ Improvement\\ S07E13\\ An\\ Older\\ Woman\\.ia\\.mp4|Home\\ Improvement\\ S07E14\\ Tim\\ 'the\\ Landlord'\\ Taylor\\.ia\\.mp4|Home\\ Improvement\\ S07E16\\ What\\ A\\ Drag\\.ia\\.mp4|Home\\ Improvement\\ S07E17\\ Taking\\ Jill\\ For\\ Granite\\.ia\\.mp4|Home\\ Improvement\\ S07E18\\ Futile\\ Attraction\\.ia\\.mp4|Home\\ Improvement\\ S07E19\\ Desperately\\ Seeking\\ Willow\\.ia\\.mp4|Home\\ Improvement\\ S07E20\\ The\\ Write\\ Stuff\\.ia\\.mp4|Home\\ Improvement\\ S07E21\\ The\\ Son\\ Also\\ Mooches\\.ia\\.mp4|Home\\ Improvement\\ S07E22\\ Believe\\ It\\ Or\\ Not\\.ia\\.mp4|Home\\ Improvement\\ S07E23\\ Rebel\\ Without\\ Night\\ Driving\\ Privileges\\.ia\\.mp4|Home\\ Improvement\\ S07E24\\ Tool\\-Thousand\\-One\\ A\\ Space\\ Odyssey\\.ia\\.mp4|Home\\ Improvement\\ S07E25\\ From\\ Top\\ To\\ Bottom\\.ia\\.mp4|Home\\ Improvement\\ S08E01\\ Whitewater\\.ia\\.mp4|Home\\ Improvement\\ S08E02\\ Adios\\.ia\\.mp4|Home\\ Improvement\\ S08E03\\ All\\ In\\ The\\ Family\\.ia\\.mp4|Home\\ Improvement\\ S08E04\\ Taylor\\ Got\\ Game\\.ia\\.mp4|Home\\ Improvement\\ S08E05\\ Al's\\ Fair\\ Lady\\.ia\\.mp4|Home\\ Improvement\\ S08E06\\ Bewitched\\.ia\\.mp4|Home\\ Improvement\\ S08E07\\ Not\\-So\\-Great\\ Scott\\.ia\\.mp4|Home\\ Improvement\\ S08E08\\ Tim's\\ First\\ Car\\.ia\\.mp4|Home\\ Improvement\\ S08E09\\ Mr\\ Likeable\\.ia\\.mp4|Home\\ Improvement\\ S08E10\\ Thanks\\ But\\ No\\ Thanks\\.ia\\.mp4|Home\\ Improvement\\ S08E11\\ Home\\ For\\ The\\ Holidays\\.ia\\.mp4|Home\\ Improvement\\ S08E12\\ Ploys\\ For\\ Tots\\.ia\\.mp4|Home\\ Improvement\\ S08E13\\ Chop\\ Shop\\ 'til\\ You\\ Drop\\.ia\\.mp4|Home\\ Improvement\\ S08E14\\ Home\\ Alone\\.ia\\.mp4|Home\\ Improvement\\ S08E15\\ Knee\\ Deep\\.ia\\.mp4|Home\\ Improvement\\ S08E16\\ Mark's\\ Big\\ Break\\.ia\\.mp4|Home\\ Improvement\\ S08E17\\ Young\\ At\\ Heart\\.ia\\.mp4|Home\\ Improvement\\ S08E18\\ Love's\\ Labor\\ Lost\\ Part\\ 1\\.ia\\.mp4|Home\\ Improvement\\ S08E19\\ Love's\\ Labor\\ Lost\\ Part\\ 2\\.ia\\.mp4|Home\\ Improvement\\ S08E20\\ Neighbors\\.ia\\.mp4|Home\\ Improvement\\ S08E21\\ A\\ Hardware\\ Habit\\ To\\ Break\\.ia\\.mp4|Home\\ Improvement\\ S08E22\\ Loose\\ Lips\\ And\\ Freudian\\ Slips\\.ia\\.mp4|Home\\ Improvement\\ S08E23\\ Trouble\\-A\\-Bruin\\.ia\\.mp4|Home\\ Improvement\\ S08E24\\ Dead\\ Weight\\.ia\\.mp4|Home\\ Improvement\\ S08E25\\ The\\ Long\\ And\\ Winding\\ Road\\ Part\\ 1\\.ia\\.mp4|Home\\ Improvement\\ S08E26\\ The\\ Long\\ And\\ Winding\\ Road\\ Part\\ 2\\.ia\\.mp4|Home\\ Improvement\\ S08E27\\ The\\ Long\\ And\\ Winding\\ Road\\ Part\\ 3\\.ia\\.mp4|Home\\ Improvement\\ S08E28\\ Backstage\\ Pass\\.ia\\.mp4)$",
+     "titles": {
+      "Home Improvement S01E01 Pilot.ia.mp4": [
+       [
+        1,
+        1
+       ],
+       "S01E01 Pilot"
+      ],
+      "Home Improvement S01E02 Mow Better Blues.ia.mp4": [
+       [
+        1,
+        2
+       ],
+       "S01E02 Mow Better Blues"
+      ],
+      "Home Improvement S01E03 Off Sides.ia.mp4": [
+       [
+        1,
+        3
+       ],
+       "S01E03 Off Sides"
+      ],
+      "Home Improvement S01E04 Satellite On A Hot Tim's Roof.ia.mp4": [
+       [
+        1,
+        4
+       ],
+       "S01E04 Satellite on a Hot Tim's Roof"
+      ],
+      "Home Improvement S01E05 Wild Kingdom.ia.mp4": [
+       [
+        1,
+        5
+       ],
+       "S01E05 Wild Kingdom"
+      ],
+      "Home Improvement S01E06 Adventures In Fine Dining.ia.mp4": [
+       [
+        1,
+        6
+       ],
+       "S01E06 Adventures in Fine Dining"
+      ],
+      "Home Improvement S01E07 Nothing More Than Feelings.ia.mp4": [
+       [
+        1,
+        7
+       ],
+       "S01E07 Nothing More Than Feelings"
+      ],
+      "Home Improvement S01E08 Flying Sauces.ia.mp4": [
+       [
+        1,
+        8
+       ],
+       "S01E08 Flying Sauces"
+      ],
+      "Home Improvement S01E09 Bubble Bubble Toil And Trouble.ia.mp4": [
+       [
+        1,
+        9
+       ],
+       "S01E09 Bubble, Bubble, Toil and Trouble"
+      ],
+      "Home Improvement S01E10 Reach Out And Teach Someone.ia.mp4": [
+       [
+        1,
+        10
+       ],
+       "S01E10 Reach Out and Teach Someone"
+      ],
+      "Home Improvement S01E11 Look Who's Not Talking.ia.mp4": [
+       [
+        1,
+        11
+       ],
+       "S01E11 Look Who's Not Talking"
+      ],
+      "Home Improvement S01E12 Yule Better Watch Out.ia.mp4": [
+       [
+        1,
+        12
+       ],
+       "S01E12 Yule Better Watch Out"
+      ],
+      "Home Improvement S01E13 Up Your Alley.ia.mp4": [
+       [
+        1,
+        13
+       ],
+       "S01E13 Up Your Alley"
+      ],
+      "Home Improvement S01E14 For Whom The Belch Tolls.ia.mp4": [
+       [
+        1,
+        14
+       ],
+       "S01E14 For Whom the Belch Tolls"
+      ],
+      "Home Improvement S01E15 Forever Jung.ia.mp4": [
+       [
+        1,
+        15
+       ],
+       "S01E15 Forever Jung"
+      ],
+      "Home Improvement S01E16 Jill's Birthday.ia.mp4": [
+       [
+        1,
+        16
+       ],
+       "S01E16 Jill's Birthday"
+      ],
+      "Home Improvement S01E17 What About Bob.ia.mp4": [
+       [
+        1,
+        17
+       ],
+       "S01E17 What About Bob?"
+      ],
+      "Home Improvement S01E18 Baby It's Cold Outside.ia.mp4": [
+       [
+        1,
+        18
+       ],
+       "S01E18 Baby, It's Cold Outside"
+      ],
+      "Home Improvement S01E19 Unchained Malady.ia.mp4": [
+       [
+        1,
+        19
+       ],
+       "S01E19 Unchained Malady"
+      ],
+      "Home Improvement S01E20 Birds Of A Feather Flock To Taylor.ia.mp4": [
+       [
+        1,
+        20
+       ],
+       "S01E20 Birds of a Feather Flock to Taylor"
+      ],
+      "Home Improvement S01E21 A Battle Of Wheels.ia.mp4": [
+       [
+        1,
+        21
+       ],
+       "S01E21 A Battle of Wheels"
+      ],
+      "Home Improvement S01E22 Luck Be A Taylor Tonight.ia.mp4": [
+       [
+        1,
+        22
+       ],
+       "S01E22 Luck Be a Taylor Tonight"
+      ],
+      "Home Improvement S01E23 Al's Fair In Love And War.ia.mp4": [
+       [
+        1,
+        23
+       ],
+       "S01E23 Al's Fair in Love and War"
+      ],
+      "Home Improvement S02E01 Read My Hips.ia.mp4": [
+       [
+        2,
+        1
+       ],
+       "S02E01 Read My Hips"
+      ],
+      "Home Improvement S02E02 Rites And Wrongs Of Passage.ia.mp4": [
+       [
+        2,
+        2
+       ],
+       "S02E02 Rites & Wrongs of Passage"
+      ],
+      "Home Improvement S02E03 Overactive Glance.ia.mp4": [
+       [
+        2,
+        3
+       ],
+       "S02E03 Overactive Glance"
+      ],
+      "Home Improvement S02E24 Birth Of A Hot Rod.ia.mp4": [
+       [
+        2,
+        24
+       ],
+       "S02E24 Birth of a Hot Rod"
+      ],
+      "Home Improvement S03E14 Dream On.ia.mp4": [
+       [
+        3,
+        14
+       ],
+       "S03E14 Dream On"
+      ],
+      "Home Improvement S03E15 Reel Men.ia.mp4": [
+       [
+        3,
+        15
+       ],
+       "S03E15 Reel Men"
+      ],
+      "Home Improvement S03E16 The Colonel.ia.mp4": [
+       [
+        3,
+        16
+       ],
+       "S03E16 The Colonel"
+      ],
+      "Home Improvement S03E17 Room For Change.ia.mp4": [
+       [
+        3,
+        17
+       ],
+       "S03E17 Room for Change"
+      ],
+      "Home Improvement S03E18 The Eve Of Construction.ia.mp4": [
+       [
+        3,
+        18
+       ],
+       "S03E18 The Eve of Construction"
+      ],
+      "Home Improvement S03E19 Too Many Cooks.ia.mp4": [
+       [
+        3,
+        19
+       ],
+       "S03E19 Too Many Cooks"
+      ],
+      "Home Improvement S03E20 It Was The Best Of Tims It Was The Worst Of Tims.ia.mp4": [
+       [
+        3,
+        20
+       ],
+       "S03E20 It Was the Best of Tims, It Was the Worst of Tims"
+      ],
+      "Home Improvement S03E22 Swing Time.ia.mp4": [
+       [
+        3,
+        22
+       ],
+       "S03E22 Swing Time"
+      ],
+      "Home Improvement S03E23 What You See Is What You Get.ia.mp4": [
+       [
+        3,
+        23
+       ],
+       "S03E23 What You See is What You Get"
+      ],
+      "Home Improvement S03E24 Reality Bytes.ia.mp4": [
+       [
+        3,
+        24
+       ],
+       "S03E24 Reality Bytes"
+      ],
+      "Home Improvement S03E25 The Great Race II.ia.mp4": [
+       [
+        3,
+        25
+       ],
+       "S03E25 The Great Race II"
+      ],
+      "Home Improvement S04E01 Back In The Saddle Shoes Again.ia.mp4": [
+       [
+        4,
+        1
+       ],
+       "S04E01 Back in the Saddle Shoes Again"
+      ],
+      "Home Improvement S04E02 Don't Tell Momma.ia.mp4": [
+       [
+        4,
+        2
+       ],
+       "S04E02 Don't Tell Momma"
+      ],
+      "Home Improvement S04E03 Death Begins At Forty.ia.mp4": [
+       [
+        4,
+        3
+       ],
+       "S04E03 Death Begins at Forty"
+      ],
+      "Home Improvement S04E04 The Eyes Don't Have It.ia.mp4": [
+       [
+        4,
+        4
+       ],
+       "S04E04 The Eyes Don't Have It"
+      ],
+      "Home Improvement S04E05 He Ain't Heavy He's Just Irresponsible.ia.mp4": [
+       [
+        4,
+        5
+       ],
+       "S04E05 He Ain't Heavy, He's Just Irresponsible"
+      ],
+      "Home Improvement S04E06 Borland Ambition.ia.mp4": [
+       [
+        4,
+        6
+       ],
+       "S04E06 Borland Ambition"
+      ],
+      "Home Improvement S04E08 Quibbling Siblings.ia.mp4": [
+       [
+        4,
+        8
+       ],
+       "S04E08 Quibbling Siblings"
+      ],
+      "Home Improvement S04E09 My Dinner With Wilson.ia.mp4": [
+       [
+        4,
+        9
+       ],
+       "S04E09 My Dinner with Wilson"
+      ],
+      "Home Improvement S04E24 Sisters And Brothers.ia.mp4": [
+       [
+        4,
+        24
+       ],
+       "S04E24 Sisters and Brothers"
+      ],
+      "Home Improvement S05E19 Eye On Tim.ia.mp4": [
+       [
+        5,
+        19
+       ],
+       "S05E19 Eye on Tim"
+      ],
+      "Home Improvement S07E03 Room At The Top.ia.mp4": [
+       [
+        7,
+        3
+       ],
+       "S07E03 Room at the Top"
+      ],
+      "Home Improvement S07E04 Pump You Up.ia.mp4": [
+       [
+        7,
+        4
+       ],
+       "S07E04 Pump You Up"
+      ],
+      "Home Improvement S07E05 A Night To Dismember.ia.mp4": [
+       [
+        7,
+        5
+       ],
+       "S07E05 A Night to Dismember"
+      ],
+      "Home Improvement S07E06 The Niece.ia.mp4": [
+       [
+        7,
+        6
+       ],
+       "S07E06 The Niece"
+      ],
+      "Home Improvement S07E07 Jill's Passion.ia.mp4": [
+       [
+        7,
+        7
+       ],
+       "S07E07 Jill's Passion"
+      ],
+      "Home Improvement S07E08 Losing My Religion.ia.mp4": [
+       [
+        7,
+        8
+       ],
+       "S07E08 Losing My Religion"
+      ],
+      "Home Improvement S07E10 The Dating Game.ia.mp4": [
+       [
+        7,
+        10
+       ],
+       "S07E10 The Dating Game"
+      ],
+      "Home Improvement S07E12 The Old College Try.ia.mp4": [
+       [
+        7,
+        12
+       ],
+       "S07E12 The Old College Try"
+      ],
+      "Home Improvement S07E13 An Older Woman.ia.mp4": [
+       [
+        7,
+        13
+       ],
+       "S07E13 An Older Woman"
+      ],
+      "Home Improvement S07E14 Tim 'the Landlord' Taylor.ia.mp4": [
+       [
+        7,
+        14
+       ],
+       "S07E14 Tim 'The Landlord' Taylor"
+      ],
+      "Home Improvement S07E16 What A Drag.ia.mp4": [
+       [
+        7,
+        16
+       ],
+       "S07E16 What a Drag"
+      ],
+      "Home Improvement S07E17 Taking Jill For Granite.ia.mp4": [
+       [
+        7,
+        17
+       ],
+       "S07E17 Taking Jill for Granite"
+      ],
+      "Home Improvement S07E18 Futile Attraction.ia.mp4": [
+       [
+        7,
+        18
+       ],
+       "S07E18 Futile Attraction"
+      ],
+      "Home Improvement S07E19 Desperately Seeking Willow.ia.mp4": [
+       [
+        7,
+        19
+       ],
+       "S07E19 Desperately Seeking Willow"
+      ],
+      "Home Improvement S07E20 The Write Stuff.ia.mp4": [
+       [
+        7,
+        20
+       ],
+       "S07E20 The Write Stuff"
+      ],
+      "Home Improvement S07E21 The Son Also Mooches.ia.mp4": [
+       [
+        7,
+        21
+       ],
+       "S07E21 The Son Also Mooches"
+      ],
+      "Home Improvement S07E22 Believe It Or Not.ia.mp4": [
+       [
+        7,
+        22
+       ],
+       "S07E22 Believe It or Not"
+      ],
+      "Home Improvement S07E23 Rebel Without Night Driving Privileges.ia.mp4": [
+       [
+        7,
+        23
+       ],
+       "S07E23 Rebel Without Night Driving Privileges"
+      ],
+      "Home Improvement S07E24 Tool-Thousand-One A Space Odyssey.ia.mp4": [
+       [
+        7,
+        24
+       ],
+       "S07E24 Tool-Thousand-One: A Space Odyssey"
+      ],
+      "Home Improvement S07E25 From Top To Bottom.ia.mp4": [
+       [
+        7,
+        25
+       ],
+       "S07E25 From Top to Bottom"
+      ],
+      "Home Improvement S08E01 Whitewater.ia.mp4": [
+       [
+        8,
+        1
+       ],
+       "S08E01 Whitewater"
+      ],
+      "Home Improvement S08E02 Adios.ia.mp4": [
+       [
+        8,
+        2
+       ],
+       "S08E02 Adios"
+      ],
+      "Home Improvement S08E03 All In The Family.ia.mp4": [
+       [
+        8,
+        3
+       ],
+       "S08E03 All in the Family"
+      ],
+      "Home Improvement S08E04 Taylor Got Game.ia.mp4": [
+       [
+        8,
+        4
+       ],
+       "S08E04 Taylor Got Game"
+      ],
+      "Home Improvement S08E05 Al's Fair Lady.ia.mp4": [
+       [
+        8,
+        5
+       ],
+       "S08E05 Al's Fair Lady"
+      ],
+      "Home Improvement S08E06 Bewitched.ia.mp4": [
+       [
+        8,
+        6
+       ],
+       "S08E06 Bewitched"
+      ],
+      "Home Improvement S08E07 Not-So-Great Scott.ia.mp4": [
+       [
+        8,
+        7
+       ],
+       "S08E07 Not-So-Great Scott"
+      ],
+      "Home Improvement S08E08 Tim's First Car.ia.mp4": [
+       [
+        8,
+        8
+       ],
+       "S08E08 Tim's First Car"
+      ],
+      "Home Improvement S08E09 Mr Likeable.ia.mp4": [
+       [
+        8,
+        9
+       ],
+       "S08E09 Mr. Likeable"
+      ],
+      "Home Improvement S08E10 Thanks But No Thanks.ia.mp4": [
+       [
+        8,
+        10
+       ],
+       "S08E10 Thanks, but No Thanks"
+      ],
+      "Home Improvement S08E11 Home For The Holidays.ia.mp4": [
+       [
+        8,
+        11
+       ],
+       "S08E11 Home for the Holidays"
+      ],
+      "Home Improvement S08E12 Ploys For Tots.ia.mp4": [
+       [
+        8,
+        12
+       ],
+       "S08E12 Ploys for Tots"
+      ],
+      "Home Improvement S08E13 Chop Shop 'til You Drop.ia.mp4": [
+       [
+        8,
+        13
+       ],
+       "S08E13 Chop Shop 'Til You Drop"
+      ],
+      "Home Improvement S08E14 Home Alone.ia.mp4": [
+       [
+        8,
+        14
+       ],
+       "S08E14 Home Alone"
+      ],
+      "Home Improvement S08E15 Knee Deep.ia.mp4": [
+       [
+        8,
+        15
+       ],
+       "S08E15 Knee Deep"
+      ],
+      "Home Improvement S08E16 Mark's Big Break.ia.mp4": [
+       [
+        8,
+        16
+       ],
+       "S08E16 Mark's Big Break"
+      ],
+      "Home Improvement S08E17 Young At Heart.ia.mp4": [
+       [
+        8,
+        17
+       ],
+       "S08E17 Young at Heart"
+      ],
+      "Home Improvement S08E18 Love's Labor Lost Part 1.ia.mp4": [
+       [
+        8,
+        18
+       ],
+       "S08E18 Love's Labor Lost, Part 1"
+      ],
+      "Home Improvement S08E19 Love's Labor Lost Part 2.ia.mp4": [
+       [
+        8,
+        19
+       ],
+       "S08E19 Love's Labor Lost, Part 2"
+      ],
+      "Home Improvement S08E20 Neighbors.ia.mp4": [
+       [
+        8,
+        20
+       ],
+       "S08E20 Neighbors"
+      ],
+      "Home Improvement S08E21 A Hardware Habit To Break.ia.mp4": [
+       [
+        8,
+        21
+       ],
+       "S08E21 A Hardware Habit to Break"
+      ],
+      "Home Improvement S08E22 Loose Lips And Freudian Slips.ia.mp4": [
+       [
+        8,
+        22
+       ],
+       "S08E22 Loose Lips and Freudian Slips"
+      ],
+      "Home Improvement S08E23 Trouble-A-Bruin.ia.mp4": [
+       [
+        8,
+        23
+       ],
+       "S08E23 Trouble-a-Bruin"
+      ],
+      "Home Improvement S08E24 Dead Weight.ia.mp4": [
+       [
+        8,
+        24
+       ],
+       "S08E24 Dead Weight"
+      ],
+      "Home Improvement S08E25 The Long And Winding Road Part 1.ia.mp4": [
+       [
+        8,
+        25
+       ],
+       "S08E25 The Long and Winding Road, Part 1"
+      ],
+      "Home Improvement S08E26 The Long And Winding Road Part 2.ia.mp4": [
+       [
+        8,
+        26
+       ],
+       "S08E26 The Long and Winding Road, Part 2"
+      ],
+      "Home Improvement S08E27 The Long And Winding Road Part 3.ia.mp4": [
+       [
+        8,
+        27
+       ],
+       "S08E27 The Long and Winding Road, Part 3"
+      ],
+      "Home Improvement S08E28 Backstage Pass.ia.mp4": [
+       [
+        8,
+        28
+       ],
+       "S08E28 Backstage Pass"
+      ]
+     }
+    },
+    {
+     "identifier": "home-improvement-complete-dvd-rip",
+     "file_regex": "^(?:Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 1\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S01E24\\ Stereo\\-Typical\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 2\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S02E04\\ Groin\\ Pains\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 2\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S02E05\\ Heavy\\ Meddle\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 2\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S02E06\\ The\\ Haunting\\ of\\ Taylor\\ House\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 2\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S02E07\\ Roomie\\ for\\ Improvement\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 2\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S02E08\\ May\\ the\\ Best\\ Man\\ Win\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 2\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S02E09\\ Where\\ There's\\ a\\ Will,\\ There's\\ a\\ Way\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 2\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S02E10\\ Let's\\ Did\\ Lunch\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 2\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S02E11\\ Abandoned\\ Family\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 2\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S02E12\\ I'm\\ Scheming\\ of\\ a\\ White\\ Christmas\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 2\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S02E13\\ Bell\\ Bottom\\ Blues\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 2\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S02E14\\ Howard's\\ End\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 2\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S02E15\\ Love\\ Is\\ a\\ Many\\-Splintered\\ Thing\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 2\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S02E16\\ Dances\\ with\\ Tools\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 2\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S02E17\\ You're\\ Driving\\ Me\\ Crazy,\\ You're\\ Driving\\ Me\\ Nuts\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 2\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S02E18\\ Bye\\ Bye\\ Birdie\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 2\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S02E19\\ Karate\\ or\\ Not,\\ Here\\ I\\ Come\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 2\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S02E20\\ Shooting\\ Three\\ to\\ Make\\ Tutu\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 2\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S02E21\\ Much\\ Ado\\ About\\ Nana\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 2\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S02E22\\ Ex\\ Marks\\ the\\ Spot\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 2\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S02E23\\ To\\ Build\\ or\\ Not\\ to\\ Build\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 2\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S02E25\\ The\\ Great\\ Race\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 3\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S03E01\\ Maybe,\\ Baby\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 3\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S03E02\\ Aisle\\ See\\ You\\ in\\ My\\ Dreams\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 3\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S03E03\\ This\\ Joke's\\ for\\ You\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 3\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S03E04\\ A\\ Sew,\\ Sew\\ Evening\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 3\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S03E05\\ Arrivederci,\\ Binford\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 3\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S03E06\\ Crazy\\ for\\ You\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 3\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S03E07\\ Blow\\ Up\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 3\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S03E08\\ Be\\ True\\ to\\ Your\\ Tool\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 3\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S03E09\\ Dollars\\ and\\ Sense\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 3\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S03E10\\ A\\ Frozen\\ Moment\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 3\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S03E11\\ Feud\\ for\\ Thought\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 3\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S03E12\\ 'Twas\\ the\\ Blight\\ before\\ Christmas\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 3\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S03E13\\ Slip\\ Sleddin'\\ Away\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 3\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S03E21\\ Fifth\\ Anniversary\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 4\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S04E07\\ Let's\\ Go\\ to\\ the\\ Videotape\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 4\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S04E10\\ Ye\\ Olde\\ Shoppe\\ Teacher\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 4\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S04E11\\ Some\\ Like\\ It\\ Hot\\ Rod\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 4\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S04E12\\ 'Twas\\ the\\ Night\\ before\\ Chaos\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 4\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S04E13\\ The\\ Route\\ of\\ All\\ Evil\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 4\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S04E14\\ Brother,\\ Can\\ You\\ Spare\\ a\\ Hot\\ Rod\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 4\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S04E15\\ Super\\ Bowl\\ Fever\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 4\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S04E16\\ Bachelor\\ of\\ the\\ Year\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 4\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S04E17\\ It's\\ My\\ Party\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 4\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S04E18\\ A\\ House\\ Divided\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 4\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S04E19\\ The\\ Naked\\ Truth\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 4\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S04E20\\ Talk\\ to\\ Me\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 4\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S04E21\\ No,\\ No,\\ Godot\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 4\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S04E22\\-E23\\ Tool\\ Time\\ after\\ Dark\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 4\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S04E25\\ A\\ Marked\\ Man\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 4\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S04E26\\ Wilson's\\ Girlfriend\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 5\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S05E01\\ A\\ Taylor\\ Runs\\ through\\ It\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 5\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S05E02\\ The\\ First\\ Temptation\\ of\\ Tim\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 5\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S05E03\\ Her\\ Cheatin'\\ Mind\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 5\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S05E04\\ Jill's\\ Surprise\\ Party\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 5\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S05E05\\ Advise\\ and\\ Repent\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 5\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S05E06\\ Let\\ Them\\ Eat\\ Cake\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 5\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S05E07\\ The\\ Look\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 5\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S05E08\\ Room\\ without\\ a\\ View\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 5\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S05E09\\ Chicago\\ Hope\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 5\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S05E10\\ Doctor\\ in\\ the\\ House\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 5\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S05E11\\ That's\\ My\\ Momma\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 5\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S05E12\\ 'Twas\\ the\\ Flight\\ before\\ Christmas\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 5\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S05E13\\ Oh,\\ Brother\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 5\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S05E14\\ High\\ School\\ Confidential\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 5\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S05E15\\ Tanks\\ for\\ the\\ Memories\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 5\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S05E16\\ The\\ Vasectomy\\ One\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 5\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S05E17\\ Fear\\ of\\ Flying\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 5\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S05E18\\ When\\ Harry\\ Kept\\ Delores\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 5\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S05E20\\ The\\ Bud\\ Bowl\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 5\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S05E21\\ Engine\\ and\\ a\\ Haircut,\\ Two\\ Fights\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 5\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S05E22\\ The\\ Longest\\ Day\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 5\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S05E23\\ Mr\\.\\ Wilson's\\ Opus\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 5\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S05E24\\ Shopping\\ Around\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 5\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S05E25\\ Alarmed\\ by\\ Burglars\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 5\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S05E26\\ Games,\\ Flames\\ and\\ Automobiles\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 6\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S06E01\\ At\\ Sea\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 6\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S06E02\\ Future\\ Shock\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 6\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S06E03\\ Workshop\\ 'Til\\ You\\ Drop\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 6\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S06E04\\ Burnin'\\ Love\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 6\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S06E05\\ Al's\\ Video\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 6\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S06E06\\ Whose\\ Car\\ Is\\ It\\ Anyway\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 6\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S06E07\\ I\\ Was\\ a\\ Teenage\\ Taylor\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 6\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S06E08\\ Jill\\ and\\ Her\\ Sisters\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 6\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S06E09\\ The\\ Tool\\ Man\\ Delivers\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 6\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S06E10\\ The\\ Wood,\\ the\\ Bad\\ and\\ the\\ Hungry\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 6\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S06E11\\ Workin'\\ Man\\ Blues\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 6\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S06E12\\ No\\ Place\\ Like\\ Home\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 6\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S06E13\\ The\\ Flirting\\ Game\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 6\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S06E14\\ The\\ Karate\\ Kid\\ Returns\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 6\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S06E15\\ Totally\\ Tool\\ Time\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 6\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S06E16\\ A\\ Funny\\ Valentine\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 6\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S06E17\\ Wilson's\\ World\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 6\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S06E18\\ Something\\ Old,\\ Something\\ Blue\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 6\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S06E19\\ Communication\\ Breakdown\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 6\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S06E20\\ My\\ Son,\\ the\\ Driver\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 6\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S06E21\\ Insult\\ to\\ Injury\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 6\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S06E22\\ Family\\ Un\\-Ties\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 6\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S06E23\\ The\\ Feminine\\ Mistake\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 6\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S06E24\\ Taps\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 6\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S06E25\\ The\\ Kiss\\ and\\ the\\ Kiss\\-Off\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 7\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S07E01\\ Quest\\ for\\ Fire\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 7\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S07E02\\ Clash\\ of\\ the\\ Taylors\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 7\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S07E09\\ Thanksgiving\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 7\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S07E11\\ Bright\\ Christmas\\.mp4|Home\\ Improvement\\ 1991\\ Complete\\ DVDRIP\\ x264/Home\\ Improvement\\ 1991\\ Season\\ 7\\ Complete\\ DVDRip\\ x264\\ \\[i_c\\]/Home\\ Improvement\\ S07E15\\ Say\\ Goodnight,\\ Gracie\\.mp4)$",
+     "titles": {
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 1 Complete DVDRip x264 [i_c]/Home Improvement S01E24 Stereo-Typical.mp4": [
+       [
+        1,
+        24
+       ],
+       "S01E24 Stereo-Typical"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 2 Complete DVDRip x264 [i_c]/Home Improvement S02E04 Groin Pains.mp4": [
+       [
+        2,
+        4
+       ],
+       "S02E04 Groin Pains"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 2 Complete DVDRip x264 [i_c]/Home Improvement S02E05 Heavy Meddle.mp4": [
+       [
+        2,
+        5
+       ],
+       "S02E05 Heavy Meddle"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 2 Complete DVDRip x264 [i_c]/Home Improvement S02E06 The Haunting of Taylor House.mp4": [
+       [
+        2,
+        6
+       ],
+       "S02E06 The Haunting of Taylor House"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 2 Complete DVDRip x264 [i_c]/Home Improvement S02E07 Roomie for Improvement.mp4": [
+       [
+        2,
+        7
+       ],
+       "S02E07 Roomie for Improvement"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 2 Complete DVDRip x264 [i_c]/Home Improvement S02E08 May the Best Man Win.mp4": [
+       [
+        2,
+        8
+       ],
+       "S02E08 May the Best Man Win"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 2 Complete DVDRip x264 [i_c]/Home Improvement S02E09 Where There's a Will, There's a Way.mp4": [
+       [
+        2,
+        9
+       ],
+       "S02E09 Where There's a Will, There's a Way"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 2 Complete DVDRip x264 [i_c]/Home Improvement S02E10 Let's Did Lunch.mp4": [
+       [
+        2,
+        10
+       ],
+       "S02E10 Let's Did Lunch"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 2 Complete DVDRip x264 [i_c]/Home Improvement S02E11 Abandoned Family.mp4": [
+       [
+        2,
+        11
+       ],
+       "S02E11 Abandoned Family"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 2 Complete DVDRip x264 [i_c]/Home Improvement S02E12 I'm Scheming of a White Christmas.mp4": [
+       [
+        2,
+        12
+       ],
+       "S02E12 I'm Scheming of a White Christmas"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 2 Complete DVDRip x264 [i_c]/Home Improvement S02E13 Bell Bottom Blues.mp4": [
+       [
+        2,
+        13
+       ],
+       "S02E13 Bell Bottom Blues"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 2 Complete DVDRip x264 [i_c]/Home Improvement S02E14 Howard's End.mp4": [
+       [
+        2,
+        14
+       ],
+       "S02E14 Howard's End"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 2 Complete DVDRip x264 [i_c]/Home Improvement S02E15 Love Is a Many-Splintered Thing.mp4": [
+       [
+        2,
+        15
+       ],
+       "S02E15 Love is a Many Splintered Thing"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 2 Complete DVDRip x264 [i_c]/Home Improvement S02E16 Dances with Tools.mp4": [
+       [
+        2,
+        16
+       ],
+       "S02E16 Dances with Tools"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 2 Complete DVDRip x264 [i_c]/Home Improvement S02E17 You're Driving Me Crazy, You're Driving Me Nuts.mp4": [
+       [
+        2,
+        17
+       ],
+       "S02E17 You're Driving Me Crazy, You're Driving Me Nuts"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 2 Complete DVDRip x264 [i_c]/Home Improvement S02E18 Bye Bye Birdie.mp4": [
+       [
+        2,
+        18
+       ],
+       "S02E18 Bye Bye Birdie"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 2 Complete DVDRip x264 [i_c]/Home Improvement S02E19 Karate or Not, Here I Come.mp4": [
+       [
+        2,
+        19
+       ],
+       "S02E19 Karate or Not, Here I Come"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 2 Complete DVDRip x264 [i_c]/Home Improvement S02E20 Shooting Three to Make Tutu.mp4": [
+       [
+        2,
+        20
+       ],
+       "S02E20 Shooting Three to Make Tutu"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 2 Complete DVDRip x264 [i_c]/Home Improvement S02E21 Much Ado About Nana.mp4": [
+       [
+        2,
+        21
+       ],
+       "S02E21 Much Ado About Nana"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 2 Complete DVDRip x264 [i_c]/Home Improvement S02E22 Ex Marks the Spot.mp4": [
+       [
+        2,
+        22
+       ],
+       "S02E22 Ex Marks the Spot"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 2 Complete DVDRip x264 [i_c]/Home Improvement S02E23 To Build or Not to Build.mp4": [
+       [
+        2,
+        23
+       ],
+       "S02E23 To Build or Not to Build"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 2 Complete DVDRip x264 [i_c]/Home Improvement S02E25 The Great Race.mp4": [
+       [
+        2,
+        25
+       ],
+       "S02E25 The Great Race"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 3 Complete DVDRip x264 [i_c]/Home Improvement S03E01 Maybe, Baby.mp4": [
+       [
+        3,
+        1
+       ],
+       "S03E01 Maybe, Baby"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 3 Complete DVDRip x264 [i_c]/Home Improvement S03E02 Aisle See You in My Dreams.mp4": [
+       [
+        3,
+        2
+       ],
+       "S03E02 Aisle See You in My Dreams"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 3 Complete DVDRip x264 [i_c]/Home Improvement S03E03 This Joke's for You.mp4": [
+       [
+        3,
+        3
+       ],
+       "S03E03 This Joke's for You"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 3 Complete DVDRip x264 [i_c]/Home Improvement S03E04 A Sew, Sew Evening.mp4": [
+       [
+        3,
+        4
+       ],
+       "S03E04 A Sew, Sew Evening"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 3 Complete DVDRip x264 [i_c]/Home Improvement S03E05 Arrivederci, Binford.mp4": [
+       [
+        3,
+        5
+       ],
+       "S03E05 Arrivederci, Binford"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 3 Complete DVDRip x264 [i_c]/Home Improvement S03E06 Crazy for You.mp4": [
+       [
+        3,
+        6
+       ],
+       "S03E06 Crazy for You"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 3 Complete DVDRip x264 [i_c]/Home Improvement S03E07 Blow Up.mp4": [
+       [
+        3,
+        7
+       ],
+       "S03E07 Blow Up"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 3 Complete DVDRip x264 [i_c]/Home Improvement S03E08 Be True to Your Tool.mp4": [
+       [
+        3,
+        8
+       ],
+       "S03E08 Be True to Your Tool"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 3 Complete DVDRip x264 [i_c]/Home Improvement S03E09 Dollars and Sense.mp4": [
+       [
+        3,
+        9
+       ],
+       "S03E09 Dollars and Sense"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 3 Complete DVDRip x264 [i_c]/Home Improvement S03E10 A Frozen Moment.mp4": [
+       [
+        3,
+        10
+       ],
+       "S03E10 Frozen Moments"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 3 Complete DVDRip x264 [i_c]/Home Improvement S03E11 Feud for Thought.mp4": [
+       [
+        3,
+        11
+       ],
+       "S03E11 Feud for Thought"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 3 Complete DVDRip x264 [i_c]/Home Improvement S03E12 'Twas the Blight before Christmas.mp4": [
+       [
+        3,
+        12
+       ],
+       "S03E12 'Twas the Blight Before Christmas"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 3 Complete DVDRip x264 [i_c]/Home Improvement S03E13 Slip Sleddin' Away.mp4": [
+       [
+        3,
+        13
+       ],
+       "S03E13 Slip Sleddin' Away"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 3 Complete DVDRip x264 [i_c]/Home Improvement S03E21 Fifth Anniversary.mp4": [
+       [
+        3,
+        21
+       ],
+       "S03E21 Fifth Anniversary"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 4 Complete DVDRip x264 [i_c]/Home Improvement S04E07 Let's Go to the Videotape.mp4": [
+       [
+        4,
+        7
+       ],
+       "S04E07 Let's Go to the Videotape"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 4 Complete DVDRip x264 [i_c]/Home Improvement S04E10 Ye Olde Shoppe Teacher.mp4": [
+       [
+        4,
+        10
+       ],
+       "S04E10 Ye Olde Shoppe Teacher"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 4 Complete DVDRip x264 [i_c]/Home Improvement S04E11 Some Like It Hot Rod.mp4": [
+       [
+        4,
+        11
+       ],
+       "S04E11 Some Like It Hot Rod"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 4 Complete DVDRip x264 [i_c]/Home Improvement S04E12 'Twas the Night before Chaos.mp4": [
+       [
+        4,
+        12
+       ],
+       "S04E12 'Twas the Night Before Chaos"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 4 Complete DVDRip x264 [i_c]/Home Improvement S04E13 The Route of All Evil.mp4": [
+       [
+        4,
+        13
+       ],
+       "S04E13 The Route of All Evil"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 4 Complete DVDRip x264 [i_c]/Home Improvement S04E14 Brother, Can You Spare a Hot Rod.mp4": [
+       [
+        4,
+        14
+       ],
+       "S04E14 Brother, Can You Spare a Hot Rod?"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 4 Complete DVDRip x264 [i_c]/Home Improvement S04E15 Super Bowl Fever.mp4": [
+       [
+        4,
+        15
+       ],
+       "S04E15 Super Bowl Fever"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 4 Complete DVDRip x264 [i_c]/Home Improvement S04E16 Bachelor of the Year.mp4": [
+       [
+        4,
+        16
+       ],
+       "S04E16 Bachelor of the Year"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 4 Complete DVDRip x264 [i_c]/Home Improvement S04E17 It's My Party.mp4": [
+       [
+        4,
+        17
+       ],
+       "S04E17 It's My Party"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 4 Complete DVDRip x264 [i_c]/Home Improvement S04E18 A House Divided.mp4": [
+       [
+        4,
+        18
+       ],
+       "S04E18 A House Divided"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 4 Complete DVDRip x264 [i_c]/Home Improvement S04E19 The Naked Truth.mp4": [
+       [
+        4,
+        19
+       ],
+       "S04E19 The Naked Truth"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 4 Complete DVDRip x264 [i_c]/Home Improvement S04E20 Talk to Me.mp4": [
+       [
+        4,
+        20
+       ],
+       "S04E20 Talk to Me"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 4 Complete DVDRip x264 [i_c]/Home Improvement S04E21 No, No, Godot.mp4": [
+       [
+        4,
+        21
+       ],
+       "S04E21 No, No, Godot"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 4 Complete DVDRip x264 [i_c]/Home Improvement S04E22-E23 Tool Time after Dark.mp4": [
+       [
+        4,
+        22
+       ],
+       "S04E22-E23 Tool Time After Dark, Parts 1 and 2"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 4 Complete DVDRip x264 [i_c]/Home Improvement S04E25 A Marked Man.mp4": [
+       [
+        4,
+        25
+       ],
+       "S04E25 A Marked Man"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 4 Complete DVDRip x264 [i_c]/Home Improvement S04E26 Wilson's Girlfriend.mp4": [
+       [
+        4,
+        26
+       ],
+       "S04E26 Wilson's Girlfriend"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 5 Complete DVDRip x264 [i_c]/Home Improvement S05E01 A Taylor Runs through It.mp4": [
+       [
+        5,
+        1
+       ],
+       "S05E01 A Taylor Runs Through It"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 5 Complete DVDRip x264 [i_c]/Home Improvement S05E02 The First Temptation of Tim.mp4": [
+       [
+        5,
+        2
+       ],
+       "S05E02 The First Temptation of Tim"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 5 Complete DVDRip x264 [i_c]/Home Improvement S05E03 Her Cheatin' Mind.mp4": [
+       [
+        5,
+        3
+       ],
+       "S05E03 Her Cheatin' Mind"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 5 Complete DVDRip x264 [i_c]/Home Improvement S05E04 Jill's Surprise Party.mp4": [
+       [
+        5,
+        4
+       ],
+       "S05E04 Jill's Surprise Party"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 5 Complete DVDRip x264 [i_c]/Home Improvement S05E05 Advise and Repent.mp4": [
+       [
+        5,
+        5
+       ],
+       "S05E05 Advise and Repent"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 5 Complete DVDRip x264 [i_c]/Home Improvement S05E06 Let Them Eat Cake.mp4": [
+       [
+        5,
+        6
+       ],
+       "S05E06 Let Them Eat Cake"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 5 Complete DVDRip x264 [i_c]/Home Improvement S05E07 The Look.mp4": [
+       [
+        5,
+        7
+       ],
+       "S05E07 The Look"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 5 Complete DVDRip x264 [i_c]/Home Improvement S05E08 Room without a View.mp4": [
+       [
+        5,
+        8
+       ],
+       "S05E08 Room Without a View"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 5 Complete DVDRip x264 [i_c]/Home Improvement S05E09 Chicago Hope.mp4": [
+       [
+        5,
+        9
+       ],
+       "S05E09 Chicago Hope"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 5 Complete DVDRip x264 [i_c]/Home Improvement S05E10 Doctor in the House.mp4": [
+       [
+        5,
+        10
+       ],
+       "S05E10 Doctor in the House"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 5 Complete DVDRip x264 [i_c]/Home Improvement S05E11 That's My Momma.mp4": [
+       [
+        5,
+        11
+       ],
+       "S05E11 That's My Momma"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 5 Complete DVDRip x264 [i_c]/Home Improvement S05E12 'Twas the Flight before Christmas.mp4": [
+       [
+        5,
+        12
+       ],
+       "S05E12 'Twas the Flight Before Christmas"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 5 Complete DVDRip x264 [i_c]/Home Improvement S05E13 Oh, Brother.mp4": [
+       [
+        5,
+        13
+       ],
+       "S05E13 Oh, Brother"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 5 Complete DVDRip x264 [i_c]/Home Improvement S05E14 High School Confidential.mp4": [
+       [
+        5,
+        14
+       ],
+       "S05E14 High School Confidential"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 5 Complete DVDRip x264 [i_c]/Home Improvement S05E15 Tanks for the Memories.mp4": [
+       [
+        5,
+        15
+       ],
+       "S05E15 Tanks for the Memories"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 5 Complete DVDRip x264 [i_c]/Home Improvement S05E16 The Vasectomy One.mp4": [
+       [
+        5,
+        16
+       ],
+       "S05E16 The Vasectomy One"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 5 Complete DVDRip x264 [i_c]/Home Improvement S05E17 Fear of Flying.mp4": [
+       [
+        5,
+        17
+       ],
+       "S05E17 Fear of Flying"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 5 Complete DVDRip x264 [i_c]/Home Improvement S05E18 When Harry Kept Delores.mp4": [
+       [
+        5,
+        18
+       ],
+       "S05E18 When Harry Kept Delores"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 5 Complete DVDRip x264 [i_c]/Home Improvement S05E20 The Bud Bowl.mp4": [
+       [
+        5,
+        20
+       ],
+       "S05E20 The Bud Bowl"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 5 Complete DVDRip x264 [i_c]/Home Improvement S05E21 Engine and a Haircut, Two Fights.mp4": [
+       [
+        5,
+        21
+       ],
+       "S05E21 Engine and a Haircut, Two Fights"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 5 Complete DVDRip x264 [i_c]/Home Improvement S05E22 The Longest Day.mp4": [
+       [
+        5,
+        22
+       ],
+       "S05E22 The Longest Day"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 5 Complete DVDRip x264 [i_c]/Home Improvement S05E23 Mr. Wilson's Opus.mp4": [
+       [
+        5,
+        23
+       ],
+       "S05E23 Mr. Wilson's Opus"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 5 Complete DVDRip x264 [i_c]/Home Improvement S05E24 Shopping Around.mp4": [
+       [
+        5,
+        24
+       ],
+       "S05E24 Shopping Around"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 5 Complete DVDRip x264 [i_c]/Home Improvement S05E25 Alarmed by Burglars.mp4": [
+       [
+        5,
+        25
+       ],
+       "S05E25 Alarmed by Burglars"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 5 Complete DVDRip x264 [i_c]/Home Improvement S05E26 Games, Flames and Automobiles.mp4": [
+       [
+        5,
+        26
+       ],
+       "S05E26 Games, Flames and Automobiles"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 6 Complete DVDRip x264 [i_c]/Home Improvement S06E01 At Sea.mp4": [
+       [
+        6,
+        1
+       ],
+       "S06E01 At Sea"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 6 Complete DVDRip x264 [i_c]/Home Improvement S06E02 Future Shock.mp4": [
+       [
+        6,
+        2
+       ],
+       "S06E02 Future Shock"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 6 Complete DVDRip x264 [i_c]/Home Improvement S06E03 Workshop 'Til You Drop.mp4": [
+       [
+        6,
+        3
+       ],
+       "S06E03 Workshop 'Til You Drop"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 6 Complete DVDRip x264 [i_c]/Home Improvement S06E04 Burnin' Love.mp4": [
+       [
+        6,
+        4
+       ],
+       "S06E04 Burnin' Love"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 6 Complete DVDRip x264 [i_c]/Home Improvement S06E05 Al's Video.mp4": [
+       [
+        6,
+        5
+       ],
+       "S06E05 Al's Video"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 6 Complete DVDRip x264 [i_c]/Home Improvement S06E06 Whose Car Is It Anyway.mp4": [
+       [
+        6,
+        6
+       ],
+       "S06E06 Whose Car is It Anyway?"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 6 Complete DVDRip x264 [i_c]/Home Improvement S06E07 I Was a Teenage Taylor.mp4": [
+       [
+        6,
+        7
+       ],
+       "S06E07 I Was a Teenage Taylor"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 6 Complete DVDRip x264 [i_c]/Home Improvement S06E08 Jill and Her Sisters.mp4": [
+       [
+        6,
+        8
+       ],
+       "S06E08 Jill and Her Sisters"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 6 Complete DVDRip x264 [i_c]/Home Improvement S06E09 The Tool Man Delivers.mp4": [
+       [
+        6,
+        9
+       ],
+       "S06E09 The Tool Man Delivers"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 6 Complete DVDRip x264 [i_c]/Home Improvement S06E10 The Wood, the Bad and the Hungry.mp4": [
+       [
+        6,
+        10
+       ],
+       "S06E10 The Wood, the Bad and the Hungry"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 6 Complete DVDRip x264 [i_c]/Home Improvement S06E11 Workin' Man Blues.mp4": [
+       [
+        6,
+        11
+       ],
+       "S06E11 Workin' Man Blues"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 6 Complete DVDRip x264 [i_c]/Home Improvement S06E12 No Place Like Home.mp4": [
+       [
+        6,
+        12
+       ],
+       "S06E12 No Place Like Home"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 6 Complete DVDRip x264 [i_c]/Home Improvement S06E13 The Flirting Game.mp4": [
+       [
+        6,
+        13
+       ],
+       "S06E13 The Flirting Game"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 6 Complete DVDRip x264 [i_c]/Home Improvement S06E14 The Karate Kid Returns.mp4": [
+       [
+        6,
+        14
+       ],
+       "S06E14 The Karate Kid Returns"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 6 Complete DVDRip x264 [i_c]/Home Improvement S06E15 Totally Tool Time.mp4": [
+       [
+        6,
+        15
+       ],
+       "S06E15 Totally Tool Time"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 6 Complete DVDRip x264 [i_c]/Home Improvement S06E16 A Funny Valentine.mp4": [
+       [
+        6,
+        16
+       ],
+       "S06E16 A Funny Valentine"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 6 Complete DVDRip x264 [i_c]/Home Improvement S06E17 Wilson's World.mp4": [
+       [
+        6,
+        17
+       ],
+       "S06E17 Wilson's World"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 6 Complete DVDRip x264 [i_c]/Home Improvement S06E18 Something Old, Something Blue.mp4": [
+       [
+        6,
+        18
+       ],
+       "S06E18 Something Old, Someone Blue"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 6 Complete DVDRip x264 [i_c]/Home Improvement S06E19 Communication Breakdown.mp4": [
+       [
+        6,
+        19
+       ],
+       "S06E19 Communication Breakdown"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 6 Complete DVDRip x264 [i_c]/Home Improvement S06E20 My Son, the Driver.mp4": [
+       [
+        6,
+        20
+       ],
+       "S06E20 My Son, the Driver"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 6 Complete DVDRip x264 [i_c]/Home Improvement S06E21 Insult to Injury.mp4": [
+       [
+        6,
+        21
+       ],
+       "S06E21 Insult to Injury"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 6 Complete DVDRip x264 [i_c]/Home Improvement S06E22 Family Un-Ties.mp4": [
+       [
+        6,
+        22
+       ],
+       "S06E22 Family Unties"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 6 Complete DVDRip x264 [i_c]/Home Improvement S06E23 The Feminine Mistake.mp4": [
+       [
+        6,
+        23
+       ],
+       "S06E23 The Feminine Mistake"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 6 Complete DVDRip x264 [i_c]/Home Improvement S06E24 Taps.mp4": [
+       [
+        6,
+        24
+       ],
+       "S06E24 Taps"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 6 Complete DVDRip x264 [i_c]/Home Improvement S06E25 The Kiss and the Kiss-Off.mp4": [
+       [
+        6,
+        25
+       ],
+       "S06E25 The Kiss and the Kiss Off"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 7 Complete DVDRip x264 [i_c]/Home Improvement S07E01 Quest for Fire.mp4": [
+       [
+        7,
+        1
+       ],
+       "S07E01 Quest for Fire"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 7 Complete DVDRip x264 [i_c]/Home Improvement S07E02 Clash of the Taylors.mp4": [
+       [
+        7,
+        2
+       ],
+       "S07E02 Clash of the Taylors"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 7 Complete DVDRip x264 [i_c]/Home Improvement S07E09 Thanksgiving.mp4": [
+       [
+        7,
+        9
+       ],
+       "S07E09 Thanksgiving"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 7 Complete DVDRip x264 [i_c]/Home Improvement S07E11 Bright Christmas.mp4": [
+       [
+        7,
+        11
+       ],
+       "S07E11 Bright Christmas"
+      ],
+      "Home Improvement 1991 Complete DVDRIP x264/Home Improvement 1991 Season 7 Complete DVDRip x264 [i_c]/Home Improvement S07E15 Say Goodnight, Gracie.mp4": [
+       [
+        7,
+        15
+       ],
+       "S07E15 Say Goodnight, Gracie"
+      ]
+     }
+    }
+   ],
+   "title_replace": [
+    [
+     "\\bMr\\b(?!\\.)",
+     "Mr."
+    ]
+   ]
   }
  ]
 }

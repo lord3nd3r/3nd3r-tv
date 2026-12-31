@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="home-improvement channel emblem">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2158"/><stop offset="1" stop-color="#0e0a22"/></linearGradient>
+    <pattern id="sl" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="1.2" fill="#000" opacity=".22"/></pattern>
+    <clipPath id="cp"><rect x="3" y="3" width="58" height="58" rx="14"/></clipPath>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="14" fill="url(#bg)" stroke="#ff9f43" stroke-width="3"/>
+  <g clip-path="url(#cp)">
+    <rect x="3" y="3" width="58" height="5" fill="#ff9f43"/>
+    <path d="M12 29 L32 12 L52 29 V51 H12 Z" fill="#b8322a" stroke="#ffe3b3" stroke-width="1.8" stroke-linejoin="round"/><path d="M19 23 H23 V16 H28 V19" fill="#ffe3b3" stroke="#ffe3b3" stroke-width="2"/><g transform="rotate(35 32 33)"><rect x="29.5" y="25" width="5" height="25" rx="2" fill="#f2c078"/><path d="M21 20 H40 Q45 20 45 25 L42 29 H21 Z" fill="#f5f1e6" stroke="#17122e" stroke-width="1"/></g><text x="32" y="57" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="6.5" fill="#ffcc55">TOOL TIME</text>
+    <rect x="3" y="3" width="58" height="58" fill="url(#sl)"/>
+  </g>
+</svg>
