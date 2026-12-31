@@ -78530,6 +78530,3839 @@
      }
     }
    ]
+  },
+  {
+   "number": 95,
+   "slug": "invader-zim",
+   "name": "INVADER ZIM",
+   "blurb": "Invader Zim, the 2001-2002 Nickelodeon series. Both seasons in order.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 120,
+   "max_seconds": 12000,
+   "title_prefix": "",
+   "category": "Cartoons",
+   "sources": [
+    {
+     "identifier": "invader-zim-seasons-1-2-full-series",
+     "titles": {
+      "Season 1/Invader Zim S01E01 The Nightmare Begins.mp4": [
+       [
+        1,
+        1
+       ],
+       "S01E01 - The Nightmare Begins"
+      ],
+      "Season 1/Invader Zim S01E02 Bestest Friend & NanoZim.mp4": [
+       [
+        1,
+        2
+       ],
+       "S01E02 - Bestest Friend & NanoZim"
+      ],
+      "Season 1/Invader Zim S01E03 Parent-Teacher Night & Walk of Doom.mp4": [
+       [
+        1,
+        3
+       ],
+       "S01E03 - Parent-Teacher Night & Walk of Doom"
+      ],
+      "Season 1/Invader Zim S01E04 Germs & Dark Harvest.mp4": [
+       [
+        1,
+        4
+       ],
+       "S01E04 - Germs & Dark Harvest"
+      ],
+      "Season 1/Invader Zim S01E05 Attack of the Saucer Morons & The Wettening.mp4": [
+       [
+        1,
+        5
+       ],
+       "S01E05 - Attack of the Saucer Morons & The Wettening"
+      ],
+      "Season 1/Invader Zim S01E06 Career Day & Battle-Dib.mp4": [
+       [
+        1,
+        6
+       ],
+       "S01E06 - Career Day & Battle-Dib"
+      ],
+      "Season 1/Invader Zim S01E07 Planet Jackers & Rise Of The Zitboy .mp4": [
+       [
+        1,
+        7
+       ],
+       "S01E07 - Planet Jackers & Rise Of The Zitboy"
+      ],
+      "Season 1/Invader Zim S01E08 Invasion of the Idiot Dog Brain & Bad, Bad Rubber Piggy.mp4": [
+       [
+        1,
+        8
+       ],
+       "S01E08 - Invasion of the Idiot Dog Brain & Bad, Bad Rubber Piggy"
+      ],
+      "Season 1/Invader Zim S01E09 A Room with a Moose & Hamstergeddon.mp4": [
+       [
+        1,
+        9
+       ],
+       "S01E09 - A Room with a Moose & Hamstergeddon"
+      ],
+      "Season 1/Invader Zim S01E10 Plague Of Babies & Bloaty's Pizza Hog.mp4": [
+       [
+        1,
+        10
+       ],
+       "S01E10 - Plague Of Babies & Bloaty's Pizza Hog"
+      ],
+      "Season 1/Invader Zim S01E11 Door to Door & FBI Warning Of Doom.mp4": [
+       [
+        1,
+        11
+       ],
+       "S01E11 - Door to Door & FBI Warning Of Doom"
+      ],
+      "Season 1/Invader Zim S01E12 Bolognius Maximus & Game Slave 2.mp4": [
+       [
+        1,
+        12
+       ],
+       "S01E12 - Bolognius Maximus & Game Slave 2"
+      ],
+      "Season 1/Invader Zim S01E13 Battle of the Planets.mp4": [
+       [
+        1,
+        13
+       ],
+       "S01E13 - Battle of the Planets"
+      ],
+      "Season 1/Invader Zim S01E14 Halloween Spectacular of Spooky Doom.mp4": [
+       [
+        1,
+        14
+       ],
+       "S01E14 - Halloween Spectacular of Spooky Doom"
+      ],
+      "Season 1/Invader Zim S01E15 Mysterious Mysteries & Future Dib.mp4": [
+       [
+        1,
+        15
+       ],
+       "S01E15 - Mysterious Mysteries & Future Dib"
+      ],
+      "Season 1/Invader Zim S01E16 Hobo 13 & Walk For Your Lives.mp4": [
+       [
+        1,
+        16
+       ],
+       "S01E16 - Hobo 13 & Walk For Your Lives"
+      ],
+      "Season 1/Invader Zim S01E17 Megadoomer & Lice.mp4": [
+       [
+        1,
+        17
+       ],
+       "S01E17 - Megadoomer & Lice"
+      ],
+      "Season 1/Invader Zim S01E18 Abducted & The Sad, Sad Tale Of Chickenfoot.mp4": [
+       [
+        1,
+        18
+       ],
+       "S01E18 - Abducted & The Sad, Sad Tale Of Chickenfoot"
+      ],
+      "Season 1/Invader Zim S01E19 GIR Goes Crazy and Stuff & Dib's Wonderful Life of Doom.mp4": [
+       [
+        1,
+        19
+       ],
+       "S01E19 - GIR Goes Crazy and Stuff & Dib's Wonderful Life of Doom"
+      ],
+      "Season 1/Invader Zim S01E20 Tak The Hideous New Girl.mp4": [
+       [
+        1,
+        20
+       ],
+       "S01E20 - Tak The Hideous New Girl"
+      ],
+      "Season 2/Invader Zim S02E01 Backseat Drivers from Beyond the Stars.mp4": [
+       [
+        2,
+        1
+       ],
+       "S02E01 - Backseat Drivers from Beyond the Stars"
+      ],
+      "Season 2/Invader Zim S02E02 Mortos der Soulstealer & Zim Eats Waffles.mp4": [
+       [
+        2,
+        2
+       ],
+       "S02E02 - Mortos der Soulstealer & Zim Eats Waffles"
+      ],
+      "Season 2/Invader Zim S02E03 The Girl Who Cried Gnome & Dibship Rising.mp4": [
+       [
+        2,
+        3
+       ],
+       "S02E03 - The Girl Who Cried Gnome & Dibship Rising"
+      ],
+      "Season 2/Invader Zim S02E04 Vindicated! & The Voting Of The Doomed.mp4": [
+       [
+        2,
+        4
+       ],
+       "S02E04 - Vindicated! & The Voting Of The Doomed"
+      ],
+      "Season 2/Invader Zim S02E05 Gaz, Taster Of Pork.mp4": [
+       [
+        2,
+        5
+       ],
+       "S02E05 - Gaz, Taster Of Pork"
+      ],
+      "Season 2/Invader Zim S02E06 The Frycook What Came from All That Space.mp4": [
+       [
+        2,
+        6
+       ],
+       "S02E06 - The Frycook What Came from All That Space"
+      ],
+      "Season 2/Invader Zim S02E07 The Most Horrible X-Mas Ever.mp4": [
+       [
+        2,
+        7
+       ],
+       "S02E07 - The Most Horrible X-Mas Ever"
+      ],
+      "Season 1/Invader Zim S01E01 The Nightmare Begins.ia.mp4": [
+       [
+        1,
+        1
+       ],
+       "S01E01 - The Nightmare Begins"
+      ],
+      "Season 1/Invader Zim S01E02 Bestest Friend & NanoZim.ia.mp4": [
+       [
+        1,
+        2
+       ],
+       "S01E02 - Bestest Friend & NanoZim"
+      ],
+      "Season 1/Invader Zim S01E03 Parent-Teacher Night & Walk of Doom.ia.mp4": [
+       [
+        1,
+        3
+       ],
+       "S01E03 - Parent-Teacher Night & Walk of Doom"
+      ],
+      "Season 1/Invader Zim S01E04 Germs & Dark Harvest.ia.mp4": [
+       [
+        1,
+        4
+       ],
+       "S01E04 - Germs & Dark Harvest"
+      ],
+      "Season 1/Invader Zim S01E05 Attack of the Saucer Morons & The Wettening.ia.mp4": [
+       [
+        1,
+        5
+       ],
+       "S01E05 - Attack of the Saucer Morons & The Wettening"
+      ],
+      "Season 1/Invader Zim S01E06 Career Day & Battle-Dib.ia.mp4": [
+       [
+        1,
+        6
+       ],
+       "S01E06 - Career Day & Battle-Dib"
+      ],
+      "Season 1/Invader Zim S01E07 Planet Jackers & Rise Of The Zitboy .ia.mp4": [
+       [
+        1,
+        7
+       ],
+       "S01E07 - Planet Jackers & Rise Of The Zitboy"
+      ],
+      "Season 1/Invader Zim S01E08 Invasion of the Idiot Dog Brain & Bad, Bad Rubber Piggy.ia.mp4": [
+       [
+        1,
+        8
+       ],
+       "S01E08 - Invasion of the Idiot Dog Brain & Bad, Bad Rubber Piggy"
+      ],
+      "Season 1/Invader Zim S01E09 A Room with a Moose & Hamstergeddon.ia.mp4": [
+       [
+        1,
+        9
+       ],
+       "S01E09 - A Room with a Moose & Hamstergeddon"
+      ],
+      "Season 1/Invader Zim S01E10 Plague Of Babies & Bloaty's Pizza Hog.ia.mp4": [
+       [
+        1,
+        10
+       ],
+       "S01E10 - Plague Of Babies & Bloaty's Pizza Hog"
+      ],
+      "Season 1/Invader Zim S01E11 Door to Door & FBI Warning Of Doom.ia.mp4": [
+       [
+        1,
+        11
+       ],
+       "S01E11 - Door to Door & FBI Warning Of Doom"
+      ],
+      "Season 1/Invader Zim S01E12 Bolognius Maximus & Game Slave 2.ia.mp4": [
+       [
+        1,
+        12
+       ],
+       "S01E12 - Bolognius Maximus & Game Slave 2"
+      ],
+      "Season 1/Invader Zim S01E13 Battle of the Planets.ia.mp4": [
+       [
+        1,
+        13
+       ],
+       "S01E13 - Battle of the Planets"
+      ],
+      "Season 1/Invader Zim S01E14 Halloween Spectacular of Spooky Doom.ia.mp4": [
+       [
+        1,
+        14
+       ],
+       "S01E14 - Halloween Spectacular of Spooky Doom"
+      ],
+      "Season 1/Invader Zim S01E15 Mysterious Mysteries & Future Dib.ia.mp4": [
+       [
+        1,
+        15
+       ],
+       "S01E15 - Mysterious Mysteries & Future Dib"
+      ],
+      "Season 1/Invader Zim S01E16 Hobo 13 & Walk For Your Lives.ia.mp4": [
+       [
+        1,
+        16
+       ],
+       "S01E16 - Hobo 13 & Walk For Your Lives"
+      ],
+      "Season 1/Invader Zim S01E17 Megadoomer & Lice.ia.mp4": [
+       [
+        1,
+        17
+       ],
+       "S01E17 - Megadoomer & Lice"
+      ],
+      "Season 1/Invader Zim S01E18 Abducted & The Sad, Sad Tale Of Chickenfoot.ia.mp4": [
+       [
+        1,
+        18
+       ],
+       "S01E18 - Abducted & The Sad, Sad Tale Of Chickenfoot"
+      ],
+      "Season 1/Invader Zim S01E19 GIR Goes Crazy and Stuff & Dib's Wonderful Life of Doom.ia.mp4": [
+       [
+        1,
+        19
+       ],
+       "S01E19 - GIR Goes Crazy and Stuff & Dib's Wonderful Life of Doom"
+      ],
+      "Season 1/Invader Zim S01E20 Tak The Hideous New Girl.ia.mp4": [
+       [
+        1,
+        20
+       ],
+       "S01E20 - Tak The Hideous New Girl"
+      ],
+      "Season 2/Invader Zim S02E01 Backseat Drivers from Beyond the Stars.ia.mp4": [
+       [
+        2,
+        1
+       ],
+       "S02E01 - Backseat Drivers from Beyond the Stars"
+      ],
+      "Season 2/Invader Zim S02E02 Mortos der Soulstealer & Zim Eats Waffles.ia.mp4": [
+       [
+        2,
+        2
+       ],
+       "S02E02 - Mortos der Soulstealer & Zim Eats Waffles"
+      ],
+      "Season 2/Invader Zim S02E03 The Girl Who Cried Gnome & Dibship Rising.ia.mp4": [
+       [
+        2,
+        3
+       ],
+       "S02E03 - The Girl Who Cried Gnome & Dibship Rising"
+      ],
+      "Season 2/Invader Zim S02E04 Vindicated! & The Voting Of The Doomed.ia.mp4": [
+       [
+        2,
+        4
+       ],
+       "S02E04 - Vindicated! & The Voting Of The Doomed"
+      ],
+      "Season 2/Invader Zim S02E05 Gaz, Taster Of Pork.ia.mp4": [
+       [
+        2,
+        5
+       ],
+       "S02E05 - Gaz, Taster Of Pork"
+      ],
+      "Season 2/Invader Zim S02E06 The Frycook What Came from All That Space.ia.mp4": [
+       [
+        2,
+        6
+       ],
+       "S02E06 - The Frycook What Came from All That Space"
+      ],
+      "Season 2/Invader Zim S02E07 The Most Horrible X-Mas Ever.ia.mp4": [
+       [
+        2,
+        7
+       ],
+       "S02E07 - The Most Horrible X-Mas Ever"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "number": 96,
+   "slug": "aaahh-real-monsters",
+   "name": "AAAHH!!! REAL MONSTERS",
+   "blurb": "Aaahh!!! Real Monsters, the 1994-1997 Nickelodeon series. All four seasons in order.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 120,
+   "max_seconds": 12000,
+   "title_prefix": "",
+   "category": "Cartoons",
+   "sources": [
+    {
+     "identifier": "aaahh-real-monsters_202611",
+     "titles": {
+      "Aaahh.Real.Monsters.S01E01.The.Switching.Hour.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        1,
+        1
+       ],
+       "S01E01 - The Switching Hour"
+      ],
+      "Aaahh.Real.Monsters.S01E02-E03.Monsters.Get.Real.&.Snorched.If.You.Do.Snorched.If.You.Dont.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        1,
+        2
+       ],
+       "S01E02-03 - Monsters Get Real and Snorched If You Do Snorched If You Dont"
+      ],
+      "Aaahh.Real.Monsters.S01E04-E05.Curse.of.the.Krumm.&.Krumm.Goes.Hollywood.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        1,
+        4
+       ],
+       "S01E04-05 - Curse of the Krumm and Krumm Goes Hollywood"
+      ],
+      "Aaahh.Real.Monsters.S01E06-E07.Monstrous.Makeover.&.A.Wing.and.a.Scare.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        1,
+        6
+       ],
+       "S01E06-07 - Monstrous Makeover and A Wing and a Scare"
+      ],
+      "Aaahh.Real.Monsters.S01E08-E09.Krumms.Pimple.&.The.Monster.Hunter.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        1,
+        8
+       ],
+       "S01E08-09 - Krumms Pimple and The Monster Hunter"
+      ],
+      "Aaahh.Real.Monsters.S01E10-E11.Monsters.Dont.Dance.&.Gone.Shoppn.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        1,
+        10
+       ],
+       "S01E10-11 - Monsters Dont Dance and Gone Shoppn"
+      ],
+      "Aaahh.Real.Monsters.S01E12-E13.Old.Monster.&.Mother.May.I.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        1,
+        12
+       ],
+       "S01E12-13 - Old Monster and Mother May I"
+      ],
+      "Aaahh.Real.Monsters.S01E14-E15.Dont.Just.Do.It.&.Joined.at.the.Hip.480p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        1,
+        14
+       ],
+       "S01E14-15 - Dont Just Do It and Joined at the Hip"
+      ],
+      "Aaahh.Real.Monsters.S01E16-E17.Smile.and.Say.Oblina.&.The.Great.Wave.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        1,
+        16
+       ],
+       "S01E16-17 - Smile and Say Oblina and The Great Wave"
+      ],
+      "Aaahh.Real.Monsters.S01E18-E19.Cold.Hard.Toenails.&.Attack.of.the.Blobs.480p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        1,
+        18
+       ],
+       "S01E18-19 - Cold Hard Toenails and Attack of the Blobs"
+      ],
+      "Aaahh.Real.Monsters.S01E20-E21.Chip.off.the.Old.Beast.&.The.War.is.Over.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        1,
+        20
+       ],
+       "S01E20-21 - Chip off the Old Beast and The War is Over"
+      ],
+      "Aaahh.Real.Monsters.S01E22.Where.Have.All.the.Monsters.Gone.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        1,
+        22
+       ],
+       "S01E22 - Where Have All the Monsters Gone"
+      ],
+      "Aaahh.Real.Monsters.S01E23-E24.Simon.Strikes.Back.&.The.Ickis.Box.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        1,
+        23
+       ],
+       "S01E23-24 - Simon Strikes Back and The Ickis Box"
+      ],
+      "Aaahh.Real.Monsters.S02E01-E02.Spontaneously.Combustible.&.The.Curse.of.Katana.480p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        2,
+        1
+       ],
+       "S02E01-02 - Spontaneously Combustible and The Curse of Katana"
+      ],
+      "Aaahh.Real.Monsters.S02E03-E04.Monsters.Are.Real.&.This.Is.Your.Brain.on.Ickis.480p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        2,
+        3
+       ],
+       "S02E03-04 - Monsters Are Real and This Is Your Brain on Ickis"
+      ],
+      "Aaahh.Real.Monsters.S02E05-E06.Into.the.Woods.&.Krumm.Gets.the.Dreaded.Nolox.480p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        2,
+        5
+       ],
+       "S02E05-06 - Into the Woods and Krumm Gets the Dreaded Nolox"
+      ],
+      "Aaahh.Real.Monsters.S02E07-E08.Mayberry.UFO.&.I.Dream.of.Snorch.With.the.Long.Golden.Hair.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        2,
+        7
+       ],
+       "S02E07-08 - Mayberry UFO and I Dream of Snorch With the Long Golden Hair"
+      ],
+      "Aaahh.Real.Monsters.S02E09-E10.Garbage.Ahoy.&.Goin.Way.South.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        2,
+        9
+       ],
+       "S02E09-10 - Garbage Ahoy and Goin Way South"
+      ],
+      "Aaahh.Real.Monsters.S02E11-E12.The.Monster.Who.Came.In.From.the.Cold.&.Puppy.Ciao.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        2,
+        11
+       ],
+       "S02E11-12 - The Monster Who Came In From the Cold and Puppy Ciao"
+      ],
+      "Aaahh.Real.Monsters.S02E13-E14.The.Rival.&.Hats.Off.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        2,
+        13
+       ],
+       "S02E13-14 - The Rival and Hats Off"
+      ],
+      "Aaahh.Real.Monsters.S02E15-E16.OLucky.Monster.&.Eau.de.Krumm.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        2,
+        15
+       ],
+       "S02E15-16 - OLucky Monster and Eau de Krumm"
+      ],
+      "Aaahh.Real.Monsters.S02E17-E18.Rosh.OMonster.&.Tree.of.Ickis.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        2,
+        17
+       ],
+       "S02E17-18 - Rosh OMonster and Tree of Ickis"
+      ],
+      "Aaahh.Real.Monsters.S02E19-E20.History.of.the.Monster.World.&.Fear.Thy.Name.is.Ickis.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        2,
+        19
+       ],
+       "S02E19-20 - History of the Monster World and Fear Thy Name is Ickis"
+      ],
+      "Aaahh.Real.Monsters.S02E21-E22.Quest.for.the.Holy.Pail.&.Garbage.In.Garbage.Out.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        2,
+        21
+       ],
+       "S02E21-22 - Quest for the Holy Pail and Garbage In Garbage Out"
+      ],
+      "Aaahh.Real.Monsters.S02E23-E24.A.Room.With.No.Viewfinder.&.Krumm.Rises.to.the.Top.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        2,
+        23
+       ],
+       "S02E23-24 - A Room With No Viewfinder and Krumm Rises to the Top"
+      ],
+      "Aaahh.Real.Monsters.S02E25-E26.The.Five.Faces.of.Ickis.&.Bigfoot.Dont.Fail.Me.Now.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        2,
+        25
+       ],
+       "S02E25-26 - The Five Faces of Ickis and Bigfoot Dont Fail Me Now"
+      ],
+      "Aaahh.Real.Monsters.S03E01-E02.Festival.of.the.Festering.Moon.&.Simons.Big.Score.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        3,
+        1
+       ],
+       "S03E01-02 - Festival of the Festering Moon and Simons Big Score"
+      ],
+      "Aaahh.Real.Monsters.S03E03-E04.Wholl.Stop.the.Brain.&.Cement.Heads.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        3,
+        3
+       ],
+       "S03E03-04 - Wholl Stop the Brain and Cement Heads"
+      ],
+      "Aaahh.Real.Monsters.S03E05-E06.Ickis.and.the.Red.Zimbo.&.Oblina.and.the.Three.Humans.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        3,
+        5
+       ],
+       "S03E05-06 - Ickis and the Red Zimbo and Oblina and the Three Humans"
+      ],
+      "Aaahh.Real.Monsters.S03E07-E08.Baby.Its.You.&.Monsters.Are.Fun.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        3,
+        7
+       ],
+       "S03E07-08 - Baby Its You and Monsters Are Fun"
+      ],
+      "Aaahh.Real.Monsters.S03E09-E10.Out.of.the.Past.&.Ship.of.Fools.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        3,
+        9
+       ],
+       "S03E09-10 - Out of the Past and Ship of Fools"
+      ],
+      "Aaahh.Real.Monsters.S03E11-E12.Eye.Full.of.Wander.&.Lifestyles.of.the.Rich.and.Scary.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        3,
+        11
+       ],
+       "S03E11-12 - Eye Full of Wander and Lifestyles of the Rich and Scary"
+      ],
+      "Aaahh.Real.Monsters.S03E13-E14.Krumm.Gets.Ahead.&.Its.Only.a.Movie.480p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        3,
+        13
+       ],
+       "S03E13-14 - Krumm Gets Ahead and Its Only a Movie"
+      ],
+      "Aaahh.Real.Monsters.S03E15-E16.You.Only.Scare.Twice.&.Less.Talk.More.Monsters.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        3,
+        15
+       ],
+       "S03E15-16 - You Only Scare Twice and Less Talk More Monsters"
+      ],
+      "Aaahh.Real.Monsters.S03E17-E18.Fistful.of.Toenails.&.Blind.Love.Monster.Love.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        3,
+        17
+       ],
+       "S03E17-18 - Fistful of Toenails and Blind Love Monster Love"
+      ],
+      "Aaahh.Real.Monsters.S03E19-E20.Amulet.of.Enfarg.&.Bad.Hair.Day.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        3,
+        19
+       ],
+       "S03E19-20 - Amulet of Enfarg and Bad Hair Day"
+      ],
+      "Aaahh.Real.Monsters.S03E21-E22.Monster.Blues.&.I.Heard.the.Snorch.Call.My.Name.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        3,
+        21
+       ],
+       "S03E21-22 - Monster Blues and I Heard the Snorch Call My Name"
+      ],
+      "Aaahh.Real.Monsters.S03E23-E24.Wake.Me.When.Its.Over.&.Things.That.Go.Bump.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        3,
+        23
+       ],
+       "S03E23-24 - Wake Me When Its Over and Things That Go Bump"
+      ],
+      "Aaahh.Real.Monsters.S03E25-E26.The.Master.Monster.&.Slumber.Scare.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        3,
+        25
+       ],
+       "S03E25-26 - The Master Monster and Slumber Scare"
+      ],
+      "Aaahh.Real.Monsters.S04E01-E02.Battle.of.the.Century.&.A.Perfect.World.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        4,
+        1
+       ],
+       "S04E01-02 - Battle of the Century and A Perfect World"
+      ],
+      "Aaahh.Real.Monsters.S04E03-E04.Escape.Claws.&.The.Lips.Have.It.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        4,
+        3
+       ],
+       "S04E03-04 - Escape Claws and The Lips Have It"
+      ],
+      "Aaahh.Real.Monsters.S04E05-E06.Walk.Like.a.Man.&.A.Friend.Indeed.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        4,
+        5
+       ],
+       "S04E05-06 - Walk Like a Man and A Friend Indeed"
+      ],
+      "Aaahh.Real.Monsters.S04E07-E08.Watch.the.Watch.&.She.Likes.Me.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        4,
+        7
+       ],
+       "S04E07-08 - Watch the Watch and She Likes Me"
+      ],
+      "Aaahh.Real.Monsters.S04E09-E10.Oblina.Without.a.Cause.&.Slick.Ick.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        4,
+        9
+       ],
+       "S04E09-10 - Oblina Without a Cause and Slick Ick"
+      ],
+      "Aaahh.Real.Monsters.S04E11-E12.Nuclear.and.Present.Danger.&.Loch.Ness.Mess.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        4,
+        11
+       ],
+       "S04E11-12 - Nuclear and Present Danger and Loch Ness Mess"
+      ],
+      "Aaahh.Real.Monsters.S04E13-E14.Super.Ickis.&.The.Substitute.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        4,
+        13
+       ],
+       "S04E13-14 - Super Ickis and The Substitute"
+      ],
+      "Aaahh.Real.Monsters.S04E15-E16.The.Great.Escape.&.Beast.With.Four.Eyes.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        4,
+        15
+       ],
+       "S04E15-16 - The Great Escape and Beast With Four Eyes"
+      ],
+      "Aaahh.Real.Monsters.S04E17-E18.Side.by.Side.&.Hooked.on.Phobics.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        4,
+        17
+       ],
+       "S04E17-18 - Side by Side and Hooked on Phobics"
+      ],
+      "Aaahh.Real.Monsters.S04E19-E20.Spy.vs.Monster.&.Misery.Date.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        4,
+        19
+       ],
+       "S04E19-20 - Spy vs Monster and Misery Date"
+      ],
+      "Aaahh.Real.Monsters.S04E21-E22.Clockwise.&.Gromble.Soup.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        4,
+        21
+       ],
+       "S04E21-22 - Clockwise and Gromble Soup"
+      ],
+      "Aaahh.Real.Monsters.S04E23-E24.Showdown.&.Internal.Affairs.480p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        4,
+        23
+       ],
+       "S04E23-24 - Showdown and Internal Affairs"
+      ],
+      "Aaahh.Real.Monsters.S04E25-E26.Laugh.Krumm.Laugh.&.Rookie.Monsters.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.mp4": [
+       [
+        4,
+        25
+       ],
+       "S04E25-26 - Laugh Krumm Laugh and Rookie Monsters"
+      ],
+      "Aaahh.Real.Monsters.S01E01.The.Switching.Hour.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        1,
+        1
+       ],
+       "S01E01 - The Switching Hour"
+      ],
+      "Aaahh.Real.Monsters.S01E02-E03.Monsters.Get.Real.&.Snorched.If.You.Do.Snorched.If.You.Dont.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        1,
+        2
+       ],
+       "S01E02-03 - Monsters Get Real and Snorched If You Do Snorched If You Dont"
+      ],
+      "Aaahh.Real.Monsters.S01E04-E05.Curse.of.the.Krumm.&.Krumm.Goes.Hollywood.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        1,
+        4
+       ],
+       "S01E04-05 - Curse of the Krumm and Krumm Goes Hollywood"
+      ],
+      "Aaahh.Real.Monsters.S01E06-E07.Monstrous.Makeover.&.A.Wing.and.a.Scare.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        1,
+        6
+       ],
+       "S01E06-07 - Monstrous Makeover and A Wing and a Scare"
+      ],
+      "Aaahh.Real.Monsters.S01E08-E09.Krumms.Pimple.&.The.Monster.Hunter.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        1,
+        8
+       ],
+       "S01E08-09 - Krumms Pimple and The Monster Hunter"
+      ],
+      "Aaahh.Real.Monsters.S01E10-E11.Monsters.Dont.Dance.&.Gone.Shoppn.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        1,
+        10
+       ],
+       "S01E10-11 - Monsters Dont Dance and Gone Shoppn"
+      ],
+      "Aaahh.Real.Monsters.S01E12-E13.Old.Monster.&.Mother.May.I.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        1,
+        12
+       ],
+       "S01E12-13 - Old Monster and Mother May I"
+      ],
+      "Aaahh.Real.Monsters.S01E14-E15.Dont.Just.Do.It.&.Joined.at.the.Hip.480p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        1,
+        14
+       ],
+       "S01E14-15 - Dont Just Do It and Joined at the Hip"
+      ],
+      "Aaahh.Real.Monsters.S01E16-E17.Smile.and.Say.Oblina.&.The.Great.Wave.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        1,
+        16
+       ],
+       "S01E16-17 - Smile and Say Oblina and The Great Wave"
+      ],
+      "Aaahh.Real.Monsters.S01E18-E19.Cold.Hard.Toenails.&.Attack.of.the.Blobs.480p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        1,
+        18
+       ],
+       "S01E18-19 - Cold Hard Toenails and Attack of the Blobs"
+      ],
+      "Aaahh.Real.Monsters.S01E20-E21.Chip.off.the.Old.Beast.&.The.War.is.Over.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        1,
+        20
+       ],
+       "S01E20-21 - Chip off the Old Beast and The War is Over"
+      ],
+      "Aaahh.Real.Monsters.S01E22.Where.Have.All.the.Monsters.Gone.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        1,
+        22
+       ],
+       "S01E22 - Where Have All the Monsters Gone"
+      ],
+      "Aaahh.Real.Monsters.S01E23-E24.Simon.Strikes.Back.&.The.Ickis.Box.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        1,
+        23
+       ],
+       "S01E23-24 - Simon Strikes Back and The Ickis Box"
+      ],
+      "Aaahh.Real.Monsters.S02E01-E02.Spontaneously.Combustible.&.The.Curse.of.Katana.480p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        2,
+        1
+       ],
+       "S02E01-02 - Spontaneously Combustible and The Curse of Katana"
+      ],
+      "Aaahh.Real.Monsters.S02E03-E04.Monsters.Are.Real.&.This.Is.Your.Brain.on.Ickis.480p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        2,
+        3
+       ],
+       "S02E03-04 - Monsters Are Real and This Is Your Brain on Ickis"
+      ],
+      "Aaahh.Real.Monsters.S02E05-E06.Into.the.Woods.&.Krumm.Gets.the.Dreaded.Nolox.480p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        2,
+        5
+       ],
+       "S02E05-06 - Into the Woods and Krumm Gets the Dreaded Nolox"
+      ],
+      "Aaahh.Real.Monsters.S02E07-E08.Mayberry.UFO.&.I.Dream.of.Snorch.With.the.Long.Golden.Hair.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        2,
+        7
+       ],
+       "S02E07-08 - Mayberry UFO and I Dream of Snorch With the Long Golden Hair"
+      ],
+      "Aaahh.Real.Monsters.S02E09-E10.Garbage.Ahoy.&.Goin.Way.South.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        2,
+        9
+       ],
+       "S02E09-10 - Garbage Ahoy and Goin Way South"
+      ],
+      "Aaahh.Real.Monsters.S02E11-E12.The.Monster.Who.Came.In.From.the.Cold.&.Puppy.Ciao.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        2,
+        11
+       ],
+       "S02E11-12 - The Monster Who Came In From the Cold and Puppy Ciao"
+      ],
+      "Aaahh.Real.Monsters.S02E13-E14.The.Rival.&.Hats.Off.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        2,
+        13
+       ],
+       "S02E13-14 - The Rival and Hats Off"
+      ],
+      "Aaahh.Real.Monsters.S02E15-E16.OLucky.Monster.&.Eau.de.Krumm.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        2,
+        15
+       ],
+       "S02E15-16 - OLucky Monster and Eau de Krumm"
+      ],
+      "Aaahh.Real.Monsters.S02E17-E18.Rosh.OMonster.&.Tree.of.Ickis.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        2,
+        17
+       ],
+       "S02E17-18 - Rosh OMonster and Tree of Ickis"
+      ],
+      "Aaahh.Real.Monsters.S02E19-E20.History.of.the.Monster.World.&.Fear.Thy.Name.is.Ickis.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        2,
+        19
+       ],
+       "S02E19-20 - History of the Monster World and Fear Thy Name is Ickis"
+      ],
+      "Aaahh.Real.Monsters.S02E21-E22.Quest.for.the.Holy.Pail.&.Garbage.In.Garbage.Out.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        2,
+        21
+       ],
+       "S02E21-22 - Quest for the Holy Pail and Garbage In Garbage Out"
+      ],
+      "Aaahh.Real.Monsters.S02E23-E24.A.Room.With.No.Viewfinder.&.Krumm.Rises.to.the.Top.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        2,
+        23
+       ],
+       "S02E23-24 - A Room With No Viewfinder and Krumm Rises to the Top"
+      ],
+      "Aaahh.Real.Monsters.S02E25-E26.The.Five.Faces.of.Ickis.&.Bigfoot.Dont.Fail.Me.Now.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        2,
+        25
+       ],
+       "S02E25-26 - The Five Faces of Ickis and Bigfoot Dont Fail Me Now"
+      ],
+      "Aaahh.Real.Monsters.S03E01-E02.Festival.of.the.Festering.Moon.&.Simons.Big.Score.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        3,
+        1
+       ],
+       "S03E01-02 - Festival of the Festering Moon and Simons Big Score"
+      ],
+      "Aaahh.Real.Monsters.S03E03-E04.Wholl.Stop.the.Brain.&.Cement.Heads.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        3,
+        3
+       ],
+       "S03E03-04 - Wholl Stop the Brain and Cement Heads"
+      ],
+      "Aaahh.Real.Monsters.S03E05-E06.Ickis.and.the.Red.Zimbo.&.Oblina.and.the.Three.Humans.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        3,
+        5
+       ],
+       "S03E05-06 - Ickis and the Red Zimbo and Oblina and the Three Humans"
+      ],
+      "Aaahh.Real.Monsters.S03E07-E08.Baby.Its.You.&.Monsters.Are.Fun.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        3,
+        7
+       ],
+       "S03E07-08 - Baby Its You and Monsters Are Fun"
+      ],
+      "Aaahh.Real.Monsters.S03E09-E10.Out.of.the.Past.&.Ship.of.Fools.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        3,
+        9
+       ],
+       "S03E09-10 - Out of the Past and Ship of Fools"
+      ],
+      "Aaahh.Real.Monsters.S03E11-E12.Eye.Full.of.Wander.&.Lifestyles.of.the.Rich.and.Scary.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        3,
+        11
+       ],
+       "S03E11-12 - Eye Full of Wander and Lifestyles of the Rich and Scary"
+      ],
+      "Aaahh.Real.Monsters.S03E13-E14.Krumm.Gets.Ahead.&.Its.Only.a.Movie.480p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        3,
+        13
+       ],
+       "S03E13-14 - Krumm Gets Ahead and Its Only a Movie"
+      ],
+      "Aaahh.Real.Monsters.S03E15-E16.You.Only.Scare.Twice.&.Less.Talk.More.Monsters.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        3,
+        15
+       ],
+       "S03E15-16 - You Only Scare Twice and Less Talk More Monsters"
+      ],
+      "Aaahh.Real.Monsters.S03E17-E18.Fistful.of.Toenails.&.Blind.Love.Monster.Love.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        3,
+        17
+       ],
+       "S03E17-18 - Fistful of Toenails and Blind Love Monster Love"
+      ],
+      "Aaahh.Real.Monsters.S03E19-E20.Amulet.of.Enfarg.&.Bad.Hair.Day.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        3,
+        19
+       ],
+       "S03E19-20 - Amulet of Enfarg and Bad Hair Day"
+      ],
+      "Aaahh.Real.Monsters.S03E21-E22.Monster.Blues.&.I.Heard.the.Snorch.Call.My.Name.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        3,
+        21
+       ],
+       "S03E21-22 - Monster Blues and I Heard the Snorch Call My Name"
+      ],
+      "Aaahh.Real.Monsters.S03E23-E24.Wake.Me.When.Its.Over.&.Things.That.Go.Bump.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        3,
+        23
+       ],
+       "S03E23-24 - Wake Me When Its Over and Things That Go Bump"
+      ],
+      "Aaahh.Real.Monsters.S03E25-E26.The.Master.Monster.&.Slumber.Scare.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        3,
+        25
+       ],
+       "S03E25-26 - The Master Monster and Slumber Scare"
+      ],
+      "Aaahh.Real.Monsters.S04E01-E02.Battle.of.the.Century.&.A.Perfect.World.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        4,
+        1
+       ],
+       "S04E01-02 - Battle of the Century and A Perfect World"
+      ],
+      "Aaahh.Real.Monsters.S04E03-E04.Escape.Claws.&.The.Lips.Have.It.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        4,
+        3
+       ],
+       "S04E03-04 - Escape Claws and The Lips Have It"
+      ],
+      "Aaahh.Real.Monsters.S04E05-E06.Walk.Like.a.Man.&.A.Friend.Indeed.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        4,
+        5
+       ],
+       "S04E05-06 - Walk Like a Man and A Friend Indeed"
+      ],
+      "Aaahh.Real.Monsters.S04E07-E08.Watch.the.Watch.&.She.Likes.Me.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        4,
+        7
+       ],
+       "S04E07-08 - Watch the Watch and She Likes Me"
+      ],
+      "Aaahh.Real.Monsters.S04E09-E10.Oblina.Without.a.Cause.&.Slick.Ick.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        4,
+        9
+       ],
+       "S04E09-10 - Oblina Without a Cause and Slick Ick"
+      ],
+      "Aaahh.Real.Monsters.S04E11-E12.Nuclear.and.Present.Danger.&.Loch.Ness.Mess.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        4,
+        11
+       ],
+       "S04E11-12 - Nuclear and Present Danger and Loch Ness Mess"
+      ],
+      "Aaahh.Real.Monsters.S04E13-E14.Super.Ickis.&.The.Substitute.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        4,
+        13
+       ],
+       "S04E13-14 - Super Ickis and The Substitute"
+      ],
+      "Aaahh.Real.Monsters.S04E15-E16.The.Great.Escape.&.Beast.With.Four.Eyes.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        4,
+        15
+       ],
+       "S04E15-16 - The Great Escape and Beast With Four Eyes"
+      ],
+      "Aaahh.Real.Monsters.S04E17-E18.Side.by.Side.&.Hooked.on.Phobics.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        4,
+        17
+       ],
+       "S04E17-18 - Side by Side and Hooked on Phobics"
+      ],
+      "Aaahh.Real.Monsters.S04E19-E20.Spy.vs.Monster.&.Misery.Date.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        4,
+        19
+       ],
+       "S04E19-20 - Spy vs Monster and Misery Date"
+      ],
+      "Aaahh.Real.Monsters.S04E21-E22.Clockwise.&.Gromble.Soup.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        4,
+        21
+       ],
+       "S04E21-22 - Clockwise and Gromble Soup"
+      ],
+      "Aaahh.Real.Monsters.S04E23-E24.Showdown.&.Internal.Affairs.480p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        4,
+        23
+       ],
+       "S04E23-24 - Showdown and Internal Affairs"
+      ],
+      "Aaahh.Real.Monsters.S04E25-E26.Laugh.Krumm.Laugh.&.Rookie.Monsters.576p.AMZN.WEBRip.DDP.2.0.H.265.-EDGE2020.ia.mp4": [
+       [
+        4,
+        25
+       ],
+       "S04E25-26 - Laugh Krumm Laugh and Rookie Monsters"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "number": 97,
+   "slug": "avatar-the-last-airbender",
+   "name": "AVATAR: THE LAST AIRBENDER",
+   "blurb": "Avatar: The Last Airbender, the 2005-2008 Nickelodeon series. Book 1: Water and Book 2: Earth in full, plus Book 3: Fire chapters 48-61.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 120,
+   "max_seconds": 12000,
+   "title_prefix": "",
+   "category": "Cartoons",
+   "sources": [
+    {
+     "identifier": "watch-avatar-the-last-airbender-ep-12",
+     "titles": {
+      "Watch Avatar_ The Last Airbender -  EP. 2.mp4": [
+       [
+        1,
+        2
+       ],
+       "Book 1, Chapter 2"
+      ],
+      "Watch Avatar_ The Last Airbender - EP 17.mp4": [
+       [
+        1,
+        17
+       ],
+       "Book 1, Chapter 17"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 1.mp4": [
+       [
+        1,
+        1
+       ],
+       "Book 1, Chapter 1"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 10.mp4": [
+       [
+        1,
+        10
+       ],
+       "Book 1, Chapter 10"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 11.mp4": [
+       [
+        1,
+        11
+       ],
+       "Book 1, Chapter 11"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 12.mp4": [
+       [
+        1,
+        12
+       ],
+       "Book 1, Chapter 12"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 13.mp4": [
+       [
+        1,
+        13
+       ],
+       "Book 1, Chapter 13"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 14.mp4": [
+       [
+        1,
+        14
+       ],
+       "Book 1, Chapter 14"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 15.mp4": [
+       [
+        1,
+        15
+       ],
+       "Book 1, Chapter 15"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 16.mp4": [
+       [
+        1,
+        16
+       ],
+       "Book 1, Chapter 16"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 18.mp4": [
+       [
+        1,
+        18
+       ],
+       "Book 1, Chapter 18"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 19.mp4": [
+       [
+        1,
+        19
+       ],
+       "Book 1, Chapter 19"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 20.mp4": [
+       [
+        1,
+        20
+       ],
+       "Book 1, Chapter 20"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 3.mp4": [
+       [
+        1,
+        3
+       ],
+       "Book 1, Chapter 3"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 4.mp4": [
+       [
+        1,
+        4
+       ],
+       "Book 1, Chapter 4"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 6.mp4": [
+       [
+        1,
+        6
+       ],
+       "Book 1, Chapter 6"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 7.mp4": [
+       [
+        1,
+        7
+       ],
+       "Book 1, Chapter 7"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 8.mp4": [
+       [
+        1,
+        8
+       ],
+       "Book 1, Chapter 8"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 9.mp4": [
+       [
+        1,
+        9
+       ],
+       "Book 1, Chapter 9"
+      ],
+      "Watch Avatar_ The Last Airbender -Ep 5.mp4": [
+       [
+        1,
+        5
+       ],
+       "Book 1, Chapter 5"
+      ],
+      "Watch Avatar_ The Last Airbender -  EP. 2.ia.mp4": [
+       [
+        1,
+        2
+       ],
+       "Book 1, Chapter 2"
+      ],
+      "Watch Avatar_ The Last Airbender - EP 17.ia.mp4": [
+       [
+        1,
+        17
+       ],
+       "Book 1, Chapter 17"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 1.ia.mp4": [
+       [
+        1,
+        1
+       ],
+       "Book 1, Chapter 1"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 10.ia.mp4": [
+       [
+        1,
+        10
+       ],
+       "Book 1, Chapter 10"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 11.ia.mp4": [
+       [
+        1,
+        11
+       ],
+       "Book 1, Chapter 11"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 12.ia.mp4": [
+       [
+        1,
+        12
+       ],
+       "Book 1, Chapter 12"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 13.ia.mp4": [
+       [
+        1,
+        13
+       ],
+       "Book 1, Chapter 13"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 14.ia.mp4": [
+       [
+        1,
+        14
+       ],
+       "Book 1, Chapter 14"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 15.ia.mp4": [
+       [
+        1,
+        15
+       ],
+       "Book 1, Chapter 15"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 16.ia.mp4": [
+       [
+        1,
+        16
+       ],
+       "Book 1, Chapter 16"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 18.ia.mp4": [
+       [
+        1,
+        18
+       ],
+       "Book 1, Chapter 18"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 19.ia.mp4": [
+       [
+        1,
+        19
+       ],
+       "Book 1, Chapter 19"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 20.ia.mp4": [
+       [
+        1,
+        20
+       ],
+       "Book 1, Chapter 20"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 3.ia.mp4": [
+       [
+        1,
+        3
+       ],
+       "Book 1, Chapter 3"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 4.ia.mp4": [
+       [
+        1,
+        4
+       ],
+       "Book 1, Chapter 4"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 6.ia.mp4": [
+       [
+        1,
+        6
+       ],
+       "Book 1, Chapter 6"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 7.ia.mp4": [
+       [
+        1,
+        7
+       ],
+       "Book 1, Chapter 7"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 8.ia.mp4": [
+       [
+        1,
+        8
+       ],
+       "Book 1, Chapter 8"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 9.ia.mp4": [
+       [
+        1,
+        9
+       ],
+       "Book 1, Chapter 9"
+      ],
+      "Watch Avatar_ The Last Airbender -Ep 5.ia.mp4": [
+       [
+        1,
+        5
+       ],
+       "Book 1, Chapter 5"
+      ]
+     }
+    },
+    {
+     "identifier": "watch-avatar-the-last-airbender-ep-25",
+     "titles": {
+      "Watch Avatar_ The Last Airbender - Ep 21.mp4": [
+       [
+        2,
+        1
+       ],
+       "Book 2, Chapter 21"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 22.mp4": [
+       [
+        2,
+        2
+       ],
+       "Book 2, Chapter 22"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 23.mp4": [
+       [
+        2,
+        3
+       ],
+       "Book 2, Chapter 23"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 24.mp4": [
+       [
+        2,
+        4
+       ],
+       "Book 2, Chapter 24"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 25.mp4": [
+       [
+        2,
+        5
+       ],
+       "Book 2, Chapter 25"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 26.mp4": [
+       [
+        2,
+        6
+       ],
+       "Book 2, Chapter 26"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 27.mp4": [
+       [
+        2,
+        7
+       ],
+       "Book 2, Chapter 27"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 28.mp4": [
+       [
+        2,
+        8
+       ],
+       "Book 2, Chapter 28"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 29.mp4": [
+       [
+        2,
+        9
+       ],
+       "Book 2, Chapter 29"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 30.mp4": [
+       [
+        2,
+        10
+       ],
+       "Book 2, Chapter 30"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 31.mp4": [
+       [
+        2,
+        11
+       ],
+       "Book 2, Chapter 31"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 32.mp4": [
+       [
+        2,
+        12
+       ],
+       "Book 2, Chapter 32"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 33.mp4": [
+       [
+        2,
+        13
+       ],
+       "Book 2, Chapter 33"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 34.mp4": [
+       [
+        2,
+        14
+       ],
+       "Book 2, Chapter 34"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 35.mp4": [
+       [
+        2,
+        15
+       ],
+       "Book 2, Chapter 35"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 36.mp4": [
+       [
+        2,
+        16
+       ],
+       "Book 2, Chapter 36"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 37.mp4": [
+       [
+        2,
+        17
+       ],
+       "Book 2, Chapter 37"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 38.mp4": [
+       [
+        2,
+        18
+       ],
+       "Book 2, Chapter 38"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 39.mp4": [
+       [
+        2,
+        19
+       ],
+       "Book 2, Chapter 39"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 40.mp4": [
+       [
+        2,
+        20
+       ],
+       "Book 2, Chapter 40"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 21.ia.mp4": [
+       [
+        2,
+        1
+       ],
+       "Book 2, Chapter 21"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 22.ia.mp4": [
+       [
+        2,
+        2
+       ],
+       "Book 2, Chapter 22"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 23.ia.mp4": [
+       [
+        2,
+        3
+       ],
+       "Book 2, Chapter 23"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 24.ia.mp4": [
+       [
+        2,
+        4
+       ],
+       "Book 2, Chapter 24"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 25.ia.mp4": [
+       [
+        2,
+        5
+       ],
+       "Book 2, Chapter 25"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 26.ia.mp4": [
+       [
+        2,
+        6
+       ],
+       "Book 2, Chapter 26"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 27.ia.mp4": [
+       [
+        2,
+        7
+       ],
+       "Book 2, Chapter 27"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 28.ia.mp4": [
+       [
+        2,
+        8
+       ],
+       "Book 2, Chapter 28"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 29.ia.mp4": [
+       [
+        2,
+        9
+       ],
+       "Book 2, Chapter 29"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 30.ia.mp4": [
+       [
+        2,
+        10
+       ],
+       "Book 2, Chapter 30"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 31.ia.mp4": [
+       [
+        2,
+        11
+       ],
+       "Book 2, Chapter 31"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 32.ia.mp4": [
+       [
+        2,
+        12
+       ],
+       "Book 2, Chapter 32"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 33.ia.mp4": [
+       [
+        2,
+        13
+       ],
+       "Book 2, Chapter 33"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 34.ia.mp4": [
+       [
+        2,
+        14
+       ],
+       "Book 2, Chapter 34"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 35.ia.mp4": [
+       [
+        2,
+        15
+       ],
+       "Book 2, Chapter 35"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 36.ia.mp4": [
+       [
+        2,
+        16
+       ],
+       "Book 2, Chapter 36"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 37.ia.mp4": [
+       [
+        2,
+        17
+       ],
+       "Book 2, Chapter 37"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 38.ia.mp4": [
+       [
+        2,
+        18
+       ],
+       "Book 2, Chapter 38"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 39.ia.mp4": [
+       [
+        2,
+        19
+       ],
+       "Book 2, Chapter 39"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 40.ia.mp4": [
+       [
+        2,
+        20
+       ],
+       "Book 2, Chapter 40"
+      ]
+     }
+    },
+    {
+     "identifier": "watch-avatar-the-last-airbender-ep-56",
+     "titles": {
+      "Watch Avatar_ The Last Airbender - Eo 61.mp4": [
+       [
+        3,
+        21
+       ],
+       "Book 3, Chapter 61"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 48.mp4": [
+       [
+        3,
+        8
+       ],
+       "Book 3, Chapter 48"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 49.mp4": [
+       [
+        3,
+        9
+       ],
+       "Book 3, Chapter 49"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 50.mp4": [
+       [
+        3,
+        10
+       ],
+       "Book 3, Chapter 50"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 51.mp4": [
+       [
+        3,
+        11
+       ],
+       "Book 3, Chapter 51"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 52.mp4": [
+       [
+        3,
+        12
+       ],
+       "Book 3, Chapter 52"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 53.mp4": [
+       [
+        3,
+        13
+       ],
+       "Book 3, Chapter 53"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 54.mp4": [
+       [
+        3,
+        14
+       ],
+       "Book 3, Chapter 54"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 55.mp4": [
+       [
+        3,
+        15
+       ],
+       "Book 3, Chapter 55"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 56.mp4": [
+       [
+        3,
+        16
+       ],
+       "Book 3, Chapter 56"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 57.mp4": [
+       [
+        3,
+        17
+       ],
+       "Book 3, Chapter 57"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 58.mp4": [
+       [
+        3,
+        18
+       ],
+       "Book 3, Chapter 58"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 59.mp4": [
+       [
+        3,
+        19
+       ],
+       "Book 3, Chapter 59"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 60.mp4": [
+       [
+        3,
+        20
+       ],
+       "Book 3, Chapter 60"
+      ],
+      "Watch Avatar_ The Last Airbender - Eo 61.ia.mp4": [
+       [
+        3,
+        21
+       ],
+       "Book 3, Chapter 61"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 48.ia.mp4": [
+       [
+        3,
+        8
+       ],
+       "Book 3, Chapter 48"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 49.ia.mp4": [
+       [
+        3,
+        9
+       ],
+       "Book 3, Chapter 49"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 50.ia.mp4": [
+       [
+        3,
+        10
+       ],
+       "Book 3, Chapter 50"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 51.ia.mp4": [
+       [
+        3,
+        11
+       ],
+       "Book 3, Chapter 51"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 52.ia.mp4": [
+       [
+        3,
+        12
+       ],
+       "Book 3, Chapter 52"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 53.ia.mp4": [
+       [
+        3,
+        13
+       ],
+       "Book 3, Chapter 53"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 54.ia.mp4": [
+       [
+        3,
+        14
+       ],
+       "Book 3, Chapter 54"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 55.ia.mp4": [
+       [
+        3,
+        15
+       ],
+       "Book 3, Chapter 55"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 56.ia.mp4": [
+       [
+        3,
+        16
+       ],
+       "Book 3, Chapter 56"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 57.ia.mp4": [
+       [
+        3,
+        17
+       ],
+       "Book 3, Chapter 57"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 58.ia.mp4": [
+       [
+        3,
+        18
+       ],
+       "Book 3, Chapter 58"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 59.ia.mp4": [
+       [
+        3,
+        19
+       ],
+       "Book 3, Chapter 59"
+      ],
+      "Watch Avatar_ The Last Airbender - Ep 60.ia.mp4": [
+       [
+        3,
+        20
+       ],
+       "Book 3, Chapter 60"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "number": 99,
+   "slug": "pete-and-pete",
+   "name": "THE ADVENTURES OF PETE & PETE",
+   "blurb": "The Adventures of Pete & Pete, the 1993-1996 Nickelodeon series. All three seasons in order.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 120,
+   "max_seconds": 12000,
+   "title_prefix": "",
+   "category": "Classic TV",
+   "sources": [
+    {
+     "identifier": "theadventuresofpeteandpete",
+     "file_exclude": "S03e011",
+     "titles": {
+      "S01e01 - Valentine's Day Massacre.mp4": [
+       [
+        1,
+        1
+       ],
+       "S01E01 - Valentine's Day Massacre"
+      ],
+      "S01e02 - What We Did On Our Summer Vacation.mp4": [
+       [
+        1,
+        2
+       ],
+       "S01E02 - What We Did On Our Summer Vacation"
+      ],
+      "S01e03 - Space, Geeks, And Johnny Unitas.mp4": [
+       [
+        1,
+        3
+       ],
+       "S01E03 - Space, Geeks, And Johnny Unitas"
+      ],
+      "S01e04 - Apocalypse Pete.mp4": [
+       [
+        1,
+        4
+       ],
+       "S01E04 - Apocalypse Pete"
+      ],
+      "S01e05 - New Year's Pete.mp4": [
+       [
+        1,
+        5
+       ],
+       "S01E05 - New Year's Pete"
+      ],
+      "S01e06 - King Of The Road.mp4": [
+       [
+        1,
+        6
+       ],
+       "S01E06 - King Of The Road"
+      ],
+      "S01e07 - Day Of The Dot.mp4": [
+       [
+        1,
+        7
+       ],
+       "S01E07 - Day Of The Dot"
+      ],
+      "S01e08 - The Nightcrawlers.mp4": [
+       [
+        1,
+        8
+       ],
+       "S01E08 - The Nightcrawlers"
+      ],
+      "S01e09 - Rangeboy.mp4": [
+       [
+        1,
+        9
+       ],
+       "S01E09 - Rangeboy"
+      ],
+      "S01e10 - Tool And Die.mp4": [
+       [
+        1,
+        10
+       ],
+       "S01E10 - Tool And Die"
+      ],
+      "S01e11 - Don't Tread On Pete.mp4": [
+       [
+        1,
+        11
+       ],
+       "S01E11 - Don't Tread On Pete"
+      ],
+      "S01e12 - When Petes Collide.mp4": [
+       [
+        1,
+        12
+       ],
+       "S01E12 - When Petes Collide"
+      ],
+      "S01e13 - Hard Day's Pete.mp4": [
+       [
+        1,
+        13
+       ],
+       "S01E13 - Hard Day's Pete"
+      ],
+      "S02e01 - Grounded For Life.mp4": [
+       [
+        2,
+        1
+       ],
+       "S02E01 - Grounded For Life"
+      ],
+      "S02e02 - Field Of Pete.mp4": [
+       [
+        2,
+        2
+       ],
+       "S02E02 - Field Of Pete"
+      ],
+      "S02e03 - The Call.mp4": [
+       [
+        2,
+        3
+       ],
+       "S02E03 - The Call"
+      ],
+      "S02e04 - The Big Quiet.mp4": [
+       [
+        2,
+        4
+       ],
+       "S02E04 - The Big Quiet"
+      ],
+      "S02e05 - Time Tunnel.mp4": [
+       [
+        2,
+        5
+       ],
+       "S02E05 - Time Tunnel"
+      ],
+      "S02e06 - Halloweenie.mp4": [
+       [
+        2,
+        6
+       ],
+       "S02E06 - Halloweenie"
+      ],
+      "S02e07 - Inspector 34.mp4": [
+       [
+        2,
+        7
+       ],
+       "S02E07 - Inspector 34"
+      ],
+      "S02e08 - X Equals Why.mp4": [
+       [
+        2,
+        8
+       ],
+       "S02E08 - X Equals Why"
+      ],
+      "S02e09 - On Golden Pete.mp4": [
+       [
+        2,
+        9
+       ],
+       "S02E09 - On Golden Pete"
+      ],
+      "S02e10 - Farewell My Little Viking Part 1.mp4": [
+       [
+        2,
+        10
+       ],
+       "S02E10 - Farewell My Little Viking Part 1"
+      ],
+      "S02e11 - Farewell My Little Viking Part 2.mp4": [
+       [
+        2,
+        11
+       ],
+       "S02E11 - Farewell My Little Viking Part 2"
+      ],
+      "S02e12 - Yellow Fever.mp4": [
+       [
+        2,
+        12
+       ],
+       "S02E12 - Yellow Fever"
+      ],
+      "S02e13 - Sick Day.mp4": [
+       [
+        2,
+        13
+       ],
+       "S02E13 - Sick Day"
+      ],
+      "S03e01 - 35 Hours.mp4": [
+       [
+        3,
+        1
+       ],
+       "S03E01 - 35 Hours"
+      ],
+      "S03e02 - The Trouble With Teddy.mp4": [
+       [
+        3,
+        2
+       ],
+       "S03E02 - The Trouble With Teddy"
+      ],
+      "S03e03 - The Good, The Bad And The Lucky.mp4": [
+       [
+        3,
+        3
+       ],
+       "S03E03 - The Good, The Bad And The Lucky"
+      ],
+      "S03e04 - Splashdown!.mp4": [
+       [
+        3,
+        4
+       ],
+       "S03E04 - Splashdown!"
+      ],
+      "S03e05 - Dance Fever.mp4": [
+       [
+        3,
+        5
+       ],
+       "S03E05 - Dance Fever"
+      ],
+      "S03e06 - Crisis In The Love Zone.mp4": [
+       [
+        3,
+        6
+       ],
+       "S03E06 - Crisis In The Love Zone"
+      ],
+      "S03e07 - Last Laugh.mp4": [
+       [
+        3,
+        7
+       ],
+       "S03E07 - Last Laugh"
+      ],
+      "S03e08 - Allnighter.mp4": [
+       [
+        3,
+        8
+       ],
+       "S03E08 - Allnighter"
+      ],
+      "S03e09 - Road Warrior.mp4": [
+       [
+        3,
+        9
+       ],
+       "S03E09 - Road Warrior"
+      ],
+      "S03e10 - Pinned.mp4": [
+       [
+        3,
+        10
+       ],
+       "S03E10 - Pinned"
+      ],
+      "S03e11 - O' Christmas Pete.mp4": [
+       [
+        3,
+        11
+       ],
+       "S03E11 - O' Christmas Pete"
+      ],
+      "S03e12 - Das Bus.mp4": [
+       [
+        3,
+        12
+       ],
+       "S03E12 - Das Bus"
+      ],
+      "S03e13 - Saturday.mp4": [
+       [
+        3,
+        13
+       ],
+       "S03E13 - Saturday"
+      ],
+      "S01e01 - Valentine's Day Massacre.ia.mp4": [
+       [
+        1,
+        1
+       ],
+       "S01E01 - Valentine's Day Massacre"
+      ],
+      "S01e02 - What We Did On Our Summer Vacation.ia.mp4": [
+       [
+        1,
+        2
+       ],
+       "S01E02 - What We Did On Our Summer Vacation"
+      ],
+      "S01e03 - Space, Geeks, And Johnny Unitas.ia.mp4": [
+       [
+        1,
+        3
+       ],
+       "S01E03 - Space, Geeks, And Johnny Unitas"
+      ],
+      "S01e04 - Apocalypse Pete.ia.mp4": [
+       [
+        1,
+        4
+       ],
+       "S01E04 - Apocalypse Pete"
+      ],
+      "S01e05 - New Year's Pete.ia.mp4": [
+       [
+        1,
+        5
+       ],
+       "S01E05 - New Year's Pete"
+      ],
+      "S01e06 - King Of The Road.ia.mp4": [
+       [
+        1,
+        6
+       ],
+       "S01E06 - King Of The Road"
+      ],
+      "S01e07 - Day Of The Dot.ia.mp4": [
+       [
+        1,
+        7
+       ],
+       "S01E07 - Day Of The Dot"
+      ],
+      "S01e08 - The Nightcrawlers.ia.mp4": [
+       [
+        1,
+        8
+       ],
+       "S01E08 - The Nightcrawlers"
+      ],
+      "S01e09 - Rangeboy.ia.mp4": [
+       [
+        1,
+        9
+       ],
+       "S01E09 - Rangeboy"
+      ],
+      "S01e10 - Tool And Die.ia.mp4": [
+       [
+        1,
+        10
+       ],
+       "S01E10 - Tool And Die"
+      ],
+      "S01e11 - Don't Tread On Pete.ia.mp4": [
+       [
+        1,
+        11
+       ],
+       "S01E11 - Don't Tread On Pete"
+      ],
+      "S01e12 - When Petes Collide.ia.mp4": [
+       [
+        1,
+        12
+       ],
+       "S01E12 - When Petes Collide"
+      ],
+      "S01e13 - Hard Day's Pete.ia.mp4": [
+       [
+        1,
+        13
+       ],
+       "S01E13 - Hard Day's Pete"
+      ],
+      "S02e01 - Grounded For Life.ia.mp4": [
+       [
+        2,
+        1
+       ],
+       "S02E01 - Grounded For Life"
+      ],
+      "S02e02 - Field Of Pete.ia.mp4": [
+       [
+        2,
+        2
+       ],
+       "S02E02 - Field Of Pete"
+      ],
+      "S02e03 - The Call.ia.mp4": [
+       [
+        2,
+        3
+       ],
+       "S02E03 - The Call"
+      ],
+      "S02e04 - The Big Quiet.ia.mp4": [
+       [
+        2,
+        4
+       ],
+       "S02E04 - The Big Quiet"
+      ],
+      "S02e05 - Time Tunnel.ia.mp4": [
+       [
+        2,
+        5
+       ],
+       "S02E05 - Time Tunnel"
+      ],
+      "S02e06 - Halloweenie.ia.mp4": [
+       [
+        2,
+        6
+       ],
+       "S02E06 - Halloweenie"
+      ],
+      "S02e07 - Inspector 34.ia.mp4": [
+       [
+        2,
+        7
+       ],
+       "S02E07 - Inspector 34"
+      ],
+      "S02e08 - X Equals Why.ia.mp4": [
+       [
+        2,
+        8
+       ],
+       "S02E08 - X Equals Why"
+      ],
+      "S02e09 - On Golden Pete.ia.mp4": [
+       [
+        2,
+        9
+       ],
+       "S02E09 - On Golden Pete"
+      ],
+      "S02e10 - Farewell My Little Viking Part 1.ia.mp4": [
+       [
+        2,
+        10
+       ],
+       "S02E10 - Farewell My Little Viking Part 1"
+      ],
+      "S02e11 - Farewell My Little Viking Part 2.ia.mp4": [
+       [
+        2,
+        11
+       ],
+       "S02E11 - Farewell My Little Viking Part 2"
+      ],
+      "S02e12 - Yellow Fever.ia.mp4": [
+       [
+        2,
+        12
+       ],
+       "S02E12 - Yellow Fever"
+      ],
+      "S02e13 - Sick Day.ia.mp4": [
+       [
+        2,
+        13
+       ],
+       "S02E13 - Sick Day"
+      ],
+      "S03e01 - 35 Hours.ia.mp4": [
+       [
+        3,
+        1
+       ],
+       "S03E01 - 35 Hours"
+      ],
+      "S03e02 - The Trouble With Teddy.ia.mp4": [
+       [
+        3,
+        2
+       ],
+       "S03E02 - The Trouble With Teddy"
+      ],
+      "S03e03 - The Good, The Bad And The Lucky.ia.mp4": [
+       [
+        3,
+        3
+       ],
+       "S03E03 - The Good, The Bad And The Lucky"
+      ],
+      "S03e04 - Splashdown!.ia.mp4": [
+       [
+        3,
+        4
+       ],
+       "S03E04 - Splashdown!"
+      ],
+      "S03e05 - Dance Fever.ia.mp4": [
+       [
+        3,
+        5
+       ],
+       "S03E05 - Dance Fever"
+      ],
+      "S03e06 - Crisis In The Love Zone.ia.mp4": [
+       [
+        3,
+        6
+       ],
+       "S03E06 - Crisis In The Love Zone"
+      ],
+      "S03e07 - Last Laugh.ia.mp4": [
+       [
+        3,
+        7
+       ],
+       "S03E07 - Last Laugh"
+      ],
+      "S03e08 - Allnighter.ia.mp4": [
+       [
+        3,
+        8
+       ],
+       "S03E08 - Allnighter"
+      ],
+      "S03e09 - Road Warrior.ia.mp4": [
+       [
+        3,
+        9
+       ],
+       "S03E09 - Road Warrior"
+      ],
+      "S03e10 - Pinned.ia.mp4": [
+       [
+        3,
+        10
+       ],
+       "S03E10 - Pinned"
+      ],
+      "S03e11 - O' Christmas Pete.ia.mp4": [
+       [
+        3,
+        11
+       ],
+       "S03E11 - O' Christmas Pete"
+      ],
+      "S03e12 - Das Bus.ia.mp4": [
+       [
+        3,
+        12
+       ],
+       "S03E12 - Das Bus"
+      ],
+      "S03e13 - Saturday.ia.mp4": [
+       [
+        3,
+        13
+       ],
+       "S03E13 - Saturday"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "number": 46,
+   "slug": "clarissa-explains-it-all",
+   "name": "CLARISSA EXPLAINS IT ALL",
+   "blurb": "Clarissa Explains It All, the 1991-1994 Nickelodeon series. All five seasons in order.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 120,
+   "max_seconds": 12000,
+   "title_prefix": "",
+   "category": "Classic TV",
+   "sources": [
+    {
+     "identifier": "clarissa-explains-it-all_202611",
+     "titles": {
+      "102 Clarissa Explains It All - No T.V.  Hulu-WEBRip.mp4": [
+       [
+        1,
+        2
+       ],
+       "S01E02 - No T.V."
+      ],
+      "103 Clarissa Explains It All - Clarissa News Network.mp4": [
+       [
+        1,
+        3
+       ],
+       "S01E03 - Clarissa News Network"
+      ],
+      "104 Clarissa Explains It All - Haunted House  Hulu-WEBRip.mp4": [
+       [
+        1,
+        4
+       ],
+       "S01E04 - Haunted House"
+      ],
+      "105 Clarissa Explains It All - New Addition  Hulu-WEBRip.mp4": [
+       [
+        1,
+        5
+       ],
+       "S01E05 - New Addition"
+      ],
+      "106 Clarissa Explains It All - School Picture  Hulu-WEBRip.mp4": [
+       [
+        1,
+        6
+       ],
+       "S01E06 - School Picture"
+      ],
+      "107 Clarissa Explains It All - Urge to Drive  Hulu-WEBRip.mp4": [
+       [
+        1,
+        7
+       ],
+       "S01E07 - Urge to Drive"
+      ],
+      "108 Clarissa Explains It All - Bully  Hulu-WEBRip.mp4": [
+       [
+        1,
+        8
+       ],
+       "S01E08 - Bully"
+      ],
+      "109 Clarissa Explains It All - Brain Drain  Hulu-WEBRip.mp4": [
+       [
+        1,
+        9
+       ],
+       "S01E09 - Brain Drain"
+      ],
+      "110 Clarissa Explains It All - Clarissa Makes a Cake  Hulu-WEBRip.mp4": [
+       [
+        1,
+        10
+       ],
+       "S01E10 - Clarissa Makes a Cake"
+      ],
+      "111 Clarissa Explains It All - Parents Who Say No  Hulu-WEBRip.mp4": [
+       [
+        1,
+        11
+       ],
+       "S01E11 - Parents Who Say No"
+      ],
+      "112 Clarissa Explains It All - Cool Dad  Hulu-WEBRip.mp4": [
+       [
+        1,
+        12
+       ],
+       "S01E12 - Cool Dad"
+      ],
+      "113 Clarissa Explains It All - Sick Days  Hulu-WEBRip.mp4": [
+       [
+        1,
+        13
+       ],
+       "S01E13 - Sick Days"
+      ],
+      "201 Clarissa Explains It All - Clarissa's Crush  Hulu-WEBRip.mp4": [
+       [
+        2,
+        1
+       ],
+       "S02E01 - Clarissa's Crush"
+      ],
+      "202 Clarissa Explains It All - She Drives Me Crazy  Hulu-WEBRip.mp4": [
+       [
+        2,
+        2
+       ],
+       "S02E02 - She Drives Me Crazy"
+      ],
+      "203 Clarissa Explains It All - Sam Darling  Hulu-WEBRip.mp4": [
+       [
+        2,
+        3
+       ],
+       "S02E03 - Sam Darling"
+      ],
+      "204 Clarissa Explains It All - President Ferguson  Hulu-WEBRip.mp4": [
+       [
+        2,
+        4
+       ],
+       "S02E04 - President Ferguson"
+      ],
+      "205 Clarissa Explains It All - ME 101  Hulu-WEBRip.mp4": [
+       [
+        2,
+        5
+       ],
+       "S02E05 - ME 101"
+      ],
+      "206 Clarissa Explains It All - The Misguidance Counselor  Hulu-WEBRip.mp4": [
+       [
+        2,
+        6
+       ],
+       "S02E06 - The Misguidance Counselor"
+      ],
+      "208 Clarissa Explains It All - The New Look  Hulu-WEBRip.mp4": [
+       [
+        2,
+        8
+       ],
+       "S02E08 - The New Look"
+      ],
+      "210 Clarissa Explains It All - The Understudy  Hulu-WEBRip.mp4": [
+       [
+        2,
+        10
+       ],
+       "S02E10 - The Understudy"
+      ],
+      "211 Clarissa Explains It All - Can't Buy Love  Hulu-WEBRip.mp4": [
+       [
+        2,
+        11
+       ],
+       "S02E11 - Can't Buy Love"
+      ],
+      "212 Clarissa Explains It All - The Great Debate  Hulu-WEBRip.mp4": [
+       [
+        2,
+        12
+       ],
+       "S02E12 - The Great Debate"
+      ],
+      "213 Clarissa Explains It All - The Return of Aunt Mafalda  Hulu-WEBRip.mp4": [
+       [
+        2,
+        13
+       ],
+       "S02E13 - The Return of Aunt Mafalda"
+      ],
+      "301 Clarissa Explains It All - Janet's Old Boyfriend  Hulu-WEBRip.mp4": [
+       [
+        3,
+        1
+       ],
+       "S03E01 - Janet's Old Boyfriend"
+      ],
+      "302 Clarissa Explains It All - Sam's Swan Song  Hulu-WEBRip.mp4": [
+       [
+        3,
+        2
+       ],
+       "S03E02 - Sam's Swan Song"
+      ],
+      "303 Clarissa Explains It All - Poetic Justice  Hulu-WEBRip.mp4": [
+       [
+        3,
+        3
+       ],
+       "S03E03 - Poetic Justice"
+      ],
+      "304 Clarissa Explains It All - Darling Wars  Hulu-WEBRip.mp4": [
+       [
+        3,
+        4
+       ],
+       "S03E04 - Darling Wars"
+      ],
+      "305 Clarissa Explains It All - Punch the Clocks  Hulu-WEBRip.mp4": [
+       [
+        3,
+        5
+       ],
+       "S03E05 - Punch the Clocks"
+      ],
+      "306 Clarissa Explains It All - The Silent Treatment  Hulu-WEBRip.mp4": [
+       [
+        3,
+        6
+       ],
+       "S03E06 - The Silent Treatment"
+      ],
+      "307 Clarissa Explains It All - Involunteering  Hulu-WEBRip.mp4": [
+       [
+        3,
+        7
+       ],
+       "S03E07 - Involunteering"
+      ],
+      "308 Clarissa Explains It All - Take My Advice.Please  Hulu-WEBRip.mp4": [
+       [
+        3,
+        8
+       ],
+       "S03E08 - Take My Advice.Please"
+      ],
+      "309 Clarissa Explains It All - Marshall's Mid-Life Crisis  Hulu-WEBRip.mp4": [
+       [
+        3,
+        9
+       ],
+       "S03E09 - Marshall's Mid-Life Crisis"
+      ],
+      "310 Clarissa Explains It All - Football Fever  Hulu-WEBRip.mp4": [
+       [
+        3,
+        10
+       ],
+       "S03E10 - Football Fever"
+      ],
+      "311 Clarissa Explains It All - Life of Crime  Hulu-WEBRip.mp4": [
+       [
+        3,
+        11
+       ],
+       "S03E11 - Life of Crime"
+      ],
+      "312 Clarissa Explains It All - Marshall's Parents Come to Visit  Hulu-WEBRip.mp4": [
+       [
+        3,
+        12
+       ],
+       "S03E12 - Marshall's Parents Come to Visit"
+      ],
+      "313 Clarissa Explains It All - Blind Date  Hulu-WEBRip.mp4": [
+       [
+        3,
+        13
+       ],
+       "S03E13 - Blind Date"
+      ],
+      "401 Clarissa Explains It All - The Flu  Hulu-WEBRip.mp4": [
+       [
+        4,
+        1
+       ],
+       "S04E01 - The Flu"
+      ],
+      "402 Clarissa Explains It All - ESP R Us  Hulu-WEBRip.mp4": [
+       [
+        4,
+        2
+       ],
+       "S04E02 - ESP R Us"
+      ],
+      "403 Clarissa Explains It All - Commitment  Hulu-WEBRip.mp4": [
+       [
+        4,
+        3
+       ],
+       "S04E03 - Commitment"
+      ],
+      "404 Clarissa Explains It All - Roadtrip  Hulu-WEBRip.mp4": [
+       [
+        4,
+        4
+       ],
+       "S04E04 - Roadtrip"
+      ],
+      "405 Clarissa Explains It All - The Bicycle Thief  Hulu-WEBRip.mp4": [
+       [
+        4,
+        5
+       ],
+       "S04E05 - The Bicycle Thief"
+      ],
+      "406 Clarissa Explains It All - Boy Thoughts  Hulu-WEBRip.mp4": [
+       [
+        4,
+        6
+       ],
+       "S04E06 - Boy Thoughts"
+      ],
+      "407 Clarissa Explains It All - Hero Worship  Hulu-WEBRip.mp4": [
+       [
+        4,
+        7
+       ],
+       "S04E07 - Hero Worship"
+      ],
+      "408 Clarissa Explains It All - A Little Romance  Hulu-WEBRip.mp4": [
+       [
+        4,
+        8
+       ],
+       "S04E08 - A Little Romance"
+      ],
+      "409 Clarissa Explains It All - Tale of Two Moms  Hulu-WEBRip.mp4": [
+       [
+        4,
+        9
+       ],
+       "S04E09 - Tale of Two Moms"
+      ],
+      "410 Clarissa Explains It All - The Zone  Hulu-WEBRip.mp4": [
+       [
+        4,
+        10
+       ],
+       "S04E10 - The Zone"
+      ],
+      "411 Clarissa Explains It All - Don't I Know You  Hulu-WEBRip.mp4": [
+       [
+        4,
+        11
+       ],
+       "S04E11 - Don't I Know You"
+      ],
+      "412 Clarissa Explains It All - Babysitting  Hulu-WEBRip.mp4": [
+       [
+        4,
+        12
+       ],
+       "S04E12 - Babysitting"
+      ],
+      "413 Clarissa Explains It All - Educating Janet  Hulu-WEBRip.mp4": [
+       [
+        4,
+        13
+       ],
+       "S04E13 - Educating Janet"
+      ],
+      "501 Clarissa Explains It All - The Cycle  Hulu-WEBRip.mp4": [
+       [
+        5,
+        1
+       ],
+       "S05E01 - The Cycle"
+      ],
+      "502 Clarissa Explains It All - A New Mom  Hulu-WEBRip.mp4": [
+       [
+        5,
+        2
+       ],
+       "S05E02 - A New Mom"
+      ],
+      "503 Clarissa Explains It All - Editor in Chief  Hulu-WEBRip.mp4": [
+       [
+        5,
+        3
+       ],
+       "S05E03 - Editor in Chief"
+      ],
+      "Season 1/101 Clarissa Explains It All - Clarissa's Revenge  Hulu-WEBRip.mp4": [
+       [
+        1,
+        1
+       ],
+       "S01E01 - Clarissa's Revenge"
+      ],
+      "Season 1/102 Clarissa Explains It All - No T.V.  Hulu-WEBRip.mp4": [
+       [
+        1,
+        2
+       ],
+       "S01E02 - No T.V."
+      ],
+      "Season 2/207 Clarissa Explains It All - Sam in Love.mp4": [
+       [
+        2,
+        7
+       ],
+       "S02E07 - Sam in Love"
+      ],
+      "Season 2/209 Clarissa Explains It All - Total TV.mp4": [
+       [
+        2,
+        9
+       ],
+       "S02E09 - Total TV"
+      ],
+      "Season 5/504 Clarissa Explains It All - Piper Comes to Visit.mp4": [
+       [
+        5,
+        4
+       ],
+       "S05E04 - Piper Comes to Visit"
+      ],
+      "Season 5/505 Clarissa Explains It All - Alter Ego.mp4": [
+       [
+        5,
+        5
+       ],
+       "S05E05 - Alter Ego"
+      ],
+      "Season 5/506 Clarissa Explains It All - Sam's Dad.mp4": [
+       [
+        5,
+        6
+       ],
+       "S05E06 - Sam's Dad"
+      ],
+      "Season 5/507 Clarissa Explains It All - The Firm.mp4": [
+       [
+        5,
+        7
+       ],
+       "S05E07 - The Firm"
+      ],
+      "Season 5/508 Clarissa Explains It All - Janet and Clarissa, Inc.mp4": [
+       [
+        5,
+        8
+       ],
+       "S05E08 - Janet and Clarissa, Inc"
+      ],
+      "Season 5/509 Clarissa Explains It All - Ferguson Explains It All.mp4": [
+       [
+        5,
+        9
+       ],
+       "S05E09 - Ferguson Explains It All"
+      ],
+      "Season 5/510 Clarissa Explains It All - Dear Clarissa.mp4": [
+       [
+        5,
+        10
+       ],
+       "S05E10 - Dear Clarissa"
+      ],
+      "Season 5/511 Clarissa Explains It All - U.F.O.mp4": [
+       [
+        5,
+        11
+       ],
+       "S05E11 - U.F.O"
+      ],
+      "Season 5/512 Clarissa Explains It All - Clarissa Gets Arrested.mp4": [
+       [
+        5,
+        12
+       ],
+       "S05E12 - Clarissa Gets Arrested"
+      ],
+      "Season 5/513 Clarissa Explains It All - The Last Episode.mp4": [
+       [
+        5,
+        13
+       ],
+       "S05E13 - The Last Episode"
+      ],
+      "102 Clarissa Explains It All - No T.V.  Hulu-WEBRip.ia.mp4": [
+       [
+        1,
+        2
+       ],
+       "S01E02 - No T.V."
+      ],
+      "103 Clarissa Explains It All - Clarissa News Network.ia.mp4": [
+       [
+        1,
+        3
+       ],
+       "S01E03 - Clarissa News Network"
+      ],
+      "104 Clarissa Explains It All - Haunted House  Hulu-WEBRip.ia.mp4": [
+       [
+        1,
+        4
+       ],
+       "S01E04 - Haunted House"
+      ],
+      "105 Clarissa Explains It All - New Addition  Hulu-WEBRip.ia.mp4": [
+       [
+        1,
+        5
+       ],
+       "S01E05 - New Addition"
+      ],
+      "106 Clarissa Explains It All - School Picture  Hulu-WEBRip.ia.mp4": [
+       [
+        1,
+        6
+       ],
+       "S01E06 - School Picture"
+      ],
+      "107 Clarissa Explains It All - Urge to Drive  Hulu-WEBRip.ia.mp4": [
+       [
+        1,
+        7
+       ],
+       "S01E07 - Urge to Drive"
+      ],
+      "108 Clarissa Explains It All - Bully  Hulu-WEBRip.ia.mp4": [
+       [
+        1,
+        8
+       ],
+       "S01E08 - Bully"
+      ],
+      "109 Clarissa Explains It All - Brain Drain  Hulu-WEBRip.ia.mp4": [
+       [
+        1,
+        9
+       ],
+       "S01E09 - Brain Drain"
+      ],
+      "110 Clarissa Explains It All - Clarissa Makes a Cake  Hulu-WEBRip.ia.mp4": [
+       [
+        1,
+        10
+       ],
+       "S01E10 - Clarissa Makes a Cake"
+      ],
+      "111 Clarissa Explains It All - Parents Who Say No  Hulu-WEBRip.ia.mp4": [
+       [
+        1,
+        11
+       ],
+       "S01E11 - Parents Who Say No"
+      ],
+      "112 Clarissa Explains It All - Cool Dad  Hulu-WEBRip.ia.mp4": [
+       [
+        1,
+        12
+       ],
+       "S01E12 - Cool Dad"
+      ],
+      "113 Clarissa Explains It All - Sick Days  Hulu-WEBRip.ia.mp4": [
+       [
+        1,
+        13
+       ],
+       "S01E13 - Sick Days"
+      ],
+      "201 Clarissa Explains It All - Clarissa's Crush  Hulu-WEBRip.ia.mp4": [
+       [
+        2,
+        1
+       ],
+       "S02E01 - Clarissa's Crush"
+      ],
+      "202 Clarissa Explains It All - She Drives Me Crazy  Hulu-WEBRip.ia.mp4": [
+       [
+        2,
+        2
+       ],
+       "S02E02 - She Drives Me Crazy"
+      ],
+      "203 Clarissa Explains It All - Sam Darling  Hulu-WEBRip.ia.mp4": [
+       [
+        2,
+        3
+       ],
+       "S02E03 - Sam Darling"
+      ],
+      "204 Clarissa Explains It All - President Ferguson  Hulu-WEBRip.ia.mp4": [
+       [
+        2,
+        4
+       ],
+       "S02E04 - President Ferguson"
+      ],
+      "205 Clarissa Explains It All - ME 101  Hulu-WEBRip.ia.mp4": [
+       [
+        2,
+        5
+       ],
+       "S02E05 - ME 101"
+      ],
+      "206 Clarissa Explains It All - The Misguidance Counselor  Hulu-WEBRip.ia.mp4": [
+       [
+        2,
+        6
+       ],
+       "S02E06 - The Misguidance Counselor"
+      ],
+      "208 Clarissa Explains It All - The New Look  Hulu-WEBRip.ia.mp4": [
+       [
+        2,
+        8
+       ],
+       "S02E08 - The New Look"
+      ],
+      "210 Clarissa Explains It All - The Understudy  Hulu-WEBRip.ia.mp4": [
+       [
+        2,
+        10
+       ],
+       "S02E10 - The Understudy"
+      ],
+      "211 Clarissa Explains It All - Can't Buy Love  Hulu-WEBRip.ia.mp4": [
+       [
+        2,
+        11
+       ],
+       "S02E11 - Can't Buy Love"
+      ],
+      "212 Clarissa Explains It All - The Great Debate  Hulu-WEBRip.ia.mp4": [
+       [
+        2,
+        12
+       ],
+       "S02E12 - The Great Debate"
+      ],
+      "213 Clarissa Explains It All - The Return of Aunt Mafalda  Hulu-WEBRip.ia.mp4": [
+       [
+        2,
+        13
+       ],
+       "S02E13 - The Return of Aunt Mafalda"
+      ],
+      "301 Clarissa Explains It All - Janet's Old Boyfriend  Hulu-WEBRip.ia.mp4": [
+       [
+        3,
+        1
+       ],
+       "S03E01 - Janet's Old Boyfriend"
+      ],
+      "302 Clarissa Explains It All - Sam's Swan Song  Hulu-WEBRip.ia.mp4": [
+       [
+        3,
+        2
+       ],
+       "S03E02 - Sam's Swan Song"
+      ],
+      "303 Clarissa Explains It All - Poetic Justice  Hulu-WEBRip.ia.mp4": [
+       [
+        3,
+        3
+       ],
+       "S03E03 - Poetic Justice"
+      ],
+      "304 Clarissa Explains It All - Darling Wars  Hulu-WEBRip.ia.mp4": [
+       [
+        3,
+        4
+       ],
+       "S03E04 - Darling Wars"
+      ],
+      "305 Clarissa Explains It All - Punch the Clocks  Hulu-WEBRip.ia.mp4": [
+       [
+        3,
+        5
+       ],
+       "S03E05 - Punch the Clocks"
+      ],
+      "306 Clarissa Explains It All - The Silent Treatment  Hulu-WEBRip.ia.mp4": [
+       [
+        3,
+        6
+       ],
+       "S03E06 - The Silent Treatment"
+      ],
+      "307 Clarissa Explains It All - Involunteering  Hulu-WEBRip.ia.mp4": [
+       [
+        3,
+        7
+       ],
+       "S03E07 - Involunteering"
+      ],
+      "308 Clarissa Explains It All - Take My Advice.Please  Hulu-WEBRip.ia.mp4": [
+       [
+        3,
+        8
+       ],
+       "S03E08 - Take My Advice.Please"
+      ],
+      "309 Clarissa Explains It All - Marshall's Mid-Life Crisis  Hulu-WEBRip.ia.mp4": [
+       [
+        3,
+        9
+       ],
+       "S03E09 - Marshall's Mid-Life Crisis"
+      ],
+      "310 Clarissa Explains It All - Football Fever  Hulu-WEBRip.ia.mp4": [
+       [
+        3,
+        10
+       ],
+       "S03E10 - Football Fever"
+      ],
+      "311 Clarissa Explains It All - Life of Crime  Hulu-WEBRip.ia.mp4": [
+       [
+        3,
+        11
+       ],
+       "S03E11 - Life of Crime"
+      ],
+      "312 Clarissa Explains It All - Marshall's Parents Come to Visit  Hulu-WEBRip.ia.mp4": [
+       [
+        3,
+        12
+       ],
+       "S03E12 - Marshall's Parents Come to Visit"
+      ],
+      "313 Clarissa Explains It All - Blind Date  Hulu-WEBRip.ia.mp4": [
+       [
+        3,
+        13
+       ],
+       "S03E13 - Blind Date"
+      ],
+      "401 Clarissa Explains It All - The Flu  Hulu-WEBRip.ia.mp4": [
+       [
+        4,
+        1
+       ],
+       "S04E01 - The Flu"
+      ],
+      "402 Clarissa Explains It All - ESP R Us  Hulu-WEBRip.ia.mp4": [
+       [
+        4,
+        2
+       ],
+       "S04E02 - ESP R Us"
+      ],
+      "403 Clarissa Explains It All - Commitment  Hulu-WEBRip.ia.mp4": [
+       [
+        4,
+        3
+       ],
+       "S04E03 - Commitment"
+      ],
+      "404 Clarissa Explains It All - Roadtrip  Hulu-WEBRip.ia.mp4": [
+       [
+        4,
+        4
+       ],
+       "S04E04 - Roadtrip"
+      ],
+      "405 Clarissa Explains It All - The Bicycle Thief  Hulu-WEBRip.ia.mp4": [
+       [
+        4,
+        5
+       ],
+       "S04E05 - The Bicycle Thief"
+      ],
+      "406 Clarissa Explains It All - Boy Thoughts  Hulu-WEBRip.ia.mp4": [
+       [
+        4,
+        6
+       ],
+       "S04E06 - Boy Thoughts"
+      ],
+      "407 Clarissa Explains It All - Hero Worship  Hulu-WEBRip.ia.mp4": [
+       [
+        4,
+        7
+       ],
+       "S04E07 - Hero Worship"
+      ],
+      "408 Clarissa Explains It All - A Little Romance  Hulu-WEBRip.ia.mp4": [
+       [
+        4,
+        8
+       ],
+       "S04E08 - A Little Romance"
+      ],
+      "409 Clarissa Explains It All - Tale of Two Moms  Hulu-WEBRip.ia.mp4": [
+       [
+        4,
+        9
+       ],
+       "S04E09 - Tale of Two Moms"
+      ],
+      "410 Clarissa Explains It All - The Zone  Hulu-WEBRip.ia.mp4": [
+       [
+        4,
+        10
+       ],
+       "S04E10 - The Zone"
+      ],
+      "411 Clarissa Explains It All - Don't I Know You  Hulu-WEBRip.ia.mp4": [
+       [
+        4,
+        11
+       ],
+       "S04E11 - Don't I Know You"
+      ],
+      "412 Clarissa Explains It All - Babysitting  Hulu-WEBRip.ia.mp4": [
+       [
+        4,
+        12
+       ],
+       "S04E12 - Babysitting"
+      ],
+      "413 Clarissa Explains It All - Educating Janet  Hulu-WEBRip.ia.mp4": [
+       [
+        4,
+        13
+       ],
+       "S04E13 - Educating Janet"
+      ],
+      "501 Clarissa Explains It All - The Cycle  Hulu-WEBRip.ia.mp4": [
+       [
+        5,
+        1
+       ],
+       "S05E01 - The Cycle"
+      ],
+      "502 Clarissa Explains It All - A New Mom  Hulu-WEBRip.ia.mp4": [
+       [
+        5,
+        2
+       ],
+       "S05E02 - A New Mom"
+      ],
+      "503 Clarissa Explains It All - Editor in Chief  Hulu-WEBRip.ia.mp4": [
+       [
+        5,
+        3
+       ],
+       "S05E03 - Editor in Chief"
+      ],
+      "Season 1/101 Clarissa Explains It All - Clarissa's Revenge  Hulu-WEBRip.ia.mp4": [
+       [
+        1,
+        1
+       ],
+       "S01E01 - Clarissa's Revenge"
+      ],
+      "Season 1/102 Clarissa Explains It All - No T.V.  Hulu-WEBRip.ia.mp4": [
+       [
+        1,
+        2
+       ],
+       "S01E02 - No T.V."
+      ],
+      "Season 2/207 Clarissa Explains It All - Sam in Love.ia.mp4": [
+       [
+        2,
+        7
+       ],
+       "S02E07 - Sam in Love"
+      ],
+      "Season 2/209 Clarissa Explains It All - Total TV.ia.mp4": [
+       [
+        2,
+        9
+       ],
+       "S02E09 - Total TV"
+      ],
+      "Season 5/504 Clarissa Explains It All - Piper Comes to Visit.ia.mp4": [
+       [
+        5,
+        4
+       ],
+       "S05E04 - Piper Comes to Visit"
+      ],
+      "Season 5/505 Clarissa Explains It All - Alter Ego.ia.mp4": [
+       [
+        5,
+        5
+       ],
+       "S05E05 - Alter Ego"
+      ],
+      "Season 5/506 Clarissa Explains It All - Sam's Dad.ia.mp4": [
+       [
+        5,
+        6
+       ],
+       "S05E06 - Sam's Dad"
+      ],
+      "Season 5/507 Clarissa Explains It All - The Firm.ia.mp4": [
+       [
+        5,
+        7
+       ],
+       "S05E07 - The Firm"
+      ],
+      "Season 5/508 Clarissa Explains It All - Janet and Clarissa, Inc.ia.mp4": [
+       [
+        5,
+        8
+       ],
+       "S05E08 - Janet and Clarissa, Inc"
+      ],
+      "Season 5/509 Clarissa Explains It All - Ferguson Explains It All.ia.mp4": [
+       [
+        5,
+        9
+       ],
+       "S05E09 - Ferguson Explains It All"
+      ],
+      "Season 5/510 Clarissa Explains It All - Dear Clarissa.ia.mp4": [
+       [
+        5,
+        10
+       ],
+       "S05E10 - Dear Clarissa"
+      ],
+      "Season 5/511 Clarissa Explains It All - U.F.O.ia.mp4": [
+       [
+        5,
+        11
+       ],
+       "S05E11 - U.F.O"
+      ],
+      "Season 5/512 Clarissa Explains It All - Clarissa Gets Arrested.ia.mp4": [
+       [
+        5,
+        12
+       ],
+       "S05E12 - Clarissa Gets Arrested"
+      ],
+      "Season 5/513 Clarissa Explains It All - The Last Episode.ia.mp4": [
+       [
+        5,
+        13
+       ],
+       "S05E13 - The Last Episode"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "number": 89,
+   "slug": "salute-your-shorts",
+   "name": "SALUTE YOUR SHORTS",
+   "blurb": "Salute Your Shorts, the 1991-1992 Nickelodeon series set at Camp Anawanna. Both seasons in order.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 120,
+   "max_seconds": 12000,
+   "title_prefix": "",
+   "category": "Classic TV",
+   "sources": [
+    {
+     "identifier": "salute-your-shorts-complete",
+     "titles": {
+      "Salute Your Shorts S01E01 - Michael Comes to Camp.mp4": [
+       [
+        1,
+        1
+       ],
+       "S01E01 - Michael Comes to Camp"
+      ],
+      "Salute Your Shorts S01E02 - Zeke The Plumber.mp4": [
+       [
+        1,
+        2
+       ],
+       "S01E02 - Zeke The Plumber"
+      ],
+      "Salute Your Shorts S01E03 - The Treasure of Sarah Madre.mp4": [
+       [
+        1,
+        3
+       ],
+       "S01E03 - The Treasure of Sarah Madre"
+      ],
+      "Salute Your Shorts S01E04 - Donkeylips Crush on Dina.mp4": [
+       [
+        1,
+        4
+       ],
+       "S01E04 - Donkeylips Crush on Dina"
+      ],
+      "Salute Your Shorts S01E05 - Brownies for Thud Mackie.mp4": [
+       [
+        1,
+        5
+       ],
+       "S01E05 - Brownies for Thud Mackie"
+      ],
+      "Salute Your Shorts S01E06 - Bunk Chief Elections.mp4": [
+       [
+        1,
+        6
+       ],
+       "S01E06 - Bunk Chief Elections"
+      ],
+      "Salute Your Shorts S01E07 - Toilet Seat Basketball.mp4": [
+       [
+        1,
+        7
+       ],
+       "S01E07 - Toilet Seat Basketball"
+      ],
+      "Salute Your Shorts S01E08 - Sponge vs. The DJ.mp4": [
+       [
+        1,
+        8
+       ],
+       "S01E08 - Sponge vs The DJ"
+      ],
+      "Salute Your Shorts S01E09 - Donkeylips and Sponge Weigh In.mp4": [
+       [
+        1,
+        9
+       ],
+       "S01E09 - Donkeylips and Sponge Weigh In"
+      ],
+      "Salute Your Shorts S01E10 - Budnick and Michael Fake Being Sick.mp4": [
+       [
+        1,
+        10
+       ],
+       "S01E10 - Budnick and Michael Fake Being Sick"
+      ],
+      "Salute Your Shorts S01E11 - Cinderella Play.mp4": [
+       [
+        1,
+        11
+       ],
+       "S01E11 - Cinderella Play"
+      ],
+      "Salute Your Shorts S01E12 - Mail Carrier Mona.mp4": [
+       [
+        1,
+        12
+       ],
+       "S01E12 - Mail Carrier Mona"
+      ],
+      "Salute Your Shorts S01E13 - The Environmental Party.mp4": [
+       [
+        1,
+        13
+       ],
+       "S01E13 - The Environmental Party"
+      ],
+      "Salute Your Shorts S02E01 - Telly and the Tennis Match.mp4": [
+       [
+        2,
+        1
+       ],
+       "S02E01 - Telly and the Tennis Match"
+      ],
+      "Salute Your Shorts S02E02 - Goodbye Michael, Hello Pinsky.mp4": [
+       [
+        2,
+        2
+       ],
+       "S02E02 - Goodbye Michael, Hello Pinsky"
+      ],
+      "Salute Your Shorts S02E03 - Counselor Budnick.mp4": [
+       [
+        2,
+        3
+       ],
+       "S02E03 - Counselor Budnick"
+      ],
+      "Salute Your Shorts S02E04 - Dina and the Rock Star.mp4": [
+       [
+        2,
+        4
+       ],
+       "S02E04 - Dina and the Rock Star"
+      ],
+      "Salute Your Shorts S02E05 - The Cursed Skull.mp4": [
+       [
+        2,
+        5
+       ],
+       "S02E05 - The Cursed Skull"
+      ],
+      "Salute Your Shorts S02E06 - Budnick Loves Dina (Part 1).mp4": [
+       [
+        2,
+        6
+       ],
+       "S02E06 - Budnick Loves Dina (Part 1)"
+      ],
+      "Salute Your Shorts S02E07 - Budnick Loves Dina (Part 2).mp4": [
+       [
+        2,
+        7
+       ],
+       "S02E07 - Budnick Loves Dina (Part 2)"
+      ],
+      "Salute Your Shorts S02E08 - Sponge's Night Out.mp4": [
+       [
+        2,
+        8
+       ],
+       "S02E08 - Sponge's Night Out"
+      ],
+      "Salute Your Shorts S02E09 - The Pinsky-Sponge Gazette.mp4": [
+       [
+        2,
+        9
+       ],
+       "S02E09 - The Pinsky-Sponge Gazette"
+      ],
+      "Salute Your Shorts S02E10 - Capture the Flag.mp4": [
+       [
+        2,
+        10
+       ],
+       "S02E10 - Capture the Flag"
+      ],
+      "Salute Your Shorts S02E11 - Park Ranger Mona.mp4": [
+       [
+        2,
+        11
+       ],
+       "S02E11 - Park Ranger Mona"
+      ],
+      "Salute Your Shorts S02E12 - The Wrath of Kahn, Jr..mp4": [
+       [
+        2,
+        12
+       ],
+       "S02E12 - The Wrath of Kahn, Jr"
+      ],
+      "Salute Your Shorts S02E13 - Anawanna Incorporated.mp4": [
+       [
+        2,
+        13
+       ],
+       "S02E13 - Anawanna Incorporated"
+      ],
+      "Salute Your Shorts S01E01 - Michael Comes to Camp.ia.mp4": [
+       [
+        1,
+        1
+       ],
+       "S01E01 - Michael Comes to Camp"
+      ],
+      "Salute Your Shorts S01E02 - Zeke The Plumber.ia.mp4": [
+       [
+        1,
+        2
+       ],
+       "S01E02 - Zeke The Plumber"
+      ],
+      "Salute Your Shorts S01E03 - The Treasure of Sarah Madre.ia.mp4": [
+       [
+        1,
+        3
+       ],
+       "S01E03 - The Treasure of Sarah Madre"
+      ],
+      "Salute Your Shorts S01E04 - Donkeylips Crush on Dina.ia.mp4": [
+       [
+        1,
+        4
+       ],
+       "S01E04 - Donkeylips Crush on Dina"
+      ],
+      "Salute Your Shorts S01E05 - Brownies for Thud Mackie.ia.mp4": [
+       [
+        1,
+        5
+       ],
+       "S01E05 - Brownies for Thud Mackie"
+      ],
+      "Salute Your Shorts S01E06 - Bunk Chief Elections.ia.mp4": [
+       [
+        1,
+        6
+       ],
+       "S01E06 - Bunk Chief Elections"
+      ],
+      "Salute Your Shorts S01E07 - Toilet Seat Basketball.ia.mp4": [
+       [
+        1,
+        7
+       ],
+       "S01E07 - Toilet Seat Basketball"
+      ],
+      "Salute Your Shorts S01E08 - Sponge vs. The DJ.ia.mp4": [
+       [
+        1,
+        8
+       ],
+       "S01E08 - Sponge vs The DJ"
+      ],
+      "Salute Your Shorts S01E09 - Donkeylips and Sponge Weigh In.ia.mp4": [
+       [
+        1,
+        9
+       ],
+       "S01E09 - Donkeylips and Sponge Weigh In"
+      ],
+      "Salute Your Shorts S01E10 - Budnick and Michael Fake Being Sick.ia.mp4": [
+       [
+        1,
+        10
+       ],
+       "S01E10 - Budnick and Michael Fake Being Sick"
+      ],
+      "Salute Your Shorts S01E11 - Cinderella Play.ia.mp4": [
+       [
+        1,
+        11
+       ],
+       "S01E11 - Cinderella Play"
+      ],
+      "Salute Your Shorts S01E12 - Mail Carrier Mona.ia.mp4": [
+       [
+        1,
+        12
+       ],
+       "S01E12 - Mail Carrier Mona"
+      ],
+      "Salute Your Shorts S01E13 - The Environmental Party.ia.mp4": [
+       [
+        1,
+        13
+       ],
+       "S01E13 - The Environmental Party"
+      ],
+      "Salute Your Shorts S02E01 - Telly and the Tennis Match.ia.mp4": [
+       [
+        2,
+        1
+       ],
+       "S02E01 - Telly and the Tennis Match"
+      ],
+      "Salute Your Shorts S02E02 - Goodbye Michael, Hello Pinsky.ia.mp4": [
+       [
+        2,
+        2
+       ],
+       "S02E02 - Goodbye Michael, Hello Pinsky"
+      ],
+      "Salute Your Shorts S02E03 - Counselor Budnick.ia.mp4": [
+       [
+        2,
+        3
+       ],
+       "S02E03 - Counselor Budnick"
+      ],
+      "Salute Your Shorts S02E04 - Dina and the Rock Star.ia.mp4": [
+       [
+        2,
+        4
+       ],
+       "S02E04 - Dina and the Rock Star"
+      ],
+      "Salute Your Shorts S02E05 - The Cursed Skull.ia.mp4": [
+       [
+        2,
+        5
+       ],
+       "S02E05 - The Cursed Skull"
+      ],
+      "Salute Your Shorts S02E06 - Budnick Loves Dina (Part 1).ia.mp4": [
+       [
+        2,
+        6
+       ],
+       "S02E06 - Budnick Loves Dina (Part 1)"
+      ],
+      "Salute Your Shorts S02E07 - Budnick Loves Dina (Part 2).ia.mp4": [
+       [
+        2,
+        7
+       ],
+       "S02E07 - Budnick Loves Dina (Part 2)"
+      ],
+      "Salute Your Shorts S02E08 - Sponge's Night Out.ia.mp4": [
+       [
+        2,
+        8
+       ],
+       "S02E08 - Sponge's Night Out"
+      ],
+      "Salute Your Shorts S02E09 - The Pinsky-Sponge Gazette.ia.mp4": [
+       [
+        2,
+        9
+       ],
+       "S02E09 - The Pinsky-Sponge Gazette"
+      ],
+      "Salute Your Shorts S02E10 - Capture the Flag.ia.mp4": [
+       [
+        2,
+        10
+       ],
+       "S02E10 - Capture the Flag"
+      ],
+      "Salute Your Shorts S02E11 - Park Ranger Mona.ia.mp4": [
+       [
+        2,
+        11
+       ],
+       "S02E11 - Park Ranger Mona"
+      ],
+      "Salute Your Shorts S02E12 - The Wrath of Kahn, Jr..ia.mp4": [
+       [
+        2,
+        12
+       ],
+       "S02E12 - The Wrath of Kahn, Jr"
+      ],
+      "Salute Your Shorts S02E13 - Anawanna Incorporated.ia.mp4": [
+       [
+        2,
+        13
+       ],
+       "S02E13 - Anawanna Incorporated"
+      ]
+     }
+    }
+   ]
   }
  ]
 }

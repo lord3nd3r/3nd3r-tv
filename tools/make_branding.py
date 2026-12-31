@@ -145,6 +145,12 @@ GLYPHS = {
   'he-man': '<path d="M32 10l4 12h-8z" fill="#dfe6f0" stroke="#8a93a6" stroke-width="1.2"/><rect x="30.5" y="21" width="3" height="22" fill="#dfe6f0"/><rect x="23" y="40" width="18" height="3.5" rx="1" fill="#f2c14e"/><rect x="30" y="43" width="4" height="8" rx="1.5" fill="#8a5a2a"/><path d="M17 30l6-3 3 6-6 3zM47 30l-6-3-3 6 6 3z" fill="#f2c14e" stroke="#8a6a12" stroke-width="1"/>',
   'thundercats': '<path d="M32 14l14 8v12c0 9-6 15-14 18-8-3-14-9-14-18V22z" fill="#c0202a" stroke="#f2c14e" stroke-width="2"/><circle cx="32" cy="32" r="6" fill="#1a1236" stroke="#f2c14e" stroke-width="1.5"/><path d="M32 22v4M32 38v4M22 32h4M38 32h4" stroke="#f2c14e" stroke-width="2"/>',
   'daria': '<ellipse cx="32" cy="32" rx="15" ry="16" fill="#f2c9a0" stroke="#6a4a2a" stroke-width="1.4"/><path d="M17 30c0-12 8-18 15-18s15 6 15 18c-3-6-8-8-15-8s-12 2-15 8z" fill="#8a4a22"/><circle cx="26" cy="32" r="5" fill="none" stroke="#1a1236" stroke-width="1.8"/><circle cx="38" cy="32" r="5" fill="none" stroke="#1a1236" stroke-width="1.8"/><path d="M31 32h2" stroke="#1a1236" stroke-width="1.8"/><path d="M27 42h10" stroke="#6a3a2a" stroke-width="1.6"/>',
+  'invader-zim': '<path d="M22 23L15 11M42 23L49 11" stroke="#65e675" stroke-width="3" stroke-linecap="round"/><path d="M13 29q0-17 19-17t19 17q-2 15-19 26Q15 44 13 29z" fill="#65e675" stroke="#1d5428" stroke-width="1.5"/><ellipse cx="24" cy="30" rx="7" ry="4" transform="rotate(18 24 30)" fill="#e52e50"/><ellipse cx="40" cy="30" rx="7" ry="4" transform="rotate(-18 40 30)" fill="#e52e50"/><path d="M23 43q9-5 18 0" fill="none" stroke="#17122e" stroke-width="2.5" stroke-linecap="round"/>',
+  'aaahh-real-monsters': '<path d="M18 51L14 29l8-5 5-13 8 10 9-8 7 16-2 22q-13 6-31 0z" fill="#8e4fc2" stroke="#d4adff" stroke-width="2"/><ellipse cx="24" cy="31" rx="6" ry="8" fill="#fff6d8"/><ellipse cx="40" cy="29" rx="5" ry="7" fill="#fff6d8"/><circle cx="25" cy="32" r="2.5" fill="#17122e"/><circle cx="39" cy="30" r="2.5" fill="#17122e"/><path d="M21 42h23l-3 9H24z" fill="#17122e"/><path d="M23 42l3 5 3-5h5l3 5 3-5h4" fill="#fff6d8"/>',
+  'avatar-the-last-airbender': '<path d="M32 11l10 14h-6v11h-8V25h-6z" fill="#ffcf70"/><circle cx="32" cy="43" r="0" fill="none"/><circle cx="32" cy="33" r="22" fill="none" stroke="#ffcf70" stroke-width="2.5"/><path d="M15 44q5-5 10 0t10 0 10 0 5 0" fill="none" stroke="#55c8ff" stroke-width="2.5"/><path d="M23 51h18" stroke="#ff784f" stroke-width="3" stroke-linecap="round"/>',
+  'pete-and-pete': '<circle cx="22" cy="24" r="6" fill="#ffb15c"/><path d="M14 50V38q0-7 8-7t8 7v12z" fill="#ff6565"/><circle cx="41" cy="18" r="7" fill="#ffb15c"/><path d="M32 50V33q0-8 9-8t10 8v17z" fill="#5ec8ff"/><path d="M19 30l3 10 4-10M37 26l4 12 5-12" fill="none" stroke="#fff6d8" stroke-width="2"/>',
+  'clarissa-explains-it-all': '<path d="M12 15h40a5 5 0 015 5v22a5 5 0 01-5 5H30l-12 10v-10h-6a5 5 0 01-5-5V20a5 5 0 015-5z" fill="#ff70c8"/><text x="32" y="38" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="21" fill="#17122e">C!</text>',
+  'salute-your-shorts': '<path d="M16 19h32l5 30-17 4-4-15-4 15-17-4z" fill="#54d6a0" stroke="#c6ffe8" stroke-width="1.5"/><path d="M16 25h32" stroke="#17122e" stroke-width="3"/><path d="M32 25v11" stroke="#17122e" stroke-width="2"/>',
 }
 ACCENTS = {
   'mtv-originals': '#b4ff39',
@@ -199,6 +205,12 @@ ACCENTS = {
   'he-man': '#f2c14e',
   'thundercats': '#c0202a',
   'daria': '#e0503a',
+  'invader-zim': '#65e675',
+  'aaahh-real-monsters': '#c58cff',
+  'avatar-the-last-airbender': '#ffcf70',
+  'pete-and-pete': '#ff6565',
+  'clarissa-explains-it-all': '#ff70c8',
+  'salute-your-shorts': '#54d6a0',
 }
 
 def bug(slug):
