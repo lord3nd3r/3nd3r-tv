@@ -69157,6 +69157,1229 @@
     }
    ],
    "category": "Educational & Vintage"
+  },
+  {
+   "number": 20,
+   "slug": "classic-mtv",
+   "name": "CLASSIC MTV",
+   "blurb": "Real MTV broadcasts from 1981 through 1993, starting with launch day. Music videos with the original VJs, commercials, countdowns, 120 Minutes, Headbangers Ball, and Yo! MTV Raps.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 1200,
+   "max_seconds": 36000,
+   "title_prefix": "",
+   "category": "Music",
+   "sources": [
+    {
+     "identifier": "1981.08.01_MTV_First_Four_Hours_12am_Saturday_August_1st_1981",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1981.08.01_MTV_First_Four_Hours_12am_Saturday_August_1st_1981.mp4": [
+       [
+        1981,
+        1
+       ],
+       "MTV - August 1, 1981 (launch day)"
+      ]
+     }
+    },
+    {
+     "identifier": "mtv-1981-11-19-disc-one-woc",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "MTV 1981-11-19 (Disc One WOC).mp4": [
+       [
+        1981,
+        2
+       ],
+       "MTV - November 19, 1981 - Part 1"
+      ],
+      "MTV 1981-11-19 (Disc Two WOC).mp4": [
+       [
+        1981,
+        3
+       ],
+       "MTV - November 19, 1981 - Part 2"
+      ]
+     }
+    },
+    {
+     "identifier": "mtv-1982-04-12",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "MTV 1982-04-12.mp4": [
+       [
+        1982,
+        4
+       ],
+       "MTV - April 12, 1982"
+      ]
+     }
+    },
+    {
+     "identifier": "1982.05.30_MTV_2_Hours_with_VJs_Martha_Quinn_Alan_Hunter_May_30th_1982",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1982.05.30_MTV_2_Hours_with_VJs_Martha_Quinn__Alan_Hunter_May_30th_1982.mp4": [
+       [
+        1982,
+        5
+       ],
+       "MTV - May 30, 1982 with Martha Quinn and Alan Hunter"
+      ]
+     }
+    },
+    {
+     "identifier": "mtv-1982-08-01",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "MTV 1982-08-01.mp4": [
+       [
+        1982,
+        6
+       ],
+       "MTV - August 1, 1982"
+      ]
+     }
+    },
+    {
+     "identifier": "1982.09.09_MTV_6_Hours_with_JJ_Jackson_September_9th_1982",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1982.09.09_MTV_6_Hours_with_JJ_Jackson_September_9th_1982.mp4": [
+       [
+        1982,
+        7
+       ],
+       "MTV - September 9, 1982 with JJ Jackson"
+      ]
+     }
+    },
+    {
+     "identifier": "1982.12.24_MTV_90_Minutes_on_Christmas_Eve_with_VJ_Nina_Blackwood_December_24th_",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1982.12.24_MTV_90_Minutes_on_Christmas_Eve_with_VJ_Nina_Blackwood_December_24th_1982.mp4": [
+       [
+        1982,
+        8
+       ],
+       "MTV Christmas Eve - December 24, 1982 with Nina Blackwood"
+      ]
+     }
+    },
+    {
+     "identifier": "1983.05.00_MTV_3_Hours_Random_Programming_with_VJs_Quinn_Mark_Goodman_Nina_Black",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1983.05.00_MTV_3_Hours_Random_Programming_with_VJs_Quinn_Mark_Goodman_Nina_Blackwood__Alan_Hunter_May_1983.mp4": [
+       [
+        1983,
+        9
+       ],
+       "MTV - May 1983 with the original VJs"
+      ]
+     }
+    },
+    {
+     "identifier": "1983.05.27_MTV_2_Hours_of_Potpourri_Footage_with_VJ_JJ_Jackson_May_27th_1983",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1983.05.27_MTV_2_Hours_of_Potpourri_Footage_with_VJ_JJ_Jackson_May_27th_1983.mp4": [
+       [
+        1983,
+        10
+       ],
+       "MTV - May 27, 1983 with JJ Jackson"
+      ]
+     }
+    },
+    {
+     "identifier": "1983.07.16_MTV_3_Hours_with_VJ_Martha_Quinn_Sunday_July_16th_1983",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1983.07.16_MTV_3_Hours_with_VJ_Martha_Quinn_Sunday_July_16th_1983.mp4": [
+       [
+        1983,
+        11
+       ],
+       "MTV - July 16, 1983 with Martha Quinn"
+      ]
+     }
+    },
+    {
+     "identifier": "1983.10.20_MTV_2_Hours_with_VJ_Martha_Quinn_October_20th_1983",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1983.10.20_MTV_2_Hours_with_VJ_Martha_Quinn_October_20th_1983.mp4": [
+       [
+        1983,
+        12
+       ],
+       "MTV - October 20, 1983 with Martha Quinn"
+      ]
+     }
+    },
+    {
+     "identifier": "1984.01.08_MTV_3_Hours_with_VJ_JJ_Jackson_January_8th_1984",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1984.01.08_MTV_3_Hours_with_VJ_JJ_Jackson_January_8th_1984.mp4": [
+       [
+        1984,
+        13
+       ],
+       "MTV - January 8, 1984 with JJ Jackson"
+      ]
+     }
+    },
+    {
+     "identifier": "1984.03.06_MTV_3_Hours_with_VJs_Mark_Goodman_Martha_Quinn_March_6th_1984",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1984.03.06_MTV_3_Hours_with_VJs_Mark_Goodman__Martha_Quinn_March_6th_1984.mp4": [
+       [
+        1984,
+        14
+       ],
+       "MTV - March 6, 1984 with Mark Goodman and Martha Quinn"
+      ]
+     }
+    },
+    {
+     "identifier": "MTV-early-1984-2-hours-random-programming",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "ia601706.us.archive.org - MTV tape 3 hrs 1-2.m2ts.mp4.mp4": [
+       [
+        1984,
+        15
+       ],
+       "MTV - April-May 1984"
+      ]
+     }
+    },
+    {
+     "identifier": "1HOUROFMTVMusicTelevisionFromMondayMay14th1984WithVJMarthaQuinn0B1gBXsEPmkRLUDhlZVFVQnd0Yjg",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1 HOUR + OF MTV Music Television from Monday May 14th, 1984 with VJ Martha Quinn-0B1gBXsEPmkRLUDhlZVFVQnd0Yjg.mp4": [
+       [
+        1984,
+        16
+       ],
+       "MTV - May 14, 1984"
+      ]
+     }
+    },
+    {
+     "identifier": "1984.10.31_MTV_Halloween_Special_5_Hours_with_Guest_VJ_Elvira_October_31st_1984",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1984.10.31_MTV_Halloween_Special_5_Hours_with_Guest_VJ_Elvira_October_31st_1984.mp4": [
+       [
+        1984,
+        17
+       ],
+       "MTV Halloween - October 31, 1984 with Elvira"
+      ]
+     }
+    },
+    {
+     "identifier": "Title01_201903",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "Title 01.mp4": [
+       [
+        1985,
+        18
+       ],
+       "MTV New Year's Day - January 1, 1985"
+      ]
+     }
+    },
+    {
+     "identifier": "vr-movie_202503",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "VR_MOVIE.mp4": [
+       [
+        1985,
+        19
+       ],
+       "MTV - March 17, 1985"
+      ]
+     }
+    },
+    {
+     "identifier": "1985.03.22_MTV_VJ_JJ_Jackson_March_22nd_1985",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1985.03.22_MTV_VJ_JJ_Jackson_March_22nd_1985.mp4": [
+       [
+        1985,
+        20
+       ],
+       "MTV - March 22, 1985 with JJ Jackson"
+      ]
+     }
+    },
+    {
+     "identifier": "Mtvdecember1985",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "mtv compressed.mp4": [
+       [
+        1985,
+        21
+       ],
+       "MTV Top 20 Countdown - December 13, 1985"
+      ]
+     }
+    },
+    {
+     "identifier": "3HOURSOFMTVMUSICTELEVISIONCHRISTMASDAY1985WITHVJSNINABLACKWOODANDMARTHAQUINN0BXc",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "3 HOURS  OF MTV MUSIC TELEVISION CHRISTMAS DAY 1985 WITH VJS NINA BLACKWOOD AND MARTHA QUINN-0B_Xc9knROEQnenhBZDVtNWpLYzg.mp4": [
+       [
+        1985,
+        22
+       ],
+       "MTV Christmas - December 25, 1985"
+      ]
+     }
+    },
+    {
+     "identifier": "JUNE86TheMTVNewVideoHourHostedByVJMarthaQuinn0BzYihG0PSp3dMmMzZ215UDlPbEE",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "JUNE '86 The MTV New Video Hour hosted by VJ Martha Quinn-0BzYihG0PSp3dMmMzZ215UDlPbEE.mp4": [
+       [
+        1986,
+        23
+       ],
+       "MTV New Video Hour - June 1986 with Martha Quinn"
+      ],
+      "Full Hour of _-0B1V018UeS6J_QWRQcTVDbENFYjg.mp4": [
+       [
+        1986,
+        24
+       ],
+       "MTV New Video Hour - 1986-1987"
+      ],
+      "FULL HOUR of The MTV New Video Hour from Mid-October 1986 with VJ Martha Quinn-0Bx7dO0vfGvPBRy1fZ09DQ1JMclE.mp4": [
+       [
+        1986,
+        26
+       ],
+       "MTV New Video Hour - October 1986 with Martha Quinn"
+      ],
+      "4.87 MTV NEW VIDEO HOUR with VJ Mark Goodman-0B-br-O_L6PdPaGlOTDVGd2xkYms.mp4": [
+       [
+        1987,
+        27
+       ],
+       "MTV New Video Hour - April 1987 with Mark Goodman"
+      ]
+     }
+    },
+    {
+     "identifier": "mtv-80s-just-say-julie-1986-6hrs",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "MTV 80s Just Say Julie 1986 6hrs.mp4": [
+       [
+        1986,
+        25
+       ],
+       "MTV - 1986 with Downtown Julie Brown"
+      ]
+     }
+    },
+    {
+     "identifier": "1987.00.00-mtv-with-vj-adam-curry-saturday-night-concert-with-dire-straits-headb_202406",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1987.00.00 - MTV with VJ Adam Curry Saturday Night Concert with Dire Straits, Headbangers Ball Mötley Crüise to Nowhere, Miscellaneous Videos with VJ Kevin Seal.mp4": [
+       [
+        1987,
+        28
+       ],
+       "MTV - 1987 with Adam Curry"
+      ]
+     }
+    },
+    {
+     "identifier": "1987.12.05-mtv-headbangers-ball-hosted-by-robin-mccauley-michael-schenker-of-mcc",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1987.12.05 - MTV Headbangers Ball - Hosted by Robin McCauley & Michael Schenker of McCauley Schenker Group (MSG) - December 5th, 1987.mp4": [
+       [
+        1987,
+        29
+       ],
+       "MTV Headbangers Ball - December 5, 1987"
+      ]
+     }
+    },
+    {
+     "identifier": "1988.08.20-mtv-headbangers-ball-hosted-by-adam-curry-august-20th-1988",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1988.08.20 - MTV Headbangers Ball - Hosted by Adam Curry - August 20th, 1988.mp4": [
+       [
+        1988,
+        30
+       ],
+       "MTV Headbangers Ball - August 20, 1988 with Adam Curry"
+      ]
+     }
+    },
+    {
+     "identifier": "Random_MTV_Music_Videos_Blocks_Late_1988",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "Random_MTV_Music_Videos_Blocks_Late_1988.mp4": [
+       [
+        1988,
+        31
+       ],
+       "MTV - Late 1988"
+      ]
+     }
+    },
+    {
+     "identifier": "mtv-adam-curry-mid-1989",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "Mtv Adam Curry mid 1989.mp4": [
+       [
+        1989,
+        32
+       ],
+       "MTV - Mid 1989 with Adam Curry"
+      ]
+     }
+    },
+    {
+     "identifier": "1989.06.17_MTV_90_Minutes_Saturday_June_17th_1989",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1989.06.17_MTV_90_Minutes_Saturday_June_17th_1989.mp4": [
+       [
+        1989,
+        33
+       ],
+       "MTV - June 17, 1989"
+      ]
+     }
+    },
+    {
+     "identifier": "mtv-1989-10-15-3-am",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1989-10-15 3AM MTV/MTV 1989-10-15 3AM.mp4": [
+       [
+        1989,
+        34
+       ],
+       "MTV - October 15, 1989"
+      ]
+     }
+    },
+    {
+     "identifier": "OCTOBER31st1989MTVHeadbangersHalloweenWithAliceCooperU0026IggyPopFULL2HOURSHOW0B",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "October 31st ,1989 MTV Presentation The Rocky Horror Video Show hosted by Richard O'Brien-0B8yQBY6NugDFSDBuRVBXczZtQW8.mp4": [
+       [
+        1989,
+        35
+       ],
+       "MTV Halloween - October 31, 1989: Rocky Horror Video Show"
+      ],
+      "OCTOBER 31st, 1989 MTV Headbanger's Halloween with Alice Cooper _u0026  Iggy Pop FULL 2 HOUR SHOW-0B8yQBY6NugDFTkFobVl4QkVLMTA.mp4": [
+       [
+        1989,
+        36
+       ],
+       "MTV Halloween - October 31, 1989: Headbanger's Halloween"
+      ]
+     }
+    },
+    {
+     "identifier": "mtv-jan.-1990-d-1",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "MTV Jan. 1990 - d1.mp4": [
+       [
+        1990,
+        37
+       ],
+       "MTV - January 1990 - Part 1"
+      ],
+      "MTV Jan. 1990 - d2.mp4": [
+       [
+        1990,
+        38
+       ],
+       "MTV - January 1990 - Part 2"
+      ]
+     }
+    },
+    {
+     "identifier": "120_Minutes_MTV_WOC_1990-11-23",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "120_Minutes_MTV_WOC_1990-11-23.mp4": [
+       [
+        1990,
+        39
+       ],
+       "MTV 120 Minutes - November 23, 1990"
+      ]
+     }
+    },
+    {
+     "identifier": "1991.00.00-yo-mtv-raps-tape-01-of-14-1991",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1991.00.00 - Yo! MTV Raps - Tape 01 - 1991.mp4": [
+       [
+        1991,
+        40
+       ],
+       "Yo! MTV Raps - 1991"
+      ]
+     }
+    },
+    {
+     "identifier": "1991.08.11_MTV_120_Minutes_with_Dave_Kendall_August_11th_1991",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1991.08.11_MTV_120_Minutes_with_Dave_Kendall_August_11th_1991.ia.mp4": [
+       [
+        1991,
+        41
+       ],
+       "MTV 120 Minutes - August 11, 1991 with Dave Kendall"
+      ]
+     }
+    },
+    {
+     "identifier": "mtv-sept-22-1992-1",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "MTV Sept 22 1992-1.mp4": [
+       [
+        1992,
+        42
+       ],
+       "MTV - September 22, 1992 - Part 1"
+      ],
+      "MTV Sept 22 1992-2.mp4": [
+       [
+        1992,
+        43
+       ],
+       "MTV - September 22, 1992 - Part 2"
+      ]
+     }
+    },
+    {
+     "identifier": "1992.12.20-mtv-120-minutes-the-top-20-alternative-videos-of-1992-with-guest-host",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1992.12.20 - MTV 120 Minutes The Top 20 Alternative Videos of 1992 with Guest Host Iggy Pop - December 20th, 1992.mp4": [
+       [
+        1992,
+        44
+       ],
+       "MTV 120 Minutes - December 20, 1992 with Iggy Pop"
+      ]
+     }
+    },
+    {
+     "identifier": "1993.07.00-mtv-3.25-hours-mtv-dreamtime-the-grind-from-the-beach-with-host-vj-er",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1993.07.00 - MTV 3.25 Hours MTV Dreamtime, The Grind from the Beach with host VJ Eric Nies in Point Dume Zuma Beach, CA, Rude Awakening with VJ Ed Marques - July 1993.mp4": [
+       [
+        1993,
+        45
+       ],
+       "MTV Dreamtime and The Grind - July 1993"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "slug": "classic-vh1",
+   "name": "CLASSIC VH1",
+   "blurb": "VH1 music television from the 1980s and 1990s, with VJs, New Visions, countdowns, Pop-Up Video, Behind the Music, and Storytellers.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 1200,
+   "max_seconds": 36000,
+   "title_prefix": "",
+   "category": "Music",
+   "sources": [
+    {
+     "identifier": "vh-1-spring-1987",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "VH-1 (Spring 1987).mp4": [
+       [
+        1987,
+        1
+       ],
+       "VH1 - Spring 1987"
+      ]
+     }
+    },
+    {
+     "identifier": "1987-07-12-hugh-masekela",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1987-07-12 Hugh Masekela.mp4": [
+       [
+        1987,
+        2
+       ],
+       "VH1 New Visions - July 12, 1987 with Hugh Masekela"
+      ]
+     }
+    },
+    {
+     "identifier": "vh-1-1987-year-in-review-and-top-40-yearly-video-countdown",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "VH1 1987 Year In Review and Top 40 yearly video countdown.ia.mp4": [
+       [
+        1987,
+        3
+       ],
+       "VH1 1987 Year in Review"
+      ]
+     }
+    },
+    {
+     "identifier": "1988-01-24-tom-scott",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1988-01-24 Tom Scott.mp4": [
+       [
+        1988,
+        4
+       ],
+       "VH1 New Visions - January 24, 1988"
+      ]
+     }
+    },
+    {
+     "identifier": "1988-04-24-branford-marsalis-and-harry-connick-jr.",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1988-04-24 Branford Marsalis and Harry Connick Jr..mp4": [
+       [
+        1988,
+        5
+       ],
+       "VH1 New Visions - 1988 with Branford Marsalis and Harry Connick Jr"
+      ]
+     }
+    },
+    {
+     "identifier": "vh1s-new-visions-suzanne-ciani-1988.05.15",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "VH1's New Visions - Suzanne Ciani - 1988.05.15.mp4": [
+       [
+        1988,
+        6
+       ],
+       "VH1 New Visions - May 15, 1988 with Suzanne Ciani"
+      ]
+     }
+    },
+    {
+     "identifier": "1988.10.00-vh1-4-hours-with-vjs-tim-byrd-rosie-odonnell-entertainment-watch-with",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1988.10.00 - VH1 4 Hours with VJs Tim Byrd & Rosie O'Donnell, Entertainment Watch with Kathryn Kinley, New Visions with Ben Sidran - October 1988.mp4": [
+       [
+        1988,
+        7
+       ],
+       "VH1 - October 1988 with Tim Byrd and Rosie O'Donnell"
+      ]
+     }
+    },
+    {
+     "identifier": "VH1_Music_Videos_Multirecording_1990-06",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "VH1_Music_Videos_Multirecording_1990-06.mp4": [
+       [
+        1990,
+        8
+       ],
+       "VH1 Music Videos - June 1990"
+      ]
+     }
+    },
+    {
+     "identifier": "OakleyTapes_4VH1VIDEOTHURS1992FEB27",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "20240101_000310.ia.mp4": [
+       [
+        1992,
+        9
+       ],
+       "VH1 - February 27, 1992 - Part 1"
+      ],
+      "20240101_041356.ia.mp4": [
+       [
+        1992,
+        10
+       ],
+       "VH1 - February 27, 1992 - Part 2"
+      ]
+     }
+    },
+    {
+     "identifier": "OakleyTapes_18VH1VIDEOMON1992MAY04",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "20240104_015219.ia.mp4": [
+       [
+        1992,
+        11
+       ],
+       "VH1 - May 4, 1992 - Part 1"
+      ],
+      "20240104_060305.ia.mp4": [
+       [
+        1992,
+        12
+       ],
+       "VH1 - May 4, 1992 - Part 2"
+      ]
+     }
+    },
+    {
+     "identifier": "variety-vh1-tape-1991",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "vh1 top 50 1991.ia.mp4": [
+       [
+        1993,
+        13
+       ],
+       "VH1 Variety Tape - Early 1990s"
+      ]
+     }
+    },
+    {
+     "identifier": "OakleyTapes_59VH1VideoWED1993JUN30",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "20240101_001553.ia.mp4": [
+       [
+        1993,
+        14
+       ],
+       "VH1 - June 30, 1993 - Part 1"
+      ],
+      "20240101_042631.ia.mp4": [
+       [
+        1993,
+        15
+       ],
+       "VH1 - June 30, 1993 - Part 2"
+      ]
+     }
+    },
+    {
+     "identifier": "20241219_20241219_1639",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "VH1 Xmas 1994 timeshift #1.mp4": [
+       [
+        1994,
+        16
+       ],
+       "VH1 Christmas - December 1994"
+      ]
+     }
+    },
+    {
+     "identifier": "OakleyTapes_14_VH1History",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "20240103_152323.ia.mp4": [
+       [
+        1995,
+        17
+       ],
+       "VH1 History of Music Video - July 4, 1995 - Part 1"
+      ],
+      "20240103_193338.ia.mp4": [
+       [
+        1995,
+        18
+       ],
+       "VH1 History of Music Video - July 4, 1995 - Part 2"
+      ]
+     }
+    },
+    {
+     "identifier": "vh-1-top-50-of-1995",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "VH1TOP50OF1995.mp4": [
+       [
+        1995,
+        19
+       ],
+       "VH1 Top 50 of 1995 with Casey Kasem"
+      ]
+     }
+    },
+    {
+     "identifier": "vh1s-pop-up-video-s01e04",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "VH1's Pop-Up Video - S01E04.mp4": [
+       [
+        1996,
+        20
+       ],
+       "VH1 Pop-Up Video: S01E04"
+      ]
+     }
+    },
+    {
+     "identifier": "vh1s-pop-up-video-s01e17",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "VH1's Pop-Up Video - S01E17.mp4": [
+       [
+        1996,
+        21
+       ],
+       "VH1 Pop-Up Video: S01E17"
+      ]
+     }
+    },
+    {
+     "identifier": "vh1s-pop-up-video-s01e20",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "VH1's Pop-Up Video - S01E20.mp4": [
+       [
+        1996,
+        22
+       ],
+       "VH1 Pop-Up Video: S01E20"
+      ]
+     }
+    },
+    {
+     "identifier": "vh-1-behind-the-music-died-february-1996-woc",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "VH-1 Behind the Music Died (February 1996) woc.mp4": [
+       [
+        1996,
+        23
+       ],
+       "VH1 Behind the Music - The Day the Music Died (February 1996)"
+      ]
+     }
+    },
+    {
+     "identifier": "vh1-grab-bag-may-1996",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "Random VH1 Video Block Segment May 1996 2.mp4": [
+       [
+        1996,
+        24
+       ],
+       "VH1 Grab Bag - May 1996"
+      ]
+     }
+    },
+    {
+     "identifier": "vh1s-pop-up-video-s02e05-the-big-80s-2",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "VH1's Pop-Up Video - S02E05 - The Big 80's 2.mp4": [
+       [
+        1997,
+        25
+       ],
+       "VH1 Pop-Up Video: S02E05 - The Big 80's 2"
+      ]
+     }
+    },
+    {
+     "identifier": "vh1s-pop-up-video-s02e22",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "VH1's Pop-Up Video - S02E22.mp4": [
+       [
+        1997,
+        26
+       ],
+       "VH1 Pop-Up Video: S02E22"
+      ]
+     }
+    },
+    {
+     "identifier": "1997-06-19-vh-1-hollywood-vinyl-batman-lost-world-lost-videos-disney-videos",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1997-06-19 - VH1 - Hollywood & Vinyl - Batman;  Lost World Lost Videos; Disney Videos.mp4": [
+       [
+        1997,
+        27
+       ],
+       "VH1 - June 19, 1997 (Hollywood and Vinyl)"
+      ]
+     }
+    },
+    {
+     "identifier": "1990s-vh1-behind-the-music",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "Behind the Music - S01E15.ia.mp4": [
+       [
+        1997,
+        28
+       ],
+       "VH1 Behind the Music: S01E15"
+      ],
+      "Behind the Music - S01E16.ia.mp4": [
+       [
+        1997,
+        29
+       ],
+       "VH1 Behind the Music: S01E16"
+      ],
+      "Behind the Music - S01E33.ia.mp4": [
+       [
+        1997,
+        30
+       ],
+       "VH1 Behind the Music: S01E33"
+      ],
+      "Behind the Music - S01E37.ia.mp4": [
+       [
+        1997,
+        31
+       ],
+       "VH1 Behind the Music: S01E37"
+      ],
+      "Behind the Music - S02E04.ia.mp4": [
+       [
+        1998,
+        46
+       ],
+       "VH1 Behind the Music: S02E04"
+      ],
+      "Behind the Music - S02E07.ia.mp4": [
+       [
+        1998,
+        47
+       ],
+       "VH1 Behind the Music: S02E07"
+      ]
+     }
+    },
+    {
+     "identifier": "VH1_Music_Videos_Block_WOC_1997-11-1x_Tape",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "VH1 Music Videos Block WOC 1997-11-1x Tape.mp4": [
+       [
+        1997,
+        32
+       ],
+       "VH1 Music Videos - November 1997"
+      ]
+     }
+    },
+    {
+     "identifier": "The_Big_80s_VH1_WOC_1997-11_Tape",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "The Big 80s VH1 WOC 1997-11 Tape.mp4": [
+       [
+        1997,
+        33
+       ],
+       "VH1 The Big 80s - November 1997"
+      ]
+     }
+    },
+    {
+     "identifier": "vh-1-12-97",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "VH1 - 12-97.mp4": [
+       [
+        1997,
+        34
+       ],
+       "VH1 Insomniac Music Theater and Crossroads - December 1997"
+      ]
+     }
+    },
+    {
+     "identifier": "20240919_20240919_0201",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "VH-1 December 1997 Pop Up Videos 80s 90s videos woc.mp4": [
+       [
+        1997,
+        35
+       ],
+       "VH1 Pop-Up Video - December 1997"
+      ]
+     }
+    },
+    {
+     "identifier": "vh1s-pop-up-video-100-greatest-artists-of-rock-n-roll",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "VH1's Pop-Up Video - 100 Greatest Artists Of Rock 'n Roll.mp4": [
+       [
+        1998,
+        36
+       ],
+       "VH1 Pop-Up Video - 100 Greatest Artists Of Rock 'n Roll"
+      ]
+     }
+    },
+    {
+     "identifier": "vh1s-pop-up-video-1984",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "VH1's Pop-Up Video - 1984.mp4": [
+       [
+        1998,
+        37
+       ],
+       "VH1 Pop-Up Video - 1984"
+      ]
+     }
+    },
+    {
+     "identifier": "vh1s-pop-up-video-everytime",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "VH1's Pop-Up Video - Everytime.mp4": [
+       [
+        1998,
+        38
+       ],
+       "VH1 Pop-Up Video - Everytime"
+      ]
+     }
+    },
+    {
+     "identifier": "vh1s-pop-up-video-fly",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "VH1's Pop-Up Video - Fly.mp4": [
+       [
+        1998,
+        39
+       ],
+       "VH1 Pop-Up Video - Fly"
+      ]
+     }
+    },
+    {
+     "identifier": "vh1s-pop-up-video-movie-magic-2",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "VH1's Pop-Up Video - Movie Magic 2.mp4": [
+       [
+        1998,
+        40
+       ],
+       "VH1 Pop-Up Video - Movie Magic 2"
+      ]
+     }
+    },
+    {
+     "identifier": "vh1s-pop-up-video-one-hit-wonders",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "VH1's Pop-Up Video - One Hit Wonders.mp4": [
+       [
+        1998,
+        41
+       ],
+       "VH1 Pop-Up Video - One Hit Wonders"
+      ]
+     }
+    },
+    {
+     "identifier": "vh1s-pop-up-video-rolling-stones",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "VH1's Pop-Up Video - Rolling Stones.mp4": [
+       [
+        1998,
+        42
+       ],
+       "VH1 Pop-Up Video - Rolling Stones"
+      ]
+     }
+    },
+    {
+     "identifier": "vh1s-pop-up-video-s02e04-the-big-80s-1998.01.22",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "VH1's Pop-Up Video - S02E04 - The Big 80's - 1998.01.22.mp4": [
+       [
+        1998,
+        43
+       ],
+       "VH1 Pop-Up Video: S02E04 - The Big 80's (January 22, 1998)"
+      ]
+     }
+    },
+    {
+     "identifier": "vh1s-pop-up-video-s02e09-1998.01.27",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "VH1's Pop-Up Video - S02E09 - 1998.01.27.mp4": [
+       [
+        1998,
+        44
+       ],
+       "VH1 Pop-Up Video: S02E09 (January 27, 1998)"
+      ]
+     }
+    },
+    {
+     "identifier": "john-mellencamp-behind-the-music-1998",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "John Mellencamp Behind the Music 1998.ia.mp4": [
+       [
+        1998,
+        45
+       ],
+       "VH1 Behind the Music - John Mellencamp (1998)"
+      ]
+     }
+    },
+    {
+     "identifier": "vh1behindthemusicnovember11998stevienicksconvertvideoonline.com",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "VH1 Behind The Music- November 1, 1998 (Stevie Nicks) (convert-video-online.com).mp4": [
+       [
+        1998,
+        48
+       ],
+       "VH1 Behind the Music - Stevie Nicks (November 1, 1998)"
+      ]
+     }
+    },
+    {
+     "identifier": "20250328_20250328_1452",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "VH1 Insomniac Theater Mid-November 1998.mp4": [
+       [
+        1998,
+        49
+       ],
+       "VH1 Insomniac Theatre - November 1998"
+      ]
+     }
+    },
+    {
+     "identifier": "rem-vh-1-storytellers-dec-1998-woc-480p",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "REM VH1 Storytellers (Dec 1998) WOC ProRes 480i.mp4": [
+       [
+        1998,
+        50
+       ],
+       "VH1 Storytellers - REM (December 1998)"
+      ]
+     }
+    },
+    {
+     "identifier": "vh1s-pop-up-video-s02e07-1998.12.05",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "VH1's Pop-Up Video - S02E07 - 1998.12.05.mp4": [
+       [
+        1998,
+        51
+       ],
+       "VH1 Pop-Up Video: S02E07 (December 5, 1998)"
+      ]
+     }
+    },
+    {
+     "identifier": "offairvault-vh1videos-1990s-recap",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "BroadcastTV-VH1videos-1990s-recap.mp4": [
+       [
+        1999,
+        52
+       ],
+       "VH1 1990s Music Videos Recap"
+      ]
+     }
+    },
+    {
+     "identifier": "1999-vh-1-insomniac-mixology",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1999 VH1 INSOMNIAC MIXOLOGY.mp4": [
+       [
+        1999,
+        53
+       ],
+       "VH1 Insomniac Mixology - 1999"
+      ]
+     }
+    },
+    {
+     "identifier": "vh1s-pop-up-video-rock-n-roll-heaven-1999.10.20",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "VH1's Pop-Up Video - Rock 'n Roll Heaven - 1999.10.20.mp4": [
+       [
+        1999,
+        54
+       ],
+       "VH1 Pop-Up Video - Rock 'n Roll Heaven (October 20, 1999)"
+      ]
+     }
+    }
+   ]
   }
  ]
 }

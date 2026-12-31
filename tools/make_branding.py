@@ -135,8 +135,12 @@ GLYPHS = {
   "rocket-pictures": '<ellipse cx="32" cy="32" rx="20" ry="6" fill="none" stroke="#3fe0c5" stroke-width="3" transform="rotate(-18 32 32)"/><circle cx="32" cy="30" r="10" fill="#ff4fa3"/><path d="M25 27q7-5 14 0" stroke="#ffd1e8" stroke-width="2" fill="none"/>',
   "feature-presentation": '<rect x="14" y="22" width="36" height="26" rx="2" fill="#fff6d8"/><path d="M14 22l4-8 36 0-4 8z" fill="#1a1236" stroke="#fff6d8" stroke-width="1.5"/><path d="M20 14l4 8M28 14l4 8M36 14l4 8M44 14l4 8" stroke="#fff6d8" stroke-width="2"/><text x="32" y="41" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="11" fill="#1a1236">FILM</text>',
   "travelogue": '<rect x="14" y="20" width="36" height="26" rx="4" fill="#c98a4b" stroke="#fff1b8" stroke-width="2"/><path d="M25 20v-4h14v4" stroke="#fff1b8" stroke-width="2" fill="none"/><path d="M32 20v26M14 33h36" stroke="#6b3f1d" stroke-width="2"/><circle cx="41" cy="40" r="4" fill="#3fe0c5"/>',
+  'classic-mtv': '<path d="M40 15v-3l-13 4v15" fill="none" stroke="#ffe066" stroke-width="3" stroke-linejoin="round"/><path d="M40 12l0 16" stroke="#ffe066" stroke-width="3"/><ellipse cx="23" cy="32" rx="5" ry="3.5" fill="#ffe066"/><ellipse cx="36" cy="29" rx="5" ry="3.5" fill="#ffe066"/><path d="M9 38h46l-2 15H7z" fill="#ff4fa3" transform="rotate(-4 32 45)"/><text x="31" y="50" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="14" fill="#fff6d8" transform="rotate(-4 32 45)">MTV</text>',
+  'classic-vh1': '<circle cx="32" cy="27" r="20" fill="#17122e" stroke="#3fe0c5" stroke-width="3"/><circle cx="32" cy="27" r="14" fill="none" stroke="#3fe0c5" stroke-width="1" opacity=".5"/><path d="M36 18v20" stroke="#fff6d8" stroke-width="3"/><path d="M36 18l10 4v5l-10-3" fill="#fff6d8"/><ellipse cx="31" cy="39" rx="5.5" ry="4" fill="#fff6d8"/><text x="32" y="57.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="9" letter-spacing=".4" fill="#3fe0c5">VH1</text>',
 }
 ACCENTS = {
+  'classic-vh1': '#3fe0c5',
+  'classic-mtv': '#ff4fa3',
   'alfred-hitchcock-presents': '#e8e2c8',
   'alfred-hitchcock-hour': '#e8e2c8',
   'hitchcock-movies': '#e8e2c8',
