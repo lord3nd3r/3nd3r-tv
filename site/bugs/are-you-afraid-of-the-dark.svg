@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="are-you-afraid-of-the-dark channel emblem">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2158"/><stop offset="1" stop-color="#0e0a22"/></linearGradient>
+    <pattern id="sl" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="1.2" fill="#000" opacity=".22"/></pattern>
+    <clipPath id="cp"><rect x="3" y="3" width="58" height="58" rx="14"/></clipPath>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="14" fill="url(#bg)" stroke="#ff9a2e" stroke-width="3"/>
+  <g clip-path="url(#cp)">
+    <rect x="3" y="3" width="58" height="5" fill="#ff9a2e"/>
+    <path d="M32 14c8 6 12 12 12 20a12 12 0 0 1-24 0c0-5 3-8 5-12 1 4 3 5 4 4-1-4 0-8 3-12z" fill="#ff9a2e"/><path d="M32 28c3 3 5 5 5 8a5 5 0 0 1-10 0c0-3 2-5 5-8z" fill="#ffe066"/>
+    <rect x="3" y="3" width="58" height="58" fill="url(#sl)"/>
+  </g>
+</svg>
