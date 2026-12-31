@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="whose-line-is-it-anyway channel emblem">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2158"/><stop offset="1" stop-color="#0e0a22"/></linearGradient>
+    <pattern id="sl" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="1.2" fill="#000" opacity=".22"/></pattern>
+    <clipPath id="cp"><rect x="3" y="3" width="58" height="58" rx="14"/></clipPath>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="14" fill="url(#bg)" stroke="#ffcf33" stroke-width="3"/>
+  <g clip-path="url(#cp)">
+    <rect x="3" y="3" width="58" height="5" fill="#ffcf33"/>
+    <path d="M25 27 V18 a7 7 0 0 1 14 0 V27 a7 7 0 0 1 -14 0 Z" fill="#fff6d8" stroke="#ffcf33" stroke-width="1.5"/><path d="M20 26 v2 a12 12 0 0 0 24 0 v-2 M32 40 V46 M25 46 H39" fill="none" stroke="#ffcf33" stroke-width="2.2" stroke-linecap="round"/><path d="M12 18 l5 2 M11 28 h5 M52 18 l-5 2 M53 28 h-5" stroke="#ff5fa2" stroke-width="2.5" stroke-linecap="round"/><text x="32" y="57" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="6" fill="#ffcf33">WHOSE LINE</text>
+    <rect x="3" y="3" width="58" height="58" fill="url(#sl)"/>
+  </g>
+</svg>
