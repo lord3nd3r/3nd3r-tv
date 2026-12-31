@@ -105,7 +105,7 @@ def score(f):
     return 4
 
 
-def pick_videos(meta, collapse=True):
+def pick_videos(meta, collapse=True, keep_dvd_parts=False):
     """Group an item's files into logical videos and pick the best MP4 for each."""
     groups, order = {}, []
     for f in meta.get("files", []):
@@ -121,7 +121,7 @@ def pick_videos(meta, collapse=True):
     for k in order:
         files = groups[k]
         mp4s = [f for f in files if f["name"].lower().endswith((".mp4", ".m4v"))]
-        if not mp4s or re.search(r"(^|/)(VIDEO_TS|VTS_\d+_\d+)$", k, re.I):
+        if not mp4s or (not keep_dvd_parts and re.search(r"(^|/)(VIDEO_TS|VTS_\d+_\d+)$", k, re.I)):
             continue
         best = sorted(mp4s, key=lambda f: (score(f), int(f.get("size") or 0)))[0]
         length = parse_length(best.get("length"))
@@ -394,7 +394,7 @@ def build_series_channel(ch, defaults, refresh=False, log=print):
             if m.get("access-restricted-item") == "true":
                 log(f"  ! {ident} is access-restricted, skipped")
                 continue
-            vids = pick_videos(meta, collapse=False)
+            vids = pick_videos(meta, collapse=False, keep_dvd_parts=bool(src.get("dvd_parts")))
             if "file_regex" in src:
                 rx = re.compile(src["file_regex"])
                 vids = [v for v in vids if rx.search(v["file"])]
