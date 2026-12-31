@@ -168,6 +168,7 @@ GLYPHS = {
   'classic-toonami': '<circle cx="32" cy="27" r="17" fill="#17122e" stroke="#4f8cff" stroke-width="3"/><path d="M17 25l15-9 15 9-4 12H21z" fill="#3fe0c5"/><path d="M22 27h7v5h-7zM35 27h7v5h-7z" fill="#0e0a22"/><path d="M32 10v-4" stroke="#ffe066" stroke-width="2"/><circle cx="32" cy="5" r="2" fill="#ffe066"/><text x="32" y="56" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="8" letter-spacing=".3" fill="#4f8cff">TOONAMI</text>',
   'power-rangers': '<path d="M32 10c-14 0-20 10-20 22v12l9 12h22l9-12V32c0-12-6-22-20-22z" fill="#ef3038" stroke="#fff6d8" stroke-width="1.8"/><path d="M15 25l17 5 17-5-3 12-9 3-5-4-5 4-9-3z" fill="#17122e" stroke="#fff6d8" stroke-width="1.3"/><path d="M32 11v17M26 13l6-3 6 3" fill="none" stroke="#ffe066" stroke-width="3"/><path d="M17 47l15-5 15 5-5 7H22z" fill="#fff6d8"/><path d="M25 46v7M32 44v9M39 46v7" stroke="#17122e" stroke-width="1.5"/>',
   'home-improvement': '<path d="M12 29 L32 12 L52 29 V51 H12 Z" fill="#b8322a" stroke="#ffe3b3" stroke-width="1.8" stroke-linejoin="round"/><path d="M19 23 H23 V16 H28 V19" fill="#ffe3b3" stroke="#ffe3b3" stroke-width="2"/><g transform="rotate(35 32 33)"><rect x="29.5" y="25" width="5" height="25" rx="2" fill="#f2c078"/><path d="M21 20 H40 Q45 20 45 25 L42 29 H21 Z" fill="#f5f1e6" stroke="#17122e" stroke-width="1"/></g><text x="32" y="57" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="6.5" fill="#ffcc55">TOOL TIME</text>',
+  'three-stooges': '<g transform="translate(0,1)"><path d="M12 49V35C12 22 17 17 24 17H40C47 17 52 22 52 35V49Z" fill="#17122e"/><ellipse cx="13" cy="35" rx="3.5" ry="5" fill="#ffd9ae"/><ellipse cx="51" cy="35" rx="3.5" ry="5" fill="#ffd9ae"/><path d="M16 46C15 29 17 19 32 19C47 19 49 29 48 46C46 51 39 52 32 52C25 52 18 51 16 46Z" fill="#ffdc8a" stroke="#17122e" stroke-width="1.5"/><path d="M13 35C11 19 19 12 32 12C45 12 53 19 51 35L47 35L46 26C38 29 25 28 18 26L17 35Z" fill="#39251d" stroke="#ffcf55" stroke-width="1"/><circle cx="25" cy="35" r="4.5" fill="#fff"/><circle cx="39" cy="35" r="4.5" fill="#fff"/><circle cx="26" cy="35" r="2" fill="#17122e"/><circle cx="38" cy="35" r="2" fill="#17122e"/><path d="M23 43Q32 42 41 43Q38 50 32 50Q26 50 23 43Z" fill="#17122e"/></g><rect x="12" y="52" width="40" height="8" rx="2" fill="#17122e"/><text x="32" y="58.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="6.5" letter-spacing=".1" fill="#ffcf55">STOOGE</text>',
 }
 ACCENTS = {
   'classic-toonami': '#4f8cff',
@@ -245,6 +246,7 @@ ACCENTS = {
   'pee-wees-playhouse': '#ffcf33',
   'power-rangers': '#ef3038',
   'home-improvement': '#ff9f43',
+  'three-stooges': '#ffcf55',
 }
 
 def bug(slug):

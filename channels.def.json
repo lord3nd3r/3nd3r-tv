@@ -105311,6 +105311,1367 @@
      "Mr."
     ]
    ]
+  },
+  {
+   "number": 147,
+   "slug": "three-stooges",
+   "name": "THE THREE STOOGES",
+   "blurb": "All 190 original black-and-white Columbia shorts, 1934-1959, in release order. Moe and Larry with Curly, Shemp and Joe Besser.",
+   "series": true,
+   "shuffle": false,
+   "order": "release",
+   "rewind": true,
+   "min_seconds": 600,
+   "max_seconds": 7200,
+   "title_prefix": "",
+   "category": "Classic TV",
+   "title_replace": [
+    [
+     "So Long Mr Chumps",
+     "So Long Mr. Chumps"
+    ],
+    [
+     "G I Wanna Home",
+     "G.I. Wanna Home"
+    ]
+   ],
+   "sources": [
+    {
+     "identifier": "threestooges19341959",
+     "titles": {
+      "001 - Woman Haters (with Marjorie White).mp4": [
+       [
+        1,
+        1
+       ],
+       "1934 - Woman Haters"
+      ],
+      "002 - Punch Drunks (with Dorothy Granger).mp4": [
+       [
+        1,
+        2
+       ],
+       "1934 - Punch Drunks"
+      ],
+      "003 - Men In Black.mp4": [
+       [
+        1,
+        3
+       ],
+       "1934 - Men in Black"
+      ],
+      "004 - Three Little Pigskins (with Lucille Ball).mp4": [
+       [
+        1,
+        4
+       ],
+       "1934 - Three Little Pigskins"
+      ],
+      "005 - Horses' Collars.mp4": [
+       [
+        1,
+        5
+       ],
+       "1935 - Horses' Collars"
+      ],
+      "006 - Restless Knights (with Geneva Mitchell).mp4": [
+       [
+        1,
+        6
+       ],
+       "1935 - Restless Knights"
+      ],
+      "007 - Pop Goes The Easel.mp4": [
+       [
+        1,
+        7
+       ],
+       "1935 - Pop Goes the Easel"
+      ],
+      "008 - Uncivil Warriors.mp4": [
+       [
+        1,
+        8
+       ],
+       "1935 - Uncivil Warriors"
+      ],
+      "009 - Pardon My Scotch.mp4": [
+       [
+        1,
+        9
+       ],
+       "1935 - Pardon My Scotch"
+      ],
+      "010 - Hoi Polloi.mp4": [
+       [
+        1,
+        10
+       ],
+       "1935 - Hoi Polloi"
+      ],
+      "011 - Three Little Beers (with Bud Jamison).mp4": [
+       [
+        1,
+        11
+       ],
+       "1935 - Three Little Beers"
+      ],
+      "012 - Ants In The Pantry.mp4": [
+       [
+        1,
+        12
+       ],
+       "1936 - Ants in the Pantry"
+      ],
+      "013 - Movie Maniacs.mp4": [
+       [
+        1,
+        13
+       ],
+       "1936 - Movie Maniacs"
+      ],
+      "014 - Half Shot Shooters.mp4": [
+       [
+        1,
+        14
+       ],
+       "1936 - Half Shot Shooters"
+      ],
+      "015 - Disorder In The Court.mp4": [
+       [
+        1,
+        15
+       ],
+       "1936 - Disorder in the Court"
+      ],
+      "016 - A Pain In The Pullman.mp4": [
+       [
+        1,
+        16
+       ],
+       "1936 - A Pain in the Pullman"
+      ],
+      "017 - False Alarms.mp4": [
+       [
+        1,
+        17
+       ],
+       "1936 - False Alarms"
+      ],
+      "018 - Whoops, I'm An Indian.mp4": [
+       [
+        1,
+        18
+       ],
+       "1936 - Whoops, I'm an Indian!"
+      ],
+      "019 - Slippery Silks.mp4": [
+       [
+        1,
+        19
+       ],
+       "1936 - Slippery Silks"
+      ],
+      "020 - Grips, Grunts And Groans.mp4": [
+       [
+        1,
+        20
+       ],
+       "1937 - Grips, Grunts and Groans"
+      ],
+      "021 - Dizzy Doctors.mp4": [
+       [
+        1,
+        21
+       ],
+       "1937 - Dizzy Doctors"
+      ],
+      "022 - 3 Dumb Clucks.mp4": [
+       [
+        1,
+        22
+       ],
+       "1937 - 3 Dumb Clucks"
+      ],
+      "023 - Back To The Woods.mp4": [
+       [
+        1,
+        23
+       ],
+       "1937 - Back to the Woods"
+      ],
+      "024 - Goofs And Saddles.mp4": [
+       [
+        1,
+        24
+       ],
+       "1937 - Goofs and Saddles"
+      ],
+      "025 - Cash And Carry.mp4": [
+       [
+        1,
+        25
+       ],
+       "1937 - Cash and Carry"
+      ],
+      "026 - Playing The Ponies.mp4": [
+       [
+        1,
+        26
+       ],
+       "1937 - Playing the Ponies"
+      ],
+      "027 - The Sitter Downers.mp4": [
+       [
+        1,
+        27
+       ],
+       "1937 - The Sitter Downers"
+      ],
+      "028 - Termites Of 1938.mp4": [
+       [
+        1,
+        28
+       ],
+       "1938 - Termites of 1938"
+      ],
+      "029 - Wee Wee Monsieur.mp4": [
+       [
+        1,
+        29
+       ],
+       "1938 - Wee Wee Monsieur"
+      ],
+      "030 - Tassels In The Air.mp4": [
+       [
+        1,
+        30
+       ],
+       "1938 - Tassels in the Air"
+      ],
+      "031 - Healthy, Wealthy And Dumb.mp4": [
+       [
+        1,
+        31
+       ],
+       "1938 - Healthy, Wealthy and Dumb"
+      ],
+      "032 - Violent Is The Word For Curly.mp4": [
+       [
+        1,
+        32
+       ],
+       "1938 - Violent Is the Word for Curly"
+      ],
+      "033 - Three Missing Links.mp4": [
+       [
+        1,
+        33
+       ],
+       "1938 - Three Missing Links"
+      ],
+      "034 - Mutts To You (with Bess Flowers).mp4": [
+       [
+        1,
+        34
+       ],
+       "1938 - Mutts to You"
+      ],
+      "035 - Flat Foot Stooges.mp4": [
+       [
+        1,
+        35
+       ],
+       "1938 - Flat Foot Stooges"
+      ],
+      "036 - Three Little Sew And Sews.mp4": [
+       [
+        1,
+        36
+       ],
+       "1939 - Three Little Sew and Sews"
+      ],
+      "037 - We Want Our Mummy.mp4": [
+       [
+        1,
+        37
+       ],
+       "1939 - We Want Our Mummy"
+      ],
+      "038 - A Ducking They Did Go.mp4": [
+       [
+        1,
+        38
+       ],
+       "1939 - A Ducking They Did Go"
+      ],
+      "039 - Yes, We Have No Bonanza.mp4": [
+       [
+        1,
+        39
+       ],
+       "1939 - Yes, We Have No Bonanza"
+      ],
+      "040 - Saved By The Belle.mp4": [
+       [
+        1,
+        40
+       ],
+       "1939 - Saved by the Belle"
+      ],
+      "041 - Calling All Curs.mp4": [
+       [
+        1,
+        41
+       ],
+       "1939 - Calling All Curs"
+      ],
+      "042 - Oily To Bed, Oily To Rise.mp4": [
+       [
+        1,
+        42
+       ],
+       "1939 - Oily to Bed, Oily to Rise"
+      ],
+      "043 - Three Sappy People.mp4": [
+       [
+        1,
+        43
+       ],
+       "1939 - Three Sappy People"
+      ],
+      "044 - You Nazty Spy.mp4": [
+       [
+        1,
+        44
+       ],
+       "1940 - You Nazty Spy!"
+      ],
+      "045 - Rockin' Through The Rockies.mp4": [
+       [
+        1,
+        45
+       ],
+       "1940 - Rockin' thru the Rockies"
+      ],
+      "046 - A Plumbing We Will Go.mp4": [
+       [
+        1,
+        46
+       ],
+       "1940 - A Plumbing We Will Go"
+      ],
+      "047 - Nutty But Nice.mp4": [
+       [
+        1,
+        47
+       ],
+       "1940 - Nutty but Nice"
+      ],
+      "048 - How High Is Up.mp4": [
+       [
+        1,
+        48
+       ],
+       "1940 - How High Is Up?"
+      ],
+      "049 - From Nurse To Worse.mp4": [
+       [
+        1,
+        49
+       ],
+       "1940 - From Nurse to Worse"
+      ],
+      "050 - No Census, No Feeling.mp4": [
+       [
+        1,
+        50
+       ],
+       "1940 - No Census, No Feeling"
+      ],
+      "051 - Cookoo Cavaliers.mp4": [
+       [
+        1,
+        51
+       ],
+       "1940 - Cookoo Cavaliers"
+      ],
+      "052 - Boobs In Arms.mp4": [
+       [
+        1,
+        52
+       ],
+       "1940 - Boobs in Arms"
+      ],
+      "053 - So Long Mr. Chumps.mp4": [
+       [
+        1,
+        53
+       ],
+       "1941 - So Long Mr. Chumps"
+      ],
+      "054 - Dutiful But Dumb.mp4": [
+       [
+        1,
+        54
+       ],
+       "1941 - Dutiful But Dumb"
+      ],
+      "055 - All The World's A Stooge (with Lelah Tyler).mp4": [
+       [
+        1,
+        55
+       ],
+       "1941 - All the World's a Stooge"
+      ],
+      "056 - I'll Never Heil Again.mp4": [
+       [
+        1,
+        56
+       ],
+       "1941 - I'll Never Heil Again"
+      ],
+      "057 - An Ache In Every Stake.mp4": [
+       [
+        1,
+        57
+       ],
+       "1941 - An Ache in Every Stake"
+      ],
+      "058 - In The Sweet Pie And Pie.mp4": [
+       [
+        1,
+        58
+       ],
+       "1941 - In the Sweet Pie and Pie"
+      ],
+      "059 - Some More Of Samoa.mp4": [
+       [
+        1,
+        59
+       ],
+       "1941 - Some More of Samoa"
+      ],
+      "060 - Loco Boy Makes Good.mp4": [
+       [
+        1,
+        60
+       ],
+       "1942 - Loco Boy Makes Good"
+      ],
+      "061 - Cactus Makes Perfect.mp4": [
+       [
+        1,
+        61
+       ],
+       "1942 - Cactus Makes Perfect"
+      ],
+      "062 - What's The Matador (with Suzanne Kaaren).mp4": [
+       [
+        1,
+        62
+       ],
+       "1942 - What's the Matador?"
+      ],
+      "063 - Matri-Phony (with Marjorie Deanne).mp4": [
+       [
+        1,
+        63
+       ],
+       "1942 - Matri-Phony"
+      ],
+      "064 - Three Smart Saps.mp4": [
+       [
+        1,
+        64
+       ],
+       "1942 - Three Smart Saps"
+      ],
+      "065 - Even As IOU.mp4": [
+       [
+        1,
+        65
+       ],
+       "1942 - Even as IOU"
+      ],
+      "066 - Sock-A-Bye Baby.mp4": [
+       [
+        1,
+        66
+       ],
+       "1942 - Sock-a-Bye Baby"
+      ],
+      "067 - They Stooge To Conga.mp4": [
+       [
+        1,
+        67
+       ],
+       "1943 - They Stooge to Conga"
+      ],
+      "068 - Dizzy Detectives.mp4": [
+       [
+        1,
+        68
+       ],
+       "1943 - Dizzy Detectives"
+      ],
+      "069 - Spook Louder.mp4": [
+       [
+        1,
+        69
+       ],
+       "1943 - Spook Louder"
+      ],
+      "070 - Back From The Front.mp4": [
+       [
+        1,
+        70
+       ],
+       "1943 - Back from the Front"
+      ],
+      "071 - Three Little Twirps.mp4": [
+       [
+        1,
+        71
+       ],
+       "1943 - Three Little Twirps"
+      ],
+      "072 - Higher Than A Kite.mp4": [
+       [
+        1,
+        72
+       ],
+       "1943 - Higher Than a Kite"
+      ],
+      "073 - I Can Hardly Wait.mp4": [
+       [
+        1,
+        73
+       ],
+       "1943 - I Can Hardly Wait"
+      ],
+      "074 - Dizzy Pilots.mp4": [
+       [
+        1,
+        74
+       ],
+       "1943 - Dizzy Pilots"
+      ],
+      "075 - Phony Express.mp4": [
+       [
+        1,
+        75
+       ],
+       "1943 - Phony Express"
+      ],
+      "076 - A Gem Of A Jam.mp4": [
+       [
+        1,
+        76
+       ],
+       "1943 - A Gem of a Jam"
+      ],
+      "077 - Crash Goes The Hash.mp4": [
+       [
+        1,
+        77
+       ],
+       "1944 - Crash Goes the Hash"
+      ],
+      "078 - Busy Buddies.mp4": [
+       [
+        1,
+        78
+       ],
+       "1944 - Busy Buddies"
+      ],
+      "079 - The Yoke’s On Me.mp4": [
+       [
+        1,
+        79
+       ],
+       "1944 - The Yoke's on Me"
+      ],
+      "080 - Idle Roomers.mp4": [
+       [
+        1,
+        80
+       ],
+       "1944 - Idle Roomers"
+      ],
+      "081 - Gents Without Cents.mp4": [
+       [
+        1,
+        81
+       ],
+       "1944 - Gents Without Cents"
+      ],
+      "082 - No Dough Boys.mp4": [
+       [
+        1,
+        82
+       ],
+       "1944 - No Dough Boys"
+      ],
+      "083 - Three Pests In A Mess.mp4": [
+       [
+        1,
+        83
+       ],
+       "1945 - Three Pests in a Mess"
+      ],
+      "084 - Booby Dupes (with Rebel Randall).mp4": [
+       [
+        1,
+        84
+       ],
+       "1945 - Booby Dupes"
+      ],
+      "085 - Idiots Deluxe.mp4": [
+       [
+        1,
+        85
+       ],
+       "1945 - Idiots Deluxe"
+      ],
+      "086 - If A Body Meets A Body.mp4": [
+       [
+        1,
+        86
+       ],
+       "1945 - If a Body Meets a Body"
+      ],
+      "087 - Micro-Phonies.mp4": [
+       [
+        1,
+        87
+       ],
+       "1945 - Micro-Phonies"
+      ],
+      "088 - Beer Barrel Polecats.mp4": [
+       [
+        1,
+        88
+       ],
+       "1946 - Beer Barrel Polecats"
+      ],
+      "089 - A Bird In The Head.mp4": [
+       [
+        1,
+        89
+       ],
+       "1946 - A Bird in the Head"
+      ],
+      "090 - Uncivil Warbirds.mp4": [
+       [
+        1,
+        90
+       ],
+       "1946 - Uncivil War Birds"
+      ],
+      "091 - The Three Troubledoers.mp4": [
+       [
+        1,
+        91
+       ],
+       "1946 - The Three Troubledoers"
+      ],
+      "092 - Monkey Businessmen.mp4": [
+       [
+        1,
+        92
+       ],
+       "1946 - Monkey Businessmen"
+      ],
+      "093 - Three Loan Wolves.mp4": [
+       [
+        1,
+        93
+       ],
+       "1946 - Three Loan Wolves"
+      ],
+      "094 - G.I. Wanna Home.mp4": [
+       [
+        1,
+        94
+       ],
+       "1946 - G.I. Wanna Home"
+      ],
+      "095 - Rhythm and Weep.mp4": [
+       [
+        1,
+        95
+       ],
+       "1946 - Rhythm and Weep"
+      ],
+      "096 - Three Little Pirates.mp4": [
+       [
+        1,
+        96
+       ],
+       "1946 - Three Little Pirates"
+      ],
+      "097 - Half-Wits Holiday.mp4": [
+       [
+        1,
+        97
+       ],
+       "1947 - Half-Wits Holiday"
+      ],
+      "098 - Fright Night.mp4": [
+       [
+        1,
+        98
+       ],
+       "1947 - Fright Night"
+      ],
+      "099 - Out West.mp4": [
+       [
+        1,
+        99
+       ],
+       "1947 - Out West"
+      ],
+      "100 - Hold That Lion.mp4": [
+       [
+        1,
+        100
+       ],
+       "1947 - Hold That Lion!"
+      ],
+      "101 - Brideless Groom.mp4": [
+       [
+        1,
+        101
+       ],
+       "1947 - Brideless Groom"
+      ],
+      "102 - Sing A Song Of Six Pants.mp4": [
+       [
+        1,
+        102
+       ],
+       "1947 - Sing a Song of Six Pants"
+      ],
+      "103 - All Gummed Up.mp4": [
+       [
+        1,
+        103
+       ],
+       "1947 - All Gummed Up"
+      ],
+      "104 - Shivering Sherlocks.mp4": [
+       [
+        1,
+        104
+       ],
+       "1948 - Shivering Sherlocks"
+      ],
+      "105 - Pardon My Clutch (with Matt McHugh).mp4": [
+       [
+        1,
+        105
+       ],
+       "1948 - Pardon My Clutch"
+      ],
+      "106 - Squareheads Of The Round Table.mp4": [
+       [
+        1,
+        106
+       ],
+       "1948 - Squareheads of the Round Table"
+      ],
+      "107 - Fiddlers Three.mp4": [
+       [
+        1,
+        107
+       ],
+       "1948 - Fiddlers Three"
+      ],
+      "108 - The Hot Scots.mp4": [
+       [
+        1,
+        108
+       ],
+       "1948 - The Hot Scots"
+      ],
+      "109 - Heavenly Daze.mp4": [
+       [
+        1,
+        109
+       ],
+       "1948 - Heavenly Daze"
+      ],
+      "110 - I'm A Monkey's Uncle.mp4": [
+       [
+        1,
+        110
+       ],
+       "1948 - I'm a Monkey's Uncle"
+      ],
+      "111 - Mummy's Dummies.mp4": [
+       [
+        1,
+        111
+       ],
+       "1948 - Mummy's Dummies"
+      ],
+      "112 - Crime On Their Hands.mp4": [
+       [
+        1,
+        112
+       ],
+       "1948 - Crime on Their Hands"
+      ],
+      "113 - The Ghost Talks.mp4": [
+       [
+        1,
+        113
+       ],
+       "1949 - The Ghost Talks"
+      ],
+      "114 - Who Done It.mp4": [
+       [
+        1,
+        114
+       ],
+       "1949 - Who Done It?"
+      ],
+      "115 - Hokus Pokus.mp4": [
+       [
+        1,
+        115
+       ],
+       "1949 - Hokus Pokus"
+      ],
+      "116 - Fuelin' Around.mp4": [
+       [
+        1,
+        116
+       ],
+       "1949 - Fuelin' Around"
+      ],
+      "117 - Malice In The Palace.mp4": [
+       [
+        1,
+        117
+       ],
+       "1949 - Malice in the Palace"
+      ],
+      "118 - Vagabond Loafers.mp4": [
+       [
+        1,
+        118
+       ],
+       "1949 - Vagabond Loafers"
+      ],
+      "119 - Dunked In The Deep (with Gene Roth).mp4": [
+       [
+        1,
+        119
+       ],
+       "1949 - Dunked in the Deep"
+      ],
+      "120 - Punchy Cowpunchers.mp4": [
+       [
+        1,
+        120
+       ],
+       "1950 - Punchy Cowpunchers"
+      ],
+      "121 - Hugs And Mugs.mp4": [
+       [
+        1,
+        121
+       ],
+       "1950 - Hugs and Mugs"
+      ],
+      "122 - Dopey Dicks.mp4": [
+       [
+        1,
+        122
+       ],
+       "1950 - Dopey Dicks"
+      ],
+      "123 - Love At First Bite.mp4": [
+       [
+        1,
+        123
+       ],
+       "1950 - Love at First Bite"
+      ],
+      "124 - Self-Made Maids.mp4": [
+       [
+        1,
+        124
+       ],
+       "1950 - Self-Made Maids"
+      ],
+      "125 - Three Hams On Rye.mp4": [
+       [
+        1,
+        125
+       ],
+       "1950 - Three Hams on Rye"
+      ],
+      "126 - Studio Stoops.mp4": [
+       [
+        1,
+        126
+       ],
+       "1950 - Studio Stoops"
+      ],
+      "127 - Slaphappy Sleuths.mp4": [
+       [
+        1,
+        127
+       ],
+       "1950 - Slaphappy Sleuths"
+      ],
+      "128 - A Snitch In Time (with Jean Willes).mp4": [
+       [
+        1,
+        128
+       ],
+       "1950 - A Snitch in Time"
+      ],
+      "129 - Three Arabian Nuts.mp4": [
+       [
+        1,
+        129
+       ],
+       "1951 - Three Arabian Nuts"
+      ],
+      "130 - Baby Sitters Jitters.mp4": [
+       [
+        1,
+        130
+       ],
+       "1951 - Baby Sitters Jitters"
+      ],
+      "131 - Don't Throw That Knife.mp4": [
+       [
+        1,
+        131
+       ],
+       "1951 - Don't Throw That Knife"
+      ],
+      "132 - Scrambled Brains.mp4": [
+       [
+        1,
+        132
+       ],
+       "1951 - Scrambled Brains"
+      ],
+      "133 - Merry Mavericks.mp4": [
+       [
+        1,
+        133
+       ],
+       "1951 - Merry Mavericks"
+      ],
+      "134 - The Tooth Will Out.mp4": [
+       [
+        1,
+        134
+       ],
+       "1951 - The Tooth Will Out"
+      ],
+      "135 - Hula-La-La.mp4": [
+       [
+        1,
+        135
+       ],
+       "1951 - Hula-La-La"
+      ],
+      "136 - Pest Man Wins.mp4": [
+       [
+        1,
+        136
+       ],
+       "1951 - Pest Man Wins"
+      ],
+      "137 - A Missed Fortune.mp4": [
+       [
+        1,
+        137
+       ],
+       "1952 - A Missed Fortune"
+      ],
+      "138 - Listen, Judge.mp4": [
+       [
+        1,
+        138
+       ],
+       "1952 - Listen, Judge"
+      ],
+      "139 - Corny Casanovas (with Connie Cezan).mp4": [
+       [
+        1,
+        139
+       ],
+       "1952 - Corny Casanovas"
+      ],
+      "140 - He Cooked His Goose.mp4": [
+       [
+        1,
+        140
+       ],
+       "1952 - He Cooked His Goose"
+      ],
+      "141 - Gents In A Jam.mp4": [
+       [
+        1,
+        141
+       ],
+       "1952 - Gents in a Jam"
+      ],
+      "142 - Three Dark Horses.mp4": [
+       [
+        1,
+        142
+       ],
+       "1952 - Three Dark Horses"
+      ],
+      "143 - Cuckoo On A Choo Choo.mp4": [
+       [
+        1,
+        143
+       ],
+       "1952 - Cuckoo on a Choo Choo"
+      ],
+      "144 - Up In Daisy's Penthouse.mp4": [
+       [
+        1,
+        144
+       ],
+       "1953 - Up in Daisy's Penthouse"
+      ],
+      "145 - Booty And The Beast.mp4": [
+       [
+        1,
+        145
+       ],
+       "1953 - Booty and the Beast"
+      ],
+      "146 - Loose Loot.mp4": [
+       [
+        1,
+        146
+       ],
+       "1953 - Loose Loot"
+      ],
+      "147 - Tricky Dicks.mp4": [
+       [
+        1,
+        147
+       ],
+       "1953 - Tricky Dicks"
+      ],
+      "148 - Spooks.mp4": [
+       [
+        1,
+        148
+       ],
+       "1953 - Spooks!"
+      ],
+      "149 - Pardon My Backfire.mp4": [
+       [
+        1,
+        149
+       ],
+       "1953 - Pardon My Backfire"
+      ],
+      "150 - Rip, Sew And Stitch.mp4": [
+       [
+        1,
+        150
+       ],
+       "1953 - Rip, Sew and Stitch"
+      ],
+      "151 - Bubble Trouble.mp4": [
+       [
+        1,
+        151
+       ],
+       "1953 - Bubble Trouble"
+      ],
+      "152 - Goof On The Roof.mp4": [
+       [
+        1,
+        152
+       ],
+       "1953 - Goof on the Roof"
+      ],
+      "153 - Income Tax Sappy.mp4": [
+       [
+        1,
+        153
+       ],
+       "1954 - Income Tax Sappy"
+      ],
+      "154 - Musty Musketeers.mp4": [
+       [
+        1,
+        154
+       ],
+       "1954 - Musty Musketeers"
+      ],
+      "155 - Pals And Gals.mp4": [
+       [
+        1,
+        155
+       ],
+       "1954 - Pals and Gals"
+      ],
+      "156 - Knutzy Knights.mp4": [
+       [
+        1,
+        156
+       ],
+       "1954 - Knutzy Knights"
+      ],
+      "157 - Shot In The Frontier.mp4": [
+       [
+        1,
+        157
+       ],
+       "1954 - Shot in the Frontier"
+      ],
+      "158 - Scotched In Scotland.mp4": [
+       [
+        1,
+        158
+       ],
+       "1954 - Scotched in Scotland"
+      ],
+      "159 - Fling In The Ring.mp4": [
+       [
+        1,
+        159
+       ],
+       "1955 - Fling in the Ring"
+      ],
+      "160 - Of Cash And Hash.mp4": [
+       [
+        1,
+        160
+       ],
+       "1955 - Of Cash and Hash"
+      ],
+      "161 - Gypped In The Penthouse.mp4": [
+       [
+        1,
+        161
+       ],
+       "1955 - Gypped in the Penthouse"
+      ],
+      "162 - Bedlam In Paradise.mp4": [
+       [
+        1,
+        162
+       ],
+       "1955 - Bedlam in Paradise"
+      ],
+      "163 - Stone Age Romeos.mp4": [
+       [
+        1,
+        163
+       ],
+       "1955 - Stone Age Romeos"
+      ],
+      "164 - Wham-Bam-Slam.mp4": [
+       [
+        1,
+        164
+       ],
+       "1955 - Wham-Bam-Slam!"
+      ],
+      "165 - Hot Ice.mp4": [
+       [
+        1,
+        165
+       ],
+       "1955 - Hot Ice"
+      ],
+      "166 - Blunder Boys.mp4": [
+       [
+        1,
+        166
+       ],
+       "1955 - Blunder Boys"
+      ],
+      "167 - Husbands Beware.mp4": [
+       [
+        1,
+        167
+       ],
+       "1956 - Husbands Beware"
+      ],
+      "168 - Creeps.mp4": [
+       [
+        1,
+        168
+       ],
+       "1956 - Creeps"
+      ],
+      "169 - Flagpole Jitters.mp4": [
+       [
+        1,
+        169
+       ],
+       "1956 - Flagpole Jitters"
+      ],
+      "170 - For Crimin' Out Loud.mp4": [
+       [
+        1,
+        170
+       ],
+       "1956 - For Crimin' Out Loud"
+      ],
+      "171 - Rumpus In The Harem.mp4": [
+       [
+        1,
+        171
+       ],
+       "1956 - Rumpus in the Harem"
+      ],
+      "172 - Hot Stuff.mp4": [
+       [
+        1,
+        172
+       ],
+       "1956 - Hot Stuff"
+      ],
+      "173 - Scheming Schemers.mp4": [
+       [
+        1,
+        173
+       ],
+       "1956 - Scheming Schemers"
+      ],
+      "174 - Commotion On The Ocean.mp4": [
+       [
+        1,
+        174
+       ],
+       "1956 - Commotion on the Ocean"
+      ],
+      "175 - Hoofs And Goofs.mp4": [
+       [
+        1,
+        175
+       ],
+       "1957 - Hoofs and Goofs"
+      ],
+      "176 - Muscle Up A Little Closer.mp4": [
+       [
+        1,
+        176
+       ],
+       "1957 - Muscle Up a Little Closer"
+      ],
+      "177 - A Merry Mix-Up.mp4": [
+       [
+        1,
+        177
+       ],
+       "1957 - A Merry Mix Up"
+      ],
+      "178 - Space Ship Sappy.mp4": [
+       [
+        1,
+        178
+       ],
+       "1957 - Space Ship Sappy"
+      ],
+      "179 - Guns A Poppin.mp4": [
+       [
+        1,
+        179
+       ],
+       "1957 - Guns a Poppin!"
+      ],
+      "180 - Horsing Around.mp4": [
+       [
+        1,
+        180
+       ],
+       "1957 - Horsing Around"
+      ],
+      "181 - Rusty Romeos (with Connie Cezon).mp4": [
+       [
+        1,
+        181
+       ],
+       "1957 - Rusty Romeos"
+      ],
+      "182 - Outer Space Jitters.mp4": [
+       [
+        1,
+        182
+       ],
+       "1957 - Outer Space Jitters"
+      ],
+      "183 - Quiz Whizz.mp4": [
+       [
+        1,
+        183
+       ],
+       "1958 - Quiz Whizz"
+      ],
+      "184 - Fifi Blows Her Top.mp4": [
+       [
+        1,
+        184
+       ],
+       "1958 - Fifi Blows Her Top"
+      ],
+      "185 - Pies And Guys.mp4": [
+       [
+        1,
+        185
+       ],
+       "1958 - Pies and Guys"
+      ],
+      "186 - Sweet And Hot.mp4": [
+       [
+        1,
+        186
+       ],
+       "1958 - Sweet and Hot"
+      ],
+      "187 - Flying Saucer Daffy.mp4": [
+       [
+        1,
+        187
+       ],
+       "1958 - Flying Saucer Daffy"
+      ],
+      "188 - Oil's Well That Ends Well.mp4": [
+       [
+        1,
+        188
+       ],
+       "1958 - Oil's Well That Ends Well"
+      ],
+      "189 - Triple Crossed.mp4": [
+       [
+        1,
+        189
+       ],
+       "1959 - Triple Crossed"
+      ],
+      "190 - Sappy Bull Fighters.mp4": [
+       [
+        1,
+        190
+       ],
+       "1959 - Sappy Bull Fighters"
+      ]
+     }
+    }
+   ]
   }
  ]
 }
