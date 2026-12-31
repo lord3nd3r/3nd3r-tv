@@ -98710,6 +98710,704 @@
      }
     }
    ]
+  },
+  {
+   "number": 39,
+   "slug": "classic-toonami",
+   "name": "CLASSIC TOONAMI",
+   "blurb": "Real Toonami broadcast recordings, from the March 17, 1997 premiere through the Moltar and TOM eras, with the original bumpers, promos, and commercials. Full Cycle, New Year's Evil, Lockdown, Trapped in Hyperspace, and Giant Robot Week, plus the Saturday night block's last years and the Adult Swim revival from 2012-2013.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 600,
+   "max_seconds": 36000,
+   "title_prefix": "",
+   "category": "Cartoons",
+   "sources": [
+    {
+     "identifier": "full-1st-ever-toonami-block-3-17-96",
+     "titles": {
+      "Full 1st Ever Toonami Block 3-17-96.ia.mp4": [
+       [
+        1997,
+        1
+       ],
+       "Toonami - March 17, 1997 (premiere block)"
+      ]
+     },
+     "file_regex": "^(?:Full\\ 1st\\ Ever\\ Toonami\\ Block\\ 3\\-17\\-96\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "toonami-april-1997-woc",
+     "titles": {
+      "Toonami April 1997.ia.mp4": [
+       [
+        1997,
+        2
+       ],
+       "Toonami - April 1997"
+      ]
+     },
+     "file_regex": "^(?:Toonami\\ April\\ 1997\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "doctorwho_202402",
+     "titles": {
+      "DOCTORWHO.mp4": [
+       [
+        1997,
+        3
+       ],
+       "Toonami - May 1997, with Power Rangers Zeo and Doctor Who"
+      ]
+     },
+     "file_regex": "^(?:DOCTORWHO\\.mp4)$"
+    },
+    {
+     "identifier": "2025-06-28-22-35-15",
+     "titles": {
+      "2025-06-28 22-35-15.ia.mp4": [
+       [
+        1998,
+        4
+       ],
+       "Toonami - December 1998"
+      ]
+     },
+     "file_regex": "^(?:2025\\-06\\-28\\ 22\\-35\\-15\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "moltar-era-toonami-april-29-1999",
+     "titles": {
+      "Moltar Era Toonami April 29 1999.ia.mp4": [
+       [
+        1999,
+        5
+       ],
+       "Toonami - April 29, 1999 (Moltar era)"
+      ]
+     },
+     "file_regex": "^(?:Moltar\\ Era\\ Toonami\\ April\\ 29\\ 1999\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "ToonamiSMReBootAndDBZJuly14th1999WOC",
+     "titles": {
+      "Toonami SM, ReBoot and DBZ July 14th 1999 WOC.mp4": [
+       [
+        1999,
+        6
+       ],
+       "Toonami - July 14, 1999 (Sailor Moon, ReBoot, DBZ)"
+      ]
+     },
+     "file_regex": "^(?:Toonami\\ SM,\\ ReBoot\\ and\\ DBZ\\ July\\ 14th\\ 1999\\ WOC\\.mp4)$"
+    },
+    {
+     "identifier": "toonami1999",
+     "titles": {
+      "Toonami 1999.ia.mp4": [
+       [
+        1999,
+        7
+       ],
+       "Toonami - September 1999"
+      ]
+     },
+     "file_regex": "^(?:Toonami\\ 1999\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "ocwoc-033-toonami-full-block-sailor-moon-re-boot-dbz-jonny-quest-cn-1999",
+     "titles": {
+      "OCWOC 033 - Toonami Full Block - Sailor Moon, ReBoot, DBZ, Jonny Quest (CN, 1999).ia.mp4": [
+       [
+        1999,
+        8
+       ],
+       "Toonami - 1999 full block (Sailor Moon, ReBoot, DBZ, Jonny Quest)"
+      ]
+     },
+     "file_regex": "^(?:OCWOC\\ 033\\ \\-\\ Toonami\\ Full\\ Block\\ \\-\\ Sailor\\ Moon,\\ ReBoot,\\ DBZ,\\ Jonny\\ Quest\\ \\(CN,\\ 1999\\)\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "2000-winter-toonami-tape-a-1.-converted",
+     "titles": {
+      "2000 Winter - Toonami Tape A1.Converted.ia.mp4": [
+       [
+        2000,
+        9
+       ],
+       "Toonami - Winter 2000 - Part 1"
+      ],
+      "2000 Winter - Toonami Tape A2.Converted.ia.mp4": [
+       [
+        2000,
+        10
+       ],
+       "Toonami - Winter 2000 - Part 2"
+      ]
+     },
+     "file_regex": "^(?:2000\\ Winter\\ \\-\\ Toonami\\ Tape\\ A1\\.Converted\\.ia\\.mp4|2000\\ Winter\\ \\-\\ Toonami\\ Tape\\ A2\\.Converted\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "toonami-vhs",
+     "titles": {
+      "Toonami VHS.mp4": [
+       [
+        2000,
+        11
+       ],
+       "Toonami - 2000 VHS recording"
+      ]
+     },
+     "file_regex": "^(?:Toonami\\ VHS\\.mp4)$"
+    },
+    {
+     "identifier": "toonami-2000-woc",
+     "titles": {
+      "Toonami (2000) WOC.mp4": [
+       [
+        2000,
+        12
+       ],
+       "Toonami - 2000"
+      ]
+     },
+     "file_regex": "^(?:Toonami\\ \\(2000\\)\\ WOC\\.mp4)$"
+    },
+    {
+     "identifier": "cn-toonami-block-2000",
+     "titles": {
+      "CN-Toonami Block 2000.ia.mp4": [
+       [
+        2000,
+        13
+       ],
+       "Toonami - 2000 block"
+      ]
+     },
+     "file_regex": "^(?:CN\\-Toonami\\ Block\\ 2000\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "2025-11-25-21-27-28-1",
+     "titles": {
+      "2025-11-25 21-27-28(1).ia.mp4": [
+       [
+        2000,
+        14
+       ],
+       "Toonami Full Cycle marathon - April 8, 2000"
+      ]
+     },
+     "file_regex": "^(?:2025\\-11\\-25\\ 21\\-27\\-28\\(1\\)\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "ocwoc-081-toonami-full-cycle-marathon-cn-2000_202505",
+     "titles": {
+      "OCWOC 081 - Toonami Full Cycle Marathon (CN, 2000).ia.mp4": [
+       [
+        2000,
+        15
+       ],
+       "Toonami Full Cycle marathon - 2000"
+      ]
+     },
+     "file_regex": "^(?:OCWOC\\ 081\\ \\-\\ Toonami\\ Full\\ Cycle\\ Marathon\\ \\(CN,\\ 2000\\)\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "2000-fall-toonami-tape-c.-converted",
+     "titles": {
+      "2000 Fall - Toonami Tape C.Converted.ia.mp4": [
+       [
+        2000,
+        16
+       ],
+       "Toonami - Fall 2000 (DBZ Cell saga)"
+      ]
+     },
+     "file_regex": "^(?:2000\\ Fall\\ \\-\\ Toonami\\ Tape\\ C\\.Converted\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "2001-summer-toonami-midnight-run.-converted",
+     "titles": {
+      "2000 Winter - Toonami Midnight Run.Converted.ia.mp4": [
+       [
+        2000,
+        17
+       ],
+       "Toonami Midnight Run - Winter 2000"
+      ]
+     },
+     "file_regex": "^(?:2000\\ Winter\\ \\-\\ Toonami\\ Midnight\\ Run\\.Converted\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "toonami-new-years-evil-january-1st-2001-woc-part-1",
+     "titles": {
+      "Toonami New Year's Evil January 1st 2001 WOC (Part 1).ia.mp4": [
+       [
+        2001,
+        18
+       ],
+       "Toonami New Year's Evil - January 1, 2001 - Part 1"
+      ],
+      "Toonami New Year's Evil January 1st 2001 WOC (Part 2).ia.mp4": [
+       [
+        2001,
+        19
+       ],
+       "Toonami New Year's Evil - January 1, 2001 - Part 2"
+      ]
+     },
+     "file_regex": "^(?:Toonami\\ New\\ Year's\\ Evil\\ January\\ 1st\\ 2001\\ WOC\\ \\(Part\\ 1\\)\\.ia\\.mp4|Toonami\\ New\\ Year's\\ Evil\\ January\\ 1st\\ 2001\\ WOC\\ \\(Part\\ 2\\)\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "toonami-villaintines-day-february-14th-2001-woc-incomplete",
+     "titles": {
+      "Toonami Villaintine's Day February 14th 2001 WOC (Incomplete).ia.mp4": [
+       [
+        2001,
+        20
+       ],
+       "Toonami Villaintine's Day - February 14, 2001"
+      ]
+     },
+     "file_regex": "^(?:Toonami\\ Villaintine's\\ Day\\ February\\ 14th\\ 2001\\ WOC\\ \\(Incomplete\\)\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "toonami-tape-february-27-2001",
+     "titles": {
+      "2026-05-07 20-57-03(1).ia.mp4": [
+       [
+        2001,
+        21
+       ],
+       "Toonami - February 27, 2001"
+      ]
+     },
+     "file_regex": "^(?:2026\\-05\\-07\\ 20\\-57\\-03\\(1\\)\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "toonami-full.movie",
+     "titles": {
+      "ToonamiFull.movie.ia.mp4": [
+       [
+        2001,
+        22
+       ],
+       "Toonami Lockdown - 2001 (Dragon Ball and DBZ)"
+      ]
+     },
+     "file_regex": "^(?:ToonamiFull\\.movie\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "dbz-toonami-full-tape-2",
+     "titles": {
+      "DBZ Toonami FULL TAPE 2.ia.mp4": [
+       [
+        2001,
+        23
+       ],
+       "Toonami - 2001 (Dragon Ball Z)"
+      ]
+     },
+     "file_regex": "^(?:DBZ\\ Toonami\\ FULL\\ TAPE\\ 2\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "toonami-vhs-recording-circa-2001-reupload",
+     "titles": {
+      "Toonami VHS Recording {circa 2001} (REUPLOAD).mp4": [
+       [
+        2001,
+        24
+       ],
+       "Toonami - 2001 VHS recording"
+      ]
+     },
+     "file_regex": "^(?:Toonami\\ VHS\\ Recording\\ \\{circa\\ 2001\\}\\ \\(REUPLOAD\\)\\.mp4)$"
+    },
+    {
+     "identifier": "tr3midnightrunspecial",
+     "titles": {
+      "TR#3-Midnight Run Special.mp4": [
+       [
+        2001,
+        25
+       ],
+       "Toonami Midnight Run Special Edition - November 16, 2001"
+      ]
+     },
+     "file_regex": "^(?:TR\\#3\\-Midnight\\ Run\\ Special\\.mp4)$"
+    },
+    {
+     "identifier": "toonami-vhs-tom-2",
+     "titles": {
+      "Toonami VHS (Tom 2.mp4": [
+       [
+        2001,
+        26
+       ],
+       "Toonami - Tom 2 era (Tenchi, The Big O, DBZ)"
+      ]
+     },
+     "file_regex": "^(?:Toonami\\ VHS\\ \\(Tom\\ 2\\.mp4)$"
+    },
+    {
+     "identifier": "toonamitrappedinhyperspacewoc",
+     "titles": {
+      "Toonami September 18th - 19th 2002 WOC.mp4": [
+       [
+        2002,
+        27
+       ],
+       "Toonami Trapped in Hyperspace - September 18-19, 2002"
+      ]
+     },
+     "file_regex": "^(?:Toonami\\ September\\ 18th\\ \\-\\ 19th\\ 2002\\ WOC\\.mp4)$"
+    },
+    {
+     "identifier": "ToonamiTrappedInHyperspaceDays3and4",
+     "dvd_parts": true,
+     "titles": {
+      "VTS_01_1.mp4": [
+       [
+        2002,
+        28
+       ],
+       "Toonami Trapped in Hyperspace - Days 3 and 4 - Part 1"
+      ],
+      "VTS_01_2.mp4": [
+       [
+        2002,
+        29
+       ],
+       "Toonami Trapped in Hyperspace - Days 3 and 4 - Part 2"
+      ]
+     },
+     "file_regex": "^(?:VTS_01_1\\.mp4|VTS_01_2\\.mp4)$"
+    },
+    {
+     "identifier": "2025-12-28-18-01-34-1",
+     "titles": {
+      "2025-12-28 18-01-34(1).ia.mp4": [
+       [
+        2002,
+        30
+       ],
+       "Toonami - Summer 2002"
+      ]
+     },
+     "file_regex": "^(?:2025\\-12\\-28\\ 18\\-01\\-34\\(1\\)\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "toonami-and-cartoon-network-september-23-and-24-2002",
+     "titles": {
+      "Toonami and Cartoon Network (September 23 and 24, 2002).ia.mp4": [
+       [
+        2002,
+        31
+       ],
+       "Toonami - September 23-24, 2002"
+      ]
+     },
+     "file_regex": "^(?:Toonami\\ and\\ Cartoon\\ Network\\ \\(September\\ 23\\ and\\ 24,\\ 2002\\)\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "2025-08-29-15-35-59-2",
+     "titles": {
+      "2025-08-29 15-35-59(2).ia.mp4": [
+       [
+        2002,
+        32
+       ],
+       "Toonami - 2002/2003"
+      ]
+     },
+     "file_regex": "^(?:2025\\-08\\-29\\ 15\\-35\\-59\\(2\\)\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "tooonami-giant-robot-week-complete-event-2003-with-commercials",
+     "titles": {
+      "Giant Robot Week/Day 1.mp4": [
+       [
+        2003,
+        33
+       ],
+       "Toonami Giant Robot Week - February 2003, Day 1"
+      ],
+      "Giant Robot Week/Day 2.mp4": [
+       [
+        2003,
+        34
+       ],
+       "Toonami Giant Robot Week - February 2003, Day 2"
+      ],
+      "Giant Robot Week/Day 3.mp4": [
+       [
+        2003,
+        35
+       ],
+       "Toonami Giant Robot Week - February 2003, Day 3"
+      ],
+      "Giant Robot Week/Day 4.mp4": [
+       [
+        2003,
+        36
+       ],
+       "Toonami Giant Robot Week - February 2003, Day 4"
+      ],
+      "Giant Robot Week/Day 5.mp4": [
+       [
+        2003,
+        37
+       ],
+       "Toonami Giant Robot Week - February 2003, Day 5"
+      ]
+     },
+     "file_regex": "^(?:Giant\\ Robot\\ Week/Day\\ 1\\.mp4|Giant\\ Robot\\ Week/Day\\ 2\\.mp4|Giant\\ Robot\\ Week/Day\\ 3\\.mp4|Giant\\ Robot\\ Week/Day\\ 4\\.mp4|Giant\\ Robot\\ Week/Day\\ 5\\.mp4)$"
+    },
+    {
+     "identifier": "toonami-adult-swim-tape-july-august-2003",
+     "titles": {
+      "2026-04-24 16-54-08(1).ia.mp4": [
+       [
+        2003,
+        38
+       ],
+       "Toonami and Adult Swim - July 29-August 1, 2003"
+      ]
+     },
+     "file_regex": "^(?:2026\\-04\\-24\\ 16\\-54\\-08\\(1\\)\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "ocwoc-030-toonami-justice-league-dbz-cyborg-009-yu-yu-hakusho-cn-2003",
+     "titles": {
+      "OCWOC 030 - Toonami - Justice League, DBZ, Cyborg 009, Yu Yu Hakusho (CN, 2003).ia.mp4": [
+       [
+        2003,
+        39
+       ],
+       "Saturday morning Toonami - August 2003 (Justice League, DBZ, Cyborg 009, Yu Yu Hakusho)"
+      ]
+     },
+     "file_regex": "^(?:OCWOC\\ 030\\ \\-\\ Toonami\\ \\-\\ Justice\\ League,\\ DBZ,\\ Cyborg\\ 009,\\ Yu\\ Yu\\ Hakusho\\ \\(CN,\\ 2003\\)\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "Toonami-April-2004-vhs",
+     "titles": {
+      "Toonami April 24th, 2004 Part 1 (Samsung Version, better audio).mp4": [
+       [
+        2004,
+        40
+       ],
+       "Toonami - April 24, 2004 - Part 1"
+      ],
+      "Toonami April 24th, 2004 Part 2 (Samsung Version, better audio).mp4": [
+       [
+        2004,
+        41
+       ],
+       "Toonami - April 24, 2004 - Part 2"
+      ]
+     },
+     "file_regex": "^(?:Toonami\\ April\\ 24th,\\ 2004\\ Part\\ 1\\ \\(Samsung\\ Version,\\ better\\ audio\\)\\.mp4|Toonami\\ April\\ 24th,\\ 2004\\ Part\\ 2\\ \\(Samsung\\ Version,\\ better\\ audio\\)\\.mp4)$"
+    },
+    {
+     "identifier": "toonami-adult-swim-tape-may-and-june-2004",
+     "titles": {
+      "2026-05-25 13-47-12(1).ia.mp4": [
+       [
+        2004,
+        42
+       ],
+       "Toonami and Adult Swim - May-June 2004"
+      ]
+     },
+     "file_regex": "^(?:2026\\-05\\-25\\ 13\\-47\\-12\\(1\\)\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "toonami-adult-swim-july-1-2006",
+     "titles": {
+      "2026-03-30 12-56-31(1).ia.mp4": [
+       [
+        2006,
+        43
+       ],
+       "Toonami and Adult Swim - July 1, 2006"
+      ]
+     },
+     "file_regex": "^(?:2026\\-03\\-30\\ 12\\-56\\-31\\(1\\)\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "toonami-naruto-and-adult-swim-tape-2007-2008",
+     "titles": {
+      "2026-05-26 09-16-13(1).ia.mp4": [
+       [
+        2007,
+        44
+       ],
+       "Toonami and Adult Swim - November 2007-January 2008 (Naruto)"
+      ]
+     },
+     "file_regex": "^(?:2026\\-05\\-26\\ 09\\-16\\-13\\(1\\)\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "toonami-adult-swim-2007.12.01-02",
+     "titles": {
+      "Toonami + Adult Swim - 2007.12.01-02.mp4": [
+       [
+        2007,
+        45
+       ],
+       "Toonami and Adult Swim - December 1, 2007"
+      ]
+     },
+     "file_regex": "^(?:Toonami\\ \\+\\ Adult\\ Swim\\ \\-\\ 2007\\.12\\.01\\-02\\.mp4)$"
+    },
+    {
+     "identifier": "toonami-adult-swim-2008.01.05-06",
+     "titles": {
+      "Toonami + Adult Swim - 2008.01.05-06.mp4": [
+       [
+        2008,
+        46
+       ],
+       "Toonami and Adult Swim - January 5, 2008"
+      ]
+     },
+     "file_regex": "^(?:Toonami\\ \\+\\ Adult\\ Swim\\ \\-\\ 2008\\.01\\.05\\-06\\.mp4)$"
+    },
+    {
+     "identifier": "2025-07-10-10-19-57-1",
+     "titles": {
+      "2025-07-10 10-19-57(1).ia.mp4": [
+       [
+        2008,
+        47
+       ],
+       "Cartoon Network and Toonami - May/August 2008"
+      ]
+     },
+     "file_regex": "^(?:2025\\-07\\-10\\ 10\\-19\\-57\\(1\\)\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "toonami-2012-broadcasts",
+     "titles": {
+      "2012-05-26-toonami.mp4": [
+       [
+        2012,
+        48
+       ],
+       "Adult Swim Toonami - May 26, 2012 (return of Toonami)"
+      ],
+      "2012-06-02-toonami.mp4": [
+       [
+        2012,
+        49
+       ],
+       "Adult Swim Toonami - June 2, 2012"
+      ],
+      "2012-06-09-toonami.mp4": [
+       [
+        2012,
+        50
+       ],
+       "Adult Swim Toonami - June 9, 2012"
+      ],
+      "2012-06-16-toonami.mp4": [
+       [
+        2012,
+        51
+       ],
+       "Adult Swim Toonami - June 16, 2012"
+      ],
+      "2012-12-22-toonami-part-1.mp4": [
+       [
+        2012,
+        52
+       ],
+       "Adult Swim Toonami - December 22, 2012 - Part 1"
+      ],
+      "2012-12-22-toonami-part-2.mp4": [
+       [
+        2012,
+        53
+       ],
+       "Adult Swim Toonami - December 22, 2012 - Part 2"
+      ],
+      "2012-12-22-toonami-part-3.mp4": [
+       [
+        2012,
+        54
+       ],
+       "Adult Swim Toonami - December 22, 2012 - Part 3"
+      ],
+      "2012-12-22-toonami-part-4.mp4": [
+       [
+        2012,
+        55
+       ],
+       "Adult Swim Toonami - December 22, 2012 - Part 4"
+      ],
+      "2012-12-22-toonami-part-5.mp4": [
+       [
+        2012,
+        56
+       ],
+       "Adult Swim Toonami - December 22, 2012 - Part 5"
+      ],
+      "2012-12-22-toonami-part-6.mp4": [
+       [
+        2012,
+        57
+       ],
+       "Adult Swim Toonami - December 22, 2012 - Part 6"
+      ],
+      "2013-06-01-toonami-part-1.mp4": [
+       [
+        2013,
+        58
+       ],
+       "Adult Swim Toonami - June 1, 2013 - Part 1"
+      ],
+      "2013-06-01-toonami-part-2.mp4": [
+       [
+        2013,
+        59
+       ],
+       "Adult Swim Toonami - June 1, 2013 - Part 2"
+      ],
+      "2013-06-01-toonami-part-3.mp4": [
+       [
+        2013,
+        60
+       ],
+       "Adult Swim Toonami - June 1, 2013 - Part 3"
+      ],
+      "2013-06-01-toonami-part-4.mp4": [
+       [
+        2013,
+        61
+       ],
+       "Adult Swim Toonami - June 1, 2013 - Part 4"
+      ],
+      "2013-06-01-toonami-part-5.mp4": [
+       [
+        2013,
+        62
+       ],
+       "Adult Swim Toonami - June 1, 2013 - Part 5"
+      ],
+      "2013-06-01-toonami-part-6.mp4": [
+       [
+        2013,
+        63
+       ],
+       "Adult Swim Toonami - June 1, 2013 - Part 6"
+      ]
+     },
+     "file_regex": "^(?:2012\\-05\\-26\\-toonami\\.mp4|2012\\-06\\-02\\-toonami\\.mp4|2012\\-06\\-09\\-toonami\\.mp4|2012\\-06\\-16\\-toonami\\.mp4|2012\\-12\\-22\\-toonami\\-part\\-1\\.mp4|2012\\-12\\-22\\-toonami\\-part\\-2\\.mp4|2012\\-12\\-22\\-toonami\\-part\\-3\\.mp4|2012\\-12\\-22\\-toonami\\-part\\-4\\.mp4|2012\\-12\\-22\\-toonami\\-part\\-5\\.mp4|2012\\-12\\-22\\-toonami\\-part\\-6\\.mp4|2013\\-06\\-01\\-toonami\\-part\\-1\\.mp4|2013\\-06\\-01\\-toonami\\-part\\-2\\.mp4|2013\\-06\\-01\\-toonami\\-part\\-3\\.mp4|2013\\-06\\-01\\-toonami\\-part\\-4\\.mp4|2013\\-06\\-01\\-toonami\\-part\\-5\\.mp4|2013\\-06\\-01\\-toonami\\-part\\-6\\.mp4)$"
+    }
+   ]
   }
  ]
 }

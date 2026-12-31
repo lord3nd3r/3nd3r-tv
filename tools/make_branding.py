@@ -164,8 +164,10 @@ GLYPHS = {
   'all-that': '<path d="M13 13h38l6 9-3 8 4 8-6 7 1 7H13l-5-7 4-8-5-7 6-8z" fill="#17122e" stroke="#ffe066" stroke-width="2"/><text x="32" y="30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="17" fill="#ffe066">ALL</text><text x="32" y="45" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="13" fill="#ffe066">THAT</text>',
   'legends-of-the-hidden-temple': '<path d="M10 27L32 12l22 15z" fill="#e6b85c"/><rect x="12" y="28" width="40" height="5" fill="#c9973d"/><g fill="#e6b85c"><rect x="15" y="34" width="6" height="14"/><rect x="29" y="34" width="6" height="14"/><rect x="43" y="34" width="6" height="14"/><rect x="10" y="49" width="44" height="5"/></g><circle cx="32" cy="22" r="3" fill="#17122e"/>',
   'pee-wees-playhouse': '<path d="M13 27 L32 13 L51 27 V45 H13 Z" fill="#ffcf33" stroke="#fff6d8" stroke-width="1.8" stroke-linejoin="round"/><path d="M18 29 L32 18 L46 29" fill="none" stroke="#ff5fa2" stroke-width="2.5"/><circle cx="32" cy="36" r="4" fill="#d92332"/><path d="M29 36 L18 29 V43 Z M35 36 L46 29 V43 Z" fill="#ff303e" stroke="#6e1028" stroke-width="1.2" stroke-linejoin="round"/><text x="32" y="56.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="7" letter-spacing=".3" fill="#ffdd44">PEE-WEE</text>',
+  'classic-toonami': '<circle cx="32" cy="27" r="17" fill="#17122e" stroke="#4f8cff" stroke-width="3"/><path d="M17 25l15-9 15 9-4 12H21z" fill="#3fe0c5"/><path d="M22 27h7v5h-7zM35 27h7v5h-7z" fill="#0e0a22"/><path d="M32 10v-4" stroke="#ffe066" stroke-width="2"/><circle cx="32" cy="5" r="2" fill="#ffe066"/><text x="32" y="56" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="8" letter-spacing=".3" fill="#4f8cff">TOONAMI</text>',
 }
 ACCENTS = {
+  'classic-toonami': '#4f8cff',
   'mtv-originals': '#b4ff39',
   'classic-bet': '#ffb23f',
   'classic-vh1': '#3fe0c5',
