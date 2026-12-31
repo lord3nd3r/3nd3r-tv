@@ -69245,15 +69245,67 @@
      }
     },
     {
-     "identifier": "1982.09.09_MTV_6_Hours_with_JJ_Jackson_September_9th_1982",
-     "file_regex": "\\.mp4$",
+     "identifier": "1982.09.09_MTV_6_Hours_with_JJ_Jackson_Part_2_September_9th_1982",
+     "file_regex": "^1982\\.09\\.09_MTV_6_Hours_with_JJ_Jackson_Part_2_September_9th_1982\\.mp4$",
      "titles": {
-      "1982.09.09_MTV_6_Hours_with_JJ_Jackson_September_9th_1982.mp4": [
+      "1982.09.09_MTV_6_Hours_with_JJ_Jackson_Part_2_September_9th_1982.mp4": [
        [
         1982,
-        7
+        7.01
        ],
-       "MTV - September 9, 1982 with JJ Jackson"
+       "MTV - September 9, 1982 with JJ Jackson - Part 2"
+      ]
+     }
+    },
+    {
+     "identifier": "1982.09.09_MTV_6_Hours_with_JJ_Jackson_Part_3_September_9th_1982",
+     "file_regex": "^1982\\.09\\.09_MTV_6_Hours_with_JJ_Jackson_Part_3_September_9th_1982\\.mp4$",
+     "titles": {
+      "1982.09.09_MTV_6_Hours_with_JJ_Jackson_Part_3_September_9th_1982.mp4": [
+       [
+        1982,
+        7.02
+       ],
+       "MTV - September 9, 1982 with JJ Jackson - Part 3"
+      ]
+     }
+    },
+    {
+     "identifier": "1982.07.04_MTV_1_Hour_with_VJ_Alan_Hunter_July_4th_1982",
+     "file_regex": "^1982\\.07\\.04_MTV_1_Hour_with_VJ_Alan_Hunter_July_4th_1982\\.mp4$",
+     "titles": {
+      "1982.07.04_MTV_1_Hour_with_VJ_Alan_Hunter_July_4th_1982.mp4": [
+       [
+        1982,
+        7.03
+       ],
+       "MTV - July 4, 1982 with Alan Hunter"
+      ]
+     }
+    },
+    {
+     "identifier": "mtv-1982-12-21-martha-quinn",
+     "file_regex": "^MTV\\ 1982\\-12\\-21\\ Martha\\ Quinn\\.mp4$",
+     "titles": {
+      "MTV 1982-12-21 Martha Quinn.mp4": [
+       [
+        1982,
+        7.04
+       ],
+       "MTV - December 21, 1982 with Martha Quinn"
+      ]
+     }
+    },
+    {
+     "identifier": "MTVVidcheckJune161982",
+     "file_regex": "^MTV\\ vidcheck\\ \\(June\\ 16,\\ 1982\\)\\.mp4$",
+     "titles": {
+      "MTV vidcheck (June 16, 1982).mp4": [
+       [
+        1982,
+        7.05
+       ],
+       "MTV Vidcheck - June 16, 1982"
       ]
      }
     },
@@ -69349,15 +69401,28 @@
      }
     },
     {
-     "identifier": "MTV-early-1984-2-hours-random-programming",
-     "file_regex": "\\.mp4$",
+     "identifier": "1983.00.00_MTV_3_Hours_with_VJ_Mark_Goodman_Part_1_of_2_1983",
+     "file_regex": "^1983\\.00\\.00_MTV_3_Hours_with_VJ_Mark_Goodman_Part_1_of_2_1983\\.mp4$",
      "titles": {
-      "ia601706.us.archive.org - MTV tape 3 hrs 1-2.m2ts.mp4.mp4": [
+      "1983.00.00_MTV_3_Hours_with_VJ_Mark_Goodman_Part_1_of_2_1983.mp4": [
        [
         1984,
-        15
+        15.01
        ],
-       "MTV - April-May 1984"
+       "MTV - November 11, 1983 with Mark Goodman - Part 1"
+      ]
+     }
+    },
+    {
+     "identifier": "1983.00.00_MTV_3_Hours_with_VJ_Mark_Goodman_Part_2_of_2_1983",
+     "file_regex": "^1983\\.00\\.00_MTV_3_Hours_with_VJ_Mark_Goodman_Part_2_of_2_1983\\.mp4$",
+     "titles": {
+      "1983.00.00_MTV_3_Hours_with_VJ_Mark_Goodman_Part_2_of_2_1983.mp4": [
+       [
+        1984,
+        15.02
+       ],
+       "MTV - 1983 with Mark Goodman - Part 2"
       ]
      }
     },
@@ -69487,28 +69552,106 @@
      }
     },
     {
-     "identifier": "mtv-80s-just-say-julie-1986-6hrs",
-     "file_regex": "\\.mp4$",
+     "identifier": "1988.08.20-mtv-the-freddy-krueger-video-hour-with-vjs-kevin-seal-downtown-julie-",
+     "file_regex": "^1988\\.08\\.20\\ \\-\\ MTV\\ The\\ Freddy\\ Krueger\\ Video\\ Hour\\ with\\ VJs\\ Kevin\\ Seal,\\ Downtown\\ Julie\\ Brown\\ and\\ Guest\\ Vinnie\\ Vincent\\ \\-\\ Aug\\ 20th\\ 1988\\.mp4$",
      "titles": {
-      "MTV 80s Just Say Julie 1986 6hrs.mp4": [
+      "1988.08.20 - MTV The Freddy Krueger Video Hour with VJs Kevin Seal, Downtown Julie Brown and Guest Vinnie Vincent - Aug 20th 1988.mp4": [
        [
         1986,
-        25
+        25.01
        ],
-       "MTV - 1986 with Downtown Julie Brown"
+       "MTV Freddy Krueger Video Hour - August 20, 1988 with Downtown Julie Brown"
       ]
      }
     },
     {
-     "identifier": "1987.00.00-mtv-with-vj-adam-curry-saturday-night-concert-with-dire-straits-headb_202406",
-     "file_regex": "\\.mp4$",
+     "identifier": "1HOUROfMTVMusicTelevisionFromJune22nd1985WithVJAlanHunter0BBrOL6PdPa0g4Y2k0d3dZNjA",
+     "file_regex": "^1\\ HOUR\\ of\\ MTV\\ Music\\ Television\\ from\\ June\\ 22nd,\\ 1985\\ with\\ VJ\\ Alan\\ Hunter\\-0B\\-br\\-O_L6PdPa0g4Y2k0d3dZNjA\\.mp4$",
      "titles": {
-      "1987.00.00 - MTV with VJ Adam Curry Saturday Night Concert with Dire Straits, Headbangers Ball Mötley Crüise to Nowhere, Miscellaneous Videos with VJ Kevin Seal.mp4": [
+      "1 HOUR of MTV Music Television from June 22nd, 1985 with VJ Alan Hunter-0B-br-O_L6PdPa0g4Y2k0d3dZNjA.mp4": [
+       [
+        1986,
+        25.02
+       ],
+       "MTV - June 22, 1985 with Alan Hunter"
+      ]
+     }
+    },
+    {
+     "identifier": "1985.07.13_LIVE_AID_30_Part_01_7am_9am_Est",
+     "file_regex": "^1985\\.07\\.13_LIVE_AID_30_Part_01_7am_9am_Est\\.mp4$",
+     "titles": {
+      "1985.07.13_LIVE_AID_30_Part_01_7am_9am_Est.mp4": [
+       [
+        1986,
+        25.03
+       ],
+       "MTV Live Aid - July 13, 1985 - Part 1"
+      ]
+     }
+    },
+    {
+     "identifier": "1983.12.27_MTV_Guest_VJ_Hour_with_Billy_Idol_December_27th_1983",
+     "file_regex": "^1983\\.12\\.27_MTV_Guest_VJ_Hour_with_Billy_Idol_December_27th_1983\\.mp4$",
+     "titles": {
+      "1983.12.27_MTV_Guest_VJ_Hour_with_Billy_Idol_December_27th_1983.mp4": [
+       [
+        1986,
+        25.04
+       ],
+       "MTV - December 27, 1983 with Guest VJ Billy Idol"
+      ]
+     }
+    },
+    {
+     "identifier": "1987.04.00_MTV_Guest_VJ_Hour_with_Dweezil_Moon_Zappa_April_1987",
+     "file_regex": "^1987\\.04\\.00_MTV_Guest_VJ_Hour_with_Dweezil_Moon_Zappa_April_1987\\.mp4$",
+     "titles": {
+      "1987.04.00_MTV_Guest_VJ_Hour_with_Dweezil_Moon_Zappa_April_1987.mp4": [
        [
         1987,
-        28
+        28.01
        ],
-       "MTV - 1987 with Adam Curry"
+       "MTV - April 1987 with Guest VJs Dweezil and Moon Unit Zappa"
+      ]
+     }
+    },
+    {
+     "identifier": "1987-09-05-headbangers-ball",
+     "file_regex": "^1987\\-09\\-05\\ Headbangers\\ Ball/1987\\-09\\-05\\ Headbangers\\ Ball\\ Hour\\ 1\\.mp4$",
+     "titles": {
+      "1987-09-05 Headbangers Ball/1987-09-05 Headbangers Ball Hour 1.mp4": [
+       [
+        1987,
+        28.02
+       ],
+       "MTV Headbangers Ball - September 5, 1987 with King Diamond"
+      ]
+     }
+    },
+    {
+     "identifier": "1987.10.24-mtv-headbangers-ball-hosted-by-smash-with-guns-n-roses-october-24th-1987",
+     "file_regex": "^1987\\.10\\.24\\ \\-\\ MTV\\ Headbangers\\ Ball\\ \\-\\ Hosted\\ by\\ Smash\\ With\\ Guns\\ N'\\ Roses\\ \\-\\ Part\\ 1\\ of\\ 2\\ \\-\\ October\\ 24th,\\ 1987\\.mp4$",
+     "titles": {
+      "1987.10.24 - MTV Headbangers Ball - Hosted by Smash With Guns N' Roses - Part 1 of 2 - October 24th, 1987.mp4": [
+       [
+        1987,
+        28.03
+       ],
+       "MTV Headbangers Ball - October 24, 1987 with Guns N' Roses"
+      ]
+     }
+    },
+    {
+     "identifier": "1987-09-12-headbangers-ball-hour-2",
+     "file_regex": "^1987\\-09\\-12\\ Headbangers\\ Ball/1987\\-09\\-12\\ Headbangers\\ Ball\\ Hour\\ 1\\.mp4$",
+     "titles": {
+      "1987-09-12 Headbangers Ball/1987-09-12 Headbangers Ball Hour 1.mp4": [
+       [
+        1987,
+        28.04
+       ],
+       "MTV Headbangers Ball - September 12, 1987"
       ]
      }
     },
@@ -69703,15 +69846,54 @@
      }
     },
     {
-     "identifier": "1993.07.00-mtv-3.25-hours-mtv-dreamtime-the-grind-from-the-beach-with-host-vj-er",
-     "file_regex": "\\.mp4$",
+     "identifier": "1992.08.22-mtv-headbangers-ball-hosted-by-riki-rachtman-with-gwar-ministry-august-22nd-1992",
+     "file_regex": "^1992\\.08\\.22\\ \\-\\ MTV\\ Headbangers\\ Ball\\ \\-\\ Hosted\\ by\\ Riki\\ Rachtman\\ With\\ GWAR\\ \\&\\ Ministry\\ \\-\\ Part\\ 1\\ of\\ 3\\ \\-\\ August\\ 22nd,\\ 1992\\.mp4$",
      "titles": {
-      "1993.07.00 - MTV 3.25 Hours MTV Dreamtime, The Grind from the Beach with host VJ Eric Nies in Point Dume Zuma Beach, CA, Rude Awakening with VJ Ed Marques - July 1993.mp4": [
+      "1992.08.22 - MTV Headbangers Ball - Hosted by Riki Rachtman With GWAR & Ministry - Part 1 of 3 - August 22nd, 1992.mp4": [
        [
         1993,
-        45
+        45.01
        ],
-       "MTV Dreamtime and The Grind - July 1993"
+       "MTV Headbangers Ball - August 22, 1992 - Part 1 of 3"
+      ]
+     }
+    },
+    {
+     "identifier": "1992.08.22-mtv-headbangers-ball-hosted-by-riki-rachtman-with-gwar-ministry-august-22nd-1992",
+     "file_regex": "^1992\\.08\\.22\\ \\-\\ MTV\\ Headbangers\\ Ball\\ \\-\\ Hosted\\ by\\ Riki\\ Rachtman\\ With\\ GWAR\\ \\&\\ Ministry\\ \\-\\ Part\\ 2\\ of\\ 3\\ \\-\\ August\\ 22nd,\\ 1992\\.mp4$",
+     "titles": {
+      "1992.08.22 - MTV Headbangers Ball - Hosted by Riki Rachtman With GWAR & Ministry - Part 2 of 3 - August 22nd, 1992.mp4": [
+       [
+        1993,
+        45.02
+       ],
+       "MTV Headbangers Ball - August 22, 1992 - Part 2 of 3"
+      ]
+     }
+    },
+    {
+     "identifier": "120-minutes-cmj-mtv-1991-11-24",
+     "file_regex": "^120_Minutes_CMJ_MTV_1991\\-11\\-24\\.mp4$",
+     "titles": {
+      "120_Minutes_CMJ_MTV_1991-11-24.mp4": [
+       [
+        1993,
+        45.03
+       ],
+       "MTV 120 Minutes - November 24, 1991"
+      ]
+     }
+    },
+    {
+     "identifier": "1993.09.05-mtv-120-minutes-hosted-by-they-might-be-giants-september-5th-1993",
+     "file_regex": "^1993\\.09\\.05\\ \\-\\ MTV\\ 120\\ Minutes\\ Hosted\\ by\\ They\\ Might\\ be\\ Giants\\ \\-\\ September\\ 5th,\\ 1993\\.mp4$",
+     "titles": {
+      "1993.09.05 - MTV 120 Minutes Hosted by They Might be Giants - September 5th, 1993.mp4": [
+       [
+        1993,
+        45.04
+       ],
+       "MTV 120 Minutes - September 5, 1993 with They Might Be Giants"
       ]
      }
     }
@@ -69741,6 +69923,45 @@
         1
        ],
        "VH1 - Spring 1987"
+      ]
+     }
+    },
+    {
+     "identifier": "vh-1-video-hits-one-feb.-1987",
+     "file_regex": "^VH1\\ \\(Video\\ Hits\\ One\\)\\ Feb\\.1987\\.mp4$",
+     "titles": {
+      "VH1 (Video Hits One) Feb.1987.mp4": [
+       [
+        1987,
+        1.01
+       ],
+       "VH1 - February 1987"
+      ]
+     }
+    },
+    {
+     "identifier": "vh-1-new-visions-jazz-december-24-1989-special-christmas-episode",
+     "file_regex": "^VH1\\ New\\ Visions\\ Jazz\\-\\ December\\ 24,\\ 1989\\ \\(Special\\ Christmas\\ episode\\)\\.mp4$",
+     "titles": {
+      "VH1 New Visions Jazz- December 24, 1989 (Special Christmas episode).mp4": [
+       [
+        1987,
+        1.02
+       ],
+       "VH1 New Visions Jazz - December 24, 1989"
+      ]
+     }
+    },
+    {
+     "identifier": "vh1s-new-visions-miles-davis-1987.12.20",
+     "file_regex": "^VH1's\\ New\\ Visions\\ \\-\\ Miles\\ Davis\\ \\-\\ 1987\\.12\\.20\\.mp4$",
+     "titles": {
+      "VH1's New Visions - Miles Davis - 1987.12.20.mp4": [
+       [
+        1987,
+        1.03
+       ],
+       "VH1 New Visions - December 20, 1987 with Miles Davis"
       ]
      }
     },
@@ -69810,68 +70031,171 @@
      }
     },
     {
-     "identifier": "1988.10.00-vh1-4-hours-with-vjs-tim-byrd-rosie-odonnell-entertainment-watch-with",
-     "file_regex": "\\.mp4$",
+     "identifier": "pop-up-video-dancin-80s",
+     "file_regex": "^Pop\\-Up\\ Video\\ Dancin'\\ 80's\\.ia\\.mp4$",
      "titles": {
-      "1988.10.00 - VH1 4 Hours with VJs Tim Byrd & Rosie O'Donnell, Entertainment Watch with Kathryn Kinley, New Visions with Ben Sidran - October 1988.mp4": [
+      "Pop-Up Video Dancin' 80's.ia.mp4": [
        [
         1988,
-        7
+        7.01
        ],
-       "VH1 - October 1988 with Tim Byrd and Rosie O'Donnell"
+       "VH1 Pop-Up Video - Dancin' 80s"
       ]
      }
     },
     {
-     "identifier": "VH1_Music_Videos_Multirecording_1990-06",
-     "file_regex": "\\.mp4$",
+     "identifier": "pop-up-video-cold-war-80s",
+     "file_regex": "^Pop\\-Up\\ Video\\ Cold\\ War\\ 80's\\.ia\\.mp4$",
      "titles": {
-      "VH1_Music_Videos_Multirecording_1990-06.mp4": [
+      "Pop-Up Video Cold War 80's.ia.mp4": [
+       [
+        1988,
+        7.02
+       ],
+       "VH1 Pop-Up Video - Cold War 80s"
+      ]
+     }
+    },
+    {
+     "identifier": "vh-1-top-40-hard-rock-videos",
+     "file_regex": "^VH1\\ Top\\ 40\\ Hard\\ Rock\\ Videos\\.mp4$",
+     "titles": {
+      "VH1 Top 40 Hard Rock Videos.mp4": [
        [
         1990,
-        8
+        8.01
        ],
-       "VH1 Music Videos - June 1990"
+       "VH1 Top 40 Hard Rock Video Countdown"
       ]
      }
     },
     {
-     "identifier": "OakleyTapes_4VH1VIDEOTHURS1992FEB27",
-     "file_regex": "\\.mp4$",
+     "identifier": "vh-1s-pop-up-video-episodes-1-3",
+     "file_regex": "^VH1's\\ Pop\\ Up\\ Video\\ \\-\\ Episodes\\ 1\\-3\\.mp4$",
      "titles": {
-      "20240101_000310.ia.mp4": [
+      "VH1's Pop Up Video - Episodes 1-3.mp4": [
        [
-        1992,
-        9
+        1990,
+        8.02
        ],
-       "VH1 - February 27, 1992 - Part 1"
-      ],
-      "20240101_041356.ia.mp4": [
-       [
-        1992,
-        10
-       ],
-       "VH1 - February 27, 1992 - Part 2"
+       "VH1 Pop-Up Video - Episodes 1-3"
       ]
      }
     },
     {
-     "identifier": "OakleyTapes_18VH1VIDEOMON1992MAY04",
-     "file_regex": "\\.mp4$",
+     "identifier": "vh-1-video-hits-one-classic-hits-video-clips-disc-03",
+     "file_regex": "^VH1\\ \\(Video\\ Hits\\ One\\)\\ Classic\\ Hits\\ Video\\ Clips\\ \\(Disc\\ 03\\)\\.mp4$",
      "titles": {
-      "20240104_015219.ia.mp4": [
+      "VH1 (Video Hits One) Classic Hits Video Clips (Disc 03).mp4": [
+       [
+        1990,
+        8.03
+       ],
+       "VH1 Classic Hits - Disc 3"
+      ]
+     }
+    },
+    {
+     "identifier": "heavy-the-story-of-metal-episode-ii-british-steel",
+     "file_regex": "^Heavy_\\ The\\ Story\\ Of\\ Metal\\ \\-\\ Episode\\ I\\ Welcome\\ To\\ My\\ Nightmare\\ \\(Legendado\\)\\.mp4$",
+     "titles": {
+      "Heavy_ The Story Of Metal - Episode I Welcome To My Nightmare (Legendado).mp4": [
        [
         1992,
-        11
+        9.01
        ],
-       "VH1 - May 4, 1992 - Part 1"
-      ],
-      "20240104_060305.ia.mp4": [
+       "VH1 Heavy: The Story of Metal - Part 1"
+      ]
+     }
+    },
+    {
+     "identifier": "heavy-the-story-of-metal-episode-ii-british-steel",
+     "file_regex": "^Heavy_\\ The\\ Story\\ Of\\ Metal\\ \\-\\ Episode\\ II\\ British\\ Steel\\.mp4$",
+     "titles": {
+      "Heavy_ The Story Of Metal - Episode II British Steel.mp4": [
        [
         1992,
-        12
+        9.02
        ],
-       "VH1 - May 4, 1992 - Part 2"
+       "VH1 Heavy: The Story of Metal - Part 2"
+      ]
+     }
+    },
+    {
+     "identifier": "heavy-the-story-of-metal-episode-ii-british-steel",
+     "file_regex": "^Heavy_\\ The\\ Story\\ Of\\ Metal\\ \\-\\ Episode\\ III\\ Looks\\ That\\ Kill\\.mp4$",
+     "titles": {
+      "Heavy_ The Story Of Metal - Episode III Looks That Kill.mp4": [
+       [
+        1992,
+        10.01
+       ],
+       "VH1 Heavy: The Story of Metal - Part 3"
+      ]
+     }
+    },
+    {
+     "identifier": "heavy-the-story-of-metal-episode-ii-british-steel",
+     "file_regex": "^Heavy_\\ The\\ Story\\ Of\\ Metal\\ \\-\\ Episode\\ IV\\ Seek\\ \\&\\ Destroy\\.mp4$",
+     "titles": {
+      "Heavy_ The Story Of Metal - Episode IV Seek & Destroy.mp4": [
+       [
+        1992,
+        10.02
+       ],
+       "VH1 Heavy: The Story of Metal - Part 4"
+      ]
+     }
+    },
+    {
+     "identifier": "MegadethVH1BehindTheMusic",
+     "file_regex": "^Megadeth\\ \\ \\ VH1\\ Behind\\ the\\ Music\\.mp4$",
+     "titles": {
+      "Megadeth   VH1 Behind the Music.mp4": [
+       [
+        1992,
+        11.01
+       ],
+       "VH1 Behind the Music - Megadeth"
+      ]
+     }
+    },
+    {
+     "identifier": "pop-up-video-elton-john",
+     "file_regex": "^Pop\\-Up\\ Video\\ Elton\\ John\\.ia\\.mp4$",
+     "titles": {
+      "Pop-Up Video Elton John.ia.mp4": [
+       [
+        1992,
+        11.02
+       ],
+       "VH1 Pop-Up Video - Elton John Special"
+      ]
+     }
+    },
+    {
+     "identifier": "when-star-wars-ruled-the-world",
+     "file_regex": "^When\\ Star\\ Wars\\ Ruled\\ the\\ World\\ VH1/When\\ Star\\ Wars\\ Ruled\\ the\\ World\\-\\.mp4$",
+     "titles": {
+      "When Star Wars Ruled the World VH1/When Star Wars Ruled the World-.mp4": [
+       [
+        1992,
+        11.03
+       ],
+       "VH1 When Star Wars Ruled the World"
+      ]
+     }
+    },
+    {
+     "identifier": "vh-1-michael-jackson-greatest-tv-momments-1-1",
+     "file_regex": "^Vh1\\ Michael\\ Jackson\\ Greatest\\ Tv\\ Momments\\-1\\-1\\.mp4$",
+     "titles": {
+      "Vh1 Michael Jackson Greatest Tv Momments-1-1.mp4": [
+       [
+        1992,
+        12.01
+       ],
+       "VH1 - Michael Jackson Greatest TV Moments"
       ]
      }
     },
@@ -69889,22 +70213,54 @@
      }
     },
     {
-     "identifier": "OakleyTapes_59VH1VideoWED1993JUN30",
-     "file_regex": "\\.mp4$",
+     "identifier": "vh1-music-videos-countdown-1994-fussy",
+     "file_regex": "^vh1\\-music\\-videos\\-countdown\\-1994\\-fussy\\.mp4$",
      "titles": {
-      "20240101_001553.ia.mp4": [
+      "vh1-music-videos-countdown-1994-fussy.mp4": [
        [
         1993,
-        14
+        13.01
        ],
-       "VH1 - June 30, 1993 - Part 1"
-      ],
-      "20240101_042631.ia.mp4": [
+       "VH1 Music Videos Countdown - 1994"
+      ]
+     }
+    },
+    {
+     "identifier": "vh-1-xmas-1994-timeshift-3",
+     "file_regex": "^VH1\\ Xmas\\ 1994\\ timeshift\\ \\#3\\.mp4$",
+     "titles": {
+      "VH1 Xmas 1994 timeshift #3.mp4": [
        [
         1993,
-        15
+        14.01
        ],
-       "VH1 - June 30, 1993 - Part 2"
+       "VH1 Christmas - December 1994 - Part 3"
+      ]
+     }
+    },
+    {
+     "identifier": "vh-1-xmas-1994-timeshift-2",
+     "file_regex": "^VH1\\ Xmas\\ 1994\\ timeshift\\ \\#2\\.mp4$",
+     "titles": {
+      "VH1 Xmas 1994 timeshift #2.mp4": [
+       [
+        1993,
+        14.02
+       ],
+       "VH1 Christmas - December 1994 - Part 2"
+      ]
+     }
+    },
+    {
+     "identifier": "inxs-and-the-verve-pipe-hard-rock-live-1997-vh-1",
+     "file_regex": "^INXS\\ and\\ The\\ Verve\\ Pipe\\ Hard\\ Rock\\ Live\\ 1997\\ VH1\\.ia\\.mp4$",
+     "titles": {
+      "INXS and The Verve Pipe Hard Rock Live 1997 VH1.ia.mp4": [
+       [
+        1993,
+        15.01
+       ],
+       "VH1 Hard Rock Live - INXS and The Verve Pipe (1997)"
       ]
      }
     },
@@ -69922,35 +70278,67 @@
      }
     },
     {
-     "identifier": "OakleyTapes_14_VH1History",
-     "file_regex": "\\.mp4$",
+     "identifier": "vh1-divas-live",
+     "file_regex": "^Analog\\ 20220902\\ 1004\\-A\\-A\\.mp4$",
      "titles": {
-      "20240103_152323.ia.mp4": [
+      "Analog 20220902 1004-A-A.mp4": [
        [
         1995,
-        17
+        17.01
        ],
-       "VH1 History of Music Video - July 4, 1995 - Part 1"
-      ],
-      "20240103_193338.ia.mp4": [
-       [
-        1995,
-        18
-       ],
-       "VH1 History of Music Video - July 4, 1995 - Part 2"
+       "VH1 Divas Live - 1998"
       ]
      }
     },
     {
-     "identifier": "vh-1-top-50-of-1995",
-     "file_regex": "\\.mp4$",
+     "identifier": "vh-1-video-hits-one-a-z-artists-ms-july-1996",
+     "file_regex": "^VH1\\ \\(Video\\ Hits\\ One\\)\\ A\\-Z\\]\\ Artists\\ \\(M's\\)\\ \\(July\\ 1996\\)\\.mp4$",
      "titles": {
-      "VH1TOP50OF1995.mp4": [
+      "VH1 (Video Hits One) A-Z] Artists (M's) (July 1996).mp4": [
        [
         1995,
-        19
+        17.02
        ],
-       "VH1 Top 50 of 1995 with Casey Kasem"
+       "VH1 Music Videos - July 1996"
+      ]
+     }
+    },
+    {
+     "identifier": "1999-john-hosting-vh-1s-the-list-ep-3-best-rock-film",
+     "file_regex": "^1999\\ \\-\\ John\\ hosting\\ VH1's\\ The\\ List\\ \\-\\ Ep3\\ Best\\ Rock\\ Film\\.mp4$",
+     "titles": {
+      "1999 - John hosting VH1's The List - Ep3 Best Rock Film.mp4": [
+       [
+        1995,
+        18.01
+       ],
+       "VH1 The List - Best Rock N Roll Film (1999)"
+      ]
+     }
+    },
+    {
+     "identifier": "shania-twain-vh-1-behind-the-music-1999",
+     "file_regex": "^Shania\\ Twain\\ \\-\\ VH1\\ Behind\\ The\\ Music\\ \\(1999\\)\\.mp4$",
+     "titles": {
+      "Shania Twain - VH1 Behind The Music (1999).mp4": [
+       [
+        1995,
+        19.01
+       ],
+       "VH1 Behind the Music - Shania Twain (1999)"
+      ]
+     }
+    },
+    {
+     "identifier": "20240906_20240906_1649",
+     "file_regex": "^VH1\\ \\-\\ 1997\\.05\\.17\\ \\-\\ Paul\\ McCartney\\ Week\\ \\-\\ McCartney's\\ Town\\ Hall\\ Meeting,\\ Paul\\ McCartney\\ \\&\\ The\\ World\\ Tonight,\\ McCartney\\ Videos\\ \\-\\ May\\ 17th,\\ 1997\\.mp4$",
+     "titles": {
+      "VH1 - 1997.05.17 - Paul McCartney Week - McCartney's Town Hall Meeting, Paul McCartney & The World Tonight, McCartney Videos - May 17th, 1997.mp4": [
+       [
+        1995,
+        19.02
+       ],
+       "VH1 - May 17, 1997 with Paul McCartney"
       ]
      }
     },
@@ -70120,15 +70508,54 @@
      }
     },
     {
-     "identifier": "The_Big_80s_VH1_WOC_1997-11_Tape",
-     "file_regex": "\\.mp4$",
+     "identifier": "tomwaitsvh1storytellers1999",
+     "file_regex": "^Tom\\ Waits\\ \\-\\ 1999\\ \\-\\ VH1\\ Storytellers\\ \\-\\ 44\\ min\\ 20\\ sec\\.mp4$",
      "titles": {
-      "The Big 80s VH1 WOC 1997-11 Tape.mp4": [
+      "Tom Waits - 1999 - VH1 Storytellers - 44 min 20 sec.mp4": [
        [
         1997,
-        33
+        32.01
        ],
-       "VH1 The Big 80s - November 1997"
+       "VH1 Storytellers - Tom Waits (1999)"
+      ]
+     }
+    },
+    {
+     "identifier": "random-vh-1-and-a-ray-charles-concert-1999",
+     "file_regex": "^Random\\ VH1\\ and\\ a\\ Ray\\ Charles\\ concert,\\ 1999\\.ia\\.mp4$",
+     "titles": {
+      "Random VH1 and a Ray Charles concert, 1999.ia.mp4": [
+       [
+        1997,
+        32.02
+       ],
+       "VH1 - 1999 with Ray Charles Concert"
+      ]
+     }
+    },
+    {
+     "identifier": "vh1s-pop-up-video-s03e19-metal-mania-iii-1999.09.16",
+     "file_regex": "^VH1's\\ Pop\\-Up\\ Video\\ \\-\\ S03E19\\ \\-\\ Metal\\ Mania\\ III\\ \\-\\ 1999\\.09\\.16\\.mp4$",
+     "titles": {
+      "VH1's Pop-Up Video - S03E19 - Metal Mania III - 1999.09.16.mp4": [
+       [
+        1997,
+        33.01
+       ],
+       "VH1 Pop-Up Video: S03E19 - Metal Mania III"
+      ]
+     }
+    },
+    {
+     "identifier": "vh1s-pop-up-video-s03e26",
+     "file_regex": "^VH1's\\ Pop\\-Up\\ Video\\ \\-\\ S03E26\\.mp4$",
+     "titles": {
+      "VH1's Pop-Up Video - S03E26.mp4": [
+       [
+        1997,
+        33.02
+       ],
+       "VH1 Pop-Up Video: S03E26"
       ]
      }
     },
