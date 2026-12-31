@@ -85082,6 +85082,2316 @@
      }
     }
    ]
+  },
+  {
+   "number": 98,
+   "slug": "supernatural",
+   "name": "SUPERNATURAL",
+   "blurb": "Supernatural, the series about two brothers hunting ghosts, demons and other things that go bump in the night. Seasons 1-15, 327 episodes in order.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 1200,
+   "max_seconds": 9000,
+   "title_prefix": "Supernatural: ",
+   "category": "Sci-Fi Series",
+   "sources": [
+    {
+     "identifier": "supernatural-seasons-01-15-1080p-bluray-x265-hevc-10bit-aac-5.1",
+     "titles": {
+      "Season 01/Supernatural - S01E01 - Pilot.mp4": [
+       [
+        1,
+        1
+       ],
+       "S01E01 Pilot"
+      ],
+      "Season 01/Supernatural - S01E02 - Wendigo.mp4": [
+       [
+        1,
+        2
+       ],
+       "S01E02 Wendigo"
+      ],
+      "Season 01/Supernatural - S01E03 - Dead In The Water.mp4": [
+       [
+        1,
+        3
+       ],
+       "S01E03 Dead in the Water"
+      ],
+      "Season 01/Supernatural - S01E04 - Phantom Traveler.mp4": [
+       [
+        1,
+        4
+       ],
+       "S01E04 Phantom Traveler"
+      ],
+      "Season 01/Supernatural - S01E05 - Bloody Mary.mp4": [
+       [
+        1,
+        5
+       ],
+       "S01E05 Bloody Mary"
+      ],
+      "Season 01/Supernatural - S01E06 - Skin.mp4": [
+       [
+        1,
+        6
+       ],
+       "S01E06 Skin"
+      ],
+      "Season 01/Supernatural - S01E07 - Hook Man.mp4": [
+       [
+        1,
+        7
+       ],
+       "S01E07 Hook Man"
+      ],
+      "Season 01/Supernatural - S01E08 - Bugs.mp4": [
+       [
+        1,
+        8
+       ],
+       "S01E08 Bugs"
+      ],
+      "Season 01/Supernatural - S01E09 - Home.mp4": [
+       [
+        1,
+        9
+       ],
+       "S01E09 Home"
+      ],
+      "Season 01/Supernatural - S01E10 - Asylum.mp4": [
+       [
+        1,
+        10
+       ],
+       "S01E10 Asylum"
+      ],
+      "Season 01/Supernatural - S01E11 - Scarecrow.mp4": [
+       [
+        1,
+        11
+       ],
+       "S01E11 Scarecrow"
+      ],
+      "Season 01/Supernatural - S01E12 - Faith.mp4": [
+       [
+        1,
+        12
+       ],
+       "S01E12 Faith"
+      ],
+      "Season 01/Supernatural - S01E13 - Route 666.mp4": [
+       [
+        1,
+        13
+       ],
+       "S01E13 Route 666"
+      ],
+      "Season 01/Supernatural - S01E14 - Nightmare.mp4": [
+       [
+        1,
+        14
+       ],
+       "S01E14 Nightmare"
+      ],
+      "Season 01/Supernatural - S01E15 - The Benders.mp4": [
+       [
+        1,
+        15
+       ],
+       "S01E15 The Benders"
+      ],
+      "Season 01/Supernatural - S01E16 - Shadow.mp4": [
+       [
+        1,
+        16
+       ],
+       "S01E16 Shadow"
+      ],
+      "Season 01/Supernatural - S01E17 - Hell House.mp4": [
+       [
+        1,
+        17
+       ],
+       "S01E17 Hell House"
+      ],
+      "Season 01/Supernatural - S01E18 - Something Wicked.mp4": [
+       [
+        1,
+        18
+       ],
+       "S01E18 Something Wicked"
+      ],
+      "Season 01/Supernatural - S01E19 - Provenance.mp4": [
+       [
+        1,
+        19
+       ],
+       "S01E19 Provenance"
+      ],
+      "Season 01/Supernatural - S01E20 - Dead Man's Blood.mp4": [
+       [
+        1,
+        20
+       ],
+       "S01E20 Dead Man's Blood"
+      ],
+      "Season 01/Supernatural - S01E21 - Salvation.mp4": [
+       [
+        1,
+        21
+       ],
+       "S01E21 Salvation"
+      ],
+      "Season 01/Supernatural - S01E22 - Devil's Trap.mp4": [
+       [
+        1,
+        22
+       ],
+       "S01E22 Devil's Trap"
+      ],
+      "Season 02/Supernatural - S02E01 - In My Time Of Dying.mp4": [
+       [
+        2,
+        1
+       ],
+       "S02E01 In My Time of Dying"
+      ],
+      "Season 02/Supernatural - S02E02 - Everybody Loves A Clown.mp4": [
+       [
+        2,
+        2
+       ],
+       "S02E02 Everybody Loves a Clown"
+      ],
+      "Season 02/Supernatural - S02E03 - Bloodlust.mp4": [
+       [
+        2,
+        3
+       ],
+       "S02E03 Bloodlust"
+      ],
+      "Season 02/Supernatural - S02E04 - Children Shouldn't Play With Dead Things.mp4": [
+       [
+        2,
+        4
+       ],
+       "S02E04 Children Shouldn't Play with Dead Things"
+      ],
+      "Season 02/Supernatural - S02E05 - Simon Said.mp4": [
+       [
+        2,
+        5
+       ],
+       "S02E05 Simon Said"
+      ],
+      "Season 02/Supernatural - S02E06 - No Exit.mp4": [
+       [
+        2,
+        6
+       ],
+       "S02E06 No Exit"
+      ],
+      "Season 02/Supernatural - S02E07 - The Usual Suspects.mp4": [
+       [
+        2,
+        7
+       ],
+       "S02E07 The Usual Suspects"
+      ],
+      "Season 02/Supernatural - S02E08 - Crossroad Blues.mp4": [
+       [
+        2,
+        8
+       ],
+       "S02E08 Crossroad Blues"
+      ],
+      "Season 02/Supernatural - S02E09 - Croatoan.mp4": [
+       [
+        2,
+        9
+       ],
+       "S02E09 Croatoan"
+      ],
+      "Season 02/Supernatural - S02E10 - Hunted.mp4": [
+       [
+        2,
+        10
+       ],
+       "S02E10 Hunted"
+      ],
+      "Season 02/Supernatural - S02E11 - Playthings.mp4": [
+       [
+        2,
+        11
+       ],
+       "S02E11 Playthings"
+      ],
+      "Season 02/Supernatural - S02E12 - Nightshifter.mp4": [
+       [
+        2,
+        12
+       ],
+       "S02E12 Nightshifter"
+      ],
+      "Season 02/Supernatural - S02E13 - Houses Of The Holy.mp4": [
+       [
+        2,
+        13
+       ],
+       "S02E13 Houses of the Holy"
+      ],
+      "Season 02/Supernatural - S02E14 - Born Under A Bad Sign.mp4": [
+       [
+        2,
+        14
+       ],
+       "S02E14 Born Under a Bad Sign"
+      ],
+      "Season 02/Supernatural - S02E15 - Tall Tales.mp4": [
+       [
+        2,
+        15
+       ],
+       "S02E15 Tall Tales"
+      ],
+      "Season 02/Supernatural - S02E16 - Roadkill.mp4": [
+       [
+        2,
+        16
+       ],
+       "S02E16 Roadkill"
+      ],
+      "Season 02/Supernatural - S02E17 - Heart.mp4": [
+       [
+        2,
+        17
+       ],
+       "S02E17 Heart"
+      ],
+      "Season 02/Supernatural - S02E18 - Hollywood Babylon.mp4": [
+       [
+        2,
+        18
+       ],
+       "S02E18 Hollywood Babylon"
+      ],
+      "Season 02/Supernatural - S02E19 - Folsom Prison Blues.mp4": [
+       [
+        2,
+        19
+       ],
+       "S02E19 Folsom Prison Blues"
+      ],
+      "Season 02/Supernatural - S02E20 - What Is And What Should Never Be.mp4": [
+       [
+        2,
+        20
+       ],
+       "S02E20 What Is and What Should Never Be"
+      ],
+      "Season 02/Supernatural - S02E21 - All Hell Breaks Loose (1) .mp4": [
+       [
+        2,
+        21
+       ],
+       "S02E21 All Hell Breaks Loose: Part One"
+      ],
+      "Season 02/Supernatural - S02E22 - All Hell Breaks Loose (2).mp4": [
+       [
+        2,
+        22
+       ],
+       "S02E22 All Hell Breaks Loose: Part Two"
+      ],
+      "Season 03/Supernatural - S03E01 - The Magnificent Seven.mp4": [
+       [
+        3,
+        1
+       ],
+       "S03E01 The Magnificent Seven"
+      ],
+      "Season 03/Supernatural - S03E02 - The Kids Are Alright.mp4": [
+       [
+        3,
+        2
+       ],
+       "S03E02 The Kids Are Alright"
+      ],
+      "Season 03/Supernatural - S03E03 - Bad Day At Black Rock.mp4": [
+       [
+        3,
+        3
+       ],
+       "S03E03 Bad Day at Black Rock"
+      ],
+      "Season 03/Supernatural - S03E04 - Sin City.mp4": [
+       [
+        3,
+        4
+       ],
+       "S03E04 Sin City"
+      ],
+      "Season 03/Supernatural - S03E05 - Bedtime Stories.mp4": [
+       [
+        3,
+        5
+       ],
+       "S03E05 Bedtime Stories"
+      ],
+      "Season 03/Supernatural - S03E06 - Red Sky At Morning.mp4": [
+       [
+        3,
+        6
+       ],
+       "S03E06 Red Sky at Morning"
+      ],
+      "Season 03/Supernatural - S03E07 - Fresh Blood.mp4": [
+       [
+        3,
+        7
+       ],
+       "S03E07 Fresh Blood"
+      ],
+      "Season 03/Supernatural - S03E08 - A Very Supernatural Christmas.mp4": [
+       [
+        3,
+        8
+       ],
+       "S03E08 A Very Supernatural Christmas"
+      ],
+      "Season 03/Supernatural - S03E09 - Malleus Maleficarum.mp4": [
+       [
+        3,
+        9
+       ],
+       "S03E09 Malleus Maleficarum"
+      ],
+      "Season 03/Supernatural - S03E10 - Dream A Little Dream Of Me.mp4": [
+       [
+        3,
+        10
+       ],
+       "S03E10 Dream a Little Dream of Me"
+      ],
+      "Season 03/Supernatural - S03E11 - Mystery Spot.mp4": [
+       [
+        3,
+        11
+       ],
+       "S03E11 Mystery Spot"
+      ],
+      "Season 03/Supernatural - S03E12 - Jus In Bello.mp4": [
+       [
+        3,
+        12
+       ],
+       "S03E12 Jus in Bello"
+      ],
+      "Season 03/Supernatural - S03E13 - Ghostfacers!.mp4": [
+       [
+        3,
+        13
+       ],
+       "S03E13 Ghostfacers"
+      ],
+      "Season 03/Supernatural - S03E14 - Long-Distance Call.mp4": [
+       [
+        3,
+        14
+       ],
+       "S03E14 Long Distance Call"
+      ],
+      "Season 03/Supernatural - S03E15 - Time Is On My Side.mp4": [
+       [
+        3,
+        15
+       ],
+       "S03E15 Time is on My Side"
+      ],
+      "Season 03/Supernatural - S03E16 - No Rest For The Wicked.mp4": [
+       [
+        3,
+        16
+       ],
+       "S03E16 No Rest for the Wicked"
+      ],
+      "Season 04/Supernatural - S04E01 - Lazarus Rising.mp4": [
+       [
+        4,
+        1
+       ],
+       "S04E01 Lazarus Rising"
+      ],
+      "Season 04/Supernatural - S04E02 - Are You There, God It's Me, Dean Winchester.mp4": [
+       [
+        4,
+        2
+       ],
+       "S04E02 Are You There, God? It's Me, Dean Winchester"
+      ],
+      "Season 04/Supernatural - S04E03 - In The Beginning.mp4": [
+       [
+        4,
+        3
+       ],
+       "S04E03 In the Beginning"
+      ],
+      "Season 04/Supernatural - S04E04 - Metamorphosis.mp4": [
+       [
+        4,
+        4
+       ],
+       "S04E04 Metamorphosis"
+      ],
+      "Season 04/Supernatural - S04E05 - Monster Movie.mp4": [
+       [
+        4,
+        5
+       ],
+       "S04E05 Monster Movie"
+      ],
+      "Season 04/Supernatural - S04E06 - Yellow Fever.mp4": [
+       [
+        4,
+        6
+       ],
+       "S04E06 Yellow Fever"
+      ],
+      "Season 04/Supernatural - S04E07 - It's The Great Pumpkin, Sam Winchester.mp4": [
+       [
+        4,
+        7
+       ],
+       "S04E07 It's the Great Pumpkin, Sam Winchester"
+      ],
+      "Season 04/Supernatural - S04E08 - Wishful Thinking.mp4": [
+       [
+        4,
+        8
+       ],
+       "S04E08 Wishful Thinking"
+      ],
+      "Season 04/Supernatural - S04E09 - I Know What You Did Last Summer.mp4": [
+       [
+        4,
+        9
+       ],
+       "S04E09 I Know What You Did Last Summer"
+      ],
+      "Season 04/Supernatural - S04E10 - Heaven And Hell.mp4": [
+       [
+        4,
+        10
+       ],
+       "S04E10 Heaven and Hell"
+      ],
+      "Season 04/Supernatural - S04E11 - Family Remains.mp4": [
+       [
+        4,
+        11
+       ],
+       "S04E11 Family Remains"
+      ],
+      "Season 04/Supernatural - S04E12 - Criss Angel Is A Douchebag.mp4": [
+       [
+        4,
+        12
+       ],
+       "S04E12 Criss Angel is a Douchebag"
+      ],
+      "Season 04/Supernatural - S04E13 - After School Special.mp4": [
+       [
+        4,
+        13
+       ],
+       "S04E13 After School Special"
+      ],
+      "Season 04/Supernatural - S04E14 - Sex and Violence.mp4": [
+       [
+        4,
+        14
+       ],
+       "S04E14 Sex and Violence"
+      ],
+      "Season 04/Supernatural - S04E15 - Death Takes A Holiday.mp4": [
+       [
+        4,
+        15
+       ],
+       "S04E15 Death Takes a Holiday"
+      ],
+      "Season 04/Supernatural - S04E16 - On The Head Of A Pin.mp4": [
+       [
+        4,
+        16
+       ],
+       "S04E16 On the Head of a Pin"
+      ],
+      "Season 04/Supernatural - S04E17 - It's A Terrible Life.mp4": [
+       [
+        4,
+        17
+       ],
+       "S04E17 It's a Terrible Life"
+      ],
+      "Season 04/Supernatural - S04E18 - The Monster At The End Of This Book.mp4": [
+       [
+        4,
+        18
+       ],
+       "S04E18 The Monster at the End of This Book"
+      ],
+      "Season 04/Supernatural - S04E19 - Jump The Shark.mp4": [
+       [
+        4,
+        19
+       ],
+       "S04E19 Jump the Shark"
+      ],
+      "Season 04/Supernatural - S04E20 - The Rapture.mp4": [
+       [
+        4,
+        20
+       ],
+       "S04E20 The Rapture"
+      ],
+      "Season 04/Supernatural - S04E21 - When The Levee Breaks.mp4": [
+       [
+        4,
+        21
+       ],
+       "S04E21 When the Levee Breaks"
+      ],
+      "Season 04/Supernatural - S04E22 - Lucifer Rising.mp4": [
+       [
+        4,
+        22
+       ],
+       "S04E22 Lucifer Rising"
+      ],
+      "Season 05/Supernatural - S05E01 - Sympathy For The Devil.mp4": [
+       [
+        5,
+        1
+       ],
+       "S05E01 Sympathy for the Devil"
+      ],
+      "Season 05/Supernatural - S05E02 - Good God, Y'All!.mp4": [
+       [
+        5,
+        2
+       ],
+       "S05E02 Good God, Y'all!"
+      ],
+      "Season 05/Supernatural - S05E03 - Free To Be You And Me.mp4": [
+       [
+        5,
+        3
+       ],
+       "S05E03 Free to Be You and Me"
+      ],
+      "Season 05/Supernatural - S05E04 - The End.mp4": [
+       [
+        5,
+        4
+       ],
+       "S05E04 The End"
+      ],
+      "Season 05/Supernatural - S05E05 - Fallen Idols.mp4": [
+       [
+        5,
+        5
+       ],
+       "S05E05 Fallen Idols"
+      ],
+      "Season 05/Supernatural - S05E06 - I Believe The Children Are Our Future.mp4": [
+       [
+        5,
+        6
+       ],
+       "S05E06 I Believe the Children are Our Future"
+      ],
+      "Season 05/Supernatural - S05E07 - The Curious Case Of Dean Winchester.mp4": [
+       [
+        5,
+        7
+       ],
+       "S05E07 The Curious Case of Dean Winchester"
+      ],
+      "Season 05/Supernatural - S05E08 - Changing Channels.mp4": [
+       [
+        5,
+        8
+       ],
+       "S05E08 Changing Channels"
+      ],
+      "Season 05/Supernatural - S05E09 - The Real Ghostbusters.mp4": [
+       [
+        5,
+        9
+       ],
+       "S05E09 The Real Ghostbusters"
+      ],
+      "Season 05/Supernatural - S05E10 - Abandon All Hope....mp4": [
+       [
+        5,
+        10
+       ],
+       "S05E10 Abandon All Hope..."
+      ],
+      "Season 05/Supernatural - S05E11 - Sam, Interrupted.mp4": [
+       [
+        5,
+        11
+       ],
+       "S05E11 Sam, Interrupted"
+      ],
+      "Season 05/Supernatural - S05E12 - Swap Meat.mp4": [
+       [
+        5,
+        12
+       ],
+       "S05E12 Swap Meat"
+      ],
+      "Season 05/Supernatural - S05E13 - The Song Remains The Same.mp4": [
+       [
+        5,
+        13
+       ],
+       "S05E13 The Song Remains the Same"
+      ],
+      "Season 05/Supernatural - S05E14 - My Bloody Valentine.mp4": [
+       [
+        5,
+        14
+       ],
+       "S05E14 My Bloody Valentine"
+      ],
+      "Season 05/Supernatural - S05E15 - Dead Men Don't Wear Plaid.mp4": [
+       [
+        5,
+        15
+       ],
+       "S05E15 Dead Men Don't Wear Plaid"
+      ],
+      "Season 05/Supernatural - S05E16 - Dark Side Of The Moon.mp4": [
+       [
+        5,
+        16
+       ],
+       "S05E16 Dark Side of the Moon"
+      ],
+      "Season 05/Supernatural - S05E17 - 99 Problems.mp4": [
+       [
+        5,
+        17
+       ],
+       "S05E17 99 Problems"
+      ],
+      "Season 05/Supernatural - S05E18 - Point Of No Return.mp4": [
+       [
+        5,
+        18
+       ],
+       "S05E18 Point of No Return"
+      ],
+      "Season 05/Supernatural - S05E19 - Hammer Of The Gods.mp4": [
+       [
+        5,
+        19
+       ],
+       "S05E19 Hammer of the Gods"
+      ],
+      "Season 05/Supernatural - S05E20 - The Devil You Know.mp4": [
+       [
+        5,
+        20
+       ],
+       "S05E20 The Devil You Know"
+      ],
+      "Season 05/Supernatural - S05E21 - Two Minutes To Midnight.mp4": [
+       [
+        5,
+        21
+       ],
+       "S05E21 Two Minutes to Midnight"
+      ],
+      "Season 05/Supernatural - S05E22 - Swan Song.mp4": [
+       [
+        5,
+        22
+       ],
+       "S05E22 Swan Song"
+      ],
+      "Season 06/Supernatural - S06E01 - Exile On Main Street.mp4": [
+       [
+        6,
+        1
+       ],
+       "S06E01 Exile on Main St."
+      ],
+      "Season 06/Supernatural - S06E02 - Two And A Half Men.mp4": [
+       [
+        6,
+        2
+       ],
+       "S06E02 Two and a Half Men"
+      ],
+      "Season 06/Supernatural - S06E03 - The Third Man.mp4": [
+       [
+        6,
+        3
+       ],
+       "S06E03 The Third Man"
+      ],
+      "Season 06/Supernatural - S06E04 - Weekend At Bobby's.mp4": [
+       [
+        6,
+        4
+       ],
+       "S06E04 Weekend at Bobby's"
+      ],
+      "Season 06/Supernatural - S06E05 - Live Free Or Twihard.mp4": [
+       [
+        6,
+        5
+       ],
+       "S06E05 Live Free or Twihard"
+      ],
+      "Season 06/Supernatural - S06E06 - You Can't Handle The Truth.mp4": [
+       [
+        6,
+        6
+       ],
+       "S06E06 You Can't Handle the Truth"
+      ],
+      "Season 06/Supernatural - S06E07 - Family Matters.mp4": [
+       [
+        6,
+        7
+       ],
+       "S06E07 Family Matters"
+      ],
+      "Season 06/Supernatural - S06E08 - All Dogs Go To Heaven.mp4": [
+       [
+        6,
+        8
+       ],
+       "S06E08 All Dogs Go to Heaven"
+      ],
+      "Season 06/Supernatural - S06E09 - Clap Your Hands If You Believe....mp4": [
+       [
+        6,
+        9
+       ],
+       "S06E09 Clap Your Hands If You Believe"
+      ],
+      "Season 06/Supernatural - S06E10 - Caged Heat.mp4": [
+       [
+        6,
+        10
+       ],
+       "S06E10 Caged Heat"
+      ],
+      "Season 06/Supernatural - S06E11 - Appointment In Samarra.mp4": [
+       [
+        6,
+        11
+       ],
+       "S06E11 Appointment in Samarra"
+      ],
+      "Season 06/Supernatural - S06E12 - Like A Virgin.mp4": [
+       [
+        6,
+        12
+       ],
+       "S06E12 Like a Virgin"
+      ],
+      "Season 06/Supernatural - S06E13 - Unforgiven.mp4": [
+       [
+        6,
+        13
+       ],
+       "S06E13 Unforgiven"
+      ],
+      "Season 06/Supernatural - S06E14 - Mannequin 3 The Reckoning.mp4": [
+       [
+        6,
+        14
+       ],
+       "S06E14 Mannequin 3: The Reckoning"
+      ],
+      "Season 06/Supernatural - S06E15 - The French Mistake.mp4": [
+       [
+        6,
+        15
+       ],
+       "S06E15 The French Mistake"
+      ],
+      "Season 06/Supernatural - S06E16 - ...And Then There Were None.mp4": [
+       [
+        6,
+        16
+       ],
+       "S06E16 And Then There Were None"
+      ],
+      "Season 06/Supernatural - S06E17 - My Heart Will Go On.mp4": [
+       [
+        6,
+        17
+       ],
+       "S06E17 My Heart Will Go On"
+      ],
+      "Season 06/Supernatural - S06E18 - Frontierland.mp4": [
+       [
+        6,
+        18
+       ],
+       "S06E18 Frontierland"
+      ],
+      "Season 06/Supernatural - S06E19 - Mommy Dearest.mp4": [
+       [
+        6,
+        19
+       ],
+       "S06E19 Mommy Dearest"
+      ],
+      "Season 06/Supernatural - S06E20 - The Man Who Would Be King.mp4": [
+       [
+        6,
+        20
+       ],
+       "S06E20 The Man Who Would Be King"
+      ],
+      "Season 06/Supernatural - S06E21 - Let It Bleed.mp4": [
+       [
+        6,
+        21
+       ],
+       "S06E21 Let It Bleed"
+      ],
+      "Season 06/Supernatural - S06E22 - The Man Who Knew Too Much.mp4": [
+       [
+        6,
+        22
+       ],
+       "S06E22 The Man Who Knew Too Much"
+      ],
+      "Season 07/Supernatural - S07E01 - Meet The New Boss.mp4": [
+       [
+        7,
+        1
+       ],
+       "S07E01 Meet the New Boss"
+      ],
+      "Season 07/Supernatural - S07E02 - Hello, Cruel World.mp4": [
+       [
+        7,
+        2
+       ],
+       "S07E02 Hello, Cruel World"
+      ],
+      "Season 07/Supernatural - S07E03 - The Girl Next Door.mp4": [
+       [
+        7,
+        3
+       ],
+       "S07E03 The Girl Next Door"
+      ],
+      "Season 07/Supernatural - S07E04 - Defending Your Life.mp4": [
+       [
+        7,
+        4
+       ],
+       "S07E04 Defending Your Life"
+      ],
+      "Season 07/Supernatural - S07E05 - Shut Up, Dr. Phil.mp4": [
+       [
+        7,
+        5
+       ],
+       "S07E05 Shut Up, Dr. Phil"
+      ],
+      "Season 07/Supernatural - S07E06 - Slash Fiction.mp4": [
+       [
+        7,
+        6
+       ],
+       "S07E06 Slash Fiction"
+      ],
+      "Season 07/Supernatural - S07E07 - The Mentalists.mp4": [
+       [
+        7,
+        7
+       ],
+       "S07E07 The Mentalists"
+      ],
+      "Season 07/Supernatural - S07E08 - Season Seven, Time Gor A Wedding!.mp4": [
+       [
+        7,
+        8
+       ],
+       "S07E08 Season 7, Time for a Wedding!"
+      ],
+      "Season 07/Supernatural - S07E09 - How To Win Friends And Influence Monsters.mp4": [
+       [
+        7,
+        9
+       ],
+       "S07E09 How to Win Friends and Influence Monsters"
+      ],
+      "Season 07/Supernatural - S07E10 - Death's Door.mp4": [
+       [
+        7,
+        10
+       ],
+       "S07E10 Death's Door"
+      ],
+      "Season 07/Supernatural - S07E11 - Adventures In Babysitting.mp4": [
+       [
+        7,
+        11
+       ],
+       "S07E11 Adventures in Babysitting"
+      ],
+      "Season 07/Supernatural - S07E12 - Time After Time.mp4": [
+       [
+        7,
+        12
+       ],
+       "S07E12 Time After Time"
+      ],
+      "Season 07/Supernatural - S07E13 - The Slice Girls.mp4": [
+       [
+        7,
+        13
+       ],
+       "S07E13 The Slice Girls"
+      ],
+      "Season 07/Supernatural - S07E14 - Plucky Pennywhistle's Magical Menagerie.mp4": [
+       [
+        7,
+        14
+       ],
+       "S07E14 Plucky Pennywhistle's Magical Menagerie"
+      ],
+      "Season 07/Supernatural - S07E15 - Repo Man.mp4": [
+       [
+        7,
+        15
+       ],
+       "S07E15 Repo Man"
+      ],
+      "Season 07/Supernatural - S07E16 - Out With The Old.mp4": [
+       [
+        7,
+        16
+       ],
+       "S07E16 Out with the Old"
+      ],
+      "Season 07/Supernatural - S07E17 - The Born-Again Identity.mp4": [
+       [
+        7,
+        17
+       ],
+       "S07E17 The Born-Again Identity"
+      ],
+      "Season 07/Supernatural - S07E18 - Party On, Garth.mp4": [
+       [
+        7,
+        18
+       ],
+       "S07E18 Party On, Garth"
+      ],
+      "Season 07/Supernatural - S07E19 - Of Grave Importance.mp4": [
+       [
+        7,
+        19
+       ],
+       "S07E19 Of Grave Importance"
+      ],
+      "Season 07/Supernatural - S07E20 - The Girl With The Dungeons And Dragons Tattoo.mp4": [
+       [
+        7,
+        20
+       ],
+       "S07E20 The Girl with the Dungeons and Dragons Tattoo"
+      ],
+      "Season 07/Supernatural - S07E21 - Reading Is Fundamental.mp4": [
+       [
+        7,
+        21
+       ],
+       "S07E21 Reading is Fundamental"
+      ],
+      "Season 07/Supernatural - S07E22 - There Will Be Blood.mp4": [
+       [
+        7,
+        22
+       ],
+       "S07E22 There Will Be Blood"
+      ],
+      "Season 07/Supernatural - S07E23 - Survival Of The Fittest.mp4": [
+       [
+        7,
+        23
+       ],
+       "S07E23 Survival of the Fittest"
+      ],
+      "Season 08/Supernatural - S08E01 - We Need To Talk About Kevin.mp4": [
+       [
+        8,
+        1
+       ],
+       "S08E01 We Need to Talk About Kevin"
+      ],
+      "Season 08/Supernatural - S08E02 - What's Up, Tiger Mommy.mp4": [
+       [
+        8,
+        2
+       ],
+       "S08E02 What's Up, Tiger Mommy?"
+      ],
+      "Season 08/Supernatural - S08E03 - Heartache.mp4": [
+       [
+        8,
+        3
+       ],
+       "S08E03 Heartache"
+      ],
+      "Season 08/Supernatural - S08E04 - Bitten.mp4": [
+       [
+        8,
+        4
+       ],
+       "S08E04 Bitten"
+      ],
+      "Season 08/Supernatural - S08E05 - Blood Brother.mp4": [
+       [
+        8,
+        5
+       ],
+       "S08E05 Blood Brother"
+      ],
+      "Season 08/Supernatural - S08E06 - Southern Comfort.mp4": [
+       [
+        8,
+        6
+       ],
+       "S08E06 Southern Comfort"
+      ],
+      "Season 08/Supernatural - S08E07 - A Little Slice Of Kevin.mp4": [
+       [
+        8,
+        7
+       ],
+       "S08E07 A Little Slice of Kevin"
+      ],
+      "Season 08/Supernatural - S08E08 - Hunteri Heroici.mp4": [
+       [
+        8,
+        8
+       ],
+       "S08E08 Hunteri Heroici"
+      ],
+      "Season 08/Supernatural - S08E09 - Citizen Fang.mp4": [
+       [
+        8,
+        9
+       ],
+       "S08E09 Citizen Fang"
+      ],
+      "Season 08/Supernatural - S08E10 - Torn And Frayed.mp4": [
+       [
+        8,
+        10
+       ],
+       "S08E10 Torn and Frayed"
+      ],
+      "Season 08/Supernatural - S08E11 - LARP And The Real Girl.mp4": [
+       [
+        8,
+        11
+       ],
+       "S08E11 LARP and the Real Girl"
+      ],
+      "Season 08/Supernatural - S08E12 - As Time Goes By.mp4": [
+       [
+        8,
+        12
+       ],
+       "S08E12 As Time Goes By"
+      ],
+      "Season 08/Supernatural - S08E13 - Everybody Hates Hitler.mp4": [
+       [
+        8,
+        13
+       ],
+       "S08E13 Everybody Hates Hitler"
+      ],
+      "Season 08/Supernatural - S08E14 - Trial And Error.mp4": [
+       [
+        8,
+        14
+       ],
+       "S08E14 Trial and Error"
+      ],
+      "Season 08/Supernatural - S08E15 - Man's Best Friend With Benefits.mp4": [
+       [
+        8,
+        15
+       ],
+       "S08E15 Man's Best Friend with Benefits"
+      ],
+      "Season 08/Supernatural - S08E16 - Remember The Titans.mp4": [
+       [
+        8,
+        16
+       ],
+       "S08E16 Remember the Titans"
+      ],
+      "Season 08/Supernatural - S08E17 - Goodbye, Stranger.mp4": [
+       [
+        8,
+        17
+       ],
+       "S08E17 Goodbye Stranger"
+      ],
+      "Season 08/Supernatural - S08E18 - Freaks And Geeks.mp4": [
+       [
+        8,
+        18
+       ],
+       "S08E18 Freaks and Geeks"
+      ],
+      "Season 08/Supernatural - S08E19 - Taxi Driver.mp4": [
+       [
+        8,
+        19
+       ],
+       "S08E19 Taxi Driver"
+      ],
+      "Season 08/Supernatural - S08E20 - Pac-Man Fever.mp4": [
+       [
+        8,
+        20
+       ],
+       "S08E20 Pac-Man Fever"
+      ],
+      "Season 08/Supernatural - S08E21 - The Great Escapist.mp4": [
+       [
+        8,
+        21
+       ],
+       "S08E21 The Great Escapist"
+      ],
+      "Season 08/Supernatural - S08E22 - Clip Show.mp4": [
+       [
+        8,
+        22
+       ],
+       "S08E22 Clip Show"
+      ],
+      "Season 08/Supernatural - S08E23 - Sacrifice.mp4": [
+       [
+        8,
+        23
+       ],
+       "S08E23 Sacrifice"
+      ],
+      "Season 09/Supernatural - S09E01 - I Think I'm Gonna Like It Here.mp4": [
+       [
+        9,
+        1
+       ],
+       "S09E01 I Think I'm Gonna Like It Here"
+      ],
+      "Season 09/Supernatural - S09E02 - Devil May Care.mp4": [
+       [
+        9,
+        2
+       ],
+       "S09E02 Devil May Care"
+      ],
+      "Season 09/Supernatural - S09E03 - I'm No Angel.mp4": [
+       [
+        9,
+        3
+       ],
+       "S09E03 I'm No Angel"
+      ],
+      "Season 09/Supernatural - S09E04 - Slumber Party.mp4": [
+       [
+        9,
+        4
+       ],
+       "S09E04 Slumber Party"
+      ],
+      "Season 09/Supernatural - S09E05 - Dog Dean Afternoon.mp4": [
+       [
+        9,
+        5
+       ],
+       "S09E05 Dog Dean Afternoon"
+      ],
+      "Season 09/Supernatural - S09E06 - Heaven Can't Wait.mp4": [
+       [
+        9,
+        6
+       ],
+       "S09E06 Heaven Can't Wait"
+      ],
+      "Season 09/Supernatural - S09E07 - Bad Boys.mp4": [
+       [
+        9,
+        7
+       ],
+       "S09E07 Bad Boys"
+      ],
+      "Season 09/Supernatural - S09E08 - Rock And A Hard Place.mp4": [
+       [
+        9,
+        8
+       ],
+       "S09E08 Rock and a Hard Place"
+      ],
+      "Season 09/Supernatural - S09E09 - Holy Terror.mp4": [
+       [
+        9,
+        9
+       ],
+       "S09E09 Holy Terror"
+      ],
+      "Season 09/Supernatural - S09E10 - Road Trip.mp4": [
+       [
+        9,
+        10
+       ],
+       "S09E10 Road Trip"
+      ],
+      "Season 09/Supernatural - S09E11 - First Born.mp4": [
+       [
+        9,
+        11
+       ],
+       "S09E11 First Born"
+      ],
+      "Season 09/Supernatural - S09E12 - Sharp Teeth.mp4": [
+       [
+        9,
+        12
+       ],
+       "S09E12 Sharp Teeth"
+      ],
+      "Season 09/Supernatural - S09E13 - The Purge.mp4": [
+       [
+        9,
+        13
+       ],
+       "S09E13 The Purge"
+      ],
+      "Season 09/Supernatural - S09E14 - Captives.mp4": [
+       [
+        9,
+        14
+       ],
+       "S09E14 Captives"
+      ],
+      "Season 09/Supernatural - S09E15 - #thinman.mp4": [
+       [
+        9,
+        15
+       ],
+       "S09E15 #thinman"
+      ],
+      "Season 09/Supernatural - S09E16 - Blade Runners.mp4": [
+       [
+        9,
+        16
+       ],
+       "S09E16 Blade Runners"
+      ],
+      "Season 09/Supernatural - S09E17 - Mother's Little Helper.mp4": [
+       [
+        9,
+        17
+       ],
+       "S09E17 Mother's Little Helper"
+      ],
+      "Season 09/Supernatural - S09E18 - Meta Fiction.mp4": [
+       [
+        9,
+        18
+       ],
+       "S09E18 Meta Fiction"
+      ],
+      "Season 09/Supernatural - S09E19 - Alex Annie Alexis Ann.mp4": [
+       [
+        9,
+        19
+       ],
+       "S09E19 Alex Annie Alexis Ann"
+      ],
+      "Season 09/Supernatural - S09E20 - Bloodlines.mp4": [
+       [
+        9,
+        20
+       ],
+       "S09E20 Bloodlines"
+      ],
+      "Season 09/Supernatural - S09E21 - King Of The Damned.mp4": [
+       [
+        9,
+        21
+       ],
+       "S09E21 King of the Damned"
+      ],
+      "Season 09/Supernatural - S09E22 - Stairway To Heaven.mp4": [
+       [
+        9,
+        22
+       ],
+       "S09E22 Stairway to Heaven"
+      ],
+      "Season 09/Supernatural - S09E23 - Do You Believe In Miracles.mp4": [
+       [
+        9,
+        23
+       ],
+       "S09E23 Do You Believe in Miracles?"
+      ],
+      "Season 10/Supernatural - S10E01 - Black.mp4": [
+       [
+        10,
+        1
+       ],
+       "S10E01 Black"
+      ],
+      "Season 10/Supernatural - S10E02 - Reichenbach.mp4": [
+       [
+        10,
+        2
+       ],
+       "S10E02 Reichenbach"
+      ],
+      "Season 10/Supernatural - S10E03 - Soul Survivor.mp4": [
+       [
+        10,
+        3
+       ],
+       "S10E03 Soul Survivor"
+      ],
+      "Season 10/Supernatural - S10E04 - Paper Moon.mp4": [
+       [
+        10,
+        4
+       ],
+       "S10E04 Paper Moon"
+      ],
+      "Season 10/Supernatural - S10E05 - Fan Fiction.mp4": [
+       [
+        10,
+        5
+       ],
+       "S10E05 Fan Fiction"
+      ],
+      "Season 10/Supernatural - S10E06 - Ask Jeeves.mp4": [
+       [
+        10,
+        6
+       ],
+       "S10E06 Ask Jeeves"
+      ],
+      "Season 10/Supernatural - S10E07 - Girls, Girls, Girls.mp4": [
+       [
+        10,
+        7
+       ],
+       "S10E07 Girls, Girls, Girls"
+      ],
+      "Season 10/Supernatural - S10E08 - Hibbing 911.mp4": [
+       [
+        10,
+        8
+       ],
+       "S10E08 Hibbing 911"
+      ],
+      "Season 10/Supernatural - S10E09 - The Things We Left Behind.mp4": [
+       [
+        10,
+        9
+       ],
+       "S10E09 The Things We Left Behind"
+      ],
+      "Season 10/Supernatural - S10E10 - The Hunter Games.mp4": [
+       [
+        10,
+        10
+       ],
+       "S10E10 The Hunter Games"
+      ],
+      "Season 10/Supernatural - S10E11 - There's No Place Like Home.mp4": [
+       [
+        10,
+        11
+       ],
+       "S10E11 There's No Place Like Home"
+      ],
+      "Season 10/Supernatural - S10E12 - About A Boy.mp4": [
+       [
+        10,
+        12
+       ],
+       "S10E12 About a Boy"
+      ],
+      "Season 10/Supernatural - S10E13 - Halt & Catch Fire.mp4": [
+       [
+        10,
+        13
+       ],
+       "S10E13 Halt & Catch Fire"
+      ],
+      "Season 10/Supernatural - S10E14 - The Executioner's Song.mp4": [
+       [
+        10,
+        14
+       ],
+       "S10E14 The Executioner's Song"
+      ],
+      "Season 10/Supernatural - S10E15 - The Things They Carried.mp4": [
+       [
+        10,
+        15
+       ],
+       "S10E15 The Things They Carried"
+      ],
+      "Season 10/Supernatural - S10E16 - Paint It Black.mp4": [
+       [
+        10,
+        16
+       ],
+       "S10E16 Paint It Black"
+      ],
+      "Season 10/Supernatural - S10E17 - Inside Man.mp4": [
+       [
+        10,
+        17
+       ],
+       "S10E17 Inside Man"
+      ],
+      "Season 10/Supernatural - S10E18 - Book Of The Damned.mp4": [
+       [
+        10,
+        18
+       ],
+       "S10E18 Book of the Damned"
+      ],
+      "Season 10/Supernatural - S10E19 - The Werther Project.mp4": [
+       [
+        10,
+        19
+       ],
+       "S10E19 The Werther Project"
+      ],
+      "Season 10/Supernatural - S10E20 - Angel Heart.mp4": [
+       [
+        10,
+        20
+       ],
+       "S10E20 Angel Heart"
+      ],
+      "Season 10/Supernatural - S10E21 - Dark Dynasty.mp4": [
+       [
+        10,
+        21
+       ],
+       "S10E21 Dark Dynasty"
+      ],
+      "Season 10/Supernatural - S10E22 - The Prisoner.mp4": [
+       [
+        10,
+        22
+       ],
+       "S10E22 The Prisoner"
+      ],
+      "Season 10/Supernatural - S10E23 - Brother's Keeper.mp4": [
+       [
+        10,
+        23
+       ],
+       "S10E23 Brother's Keeper"
+      ],
+      "Season 11/Supernatural - S11E01 - Out Of The Darkness, Into The Fire.mp4": [
+       [
+        11,
+        1
+       ],
+       "S11E01 Out of the Darkness, Into the Fire"
+      ],
+      "Season 11/Supernatural - S11E02 - Form And Void.mp4": [
+       [
+        11,
+        2
+       ],
+       "S11E02 Form and Void"
+      ],
+      "Season 11/Supernatural - S11E03 - The Bad Seed.mp4": [
+       [
+        11,
+        3
+       ],
+       "S11E03 The Bad Seed"
+      ],
+      "Season 11/Supernatural - S11E04 - Baby.mp4": [
+       [
+        11,
+        4
+       ],
+       "S11E04 Baby"
+      ],
+      "Season 11/Supernatural - S11E05 - Thin Lizzie.mp4": [
+       [
+        11,
+        5
+       ],
+       "S11E05 Thin Lizzie"
+      ],
+      "Season 11/Supernatural - S11E06 - Our Little World.mp4": [
+       [
+        11,
+        6
+       ],
+       "S11E06 Our Little World"
+      ],
+      "Season 11/Supernatural - S11E07 - Plush.mp4": [
+       [
+        11,
+        7
+       ],
+       "S11E07 Plush"
+      ],
+      "Season 11/Supernatural - S11E08 - Just My Imagination.mp4": [
+       [
+        11,
+        8
+       ],
+       "S11E08 Just My Imagination"
+      ],
+      "Season 11/Supernatural - S11E09 - O Brother Where Art Thou.mp4": [
+       [
+        11,
+        9
+       ],
+       "S11E09 O Brother Where Art Thou?"
+      ],
+      "Season 11/Supernatural - S11E10 - The Devil In The Details.mp4": [
+       [
+        11,
+        10
+       ],
+       "S11E10 The Devil in the Details"
+      ],
+      "Season 11/Supernatural - S11E11 - Into The Mystic.mp4": [
+       [
+        11,
+        11
+       ],
+       "S11E11 Into the Mystic"
+      ],
+      "Season 11/Supernatural - S11E12 - Don’t You Forget About Me.mp4": [
+       [
+        11,
+        12
+       ],
+       "S11E12 Don't You Forget About Me"
+      ],
+      "Season 11/Supernatural - S11E13 - Love Hurts.mp4": [
+       [
+        11,
+        13
+       ],
+       "S11E13 Love Hurts"
+      ],
+      "Season 11/Supernatural - S11E14 - The Vessel.mp4": [
+       [
+        11,
+        14
+       ],
+       "S11E14 The Vessel"
+      ],
+      "Season 11/Supernatural - S11E15 - Beyond The Mat.mp4": [
+       [
+        11,
+        15
+       ],
+       "S11E15 Beyond the Mat"
+      ],
+      "Season 11/Supernatural - S11E16 - Safe House.mp4": [
+       [
+        11,
+        16
+       ],
+       "S11E16 Safe House"
+      ],
+      "Season 11/Supernatural - S11E17 - Red Meat.mp4": [
+       [
+        11,
+        17
+       ],
+       "S11E17 Red Meat"
+      ],
+      "Season 11/Supernatural - S11E18 - Hell's Angel.mp4": [
+       [
+        11,
+        18
+       ],
+       "S11E18 Hell's Angel"
+      ],
+      "Season 11/Supernatural - S11E19 - The Chitters.mp4": [
+       [
+        11,
+        19
+       ],
+       "S11E19 The Chitters"
+      ],
+      "Season 11/Supernatural - S11E20 - Don't Call Me Shurley.mp4": [
+       [
+        11,
+        20
+       ],
+       "S11E20 Don't Call Me Shurley"
+      ],
+      "Season 11/Supernatural - S11E21 - All In The Family.mp4": [
+       [
+        11,
+        21
+       ],
+       "S11E21 All in the Family"
+      ],
+      "Season 11/Supernatural - S11E22 - We Happy Few.mp4": [
+       [
+        11,
+        22
+       ],
+       "S11E22 We Happy Few"
+      ],
+      "Season 11/Supernatural - S11E23 - Alpha And Omega.mp4": [
+       [
+        11,
+        23
+       ],
+       "S11E23 Alpha and Omega"
+      ],
+      "Season 12/Supernatural - S12E01 - Keep Calm And Carry On.mp4": [
+       [
+        12,
+        1
+       ],
+       "S12E01 Keep Calm and Carry On"
+      ],
+      "Season 12/Supernatural - S12E02 - Mamma Mia.mp4": [
+       [
+        12,
+        2
+       ],
+       "S12E02 Mamma Mia"
+      ],
+      "Season 12/Supernatural - S12E03 - The Foundry.mp4": [
+       [
+        12,
+        3
+       ],
+       "S12E03 The Foundry"
+      ],
+      "Season 12/Supernatural - S12E04 - American Nightmare.mp4": [
+       [
+        12,
+        4
+       ],
+       "S12E04 American Nightmare"
+      ],
+      "Season 12/Supernatural - S12E05 - The One You've Been Waiting For.mp4": [
+       [
+        12,
+        5
+       ],
+       "S12E05 The One You've Been Waiting For"
+      ],
+      "Season 12/Supernatural - S12E06 - Celebrating The Life Of Asa Fox.mp4": [
+       [
+        12,
+        6
+       ],
+       "S12E06 Celebrating the Life of Asa Fox"
+      ],
+      "Season 12/Supernatural - S12E07 - Rock Never Dies.mp4": [
+       [
+        12,
+        7
+       ],
+       "S12E07 Rock Never Dies"
+      ],
+      "Season 12/Supernatural - S12E08 - LOTUS.mp4": [
+       [
+        12,
+        8
+       ],
+       "S12E08 LOTUS"
+      ],
+      "Season 12/Supernatural - S12E09 - First Blood.mp4": [
+       [
+        12,
+        9
+       ],
+       "S12E09 First Blood"
+      ],
+      "Season 12/Supernatural - S12E10 - Lily Sunder Has Some Regrets.mp4": [
+       [
+        12,
+        10
+       ],
+       "S12E10 Lily Sunder Has Some Regrets"
+      ],
+      "Season 12/Supernatural - S12E11 - Regarding Dean.mp4": [
+       [
+        12,
+        11
+       ],
+       "S12E11 Regarding Dean"
+      ],
+      "Season 12/Supernatural - S12E12 - Stuck In The Middle (With You).mp4": [
+       [
+        12,
+        12
+       ],
+       "S12E12 Stuck in the Middle (With You)"
+      ],
+      "Season 12/Supernatural - S12E13 - Family Feud.mp4": [
+       [
+        12,
+        13
+       ],
+       "S12E13 Family Feud"
+      ],
+      "Season 12/Supernatural - S12E14 - The Raid.mp4": [
+       [
+        12,
+        14
+       ],
+       "S12E14 The Raid"
+      ],
+      "Season 12/Supernatural - S12E15 - Somewhere Between Heaven And Hell.mp4": [
+       [
+        12,
+        15
+       ],
+       "S12E15 Somewhere Between Heaven and Hell"
+      ],
+      "Season 12/Supernatural - S12E16 - Ladies Drink Free.mp4": [
+       [
+        12,
+        16
+       ],
+       "S12E16 Ladies Drink Free"
+      ],
+      "Season 12/Supernatural - S12E17 - The British Invasion.mp4": [
+       [
+        12,
+        17
+       ],
+       "S12E17 The British Invasion"
+      ],
+      "Season 12/Supernatural - S12E18 - The Memory Remains.mp4": [
+       [
+        12,
+        18
+       ],
+       "S12E18 The Memory Remains"
+      ],
+      "Season 12/Supernatural - S12E19 - The Future.mp4": [
+       [
+        12,
+        19
+       ],
+       "S12E19 The Future"
+      ],
+      "Season 12/Supernatural - S12E20 - Twigs And Twine And Tasha Banes.mp4": [
+       [
+        12,
+        20
+       ],
+       "S12E20 Twigs & Twine & Tasha Banes"
+      ],
+      "Season 12/Supernatural - S12E21 - There's Something About Mary.mp4": [
+       [
+        12,
+        21
+       ],
+       "S12E21 There's Something About Mary"
+      ],
+      "Season 12/Supernatural - S12E22 - Who We Are.mp4": [
+       [
+        12,
+        22
+       ],
+       "S12E22 Who We Are"
+      ],
+      "Season 12/Supernatural - S12E23 - All Along The Watchtower.mp4": [
+       [
+        12,
+        23
+       ],
+       "S12E23 All Along the Watchtower"
+      ],
+      "Season 13/Supernatural - S13E01 - Lost And Found.mp4": [
+       [
+        13,
+        1
+       ],
+       "S13E01 Lost and Found"
+      ],
+      "Season 13/Supernatural - S13E02 - The Rising Son.mp4": [
+       [
+        13,
+        2
+       ],
+       "S13E02 The Rising Son"
+      ],
+      "Season 13/Supernatural - S13E03 - Patience.mp4": [
+       [
+        13,
+        3
+       ],
+       "S13E03 Patience"
+      ],
+      "Season 13/Supernatural - S13E04 - The Big Empty.mp4": [
+       [
+        13,
+        4
+       ],
+       "S13E04 The Big Empty"
+      ],
+      "Season 13/Supernatural - S13E05 - Advanced Thanatology.mp4": [
+       [
+        13,
+        5
+       ],
+       "S13E05 Advanced Thanatology"
+      ],
+      "Season 13/Supernatural - S13E06 - Tombstone.mp4": [
+       [
+        13,
+        6
+       ],
+       "S13E06 Tombstone"
+      ],
+      "Season 13/Supernatural - S13E07 - War Of The Worlds.mp4": [
+       [
+        13,
+        7
+       ],
+       "S13E07 War of the Worlds"
+      ],
+      "Season 13/Supernatural - S13E08 - The Scorpion And The Frog.mp4": [
+       [
+        13,
+        8
+       ],
+       "S13E08 The Scorpion and the Frog"
+      ],
+      "Season 13/Supernatural - S13E09 - The Bad Place.mp4": [
+       [
+        13,
+        9
+       ],
+       "S13E09 The Bad Place"
+      ],
+      "Season 13/Supernatural - S13E10 - Wayward Sisters.mp4": [
+       [
+        13,
+        10
+       ],
+       "S13E10 Wayward Sisters"
+      ],
+      "Season 13/Supernatural - S13E11 - Breakdown.mp4": [
+       [
+        13,
+        11
+       ],
+       "S13E11 Breakdown"
+      ],
+      "Season 13/Supernatural - S13E12 - Various & Sundry Villains.mp4": [
+       [
+        13,
+        12
+       ],
+       "S13E12 Various & Sundry Villains"
+      ],
+      "Season 13/Supernatural - S13E13 - Devil's Bargain.mp4": [
+       [
+        13,
+        13
+       ],
+       "S13E13 Devil's Bargain"
+      ],
+      "Season 13/Supernatural - S13E14 - Good Intentions.mp4": [
+       [
+        13,
+        14
+       ],
+       "S13E14 Good Intentions"
+      ],
+      "Season 13/Supernatural - S13E15 - A Most Holy Man.mp4": [
+       [
+        13,
+        15
+       ],
+       "S13E15 A Most Holy Man"
+      ],
+      "Season 13/Supernatural - S13E16 - ScoobyNatural.mp4": [
+       [
+        13,
+        16
+       ],
+       "S13E16 Scoobynatural"
+      ],
+      "Season 13/Supernatural - S13E17 - The Thing.mp4": [
+       [
+        13,
+        17
+       ],
+       "S13E17 The Thing"
+      ],
+      "Season 13/Supernatural - S13E18 - Bring 'Em Back Alive.mp4": [
+       [
+        13,
+        18
+       ],
+       "S13E18 Bring 'em Back Alive"
+      ],
+      "Season 13/Supernatural - S13E19 - Funeralia.mp4": [
+       [
+        13,
+        19
+       ],
+       "S13E19 Funeralia"
+      ],
+      "Season 13/Supernatural - S13E20 - Unfinished Business.mp4": [
+       [
+        13,
+        20
+       ],
+       "S13E20 Unfinished Business"
+      ],
+      "Season 13/Supernatural - S13E21 - Beat The Devil.mp4": [
+       [
+        13,
+        21
+       ],
+       "S13E21 Beat the Devil"
+      ],
+      "Season 13/Supernatural - S13E22 - Exodus.mp4": [
+       [
+        13,
+        22
+       ],
+       "S13E22 Exodus"
+      ],
+      "Season 13/Supernatural - S13E23 - Let The Good Times Roll.mp4": [
+       [
+        13,
+        23
+       ],
+       "S13E23 Let the Good Times Roll"
+      ],
+      "Season 14/Supernatural - S14E01 - Stranger In A Strange Land.mp4": [
+       [
+        14,
+        1
+       ],
+       "S14E01 Stranger in a Strange Land"
+      ],
+      "Season 14/Supernatural - S14E02 - Gods And Monsters.mp4": [
+       [
+        14,
+        2
+       ],
+       "S14E02 Gods and Monsters"
+      ],
+      "Season 14/Supernatural - S14E03 - The Scar.mp4": [
+       [
+        14,
+        3
+       ],
+       "S14E03 The Scar"
+      ],
+      "Season 14/Supernatural - S14E04 - Mint Condition.mp4": [
+       [
+        14,
+        4
+       ],
+       "S14E04 Mint Condition"
+      ],
+      "Season 14/Supernatural - S14E05 - Nightmare Logic.mp4": [
+       [
+        14,
+        5
+       ],
+       "S14E05 Nightmare Logic"
+      ],
+      "Season 14/Supernatural - S14E06 - Optimism.mp4": [
+       [
+        14,
+        6
+       ],
+       "S14E06 Optimism"
+      ],
+      "Season 14/Supernatural - S14E07 - Unhuman Nature.mp4": [
+       [
+        14,
+        7
+       ],
+       "S14E07 Unhuman Nature"
+      ],
+      "Season 14/Supernatural - S14E08 - Byzantium.mp4": [
+       [
+        14,
+        8
+       ],
+       "S14E08 Byzantium"
+      ],
+      "Season 14/Supernatural - S14E09 - The Spear.mp4": [
+       [
+        14,
+        9
+       ],
+       "S14E09 The Spear"
+      ],
+      "Season 14/Supernatural - S14E10 - Nihilism.mp4": [
+       [
+        14,
+        10
+       ],
+       "S14E10 Nihilism"
+      ],
+      "Season 14/Supernatural - S14E11 - Damaged Goods.mp4": [
+       [
+        14,
+        11
+       ],
+       "S14E11 Damaged Goods"
+      ],
+      "Season 14/Supernatural - S14E12 - Prophet And Loss.mp4": [
+       [
+        14,
+        12
+       ],
+       "S14E12 Prophet and Loss"
+      ],
+      "Season 14/Supernatural - S14E13 - Lebanon.mp4": [
+       [
+        14,
+        13
+       ],
+       "S14E13 Lebanon"
+      ],
+      "Season 14/Supernatural - S14E14 - Ouroboros.mp4": [
+       [
+        14,
+        14
+       ],
+       "S14E14 Ouroboros"
+      ],
+      "Season 14/Supernatural - S14E15 - Peace Of Mind.mp4": [
+       [
+        14,
+        15
+       ],
+       "S14E15 Peace of Mind"
+      ],
+      "Season 14/Supernatural - S14E16 - Don't Go In The Woods.mp4": [
+       [
+        14,
+        16
+       ],
+       "S14E16 Don't Go in the Woods"
+      ],
+      "Season 14/Supernatural - S14E17 - Game Night.mp4": [
+       [
+        14,
+        17
+       ],
+       "S14E17 Game Night"
+      ],
+      "Season 14/Supernatural - S14E18 - Absence.mp4": [
+       [
+        14,
+        18
+       ],
+       "S14E18 Absence"
+      ],
+      "Season 14/Supernatural - S14E19 - Jack In The Box.mp4": [
+       [
+        14,
+        19
+       ],
+       "S14E19 Jack in the Box"
+      ],
+      "Season 14/Supernatural - S14E20 - Moriah.mp4": [
+       [
+        14,
+        20
+       ],
+       "S14E20 Moriah"
+      ],
+      "Season 15/Supernatural - S15E01 - Back And To The Future.mp4": [
+       [
+        15,
+        1
+       ],
+       "S15E01 Back and to the Future"
+      ],
+      "Season 15/Supernatural - S15E02 - Raising Hell.mp4": [
+       [
+        15,
+        2
+       ],
+       "S15E02 Raising Hell"
+      ],
+      "Season 15/Supernatural - S15E03 - The Rupture.mp4": [
+       [
+        15,
+        3
+       ],
+       "S15E03 The Rupture"
+      ],
+      "Season 15/Supernatural - S15E04 - Atomic Monsters.mp4": [
+       [
+        15,
+        4
+       ],
+       "S15E04 Atomic Monsters"
+      ],
+      "Season 15/Supernatural - S15E05 - Proverbs 17-3.mp4": [
+       [
+        15,
+        5
+       ],
+       "S15E05 Proverbs 17:3"
+      ],
+      "Season 15/Supernatural - S15E06 - Golden Time.mp4": [
+       [
+        15,
+        6
+       ],
+       "S15E06 Golden Time"
+      ],
+      "Season 15/Supernatural - S15E07 - Last Call.mp4": [
+       [
+        15,
+        7
+       ],
+       "S15E07 Last Call"
+      ],
+      "Season 15/Supernatural - S15E08 - Our Father, Who Aren't In Heaven.mp4": [
+       [
+        15,
+        8
+       ],
+       "S15E08 Our Father, Who Aren't in Heaven"
+      ],
+      "Season 15/Supernatural - S15E09 - The Trap.mp4": [
+       [
+        15,
+        9
+       ],
+       "S15E09 The Trap"
+      ],
+      "Season 15/Supernatural - S15E10 - The Heroes' Journey.mp4": [
+       [
+        15,
+        10
+       ],
+       "S15E10 The Heroes' Journey"
+      ],
+      "Season 15/Supernatural - S15E11 - The Gamblers.mp4": [
+       [
+        15,
+        11
+       ],
+       "S15E11 The Gamblers"
+      ],
+      "Season 15/Supernatural - S15E12 - Galaxy Brain.mp4": [
+       [
+        15,
+        12
+       ],
+       "S15E12 Galaxy Brain"
+      ],
+      "Season 15/Supernatural - S15E13 - Destiny's Child.mp4": [
+       [
+        15,
+        13
+       ],
+       "S15E13 Destiny's Child"
+      ],
+      "Season 15/Supernatural - S15E14 - Last Holiday.mp4": [
+       [
+        15,
+        14
+       ],
+       "S15E14 Last Holiday"
+      ],
+      "Season 15/Supernatural - S15E15 - Gimme Shelter.mp4": [
+       [
+        15,
+        15
+       ],
+       "S15E15 Gimme Shelter"
+      ],
+      "Season 15/Supernatural - S15E16 - Drag Me Away (From You).mp4": [
+       [
+        15,
+        16
+       ],
+       "S15E16 Drag Me Away (From You)"
+      ],
+      "Season 15/Supernatural - S15E17 - Unity.mp4": [
+       [
+        15,
+        17
+       ],
+       "S15E17 Unity"
+      ],
+      "Season 15/Supernatural - S15E18 - Despair.mp4": [
+       [
+        15,
+        18
+       ],
+       "S15E18 Despair"
+      ],
+      "Season 15/Supernatural - S15E19 - Inherit The Earth.mp4": [
+       [
+        15,
+        19
+       ],
+       "S15E19 Inherit the Earth"
+      ],
+      "Season 15/Supernatural - S15E20 - Carry On.mp4": [
+       [
+        15,
+        20
+       ],
+       "S15E20 Carry On"
+      ]
+     }
+    }
+   ]
   }
  ]
 }
