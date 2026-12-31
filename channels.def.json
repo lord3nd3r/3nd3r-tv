@@ -99408,6 +99408,2620 @@
      "file_regex": "^(?:2012\\-05\\-26\\-toonami\\.mp4|2012\\-06\\-02\\-toonami\\.mp4|2012\\-06\\-09\\-toonami\\.mp4|2012\\-06\\-16\\-toonami\\.mp4|2012\\-12\\-22\\-toonami\\-part\\-1\\.mp4|2012\\-12\\-22\\-toonami\\-part\\-2\\.mp4|2012\\-12\\-22\\-toonami\\-part\\-3\\.mp4|2012\\-12\\-22\\-toonami\\-part\\-4\\.mp4|2012\\-12\\-22\\-toonami\\-part\\-5\\.mp4|2012\\-12\\-22\\-toonami\\-part\\-6\\.mp4|2013\\-06\\-01\\-toonami\\-part\\-1\\.mp4|2013\\-06\\-01\\-toonami\\-part\\-2\\.mp4|2013\\-06\\-01\\-toonami\\-part\\-3\\.mp4|2013\\-06\\-01\\-toonami\\-part\\-4\\.mp4|2013\\-06\\-01\\-toonami\\-part\\-5\\.mp4|2013\\-06\\-01\\-toonami\\-part\\-6\\.mp4)$"
     }
    ]
+  },
+  {
+   "number": 41,
+   "slug": "power-rangers",
+   "name": "POWER RANGERS",
+   "blurb": "It's Morphin Time! All 293 episodes from 1993 to 1998: Mighty Morphin Power Rangers seasons 1-3, Mighty Morphin Alien Rangers, Zeo, Turbo and In Space, in order, plus the 1995 movie.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 900,
+   "max_seconds": 7200,
+   "title_prefix": "Power Rangers: ",
+   "category": "Classic TV",
+   "sources": [
+    {
+     "identifier": "mmpr-s-01",
+     "titles": {
+      "MMPR SSN1/MMPR S01E01.mp4": [
+       [
+        1,
+        1
+       ],
+       "S01E01 Day of the Dumpster"
+      ],
+      "MMPR SSN1/MMPR S01E02.mp4": [
+       [
+        1,
+        2
+       ],
+       "S01E02 High Five"
+      ],
+      "MMPR SSN1/MMPR S01E03.mp4": [
+       [
+        1,
+        3
+       ],
+       "S01E03 Teamwork"
+      ],
+      "MMPR SSN1/MMPR S01E04.mp4": [
+       [
+        1,
+        4
+       ],
+       "S01E04 A Pressing Engagement"
+      ],
+      "MMPR SSN1/MMPR S01E05.mp4": [
+       [
+        1,
+        5
+       ],
+       "S01E05 Different Drum"
+      ],
+      "MMPR SSN1/MMPR S01E06.mp4": [
+       [
+        1,
+        6
+       ],
+       "S01E06 Food Fight"
+      ],
+      "MMPR SSN1/MMPR S01E07.mp4": [
+       [
+        1,
+        7
+       ],
+       "S01E07 Big Sisters"
+      ],
+      "MMPR SSN1/MMPR S01E08.mp4": [
+       [
+        1,
+        8
+       ],
+       "S01E08 I, Eye Guy"
+      ],
+      "MMPR SSN1/MMPR S01E09.mp4": [
+       [
+        1,
+        9
+       ],
+       "S01E09 For Whom the Bell Trolls"
+      ],
+      "MMPR SSN1/MMPR S01E10.mp4": [
+       [
+        1,
+        10
+       ],
+       "S01E10 Happy Birthday, Zack"
+      ],
+      "MMPR SSN1/MMPR S01E11.mp4": [
+       [
+        1,
+        11
+       ],
+       "S01E11 No Clowning Around"
+      ],
+      "MMPR SSN1/MMPR S01E12.mp4": [
+       [
+        1,
+        12
+       ],
+       "S01E12 Power Ranger Punks"
+      ],
+      "MMPR SSN1/MMPR S01E13.mp4": [
+       [
+        1,
+        13
+       ],
+       "S01E13 Peace, Love and Woe"
+      ],
+      "MMPR SSN1/MMPR S01E14.mp4": [
+       [
+        1,
+        14
+       ],
+       "S01E14 Foul Play in the Sky"
+      ],
+      "MMPR SSN1/MMPR S01E15.mp4": [
+       [
+        1,
+        15
+       ],
+       "S01E15 Dark Warrior"
+      ],
+      "MMPR SSN1/MMPR S01E16.mp4": [
+       [
+        1,
+        16
+       ],
+       "S01E16 Switching Places"
+      ],
+      "MMPR SSN1/MMPR S01E17.mp4": [
+       [
+        1,
+        17
+       ],
+       "S01E17 Green with Evil, Part 1"
+      ],
+      "MMPR SSN1/MMPR S01E18.mp4": [
+       [
+        1,
+        18
+       ],
+       "S01E18 Green with Evil, Part 2"
+      ],
+      "MMPR SSN1/MMPR S01E19.mp4": [
+       [
+        1,
+        19
+       ],
+       "S01E19 Green with Evil, Part 3"
+      ],
+      "MMPR SSN1/MMPR S01E20.mp4": [
+       [
+        1,
+        20
+       ],
+       "S01E20 Green with Evil, Part 4"
+      ],
+      "MMPR SSN1/MMPR S01E21.mp4": [
+       [
+        1,
+        21
+       ],
+       "S01E21 Green with Evil, Part 5"
+      ],
+      "MMPR SSN1/MMPR S01E22.mp4": [
+       [
+        1,
+        22
+       ],
+       "S01E22 The Trouble with Shellshock"
+      ],
+      "MMPR SSN1/MMPR S01E23.mp4": [
+       [
+        1,
+        23
+       ],
+       "S01E23 Itsy Bitsy Spider"
+      ],
+      "MMPR SSN1/MMPR S01E24.mp4": [
+       [
+        1,
+        24
+       ],
+       "S01E24 The Spit Flower"
+      ],
+      "MMPR SSN1/MMPR S01E25.mp4": [
+       [
+        1,
+        25
+       ],
+       "S01E25 Life's a Masquerade"
+      ],
+      "MMPR SSN1/MMPR S01E26.mp4": [
+       [
+        1,
+        26
+       ],
+       "S01E26 Gung Ho!"
+      ],
+      "MMPR SSN1/MMPR S01E27.mp4": [
+       [
+        1,
+        27
+       ],
+       "S01E27 Wheel of Misfortune"
+      ],
+      "MMPR SSN1/MMPR S01E28.mp4": [
+       [
+        1,
+        28
+       ],
+       "S01E28 Island of Illusion, Part 1"
+      ],
+      "MMPR SSN1/MMPR S01E29.mp4": [
+       [
+        1,
+        29
+       ],
+       "S01E29 Island of Illusion, Part 2"
+      ],
+      "MMPR SSN1/MMPR S01E30.mp4": [
+       [
+        1,
+        30
+       ],
+       "S01E30 The Rockstar"
+      ],
+      "MMPR SSN1/MMPR S01E31.mp4": [
+       [
+        1,
+        31
+       ],
+       "S01E31 Calamity Kimberly"
+      ],
+      "MMPR SSN1/MMPR S01E32.mp4": [
+       [
+        1,
+        32
+       ],
+       "S01E32 A Star is Born"
+      ],
+      "MMPR SSN1/MMPR S01E33.mp4": [
+       [
+        1,
+        33
+       ],
+       "S01E33 The Yolk's on You!"
+      ],
+      "MMPR SSN1/MMPR S01E34.mp4": [
+       [
+        1,
+        34
+       ],
+       "S01E34 The Green Candle, Part 1"
+      ],
+      "MMPR SSN1/MMPR S01E35.mp4": [
+       [
+        1,
+        35
+       ],
+       "S01E35 The Green Candle, Part 2"
+      ],
+      "MMPR SSN1/MMPR S01E36.mp4": [
+       [
+        1,
+        36
+       ],
+       "S01E36 Birds of a Feather"
+      ],
+      "MMPR SSN1/MMPR S01E37.mp4": [
+       [
+        1,
+        37
+       ],
+       "S01E37 Clean-Up Club"
+      ],
+      "MMPR SSN1/MMPR S01E38.mp4": [
+       [
+        1,
+        38
+       ],
+       "S01E38 A Bad Reflection on You"
+      ],
+      "MMPR SSN1/MMPR S01E39.mp4": [
+       [
+        1,
+        39
+       ],
+       "S01E39 Doomsday, Part 1"
+      ],
+      "MMPR SSN1/MMPR S01E40.mp4": [
+       [
+        1,
+        40
+       ],
+       "S01E40 Doomsday, Part 2"
+      ],
+      "MMPR SSN1/MMPR S01E41.mp4": [
+       [
+        1,
+        41
+       ],
+       "S01E41 Rita's Seed of Evil"
+      ],
+      "MMPR SSN1/MMPR S01E42.mp4": [
+       [
+        1,
+        42
+       ],
+       "S01E42 A Pig Surprise"
+      ],
+      "MMPR SSN1/MMPR S01E43.mp4": [
+       [
+        1,
+        43
+       ],
+       "S01E43 Something Fishy"
+      ],
+      "MMPR SSN1/MMPR S01E44.mp4": [
+       [
+        1,
+        44
+       ],
+       "S01E44 Lions & Blizzards"
+      ],
+      "MMPR SSN1/MMPR S01E45.mp4": [
+       [
+        1,
+        45
+       ],
+       "S01E45 Crystal of Nightmares"
+      ],
+      "MMPR SSN1/MMPR S01E46.mp4": [
+       [
+        1,
+        46
+       ],
+       "S01E46 To Flea or Not to Flee"
+      ],
+      "MMPR SSN1/MMPR S01E47.mp4": [
+       [
+        1,
+        47
+       ],
+       "S01E47 Reign of the Jellyfish"
+      ],
+      "MMPR SSN1/MMPR S01E48.mp4": [
+       [
+        1,
+        48
+       ],
+       "S01E48 Plague of the Mantis"
+      ],
+      "MMPR SSN1/MMPR S01E49.mp4": [
+       [
+        1,
+        49
+       ],
+       "S01E49 Return of an Old Friend, Part 1"
+      ],
+      "MMPR SSN1/MMPR S01E50.mp4": [
+       [
+        1,
+        50
+       ],
+       "S01E50 Return of an Old Friend, Part 2"
+      ],
+      "MMPR SSN1/MMPR S01E51.mp4": [
+       [
+        1,
+        51
+       ],
+       "S01E51 Grumble Bee"
+      ],
+      "MMPR SSN1/MMPR S01E52.mp4": [
+       [
+        1,
+        52
+       ],
+       "S01E52 Two Heads Are Better Than One"
+      ],
+      "MMPR SSN1/MMPR S01E53.mp4": [
+       [
+        1,
+        53
+       ],
+       "S01E53 Fowl Play"
+      ],
+      "MMPR SSN1/MMPR S01E54.mp4": [
+       [
+        1,
+        54
+       ],
+       "S01E54 Trick or Treat"
+      ],
+      "MMPR SSN1/MMPR S01E55.mp4": [
+       [
+        1,
+        55
+       ],
+       "S01E55 Second Chance"
+      ],
+      "MMPR SSN1/MMPR S01E56.mp4": [
+       [
+        1,
+        56
+       ],
+       "S01E56 On Fins and Needles"
+      ],
+      "MMPR SSN1/MMPR S01E57.mp4": [
+       [
+        1,
+        57
+       ],
+       "S01E57 Enter -  The Lizzinator"
+      ],
+      "MMPR SSN1/MMPR S01E58.mp4": [
+       [
+        1,
+        58
+       ],
+       "S01E58 Football Season"
+      ],
+      "MMPR SSN1/MMPR S01E59.mp4": [
+       [
+        1,
+        59
+       ],
+       "S01E59 Mighty Morphin' Mutants"
+      ],
+      "MMPR SSN1/MMPR S01E60.mp4": [
+       [
+        1,
+        60
+       ],
+       "S01E60 An Oyster Stew"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode1themutinypart1",
+     "titles": {
+      "Power Rangers - Season 2 Episode 1 - The Mutiny Part 1.mp4": [
+       [
+        2,
+        1
+       ],
+       "S02E01 The Mutiny, Part 1"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode2themutinypart2",
+     "titles": {
+      "Power Rangers - Season 2 Episode 2 - The Mutiny Part 2.mp4": [
+       [
+        2,
+        2
+       ],
+       "S02E02 The Mutiny, Part 2"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode3themutinypart3",
+     "titles": {
+      "Power Rangers - Season 2 Episode 3 - The Mutiny Part 3.mp4": [
+       [
+        2,
+        3
+       ],
+       "S02E03 The Mutiny, Part 3"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseaon2episode4thewannaberanger",
+     "titles": {
+      "Power Rangers - Seaon 2 Episode 4 - The WannaBe Ranger.mp4": [
+       [
+        2,
+        4
+       ],
+       "S02E04 The Wanna-Be Ranger"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode5puttyonthebrain",
+     "titles": {
+      "Power Rangers Season 2 Episode 5 - Putty on the Brain.mp4": [
+       [
+        2,
+        5
+       ],
+       "S02E05 Putty on the Brain"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode6bloomofdoom",
+     "titles": {
+      "Power Rangers Season 2 Episode 6 - Bloom of Doom.mp4": [
+       [
+        2,
+        6
+       ],
+       "S02E06 Bloom of Doom"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode7thegreendream",
+     "titles": {
+      "Power Rangers Season 2 Episode 7 - The Green Dream.mp4": [
+       [
+        2,
+        7
+       ],
+       "S02E07 The Green Dream"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode8thepowerstealer",
+     "titles": {
+      "Power Rangers Season 2 Episode 8 - The Power Stealer.mp4": [
+       [
+        2,
+        8
+       ],
+       "S02E08 The Power Stealer"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode9thebeetleinvasion",
+     "titles": {
+      "Power Rangers Season 2 Episode 9 - The Beetle Invasion.mp4": [
+       [
+        2,
+        9
+       ],
+       "S02E09 The Beetle Invasion"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode10welcometovenusisland",
+     "titles": {
+      "Power Rangers Season 2 Episode 10 - Welcome to Venus Island.mp4": [
+       [
+        2,
+        10
+       ],
+       "S02E10 Welcome to Venus Island"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode11thesongofguitardo",
+     "titles": {
+      "Power Rangers Season 2 Episode 11 - The Song of Guitardo.mp4": [
+       [
+        2,
+        11
+       ],
+       "S02E11 The Song of Guitardo"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode12greennomorepart1",
+     "titles": {
+      "Power Rangers Season 2 Episode 12 - Green no More (Part 1).mp4": [
+       [
+        2,
+        12
+       ],
+       "S02E12 Green No More, Part 1"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode13greennomorepart2",
+     "titles": {
+      "Power Rangers Season 2 Episode 13 - Green no More (Part 2).mp4": [
+       [
+        2,
+        13
+       ],
+       "S02E13 Green No More, Part 2"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode15missinggreen",
+     "titles": {
+      "Power Rangers Season 2 Episode 15 - Missing Green.mp4": [
+       [
+        2,
+        14
+       ],
+       "S02E14 Missing Green"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode14orchestralmaneuversinthepark",
+     "titles": {
+      "Power Rangers Season 2 Episode 14 - Orchestral Maneuvers in the Park.mp4": [
+       [
+        2,
+        15
+       ],
+       "S02E15 Orchestral Maneuvers in the Park"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "mighty-morphin-power-rangers-02x-15-orchestral-maneuvers-in-the-park",
+     "titles": {
+      "Mighty Morphin Power Rangers - 02x16 - Beauty and The Beast.mp4": [
+       [
+        2,
+        16
+       ],
+       "S02E16 Beauty and the Beast"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "20220422_20220422_1429",
+     "titles": {
+      "Mighty Morphin Power Rangers - 02x17 White Light l.mp4": [
+       [
+        2,
+        17
+       ],
+       "S02E17 White Light, Part 1"
+      ],
+      "Mighty Morphin Power Rangers - 02x18 - White Light ll.mp4": [
+       [
+        2,
+        18
+       ],
+       "S02E18 White Light, Part 2"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode19twoforone",
+     "titles": {
+      "Power Rangers Season 2 Episode 19 - Two for One.mp4": [
+       [
+        2,
+        19
+       ],
+       "S02E19 Two for One"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode20oppositesattract",
+     "titles": {
+      "Power Rangers Season 2 Episode 20 - Opposites Attract.mp4": [
+       [
+        2,
+        20
+       ],
+       "S02E20 Opposites Attract"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode21zeddsmonstermash",
+     "titles": {
+      "Power Rangers Season 2 Episode 21 - Zedd's Monster Mash.mp4": [
+       [
+        2,
+        21
+       ],
+       "S02E21 Zedd's Monster Mash"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode22theninjaencounterpart1",
+     "titles": {
+      "Power Rangers Season 2 Episode 22 - The Ninja Encounter (Part 1).mp4": [
+       [
+        2,
+        22
+       ],
+       "S02E22 The Ninja Encounter, Part 1"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode23theninjaencounterpart2",
+     "titles": {
+      "Power Rangers Season 2 Episode 23 - The Ninja Encounter (Part 2).mp4": [
+       [
+        2,
+        23
+       ],
+       "S02E23 The Ninja Encounter, Part 2"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode24theninjaencounterpart3",
+     "titles": {
+      "Power Rangers Season 2 Episode 24 - The Ninja Encounter (Part 3).mp4": [
+       [
+        2,
+        24
+       ],
+       "S02E24 The Ninja Encounter, Part 3"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode25amonsterofglobalproportions",
+     "titles": {
+      "Power Rangers Season 2 Episode 25 - A Monster of Global Proportions.mp4": [
+       [
+        2,
+        25
+       ],
+       "S02E25 A Monster of Global Proportions"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode26zeddwaves",
+     "titles": {
+      "Power Rangers Season 2 Episode 26 - Zedd Waves.mp4": [
+       [
+        2,
+        26
+       ],
+       "S02E26 Zedd Waves"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode27thepowertransferpart1",
+     "titles": {
+      "Power Rangers Season 2 Episode 27 - The Power Transfer (Part 1).mp4": [
+       [
+        2,
+        27
+       ],
+       "S02E27 The Power Transfer, Part 1"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode28thepowertransferpart2",
+     "titles": {
+      "Power Rangers Season 2 Episode 28 - The Power Transfer (Part 2).mp4": [
+       [
+        2,
+        28
+       ],
+       "S02E28 The Power Transfer, Part 2"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode29goldarsviceversa",
+     "titles": {
+      "Power Rangers Season 2 Episode 29 - Goldar's Vice-Versa.mp4": [
+       [
+        2,
+        29
+       ],
+       "S02E29 Goldar's Vice-Versa"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode30mirrorofregret",
+     "titles": {
+      "Power Rangers Season 2 Episode 30 - Mirror of Regret.mp4": [
+       [
+        2,
+        30
+       ],
+       "S02E30 Mirror of Regret"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode31whenisarangernotaranger",
+     "titles": {
+      "Power Rangers Season 2 Episode 31 - When is a Ranger not a Ranger.mp4": [
+       [
+        2,
+        31
+       ],
+       "S02E31 When is a Ranger Not a Ranger?"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode32rockyjustwantstohavefun",
+     "titles": {
+      "Power Rangers Season 2 Episode 32 - Rocky Just Wants to Have Fun.mp4": [
+       [
+        2,
+        32
+       ],
+       "S02E32 Rocky Just Wants to Have Fun"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode33lightscameraaction",
+     "titles": {
+      "Power Rangers Season 2 Episode 33 - Lights, Camera, Action.mp4": [
+       [
+        2,
+        33
+       ],
+       "S02E33 Lights, Camera, Action"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode34wheretheressmoketheresfire",
+     "titles": {
+      "Power Rangers Season 2 Episode 34 - Where There's Smoke, There's Fire.mp4": [
+       [
+        2,
+        34
+       ],
+       "S02E34 Where There's Smoke, There's Fire"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode35scavengerhunt",
+     "titles": {
+      "Power Rangers Season 2 Episode 35 - Scavenger Hunt.mp4": [
+       [
+        2,
+        35
+       ],
+       "S02E35 Scavenger Hunt"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode36thegreatbookalaescape",
+     "titles": {
+      "Power Rangers Season 2 Episode 36 - The Great Bookala Escape.mp4": [
+       [
+        2,
+        36
+       ],
+       "S02E36 The Great Bookala Escape"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode37foreverfriends",
+     "titles": {
+      "Power Rangers Season 2 Episode 37 - Forever Friends.mp4": [
+       [
+        2,
+        37
+       ],
+       "S02E37 Forever Friends"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode38areelfishstory",
+     "titles": {
+      "Power Rangers Season 2 Episode 38 - A Reel Fish Story.mp4": [
+       [
+        2,
+        38
+       ],
+       "S02E38 A Reel Fish Story"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode39rangersbackintimepart1",
+     "titles": {
+      "Power Rangers Season 2 Episode 39 - Rangers Back in Time (Part 1).mp4": [
+       [
+        2,
+        39
+       ],
+       "S02E39 Rangers Back in Time, Part 1"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode40rangersbackintimepart2",
+     "titles": {
+      "Power Rangers Season 2 Episode 40 - Rangers Back in Time (Part 2).mp4": [
+       [
+        2,
+        40
+       ],
+       "S02E40 Rangers Back in Time, Part 2"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode41theweddingpart1",
+     "titles": {
+      "Power Rangers Season 2 Episode 41 - The Wedding (Part 1).mp4": [
+       [
+        2,
+        41
+       ],
+       "S02E41 The Wedding, Part 1"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode42theweddingpart2",
+     "titles": {
+      "Power Rangers Season 2 Episode 42 - The Wedding (Part 2).mp4": [
+       [
+        2,
+        42
+       ],
+       "S02E42 The Wedding, Part 2"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode43theweddingpart3",
+     "titles": {
+      "Power Rangers Season 2 Episode 43 - The Wedding (Part 3).mp4": [
+       [
+        2,
+        43
+       ],
+       "S02E43 The Wedding, Part 3"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode44returnofthegreenrangerpart1",
+     "titles": {
+      "Power Rangers Season 2 Episode 44 - Return of the Green Ranger (Part 1).mp4": [
+       [
+        2,
+        44
+       ],
+       "S02E44 Return of the Green Ranger, Part 1"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode45returnofthegreenrangerpart2",
+     "titles": {
+      "Power Rangers Season 2 Episode 45 - Return of the Green Ranger (Part 2).mp4": [
+       [
+        2,
+        45
+       ],
+       "S02E45 Return of the Green Ranger, Part 2"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode46returnofthegreenrangerpart3",
+     "titles": {
+      "Power Rangers Season 2 Episode 46 - Return of the Green Ranger (Part 3).mp4": [
+       [
+        2,
+        46
+       ],
+       "S02E46 Return of the Green Ranger, Part 3"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode47bestmanforthejob",
+     "titles": {
+      "Power Rangers Season 2 Episode 47 - Best Man for the Job.mp4": [
+       [
+        2,
+        47
+       ],
+       "S02E47 Best Man for the Job"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode48storybookrangerspart1",
+     "titles": {
+      "Power Rangers Season 2 Episode 48 - Storybook Rangers (Part 1).mp4": [
+       [
+        2,
+        48
+       ],
+       "S02E48 Storybook Rangers, Part 1"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode49storybookrangerspart2",
+     "titles": {
+      "Power Rangers Season 2 Episode 49 - Storybook Rangers (Part 2).mp4": [
+       [
+        2,
+        49
+       ],
+       "S02E49 Storybook Rangers, Part 2"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode50wildwestrangerspart1",
+     "titles": {
+      "Power Rangers Season 2 Episode 50 - Wild West Rangers (Part 1).mp4": [
+       [
+        2,
+        50
+       ],
+       "S02E50 Wild West Rangers, Part 1"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode51wildwestrangerspart2",
+     "titles": {
+      "Power Rangers Season 2 Episode 51 - Wild West Rangers (Part 2).mp4": [
+       [
+        2,
+        51
+       ],
+       "S02E51 Wild West Rangers, Part 2"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason2episode52bluerangergonebad",
+     "titles": {
+      "Power Rangers Season 2 Episode 52 - Blue Ranger Gone Bad.mp4": [
+       [
+        2,
+        52
+       ],
+       "S02E52 Blue Ranger Gone Bad"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode1afriendinneedpart1",
+     "titles": {
+      "Power Rangers  Season 3 Episode 1 - A Friend In Need (Part 1).mp4": [
+       [
+        3,
+        1
+       ],
+       "S03E01 A Friend in Need, Part 1"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode2afriendinneedpart2",
+     "titles": {
+      "Power Rangers  Season 3 Episode 2 - A Friend In Need (Part 2).mp4": [
+       [
+        3,
+        2
+       ],
+       "S03E02 A Friend in Need, Part 2"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode3afriendinneedpart3",
+     "titles": {
+      "Power Rangers  Season 3 Episode 3 - A Friend In Need (Part 3).mp4": [
+       [
+        3,
+        3
+       ],
+       "S03E03 A Friend in Need, Part 3"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode4ninjaquestpart1",
+     "titles": {
+      "Power Rangers  Season 3 Episode 4 - Ninja Quest (Part 1).mp4": [
+       [
+        3,
+        4
+       ],
+       "S03E04 Ninja Quest, Part 1"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode5ninjaquestpart2",
+     "titles": {
+      "Power Rangers  Season 3 Episode 5 - Ninja Quest (Part 2).mp4": [
+       [
+        3,
+        5
+       ],
+       "S03E05 Ninja Quest, Part 2"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode6ninjaquestpart3",
+     "titles": {
+      "Power Rangers  Season 3 Episode 6 - Ninja Quest (Part 3).mp4": [
+       [
+        3,
+        6
+       ],
+       "S03E06 Ninja Quest, Part 3"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode7ninjaquestpart4",
+     "titles": {
+      "Power Rangers  Season 3 Episode 7 - Ninja Quest (Part 4).mp4": [
+       [
+        3,
+        7
+       ],
+       "S03E07 Ninja Quest, Part 4"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode8abrushwithdestiny",
+     "titles": {
+      "Power Rangers  Season 3 Episode 8 - A Brush With Destiny.mp4": [
+       [
+        3,
+        8
+       ],
+       "S03E08 A Brush with Destiny"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode9passingthelantern",
+     "titles": {
+      "Power Rangers  Season 3 Episode 9 - Passing The Lantern.mp4": [
+       [
+        3,
+        9
+       ],
+       "S03E09 Passing the Lantern"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode10wizardforaday_202001",
+     "titles": {
+      "Power Rangers  Season 3 Episode 10 - Wizard For A Day.mp4": [
+       [
+        3,
+        10
+       ],
+       "S03E10 Wizard for a Day"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode11fourthdownandlong",
+     "titles": {
+      "Power Rangers  Season 3 Episode 11 - Fourth Down And Long.mp4": [
+       [
+        3,
+        11
+       ],
+       "S03E11 Fourth Down and Long"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode12stopthehatemasterpart1",
+     "titles": {
+      "Power Rangers  Season 3 Episode 12 - Stop The Hate Master (Part 1).mp4": [
+       [
+        3,
+        12
+       ],
+       "S03E12 Stop the Hate Master, Part 1"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode13stopthehatemasterpart2",
+     "titles": {
+      "Power Rangers  Season 3 Episode 13 - Stop The Hate Master (Part 2).mp4": [
+       [
+        3,
+        13
+       ],
+       "S03E13 Stop the Hate Master, Part 2"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode14finalfaceoff",
+     "titles": {
+      "Power Rangers  Season 3 Episode 14 - Final Face-Off.mp4": [
+       [
+        3,
+        14
+       ],
+       "S03E14 Final Face-Off"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode15thepotionnotion",
+     "titles": {
+      "Power Rangers  Season 3 Episode 15 - The Potion Notion.mp4": [
+       [
+        3,
+        15
+       ],
+       "S03E15 The Potion Notion"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "mighty-morphin-power-rangers-UKtapes",
+     "titles": {
+      "Mighty Morphin Power Rangers I'm Dreaming of a White Ranger.ia.mp4": [
+       [
+        3,
+        16
+       ],
+       "S03E16 I'm Dreaming of a White Ranger"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode16arangercatastrophepart1",
+     "titles": {
+      "Power Rangers  Season 3 Episode 16 - A Ranger Catastrophe (Part 1).mp4": [
+       [
+        3,
+        17
+       ],
+       "S03E17 A Ranger Catastrophe, Part 1"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode17arangercatastrophepart2",
+     "titles": {
+      "Power Rangers  Season 3 Episode 17 - A Ranger Catastrophe (Part 2).mp4": [
+       [
+        3,
+        18
+       ],
+       "S03E18 A Ranger Catastrophe, Part 2"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode18changingofthezordspart1",
+     "titles": {
+      "Power Rangers  Season 3 Episode 18 - Changing Of The Zords (Part 1).mp4": [
+       [
+        3,
+        19
+       ],
+       "S03E19 Changing of the Zords, Part 1"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode19changingofthezordspart2",
+     "titles": {
+      "Power Rangers  Season 3 Episode 19 - Changing Of The Zords (Part 2).mp4": [
+       [
+        3,
+        20
+       ],
+       "S03E20 Changing of the Zords, Part 2"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode20changingofthezordspart3",
+     "titles": {
+      "Power Rangers  Season 3 Episode 20 - Changing Of The Zords (Part 3).mp4": [
+       [
+        3,
+        21
+       ],
+       "S03E21 Changing of the Zords, Part 3"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode21followthatcab",
+     "titles": {
+      "Power Rangers  Season 3 Episode 21 - Follow That Cab!.mp4": [
+       [
+        3,
+        22
+       ],
+       "S03E22 Follow That Cab!"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode22adifferentshadeofpinkpart1",
+     "titles": {
+      "Power Rangers  Season 3 Episode 22 - A Different Shade Of Pink (Part 1).mp4": [
+       [
+        3,
+        23
+       ],
+       "S03E23 A Different Shade of Pink, Part 1"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode23adifferentshadeofpinkpart2",
+     "titles": {
+      "Power Rangers  Season 3 Episode 23 - A Different Shade Of Pink (Part 2).mp4": [
+       [
+        3,
+        24
+       ],
+       "S03E24 A Different Shade of Pink, Part 2"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode24adifferentshadeofpinkpart3",
+     "titles": {
+      "Power Rangers  Season 3 Episode 24 - A Different Shade Of Pink (Part 3).mp4": [
+       [
+        3,
+        25
+       ],
+       "S03E25 A Different Shade of Pink, Part 3"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode25ritaspita",
+     "titles": {
+      "Power Rangers  Season 3 Episode 25 - Rita's Pita.mp4": [
+       [
+        3,
+        26
+       ],
+       "S03E26 Rita's Pita"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode26anotherbrickinthewall",
+     "titles": {
+      "Power Rangers  Season 3 Episode 26 - Another Brick In The Wall.mp4": [
+       [
+        3,
+        27
+       ],
+       "S03E27 Another Brick in the Wall"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode28achimpincharge",
+     "titles": {
+      "Power Rangers  Season 3 Episode 28 - A Chimp in Charge.mp4": [
+       [
+        3,
+        28
+       ],
+       "S03E28 A Chimp in Charge"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode29mastervileandthemetallicarmorparti",
+     "titles": {
+      "Power Rangers  Season 3 Episode 29 - Master Vile and the Metallic Armor, Part I.mp4": [
+       [
+        3,
+        29
+       ],
+       "S03E29 Master Vile and the Metallic Armor, Part 1"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode30mastervileandthemetallicarmorpartii",
+     "titles": {
+      "Power Rangers  Season 3 Episode 30 - Master Vile And The Metallic Armor Part II.mp4": [
+       [
+        3,
+        30
+       ],
+       "S03E30 Master Vile and the Metallic Armor, Part 2"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode31mastervileandthemetallicarmorpartiii",
+     "titles": {
+      "Power Rangers  Season 3 Episode 31 - Master Vile and the Metallic Armor, Part III.mp4": [
+       [
+        3,
+        31
+       ],
+       "S03E31 Master Vile and the Metallic Armor, Part 3"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode32thesoundofdischordia",
+     "titles": {
+      "Power Rangers  Season 3 Episode 32 - The Sound Of Dischordia.mp4": [
+       [
+        3,
+        32
+       ],
+       "S03E32 The Sound of Dischordia"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "powerrangersseason3episode33rangersinreverse",
+     "titles": {
+      "Power Rangers  Season 3 Episode 33 - Rangers In Reverse.mp4": [
+       [
+        3,
+        33
+       ],
+       "S03E33 Rangers in Reverse"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Power Rangers: "
+    },
+    {
+     "identifier": "mmpr-s02-03",
+     "titles": {
+      "MMAR 01.mp4": [
+       [
+        3,
+        34
+       ],
+       "S03E34 Alien Rangers of Aquitar, Part 1"
+      ],
+      "MMAR 02.mp4": [
+       [
+        3,
+        35
+       ],
+       "S03E35 Alien Rangers of Aquitar, Part 2"
+      ],
+      "MMAR 03.mp4": [
+       [
+        3,
+        36
+       ],
+       "S03E36 Climb Every Fountain"
+      ],
+      "MMAR 04.mp4": [
+       [
+        3,
+        37
+       ],
+       "S03E37 The Alien Trap"
+      ],
+      "MMAR 05.mp4": [
+       [
+        3,
+        38
+       ],
+       "S03E38 Attack of the 60' Bulk"
+      ],
+      "MMAR 06.mp4": [
+       [
+        3,
+        39
+       ],
+       "S03E39 Water You Thinking?"
+      ],
+      "MMAR 07.mp4": [
+       [
+        3,
+        40
+       ],
+       "S03E40 Along Came a Spider"
+      ],
+      "MMAR 08.mp4": [
+       [
+        3,
+        41
+       ],
+       "S03E41 Sowing the Seeds of Evil"
+      ],
+      "MMAR 09.mp4": [
+       [
+        3,
+        42
+       ],
+       "S03E42 Hogday Afternoon, Part 1"
+      ],
+      "MMAR 10.mp4": [
+       [
+        3,
+        43
+       ],
+       "S03E43 Hogday Afternoon, Part 2"
+      ]
+     },
+     "title_prefix": "Mighty Morphin Alien Rangers: "
+    },
+    {
+     "identifier": "mmpr-s02-03",
+     "titles": {
+      "PRZ 01.mp4": [
+       [
+        4,
+        1
+       ],
+       "S04E01 A Zeo Beginning, Part 1"
+      ],
+      "PRZ 02.mp4": [
+       [
+        4,
+        2
+       ],
+       "S04E02 A Zeo Beginning, Part 2"
+      ],
+      "PRZ 03.mp4": [
+       [
+        4,
+        3
+       ],
+       "S04E03 The Shooting Star"
+      ],
+      "PRZ 04.mp4": [
+       [
+        4,
+        4
+       ],
+       "S04E04 Target Rangers"
+      ],
+      "PRZ 05.mp4": [
+       [
+        4,
+        5
+       ],
+       "S04E05 For Cryin' Out Loud"
+      ],
+      "PRZ 06.mp4": [
+       [
+        4,
+        6
+       ],
+       "S04E06 Rangers in the Outfield"
+      ],
+      "PRZ 07.mp4": [
+       [
+        4,
+        7
+       ],
+       "S04E07 Every Dog Has His Day"
+      ],
+      "PRZ 08.mp4": [
+       [
+        4,
+        8
+       ],
+       "S04E08 The Puppet Blaster"
+      ],
+      "PRZ 09.mp4": [
+       [
+        4,
+        9
+       ],
+       "S04E09 Invasion of the Ranger Snatchers"
+      ],
+      "PRZ 10.mp4": [
+       [
+        4,
+        10
+       ],
+       "S04E10 Graduation Blues"
+      ],
+      "PRZ 11.mp4": [
+       [
+        4,
+        11
+       ],
+       "S04E11 A Few Bad Seeds"
+      ],
+      "PRZ 12.mp4": [
+       [
+        4,
+        12
+       ],
+       "S04E12 Instrument of Destruction"
+      ],
+      "PRZ 13.mp4": [
+       [
+        4,
+        13
+       ],
+       "S04E13 Mean Screen"
+      ],
+      "PRZ 14.mp4": [
+       [
+        4,
+        14
+       ],
+       "S04E14 Mister Billy's Wild Ride"
+      ],
+      "PRZ 15.mp4": [
+       [
+        4,
+        15
+       ],
+       "S04E15 There's No Business Like Snow Business, Part 1"
+      ],
+      "PRZ 16.mp4": [
+       [
+        4,
+        16
+       ],
+       "S04E16 There's No Business Like Snow Business, Part 2"
+      ],
+      "PRZ 17.mp4": [
+       [
+        4,
+        17
+       ],
+       "S04E17 There's No Business Like Snow Business, Part 3"
+      ],
+      "PRZ 18.mp4": [
+       [
+        4,
+        18
+       ],
+       "S04E18 Inner Spirit"
+      ],
+      "PRZ 19.mp4": [
+       [
+        4,
+        19
+       ],
+       "S04E19 Challenges"
+      ],
+      "PRZ 20.mp4": [
+       [
+        4,
+        20
+       ],
+       "S04E20 Found and Lost"
+      ],
+      "PRZ 21.mp4": [
+       [
+        4,
+        21
+       ],
+       "S04E21 Brother, Can You Spare an Arrowhead?"
+      ],
+      "PRZ 22.mp4": [
+       [
+        4,
+        22
+       ],
+       "S04E22 Trust in Me"
+      ],
+      "PRZ 23.mp4": [
+       [
+        4,
+        23
+       ],
+       "S04E23 It Came from Angel Grove"
+      ],
+      "PRZ 24.mp4": [
+       [
+        4,
+        24
+       ],
+       "S04E24 Bulk Fiction"
+      ],
+      "PRZ 25.mp4": [
+       [
+        4,
+        25
+       ],
+       "S04E25 Song Sung Yellow"
+      ],
+      "PRZ 26.mp4": [
+       [
+        4,
+        26
+       ],
+       "S04E26 Game of Honor"
+      ],
+      "PRZ 27.mp4": [
+       [
+        4,
+        27
+       ],
+       "S04E27 The Power of Gold"
+      ],
+      "PRZ 28.mp4": [
+       [
+        4,
+        28
+       ],
+       "S04E28 A Small Problem"
+      ],
+      "PRZ 30.mp4": [
+       [
+        4,
+        29
+       ],
+       "S04E29 Oily to Bed, Oily to Rise"
+      ],
+      "PRZ 31.mp4": [
+       [
+        4,
+        30
+       ],
+       "S04E30 Rock-a-Bye Power Rangers"
+      ],
+      "PRZ 32.mp4": [
+       [
+        4,
+        31
+       ],
+       "S04E31 Do I Know You?"
+      ],
+      "PRZ 33.mp4": [
+       [
+        4,
+        32
+       ],
+       "S04E32 Revelations of Gold"
+      ],
+      "PRZ 34.mp4": [
+       [
+        4,
+        33
+       ],
+       "S04E33 A Golden Homecoming"
+      ],
+      "PRZ 35.mp4": [
+       [
+        4,
+        34
+       ],
+       "S04E34 Mondo's Last Stand"
+      ],
+      "PRZ 36.mp4": [
+       [
+        4,
+        35
+       ],
+       "S04E35 Bomber in the Summer"
+      ],
+      "PRZ 37.mp4": [
+       [
+        4,
+        36
+       ],
+       "S04E36 Scent of a Weasel"
+      ],
+      "PRZ 38.mp4": [
+       [
+        4,
+        37
+       ],
+       "S04E37 The Lore of Auric"
+      ],
+      "PRZ 39.mp4": [
+       [
+        4,
+        38
+       ],
+       "S04E38 The Ranger Who Came in from the Gold"
+      ],
+      "PRZ 40.mp4": [
+       [
+        4,
+        39
+       ],
+       "S04E39 The Joke's on Blue"
+      ],
+      "PRZ 41.mp4": [
+       [
+        4,
+        40
+       ],
+       "S04E40 Where In The World is Zeo Ranger 5?"
+      ],
+      "PRZ 42.mp4": [
+       [
+        4,
+        41
+       ],
+       "S04E41 King for a Day, Part 1"
+      ],
+      "PRZ 43.mp4": [
+       [
+        4,
+        42
+       ],
+       "S04E42 King for a Day, Part 2"
+      ],
+      "PRZ 44.mp4": [
+       [
+        4,
+        43
+       ],
+       "S04E43 A Brief Mystery of Time"
+      ],
+      "PRZ 45.mp4": [
+       [
+        4,
+        44
+       ],
+       "S04E44 A Mystery to Me"
+      ],
+      "PRZ 46.mp4": [
+       [
+        4,
+        45
+       ],
+       "S04E45 Another Song and Dance"
+      ],
+      "PRZ 47.mp4": [
+       [
+        4,
+        46
+       ],
+       "S04E46 Rangers of Two Worlds, Part 1"
+      ],
+      "PRZ 48.mp4": [
+       [
+        4,
+        47
+       ],
+       "S04E47 Rangers of Two Worlds, Part 2"
+      ],
+      "PRZ 49.mp4": [
+       [
+        4,
+        48
+       ],
+       "S04E48 Hawaii Zeo"
+      ],
+      "PRZ 50.mp4": [
+       [
+        4,
+        49
+       ],
+       "S04E49 Good as Gold"
+      ],
+      "PRZ 29.mp4": [
+       [
+        4,
+        50
+       ],
+       "S04E50 A Season to Remember"
+      ]
+     },
+     "title_prefix": "Power Rangers Zeo: "
+    },
+    {
+     "identifier": "pr-ssn4-turbo",
+     "titles": {
+      "04 T/PRT 01.mp4": [
+       [
+        5,
+        1
+       ],
+       "S05E01 Shift Into Turbo, Part 1"
+      ],
+      "04 T/PRT 02.mp4": [
+       [
+        5,
+        2
+       ],
+       "S05E02 Shift Into Turbo, Part 2"
+      ],
+      "04 T/PRT 03.mp4": [
+       [
+        5,
+        3
+       ],
+       "S05E03 Shift Into Turbo, Part 3"
+      ],
+      "04 T/PRT 04.mp4": [
+       [
+        5,
+        4
+       ],
+       "S05E04 Shadow Rangers"
+      ],
+      "04 T/PRT 05.mp4": [
+       [
+        5,
+        5
+       ],
+       "S05E05 Transmission Impossible"
+      ],
+      "04 T/PRT 06.mp4": [
+       [
+        5,
+        6
+       ],
+       "S05E06 Rally Ranger"
+      ],
+      "04 T/PRT 07.mp4": [
+       [
+        5,
+        7
+       ],
+       "S05E07 Built for Speed"
+      ],
+      "04 T/PRT 08.mp4": [
+       [
+        5,
+        8
+       ],
+       "S05E08 Bicycle Built for the Blues"
+      ],
+      "04 T/PRT 09.mp4": [
+       [
+        5,
+        9
+       ],
+       "S05E09 The Whole Lie"
+      ],
+      "04 T/PRT 10.mp4": [
+       [
+        5,
+        10
+       ],
+       "S05E10 Glyph Hanger"
+      ],
+      "04 T/PRT 11.mp4": [
+       [
+        5,
+        11
+       ],
+       "S05E11 Weight and See"
+      ],
+      "04 T/PRT 12.mp4": [
+       [
+        5,
+        12
+       ],
+       "S05E12 Alarmed and Dangerous"
+      ],
+      "04 T/PRT 13.mp4": [
+       [
+        5,
+        13
+       ],
+       "S05E13 The Millennium Message"
+      ],
+      "04 T/PRT 14.mp4": [
+       [
+        5,
+        14
+       ],
+       "S05E14 A Drive to Win"
+      ],
+      "04 T/PRT 15.mp4": [
+       [
+        5,
+        15
+       ],
+       "S05E15 Cars Attacks"
+      ],
+      "04 T/PRT 16.mp4": [
+       [
+        5,
+        16
+       ],
+       "S05E16 Honey, I Shrunk the Rangers, Part 1"
+      ],
+      "04 T/PRT 17.mp4": [
+       [
+        5,
+        17
+       ],
+       "S05E17 Honey, I Shrunk the Rangers, Part 2"
+      ],
+      "04 T/PRT 18.mp4": [
+       [
+        5,
+        18
+       ],
+       "S05E18 Passing the Torch, Part 1"
+      ],
+      "04 T/PRT 19.mp4": [
+       [
+        5,
+        19
+       ],
+       "S05E19 Passing the Torch, Part 2"
+      ],
+      "04 T/PRT 20.mp4": [
+       [
+        5,
+        20
+       ],
+       "S05E20 Stitch Witchery"
+      ],
+      "04 T/PRT 21.mp4": [
+       [
+        5,
+        21
+       ],
+       "S05E21 The Wheel of Fate"
+      ],
+      "04 T/PRT 22.mp4": [
+       [
+        5,
+        22
+       ],
+       "S05E22 Trouble by the Slice"
+      ],
+      "04 T/PRT 23.mp4": [
+       [
+        5,
+        23
+       ],
+       "S05E23 The Phantom Phenomenon"
+      ],
+      "04 T/PRT 24.mp4": [
+       [
+        5,
+        24
+       ],
+       "S05E24 Vanishing Act"
+      ],
+      "04 T/PRT 25.mp4": [
+       [
+        5,
+        25
+       ],
+       "S05E25 When Time Freezes Over"
+      ],
+      "04 T/PRT 26.mp4": [
+       [
+        5,
+        26
+       ],
+       "S05E26 The Darkest Day"
+      ],
+      "04 T/PRT 27.mp4": [
+       [
+        5,
+        27
+       ],
+       "S05E27 One Last Hope"
+      ],
+      "04 T/PRT 28.mp4": [
+       [
+        5,
+        28
+       ],
+       "S05E28 The Fall of the Phantom"
+      ],
+      "04 T/PRT 29.mp4": [
+       [
+        5,
+        29
+       ],
+       "S05E29 Clash of the Megazords"
+      ],
+      "04 T/PRT 30.mp4": [
+       [
+        5,
+        30
+       ],
+       "S05E30 The Robot Ranger"
+      ],
+      "04 T/PRT 31.mp4": [
+       [
+        5,
+        31
+       ],
+       "S05E31 Beware the Third Wish"
+      ],
+      "04 T/PRT 32.mp4": [
+       [
+        5,
+        32
+       ],
+       "S05E32 The Gardener of Evil"
+      ],
+      "04 T/PRT 33.mp4": [
+       [
+        5,
+        33
+       ],
+       "S05E33 Fire in Your Tank"
+      ],
+      "04 T/PRT 34.mp4": [
+       [
+        5,
+        34
+       ],
+       "S05E34 The Turn of the Wretched Wrench"
+      ],
+      "04 T/PRT 35.mp4": [
+       [
+        5,
+        35
+       ],
+       "S05E35 Spirit of the Woods"
+      ],
+      "04 T/PRT 36.mp4": [
+       [
+        5,
+        36
+       ],
+       "S05E36 The Song of Confusion"
+      ],
+      "04 T/PRT 37.mp4": [
+       [
+        5,
+        37
+       ],
+       "S05E37 The Accident"
+      ],
+      "04 T/PRT 38.mp4": [
+       [
+        5,
+        38
+       ],
+       "S05E38 Cassie's Best Friend"
+      ],
+      "04 T/PRT 39.mp4": [
+       [
+        5,
+        39
+       ],
+       "S05E39 The Curve Ball"
+      ],
+      "04 T/PRT 40.mp4": [
+       [
+        5,
+        40
+       ],
+       "S05E40 Carlos and the Count"
+      ],
+      "04 T/PRT 41.mp4": [
+       [
+        5,
+        41
+       ],
+       "S05E41 Little Strong Man"
+      ],
+      "04 T/PRT 42.mp4": [
+       [
+        5,
+        42
+       ],
+       "S05E42 The Rival Rangers"
+      ],
+      "04 T/PRT 43.mp4": [
+       [
+        5,
+        43
+       ],
+       "S05E43 Parts and Parcel"
+      ],
+      "04 T/PRT 44.mp4": [
+       [
+        5,
+        44
+       ],
+       "S05E44 Chase Into Space, Part 1"
+      ],
+      "04 T/PRT 45.mp4": [
+       [
+        5,
+        45
+       ],
+       "S05E45 Chase Into Space, Part 2"
+      ]
+     },
+     "title_prefix": "Power Rangers Turbo: "
+    },
+    {
+     "identifier": "power-rangers-in-space_202612",
+     "titles": {
+      "001 From Out of Nowhere Part 1.ia.mp4": [
+       [
+        6,
+        1
+       ],
+       "S06E01 From Out of Nowhere, Part 1"
+      ],
+      "002 From Out of Nowhere Part 2.ia.mp4": [
+       [
+        6,
+        2
+       ],
+       "S06E02 From Out of Nowhere, Part 2"
+      ],
+      "003 Save Our Ship.ia.mp4": [
+       [
+        6,
+        3
+       ],
+       "S06E03 Save Our Ship"
+      ],
+      "004 Shell Shocked.ia.mp4": [
+       [
+        6,
+        4
+       ],
+       "S06E04 Shell Shocked"
+      ],
+      "008 Never Stop Searching.ia.mp4": [
+       [
+        6,
+        5
+       ],
+       "S06E05 Never Stop Searching"
+      ],
+      "005 Satellite Search.ia.mp4": [
+       [
+        6,
+        6
+       ],
+       "S06E06 Satellite Search"
+      ],
+      "009 A Ranger Among Thieves.ia.mp4": [
+       [
+        6,
+        7
+       ],
+       "S06E07 A Ranger Among Thieves"
+      ],
+      "006 When Push Comes to Shove.ia.mp4": [
+       [
+        6,
+        8
+       ],
+       "S06E08 When Push Comes to Shove"
+      ],
+      "010 The Craterite Invasion.ia.mp4": [
+       [
+        6,
+        9
+       ],
+       "S06E09 The Craterite Invasion"
+      ],
+      "007 The Wasp with a Heart.ia.mp4": [
+       [
+        6,
+        10
+       ],
+       "S06E10 The Wasp With a Heart"
+      ],
+      "012 The Delta Discovery.ia.mp4": [
+       [
+        6,
+        11
+       ],
+       "S06E11 The Delta Discovery"
+      ],
+      "013 The Great Evilyzer.ia.mp4": [
+       [
+        6,
+        12
+       ],
+       "S06E12 The Great Evilyzer"
+      ],
+      "014 Grandma Matchmaker.ia.mp4": [
+       [
+        6,
+        13
+       ],
+       "S06E13 Grandma Matchmaker"
+      ],
+      "011 The Barillian Sting.ia.mp4": [
+       [
+        6,
+        14
+       ],
+       "S06E14 The Barillian Sting"
+      ],
+      "015 T.J.'s Identity Crisis.ia.mp4": [
+       [
+        6,
+        15
+       ],
+       "S06E15 TJ's Identity Crisis"
+      ],
+      "016 Flashes of Darkonda.ia.mp4": [
+       [
+        6,
+        16
+       ],
+       "S06E16 Flashes of Darkonda"
+      ],
+      "017 The Rangers' Mega Voyage.ia.mp4": [
+       [
+        6,
+        17
+       ],
+       "S06E17 The Rangers' Mega Voyage"
+      ],
+      "018 True Blue to the Rescue.ia.mp4": [
+       [
+        6,
+        18
+       ],
+       "S06E18 True Blue to the Rescue"
+      ],
+      "019 Invasion of the Body Switcher.ia.mp4": [
+       [
+        6,
+        19
+       ],
+       "S06E19 Invasion of the Body Switcher"
+      ],
+      "020 Survival of the Silver.ia.mp4": [
+       [
+        6,
+        20
+       ],
+       "S06E20 Survival of the Silver"
+      ],
+      "021 Red with Envy.ia.mp4": [
+       [
+        6,
+        21
+       ],
+       "S06E21 Red with Envy"
+      ],
+      "022 The Silver Secret.ia.mp4": [
+       [
+        6,
+        22
+       ],
+       "S06E22 The Silver Secret"
+      ],
+      "023 A Date with Danger.ia.mp4": [
+       [
+        6,
+        23
+       ],
+       "S06E23 A Date with Danger"
+      ],
+      "024 Zhane's Destiny.ia.mp4": [
+       [
+        6,
+        24
+       ],
+       "S06E24 Zhane's Destiny"
+      ],
+      "025 Always a Chance.ia.mp4": [
+       [
+        6,
+        25
+       ],
+       "S06E25 Always a Chance"
+      ],
+      "026 The Secret of the Locket.ia.mp4": [
+       [
+        6,
+        26
+       ],
+       "S06E26 The Secret of the Locket"
+      ],
+      "027 Astronema Thinks Twice.ia.mp4": [
+       [
+        6,
+        27
+       ],
+       "S06E27 Astronema Thinks Twice"
+      ],
+      "028 The Rangers' Leap of Faith.ia.mp4": [
+       [
+        6,
+        28
+       ],
+       "S06E28 The Rangers' Leap of Faith"
+      ],
+      "029 Dark Specter's Revenge Part 1.ia.mp4": [
+       [
+        6,
+        29
+       ],
+       "S06E29 Dark Specter's Revenge, Part 1"
+      ],
+      "030 Dark Specter's Revenge Part 2.ia.mp4": [
+       [
+        6,
+        30
+       ],
+       "S06E30 Dark Specter's Revenge, Part 2"
+      ],
+      "031 Rangers Gone Psycho.ia.mp4": [
+       [
+        6,
+        31
+       ],
+       "S06E31 Rangers Gone Psycho"
+      ],
+      "032 Carlos on Call.ia.mp4": [
+       [
+        6,
+        32
+       ],
+       "S06E32 Carlos on Call"
+      ],
+      "033 A Rift in the Rangers.ia.mp4": [
+       [
+        6,
+        33
+       ],
+       "S06E33 A Rift in the Rangers"
+      ],
+      "034 Five of a Kind.ia.mp4": [
+       [
+        6,
+        34
+       ],
+       "S06E34 Five of a Kind"
+      ],
+      "035 Silence is Golden.ia.mp4": [
+       [
+        6,
+        35
+       ],
+       "S06E35 Silence is Golden"
+      ],
+      "036 The Enemy Within.ia.mp4": [
+       [
+        6,
+        36
+       ],
+       "S06E36 The Enemy Within"
+      ],
+      "037 Andros and the Stowaway.ia.mp4": [
+       [
+        6,
+        37
+       ],
+       "S06E37 Andros and the Stowaway"
+      ],
+      "038 Mission to Secret City.ia.mp4": [
+       [
+        6,
+        38
+       ],
+       "S06E38 Mission to Secret City"
+      ],
+      "039 Ghosts in the Machine.ia.mp4": [
+       [
+        6,
+        39
+       ],
+       "S06E39 Ghosts in the Machine"
+      ],
+      "040 The Impenetrable Web.ia.mp4": [
+       [
+        6,
+        40
+       ],
+       "S06E40 The Impenetrable Web"
+      ],
+      "041 A Line in the Sand.ia.mp4": [
+       [
+        6,
+        41
+       ],
+       "S06E41 A Line in the Sand"
+      ],
+      "042 Countdown to Destruction Part 1.ia.mp4": [
+       [
+        6,
+        42
+       ],
+       "S06E42 Countdown to Destruction, Part 1"
+      ],
+      "043 Countdown to Destruction Part 2.ia.mp4": [
+       [
+        6,
+        43
+       ],
+       "S06E43 Countdown to Destruction, Part 2"
+      ]
+     },
+     "title_prefix": "Power Rangers In Space: "
+    },
+    {
+     "identifier": "mighty-morphin-power-rangers-the-movie-1995_202308",
+     "titles": {
+      "Mighty Morphin Power Rangers The Movie (1995).mp4": [
+       [
+        3,
+        33.5
+       ],
+       "Mighty Morphin Power Rangers - The Movie (1995)"
+      ]
+     },
+     "title_prefix": ""
+    }
+   ]
   }
  ]
 }

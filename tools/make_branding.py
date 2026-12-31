@@ -165,6 +165,7 @@ GLYPHS = {
   'legends-of-the-hidden-temple': '<path d="M10 27L32 12l22 15z" fill="#e6b85c"/><rect x="12" y="28" width="40" height="5" fill="#c9973d"/><g fill="#e6b85c"><rect x="15" y="34" width="6" height="14"/><rect x="29" y="34" width="6" height="14"/><rect x="43" y="34" width="6" height="14"/><rect x="10" y="49" width="44" height="5"/></g><circle cx="32" cy="22" r="3" fill="#17122e"/>',
   'pee-wees-playhouse': '<path d="M13 27 L32 13 L51 27 V45 H13 Z" fill="#ffcf33" stroke="#fff6d8" stroke-width="1.8" stroke-linejoin="round"/><path d="M18 29 L32 18 L46 29" fill="none" stroke="#ff5fa2" stroke-width="2.5"/><circle cx="32" cy="36" r="4" fill="#d92332"/><path d="M29 36 L18 29 V43 Z M35 36 L46 29 V43 Z" fill="#ff303e" stroke="#6e1028" stroke-width="1.2" stroke-linejoin="round"/><text x="32" y="56.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="7" letter-spacing=".3" fill="#ffdd44">PEE-WEE</text>',
   'classic-toonami': '<circle cx="32" cy="27" r="17" fill="#17122e" stroke="#4f8cff" stroke-width="3"/><path d="M17 25l15-9 15 9-4 12H21z" fill="#3fe0c5"/><path d="M22 27h7v5h-7zM35 27h7v5h-7z" fill="#0e0a22"/><path d="M32 10v-4" stroke="#ffe066" stroke-width="2"/><circle cx="32" cy="5" r="2" fill="#ffe066"/><text x="32" y="56" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="8" letter-spacing=".3" fill="#4f8cff">TOONAMI</text>',
+  'power-rangers': '<path d="M32 10c-14 0-20 10-20 22v12l9 12h22l9-12V32c0-12-6-22-20-22z" fill="#ef3038" stroke="#fff6d8" stroke-width="1.8"/><path d="M15 25l17 5 17-5-3 12-9 3-5-4-5 4-9-3z" fill="#17122e" stroke="#fff6d8" stroke-width="1.3"/><path d="M32 11v17M26 13l6-3 6 3" fill="none" stroke="#ffe066" stroke-width="3"/><path d="M17 47l15-5 15 5-5 7H22z" fill="#fff6d8"/><path d="M25 46v7M32 44v9M39 46v7" stroke="#17122e" stroke-width="1.5"/>',
 }
 ACCENTS = {
   'classic-toonami': '#4f8cff',
@@ -239,6 +240,7 @@ ACCENTS = {
   'all-that': '#ffe066',
   'legends-of-the-hidden-temple': '#e6b85c',
   'pee-wees-playhouse': '#ffcf33',
+  'power-rangers': '#ef3038',
 }
 
 def bug(slug):
