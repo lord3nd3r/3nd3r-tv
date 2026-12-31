@@ -535,15 +535,19 @@
     ctx.putImageData(img, 0, 0);
     staticRAF = requestAnimationFrame(drawStatic);
   }
+  let staticHintTimer = null;
   function showStatic(label) {
     canvas.hidden = false;
     $("staticLabel").hidden = false;
     $("staticLabel").textContent = label || "SEARCHING FOR SIGNAL\u2026";
     if (!staticRAF) drawStatic();
+    clearTimeout(staticHintTimer);
+    staticHintTimer = setTimeout(() => { if (!canvas.hidden) $("staticHint").hidden = false; }, 4000);
   }
   function hideStatic() {
     canvas.hidden = true;
     $("staticLabel").hidden = true;
+    clearTimeout(staticHintTimer); $("staticHint").hidden = true;
     if (staticRAF) { cancelAnimationFrame(staticRAF); staticRAF = null; }
   }
 
