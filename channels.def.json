@@ -110427,6 +110427,1106 @@
      }
     }
    ]
+  },
+  {
+   "number": 149,
+   "slug": "x-men",
+   "name": "X-MEN",
+   "blurb": "To me, my X-Men! The 1992-1997 animated series, followed by the 1989 pilot Pryde of the X-Men, X-Men: Evolution and Wolverine and the X-Men.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 1000,
+   "max_seconds": 11000,
+   "title_prefix": "",
+   "category": "Cartoons",
+   "sources": [
+    {
+     "identifier": "x-men-tas",
+     "titles": {
+      "Season 1 (1992-93)/X-Men T.A.S - S01 E01 - Night Of The Sentinels (Part 1).mp4": [
+       [
+        1,
+        1
+       ],
+       "X-Men: The Animated Series - S01E01 Night of the Sentinels (Part 1)"
+      ],
+      "Season 1 (1992-93)/X-Men T.A.S - S01 E02 - Night Of The Sentinels (Part 2).mp4": [
+       [
+        1,
+        2
+       ],
+       "X-Men: The Animated Series - S01E02 Night of the Sentinels (Part 2)"
+      ],
+      "Season 1 (1992-93)/X-Men T.A.S - S01 E03 - Enter Magneto.mp4": [
+       [
+        1,
+        3
+       ],
+       "X-Men: The Animated Series - S01E03 Enter Magneto"
+      ],
+      "Season 1 (1992-93)/X-Men T.A.S - S01 E04 - Deadly Reunions.mp4": [
+       [
+        1,
+        4
+       ],
+       "X-Men: The Animated Series - S01E04 Deadly Reunions"
+      ],
+      "Season 1 (1992-93)/X-Men T.A.S - S01 E05 - Captive Hearts.mp4": [
+       [
+        1,
+        5
+       ],
+       "X-Men: The Animated Series - S01E05 Captive Hearts"
+      ],
+      "Season 1 (1992-93)/X-Men T.A.S - S01 E06 - Cold Vengeance.mp4": [
+       [
+        1,
+        6
+       ],
+       "X-Men: The Animated Series - S01E06 Cold Vengeance"
+      ],
+      "Season 1 (1992-93)/X-Men T.A.S - S01 E07 - Slave Island.mp4": [
+       [
+        1,
+        7
+       ],
+       "X-Men: The Animated Series - S01E07 Slave Island"
+      ],
+      "Season 1 (1992-93)/X-Men T.A.S - S01 E08 - The Unstoppable Juggernaut.mp4": [
+       [
+        1,
+        8
+       ],
+       "X-Men: The Animated Series - S01E08 The Unstoppable Juggernaut"
+      ],
+      "Season 1 (1992-93)/X-Men T.A.S - S01 E09 - The Cure.mp4": [
+       [
+        1,
+        9
+       ],
+       "X-Men: The Animated Series - S01E09 The Cure"
+      ],
+      "Season 1 (1992-93)/X-Men T.A.S - S01 E10 - Come The Apocalypse.mp4": [
+       [
+        1,
+        10
+       ],
+       "X-Men: The Animated Series - S01E10 Come the Apocalypse"
+      ],
+      "Season 1 (1992-93)/X-Men T.A.S - S01 E11 - Days Of Future Past (Part 1).mp4": [
+       [
+        1,
+        11
+       ],
+       "X-Men: The Animated Series - S01E11 Days of Future Past (Part 1)"
+      ],
+      "Season 1 (1992-93)/X-Men T.A.S - S01 E12 - Days Of Future Past (Part 2).mp4": [
+       [
+        1,
+        12
+       ],
+       "X-Men: The Animated Series - S01E12 Days of Future Past (Part 2)"
+      ],
+      "Season 1 (1992-93)/X-Men T.A.S - S01 E13 - The Final Decision.mp4": [
+       [
+        1,
+        13
+       ],
+       "X-Men: The Animated Series - S01E13 The Final Decision"
+      ],
+      "Season 2 (1993-94)/X-Men T.A.S - S02 E14 - Till Death Do Us Part (Part 1).mp4": [
+       [
+        1,
+        14
+       ],
+       "X-Men: The Animated Series - S02E01 Till Death Do Us Part (Part 1)"
+      ],
+      "Season 2 (1993-94)/X-Men T.A.S - S02 E15 - Till Death Do Us Part (Part 2).mp4": [
+       [
+        1,
+        15
+       ],
+       "X-Men: The Animated Series - S02E02 Till Death Do Us Part (Part 2)"
+      ],
+      "Season 2 (1993-94)/X-Men T.A.S - S02 E16 - Whatever It Takes.mp4": [
+       [
+        1,
+        16
+       ],
+       "X-Men: The Animated Series - S02E03 Whatever It Takes"
+      ],
+      "Season 2 (1993-94)/X-Men T.A.S - S02 E17 - Red Dawn.mp4": [
+       [
+        1,
+        17
+       ],
+       "X-Men: The Animated Series - S02E04 Red Dawn"
+      ],
+      "Season 2 (1993-94)/X-Men T.A.S - S02 E18 - Repo Man.mp4": [
+       [
+        1,
+        18
+       ],
+       "X-Men: The Animated Series - S02E05 Repo Man"
+      ],
+      "Season 2 (1993-94)/X-Men T.A.S - S02 E19 - X-Ternally Yours.mp4": [
+       [
+        1,
+        19
+       ],
+       "X-Men: The Animated Series - S02E06 X-Ternally Yours"
+      ],
+      "Season 2 (1993-94)/X-Men T.A.S - S02 E20 - Time Fugitives (Part 1).mp4": [
+       [
+        1,
+        20
+       ],
+       "X-Men: The Animated Series - S02E07 Time Fugitives (Part 1)"
+      ],
+      "Season 2 (1993-94)/X-Men T.A.S - S02 E21 - Time Fugitives (Part 2).mp4": [
+       [
+        1,
+        21
+       ],
+       "X-Men: The Animated Series - S02E08 Time Fugitives (Part 2)"
+      ],
+      "Season 2 (1993-94)/X-Men T.A.S - S02 E22 - A Rogue's Tale.mp4": [
+       [
+        1,
+        22
+       ],
+       "X-Men: The Animated Series - S02E09 A Rogue's Tale"
+      ],
+      "Season 2 (1993-94)/X-Men T.A.S - S02 E23 - Beauty & The Beast.mp4": [
+       [
+        1,
+        23
+       ],
+       "X-Men: The Animated Series - S02E10 Beauty & the Beast"
+      ],
+      "Season 2 (1993-94)/X-Men T.A.S - S02 E24 - Mojovision.mp4": [
+       [
+        1,
+        24
+       ],
+       "X-Men: The Animated Series - S02E11 Mojovision"
+      ],
+      "Season 2 (1993-94)/X-Men T.A.S - S02 E25 - Reunion (Part 1).mp4": [
+       [
+        1,
+        25
+       ],
+       "X-Men: The Animated Series - S02E12 Reunion (Part 1)"
+      ],
+      "Season 2 (1993-94)/X-Men T.A.S - S02 E26 - Reunion (Part 2).mp4": [
+       [
+        1,
+        26
+       ],
+       "X-Men: The Animated Series - S02E13 Reunion (Part 2)"
+      ],
+      "Season 3 (1994-95)/X-Men T.A.S - S03 E27 - Out Of The Past (Part 1).mp4": [
+       [
+        1,
+        27
+       ],
+       "X-Men: The Animated Series - S03E01 Out of the Past (Part 1)"
+      ],
+      "Season 3 (1994-95)/X-Men T.A.S - S03 E28 - Out Of The Past (Part 2).mp4": [
+       [
+        1,
+        28
+       ],
+       "X-Men: The Animated Series - S03E02 Out of the Past (Part 2)"
+      ],
+      "Season 3 (1994-95)/X-Men T.A.S - S03 E29 - The Phoenix Saga (Part 1).mp4": [
+       [
+        1,
+        29
+       ],
+       "X-Men: The Animated Series - S03E03 The Phoenix Saga (Part 1)"
+      ],
+      "Season 3 (1994-95)/X-Men T.A.S - S03 E30 - The Phoenix Saga (Part 2).mp4": [
+       [
+        1,
+        30
+       ],
+       "X-Men: The Animated Series - S03E04 The Phoenix Saga (Part 2)"
+      ],
+      "Season 3 (1994-95)/X-Men T.A.S - S03 E31 - The Phoenix Saga (Part 3).mp4": [
+       [
+        1,
+        31
+       ],
+       "X-Men: The Animated Series - S03E05 The Phoenix Saga (Part 3)"
+      ],
+      "Season 3 (1994-95)/X-Men T.A.S - S03 E32 - The Phoenix Saga (Part 4).mp4": [
+       [
+        1,
+        32
+       ],
+       "X-Men: The Animated Series - S03E06 The Phoenix Saga (Part 4)"
+      ],
+      "Season 3 (1994-95)/X-Men T.A.S - S03 E33 - The Phoenix Saga (Part 5).mp4": [
+       [
+        1,
+        33
+       ],
+       "X-Men: The Animated Series - S03E07 The Phoenix Saga (Part 5)"
+      ],
+      "Season 3 (1994-95)/X-Men T.A.S - S03 E34 - No Mutant Is An Island.mp4": [
+       [
+        1,
+        34
+       ],
+       "X-Men: The Animated Series - S03E08 No Mutant Is an Island"
+      ],
+      "Season 3 (1994-95)/X-Men T.A.S - S03 E35 - Obsession.mp4": [
+       [
+        1,
+        35
+       ],
+       "X-Men: The Animated Series - S03E09 Obsession"
+      ],
+      "Season 3 (1994-95)/X-Men T.A.S - S03 E36 - Longshot.mp4": [
+       [
+        1,
+        36
+       ],
+       "X-Men: The Animated Series - S03E10 Longshot"
+      ],
+      "Season 3 (1994-95)/X-Men T.A.S - S03 E37 - Cold Comfort.mp4": [
+       [
+        1,
+        37
+       ],
+       "X-Men: The Animated Series - S03E11 Cold Comfort"
+      ],
+      "Season 3 (1994-95)/X-Men T.A.S - S03 E38 - Savage Land, Strange Heart (Part 1).mp4": [
+       [
+        1,
+        38
+       ],
+       "X-Men: The Animated Series - S03E12 Savage Land, Savage Heart (Part 1)"
+      ],
+      "Season 3 (1994-95)/X-Men T.A.S - S03 E39 - Savage Land, Strange Heart (Part 2).mp4": [
+       [
+        1,
+        39
+       ],
+       "X-Men: The Animated Series - S03E13 Savage Land, Savage Heart (Part 2)"
+      ],
+      "Season 3 (1994-95)/X-Men T.A.S - S03 E40 - The Dark Phoenix (Part 1).mp4": [
+       [
+        1,
+        40
+       ],
+       "X-Men: The Animated Series - S03E14 The Dark Phoenix (Part 1)"
+      ],
+      "Season 3 (1994-95)/X-Men T.A.S - S03 E41 - The Dark Phoenix (Part 2).mp4": [
+       [
+        1,
+        41
+       ],
+       "X-Men: The Animated Series - S03E15 The Dark Phoenix (Part 2)"
+      ],
+      "Season 3 (1994-95)/X-Men T.A.S - S03 E42 - The Dark Phoenix (Part 3).mp4": [
+       [
+        1,
+        42
+       ],
+       "X-Men: The Animated Series - S03E16 The Dark Phoenix (Part 3)"
+      ],
+      "Season 3 (1994-95)/X-Men T.A.S - S03 E43 - The Dark Phoenix (Part 4).mp4": [
+       [
+        1,
+        43
+       ],
+       "X-Men: The Animated Series - S03E17 The Dark Phoenix (Part 4)"
+      ],
+      "Season 3 (1994-95)/X-Men T.A.S - S03 E44 - Orphan's End.mp4": [
+       [
+        1,
+        44
+       ],
+       "X-Men: The Animated Series - S03E18 Orphan's End"
+      ],
+      "Season 3 (1994-95)/X-Men T.A.S - S03 E45 - Love In Vain.mp4": [
+       [
+        1,
+        45
+       ],
+       "X-Men: The Animated Series - S03E19 Love in Vain"
+      ],
+      "Season 3 (1994-95)/X-Men T.A.S - S03 E46 - The Juggernaut Returns.mp4": [
+       [
+        1,
+        46
+       ],
+       "X-Men: The Animated Series - S04E01 The Juggernaut Returns"
+      ],
+      "Season 3 (1994-95)/X-Men T.A.S - S03 E47 - A Deal With The Devil.mp4": [
+       [
+        1,
+        47
+       ],
+       "X-Men: The Animated Series - S04E02 A Deal with the Devil"
+      ],
+      "Season 3 (1994-95)/X-Men T.A.S - S03 E48 - Sanctuary (Part 1).mp4": [
+       [
+        1,
+        48
+       ],
+       "X-Men: The Animated Series - S04E03 Sanctuary (Part 1)"
+      ],
+      "Season 3 (1994-95)/X-Men T.A.S - S03 E49 - Sanctuary (Part 2).mp4": [
+       [
+        1,
+        49
+       ],
+       "X-Men: The Animated Series - S04E04 Sanctuary (Part 2)"
+      ],
+      "Season 3 (1994-95)/X-Men T.A.S - S03 E50 - Xavier Remebers.mp4": [
+       [
+        1,
+        50
+       ],
+       "X-Men: The Animated Series - S04E05 Xavier Remembers"
+      ],
+      "Season 3 (1994-95)/X-Men T.A.S - S03 E51 - Courage.mp4": [
+       [
+        1,
+        51
+       ],
+       "X-Men: The Animated Series - S04E06 Courage"
+      ],
+      "Season 3 (1994-95)/X-Men T.A.S - S03 E52 - Secrets, Not Long Buried.mp4": [
+       [
+        1,
+        52
+       ],
+       "X-Men: The Animated Series - S04E07 Secrets, Not Long Buried"
+      ],
+      "Season 4 (1995-96)/X-Men T.A.S - S04 E53 - Nightcrawler.mp4": [
+       [
+        1,
+        53
+       ],
+       "X-Men: The Animated Series - S04E08 Nightcrawler"
+      ],
+      "Season 4 (1995-96)/X-Men T.A.S - S04 E54 - One Man's Worth (Part 1).mp4": [
+       [
+        1,
+        54
+       ],
+       "X-Men: The Animated Series - S04E09 One Man's Worth (Part 1)"
+      ],
+      "Season 4 (1995-96)/X-Men T.A.S - S04 E55 - One Man's Worth (Part 2).mp4": [
+       [
+        1,
+        55
+       ],
+       "X-Men: The Animated Series - S04E10 One Man's Worth (Part 2)"
+      ],
+      "Season 4 (1995-96)/X-Men T.A.S - S04 E56 - Proteus (Part 1).mp4": [
+       [
+        1,
+        56
+       ],
+       "X-Men: The Animated Series - S04E11 Proteus (Part 1)"
+      ],
+      "Season 4 (1995-96)/X-Men T.A.S - S04 E57 - Proteus (Part 2).mp4": [
+       [
+        1,
+        57
+       ],
+       "X-Men: The Animated Series - S04E12 Proteus (Part 2)"
+      ],
+      "Season 4 (1995-96)/X-Men T.A.S - S04 E58 - Family Ties.mp4": [
+       [
+        1,
+        58
+       ],
+       "X-Men: The Animated Series - S04E13 Family Ties"
+      ],
+      "Season 4 (1995-96)/X-Men T.A.S - S04 E59 - Bloodlines.mp4": [
+       [
+        1,
+        59
+       ],
+       "X-Men: The Animated Series - S04E14 Bloodlines"
+      ],
+      "Season 4 (1995-96)/X-Men T.A.S - S04 E60 - Weapon X, Lies, And Video Tape.mp4": [
+       [
+        1,
+        60
+       ],
+       "X-Men: The Animated Series - S04E15 Weapon X, Lies, And Video Tape"
+      ],
+      "Season 4 (1995-96)/X-Men T.A.S - S04 E61 - The Lotus And The Steel.mp4": [
+       [
+        1,
+        61
+       ],
+       "X-Men: The Animated Series - S04E16 The Lotus and the Steel"
+      ],
+      "Season 4 (1995-96)/X-Men T.A.S - S04 E62 - Have Yourself A Morlock Little X-Mas.mp4": [
+       [
+        1,
+        62
+       ],
+       "X-Men: The Animated Series - S04E17 Have Yourself a Morlock Little X-Mas"
+      ],
+      "Season 4 (1995-96)/X-Men T.A.S - S04 E63 - Beyond Good And Evil (Part 1).mp4": [
+       [
+        1,
+        63
+       ],
+       "X-Men: The Animated Series - S04E18 Beyond Good and Evil (Part 1)"
+      ],
+      "Season 4 (1995-96)/X-Men T.A.S - S04 E64 - Beyond Good And Evil (Part 2).mp4": [
+       [
+        1,
+        64
+       ],
+       "X-Men: The Animated Series - S04E19 Beyond Good and Evil (Part 2)"
+      ],
+      "Season 4 (1995-96)/X-Men T.A.S - S04 E65 - Beyond Good And Evil (Part 3).mp4": [
+       [
+        1,
+        65
+       ],
+       "X-Men: The Animated Series - S04E20 Beyond Good and Evil (Part 3)"
+      ],
+      "Season 4 (1995-96)/X-Men T.A.S - S04 E66 - Beyond Good And Evil (Part 4).mp4": [
+       [
+        1,
+        66
+       ],
+       "X-Men: The Animated Series - S04E21 Beyond Good and Evil (Part 4)"
+      ],
+      "Season 5 (1996-97)/X-Men T.A.S - S05 E67 - The Phalanx Covenant (Part 1).mp4": [
+       [
+        1,
+        67
+       ],
+       "X-Men: The Animated Series - S05E01 The Phalanx Covenant (Part 1)"
+      ],
+      "Season 5 (1996-97)/X-Men T.A.S - S05 E68 - The Phalanx Covenant (Part 2).mp4": [
+       [
+        1,
+        68
+       ],
+       "X-Men: The Animated Series - S05E02 The Phalanx Covenant (Part 2)"
+      ],
+      "Season 5 (1996-97)/X-Men T.A.S - S05 E69 - Storm Front (Part 1).mp4": [
+       [
+        1,
+        69
+       ],
+       "X-Men: The Animated Series - S05E03 Storm Front (Part 1)"
+      ],
+      "Season 5 (1996-97)/X-Men T.A.S - S05 E70 - Storm Front (Part 2).mp4": [
+       [
+        1,
+        70
+       ],
+       "X-Men: The Animated Series - S05E04 Storm Front (Part 2)"
+      ],
+      "Season 5 (1996-97)/X-Men T.A.S - S05 E71 - The Fifth Horseman.mp4": [
+       [
+        1,
+        71
+       ],
+       "X-Men: The Animated Series - S05E05 The Fifth Horseman"
+      ],
+      "Season 5 (1996-97)/X-Men T.A.S - S05 E72 - Jubilee's Fairy Tale Theatre.mp4": [
+       [
+        1,
+        72
+       ],
+       "X-Men: The Animated Series - S05E06 Jubilee's Fairy Tale Theatre"
+      ],
+      "Season 5 (1996-97)/X-Men T.A.S - S05 E73 - Old Soldiers.mp4": [
+       [
+        1,
+        73
+       ],
+       "X-Men: The Animated Series - S05E07 Old Soldiers"
+      ],
+      "Season 5 (1996-97)/X-Men T.A.S - S05 E74 - Hidden Agendas.mp4": [
+       [
+        1,
+        74
+       ],
+       "X-Men: The Animated Series - S05E08 Hidden Agendas"
+      ],
+      "Season 5 (1996-97)/X-Men T.A.S - S05 E75 - Descent.mp4": [
+       [
+        1,
+        75
+       ],
+       "X-Men: The Animated Series - S05E09 Descent"
+      ],
+      "Season 5 (1996-97)/X-Men T.A.S - S05 E76 - Graduation Day.mp4": [
+       [
+        1,
+        76
+       ],
+       "X-Men: The Animated Series - S05E10 Graduation Day"
+      ]
+     }
+    },
+    {
+     "identifier": "pryde-of-the-x-men_202404",
+     "titles": {
+      "X-Men - Pryde of the X-Men.TOY.mp4": [
+       [
+        2,
+        1
+       ],
+       "Pryde of the X-Men - S01E01 Pryde of the X-Men (1989 Pilot)"
+      ]
+     }
+    },
+    {
+     "identifier": "x-men-evolution",
+     "titles": {
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 1/X-Men Evolution - S01 E01 - Strategy X.mp4": [
+       [
+        3,
+        101
+       ],
+       "X-Men: Evolution - S01E01 Strategy X"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 1/X-Men Evolution - S01 E02 - The X-Impulse.mp4": [
+       [
+        3,
+        102
+       ],
+       "X-Men: Evolution - S01E02 The X-Impulse"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 1/X-Men Evolution - S01 E03 - Rogue Recruit.mp4": [
+       [
+        3,
+        103
+       ],
+       "X-Men: Evolution - S01E03 Rogue Recruit"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 1/X-Men Evolution - S01 E04 - Mutant Crush.mp4": [
+       [
+        3,
+        104
+       ],
+       "X-Men: Evolution - S01E04 Mutant Crush"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 1/X-Men Evolution - S01 E05 - Speed and Spyke.mp4": [
+       [
+        3,
+        105
+       ],
+       "X-Men: Evolution - S01E05 Speed and Spyke"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 1/X-Men Evolution - S01 E06 - Middleverse.mp4": [
+       [
+        3,
+        106
+       ],
+       "X-Men: Evolution - S01E06 Middleverse"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 1/X-Men Evolution - S01 E07 - Turn of the Rogue.mp4": [
+       [
+        3,
+        107
+       ],
+       "X-Men: Evolution - S01E07 Turn of the Rogue"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 1/X-Men Evolution - S01 E08 - Spyke Cam.mp4": [
+       [
+        3,
+        108
+       ],
+       "X-Men: Evolution - S01E08 Spyke Cam"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 1/X-Men Evolution - S01 E09 - Survival of the Fittest.mp4": [
+       [
+        3,
+        109
+       ],
+       "X-Men: Evolution - S01E09 Survival of the Fittest"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 1/X-Men Evolution - S01 E10 - Shadowed Past.mp4": [
+       [
+        3,
+        110
+       ],
+       "X-Men: Evolution - S01E10 Shadowed Past"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 1/X-Men Evolution - S01 E11 - Grim Reminder.mp4": [
+       [
+        3,
+        111
+       ],
+       "X-Men: Evolution - S01E11 Grim Reminder"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 1/X-Men Evolution - S01 E12-13 - The Cauldron.mp4": [
+       [
+        3,
+        112
+       ],
+       "X-Men: Evolution - S01E12-E13 The Cauldron"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 2/X-Men Evolution - S02 E01 - Growing Pains.mp4": [
+       [
+        3,
+        201
+       ],
+       "X-Men: Evolution - S02E01 Growing Pains"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 2/X-Men Evolution - S02 E02 - Power Surge.mp4": [
+       [
+        3,
+        202
+       ],
+       "X-Men: Evolution - S02E02 Power Surge"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 2/X-Men Evolution - S02 E03 - Bada-Bing Bada-Boom.mp4": [
+       [
+        3,
+        203
+       ],
+       "X-Men: Evolution - S02E03 Bada-Bing Bada-Boom"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 2/X-Men Evolution - S02 E04 - Fun and Games.mp4": [
+       [
+        3,
+        204
+       ],
+       "X-Men: Evolution - S02E04 Fun and Games"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 2/X-Men Evolution - S02 E05 - The Beast of Bayville.mp4": [
+       [
+        3,
+        205
+       ],
+       "X-Men: Evolution - S02E05 The Beast of Bayville"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 2/X-Men Evolution - S02 E06 - Adrift.mp4": [
+       [
+        3,
+        206
+       ],
+       "X-Men: Evolution - S02E06 Adrift"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 2/X-Men Evolution - S02 E07 - On Angel's Wings.mp4": [
+       [
+        3,
+        207
+       ],
+       "X-Men: Evolution - S02E07 On Angel's Wings"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 2/X-Men Evolution - S02 E08 - African Storm.mp4": [
+       [
+        3,
+        208
+       ],
+       "X-Men: Evolution - S02E08 African Storm"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 2/X-Men Evolution - S02 E09 - Joyride.mp4": [
+       [
+        3,
+        209
+       ],
+       "X-Men: Evolution - S02E09 Joyride"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 2/X-Men Evolution - S02 E10 - Walk on the Wild Side.mp4": [
+       [
+        3,
+        210
+       ],
+       "X-Men: Evolution - S02E10 Walk on the Wild Side"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 2/X-Men Evolution - S02 E11 - Operation Rebirth.mp4": [
+       [
+        3,
+        211
+       ],
+       "X-Men: Evolution - S02E11 Operation Rebirth"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 2/X-Men Evolution - S02 E12 - Mindbender.mp4": [
+       [
+        3,
+        212
+       ],
+       "X-Men: Evolution - S02E12 Mindbender"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 2/X-Men Evolution - S02 E13 - Shadow Dance.mp4": [
+       [
+        3,
+        213
+       ],
+       "X-Men: Evolution - S02E13 Shadow Dance"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 2/X-Men Evolution - S02 E14 - Retreat.mp4": [
+       [
+        3,
+        214
+       ],
+       "X-Men: Evolution - S02E14 Retreat"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 2/X-Men Evolution - S02 E15 - The HeX Factor.mp4": [
+       [
+        3,
+        215
+       ],
+       "X-Men: Evolution - S02E15 The HeX Factor"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 2/X-Men Evolution - S02 E16-17 - Day of Reckoning.mp4": [
+       [
+        3,
+        216
+       ],
+       "X-Men: Evolution - S02E16-E17 Day of Reckoning"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 3/X-Men Evolution - S03 E01 - Day of Recovery.mp4": [
+       [
+        3,
+        301
+       ],
+       "X-Men: Evolution - S03E01 Day of Recovery"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 3/X-Men Evolution - S03 E02 - The Stuff of Heroes.mp4": [
+       [
+        3,
+        302
+       ],
+       "X-Men: Evolution - S03E02 The Stuff of Heroes"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 3/X-Men Evolution - S03 E03 - Mainstream.mp4": [
+       [
+        3,
+        303
+       ],
+       "X-Men: Evolution - S03E03 Mainstream"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 3/X-Men Evolution - S03 E04 - The Stuff of Villains.mp4": [
+       [
+        3,
+        304
+       ],
+       "X-Men: Evolution - S03E04 The Stuff of Villains"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 3/X-Men Evolution - S03 E05 - Blind Alley.mp4": [
+       [
+        3,
+        305
+       ],
+       "X-Men: Evolution - S03E05 Blind Alley"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 3/X-Men Evolution - S03 E06 - X-Treme Measures.mp4": [
+       [
+        3,
+        306
+       ],
+       "X-Men: Evolution - S03E06 X-Treme Measures"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 3/X-Men Evolution - S03 E07 - The Toad, the Witch, and the Wardrobe.mp4": [
+       [
+        3,
+        307
+       ],
+       "X-Men: Evolution - S03E07 The Toad, the Witch and the Wardrobe"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 3/X-Men Evolution - S03 E08 - Self Possessed.mp4": [
+       [
+        3,
+        308
+       ],
+       "X-Men: Evolution - S03E08 Self-Possessed"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 3/X-Men Evolution - S03 E09 - Under Lock and Key.mp4": [
+       [
+        3,
+        309
+       ],
+       "X-Men: Evolution - S03E09 Under Lock and Key"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 3/X-Men Evolution - S03 E10 - Cruise Control.mp4": [
+       [
+        3,
+        310
+       ],
+       "X-Men: Evolution - S03E10 Cruise Control"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 3/X-Men Evolution - S03 E11 - X23.mp4": [
+       [
+        3,
+        311
+       ],
+       "X-Men: Evolution - S03E11 X-23"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 3/X-Men Evolution - S03 E12-13 - Dark Horizon.mp4": [
+       [
+        3,
+        312
+       ],
+       "X-Men: Evolution - S03E12-E13 Dark Horizon"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 4/X-Men Evolution - S04 E01 - Impact.mp4": [
+       [
+        3,
+        401
+       ],
+       "X-Men: Evolution - S04E01 Impact"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 4/X-Men Evolution - S04 E02 - No Good Deed.mp4": [
+       [
+        3,
+        402
+       ],
+       "X-Men: Evolution - S04E02 No Good Deed"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 4/X-Men Evolution - S04 E03 - Target X.mp4": [
+       [
+        3,
+        403
+       ],
+       "X-Men: Evolution - S04E03 Target X"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 4/X-Men Evolution - S04 E04 - Sins Of The Son.mp4": [
+       [
+        3,
+        404
+       ],
+       "X-Men: Evolution - S04E04 Sins of the Son"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 4/X-Men Evolution - S04 E05 - Uprising.mp4": [
+       [
+        3,
+        405
+       ],
+       "X-Men: Evolution - S04E05 Uprising"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 4/X-Men Evolution - S04 E06 - Cajun Spice.mp4": [
+       [
+        3,
+        406
+       ],
+       "X-Men: Evolution - S04E06 Cajun Spice"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 4/X-Men Evolution - S04 E07 - Ghost Of A Chance.mp4": [
+       [
+        3,
+        407
+       ],
+       "X-Men: Evolution - S04E07 Ghost of a Chance"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 4/X-Men Evolution - S04 E08 - Ascension (Part I).mp4": [
+       [
+        3,
+        408
+       ],
+       "X-Men: Evolution - S04E08 Ascension (Part 1)"
+      ],
+      "03. X-Men Evolution (Complete Series - 480p SD)/Season 4/X-Men Evolution - S04 E09 - Ascension (Part II).mp4": [
+       [
+        3,
+        409
+       ],
+       "X-Men: Evolution - S04E09 Ascension (Part 2)"
+      ]
+     }
+    },
+    {
+     "identifier": "wolverine-and-the-x-men",
+     "titles": {
+      "04. Wolverine and the X-Men (Complete Series - 720p HD)/Wolverine and the X-Men - Ep. 01 - Hindsight (Part 1).mp4": [
+       [
+        4,
+        1
+       ],
+       "Wolverine and the X-Men - S01E01 Hindsight (Part 1)"
+      ],
+      "04. Wolverine and the X-Men (Complete Series - 720p HD)/Wolverine and the X-Men - Ep. 02 - Hindsight (Part 2).mp4": [
+       [
+        4,
+        2
+       ],
+       "Wolverine and the X-Men - S01E02 Hindsight (Part 2)"
+      ],
+      "04. Wolverine and the X-Men (Complete Series - 720p HD)/Wolverine and the X-Men - Ep. 03 - Hindsight (Part 3).mp4": [
+       [
+        4,
+        3
+       ],
+       "Wolverine and the X-Men - S01E03 Hindsight (Part 3)"
+      ],
+      "04. Wolverine and the X-Men (Complete Series - 720p HD)/Wolverine and the X-Men - Ep. 04 - Overflow.mp4": [
+       [
+        4,
+        4
+       ],
+       "Wolverine and the X-Men - S01E04 Overflow"
+      ],
+      "04. Wolverine and the X-Men (Complete Series - 720p HD)/Wolverine and the X-Men - Ep. 05 - Thieves' Gambit.mp4": [
+       [
+        4,
+        5
+       ],
+       "Wolverine and the X-Men - S01E05 Thieves' Gambit"
+      ],
+      "04. Wolverine and the X-Men (Complete Series - 720p HD)/Wolverine and the X-Men - Ep. 06 - X-Calibre.mp4": [
+       [
+        4,
+        6
+       ],
+       "Wolverine and the X-Men - S01E06 X-Calibre"
+      ],
+      "04. Wolverine and the X-Men (Complete Series - 720p HD)/Wolverine and the X-Men - Ep. 07 - Wolverine vs. the Hulk.mp4": [
+       [
+        4,
+        7
+       ],
+       "Wolverine and the X-Men - S01E07 Wolverine vs. the Hulk"
+      ],
+      "04. Wolverine and the X-Men (Complete Series - 720p HD)/Wolverine and the X-Men - Ep. 08 - Time Bomb.mp4": [
+       [
+        4,
+        8
+       ],
+       "Wolverine and the X-Men - S01E08 Time Bomb"
+      ],
+      "04. Wolverine and the X-Men (Complete Series - 720p HD)/Wolverine and the X-Men - Ep. 09 - Future X.mp4": [
+       [
+        4,
+        9
+       ],
+       "Wolverine and the X-Men - S01E09 Future X"
+      ],
+      "04. Wolverine and the X-Men (Complete Series - 720p HD)/Wolverine and the X-Men - Ep. 10 - Greetings from Genosha.mp4": [
+       [
+        4,
+        10
+       ],
+       "Wolverine and the X-Men - S01E10 Greetings from Genosha"
+      ],
+      "04. Wolverine and the X-Men (Complete Series - 720p HD)/Wolverine and the X-Men - Ep. 11 - Past Discretions.mp4": [
+       [
+        4,
+        11
+       ],
+       "Wolverine and the X-Men - S01E11 Past Discretions"
+      ],
+      "04. Wolverine and the X-Men (Complete Series - 720p HD)/Wolverine and the X-Men - Ep. 12 - eXcessive Force.mp4": [
+       [
+        4,
+        12
+       ],
+       "Wolverine and the X-Men - S01E12 eXcessive Force"
+      ],
+      "04. Wolverine and the X-Men (Complete Series - 720p HD)/Wolverine and the X-Men - Ep. 13 - Battle Lines.mp4": [
+       [
+        4,
+        13
+       ],
+       "Wolverine and the X-Men - S01E13 Battle Lines"
+      ],
+      "04. Wolverine and the X-Men (Complete Series - 720p HD)/Wolverine and the X-Men - Ep. 14 - Stolen Lives.mp4": [
+       [
+        4,
+        14
+       ],
+       "Wolverine and the X-Men - S01E14 Stolen Lives"
+      ],
+      "04. Wolverine and the X-Men (Complete Series - 720p HD)/Wolverine and the X-Men - Ep. 15 - Hunting Grounds.mp4": [
+       [
+        4,
+        15
+       ],
+       "Wolverine and the X-Men - S01E15 Hunting Grounds"
+      ],
+      "04. Wolverine and the X-Men (Complete Series - 720p HD)/Wolverine and the X-Men - Ep. 16 - Badlands.mp4": [
+       [
+        4,
+        16
+       ],
+       "Wolverine and the X-Men - S01E16 Badlands"
+      ],
+      "04. Wolverine and the X-Men (Complete Series - 720p HD)/Wolverine and the X-Men - Ep. 17 - Code of Conduct.mp4": [
+       [
+        4,
+        17
+       ],
+       "Wolverine and the X-Men - S01E17 Code of Conduct"
+      ],
+      "04. Wolverine and the X-Men (Complete Series - 720p HD)/Wolverine and the X-Men - Ep. 18 - Backlash.mp4": [
+       [
+        4,
+        18
+       ],
+       "Wolverine and the X-Men - S01E18 Backlash"
+      ],
+      "04. Wolverine and the X-Men (Complete Series - 720p HD)/Wolverine and the X-Men - Ep. 19 - Guardian Angel.mp4": [
+       [
+        4,
+        19
+       ],
+       "Wolverine and the X-Men - S01E19 Guardian Angel"
+      ],
+      "04. Wolverine and the X-Men (Complete Series - 720p HD)/Wolverine and the X-Men - Ep. 20 - Breakdown.mp4": [
+       [
+        4,
+        20
+       ],
+       "Wolverine and the X-Men - S01E20 Breakdown"
+      ],
+      "04. Wolverine and the X-Men (Complete Series - 720p HD)/Wolverine and the X-Men - Ep. 21 - Rover.mp4": [
+       [
+        4,
+        21
+       ],
+       "Wolverine and the X-Men - S01E21 Rover"
+      ],
+      "04. Wolverine and the X-Men (Complete Series - 720p HD)/Wolverine and the X-Men - Ep. 22 - Aces and Eights.mp4": [
+       [
+        4,
+        22
+       ],
+       "Wolverine and the X-Men - S01E22 Aces and Eights"
+      ],
+      "04. Wolverine and the X-Men (Complete Series - 720p HD)/Wolverine and the X-Men - Ep. 23 - Shades of Grey.mp4": [
+       [
+        4,
+        23
+       ],
+       "Wolverine and the X-Men - S01E23 Shades of Grey"
+      ],
+      "04. Wolverine and the X-Men (Complete Series - 720p HD)/Wolverine and the X-Men - Ep. 24 - Foresight (Part 1).mp4": [
+       [
+        4,
+        24
+       ],
+       "Wolverine and the X-Men - S01E24 Foresight (Part 1)"
+      ],
+      "04. Wolverine and the X-Men (Complete Series - 720p HD)/Wolverine and the X-Men - Ep. 25 - Foresight (Part 2).mp4": [
+       [
+        4,
+        25
+       ],
+       "Wolverine and the X-Men - S01E25 Foresight (Part 2)"
+      ],
+      "04. Wolverine and the X-Men (Complete Series - 720p HD)/Wolverine and the X-Men - Ep. 26 - Foresight (Part 3).mp4": [
+       [
+        4,
+        26
+       ],
+       "Wolverine and the X-Men - S01E26 Foresight (Part 3)"
+      ]
+     }
+    }
+   ]
   }
  ]
 }
