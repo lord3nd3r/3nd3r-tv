@@ -83843,6 +83843,797 @@
      }
     }
    ]
+  },
+  {
+   "number": 92,
+   "slug": "angel",
+   "name": "ANGEL",
+   "blurb": "Angel, the 1999-2004 spin-off about a vampire with a soul helping the helpless in Los Angeles. Seasons 1-5, 110 episodes in order.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 1200,
+   "max_seconds": 9000,
+   "title_prefix": "Angel: ",
+   "category": "Sci-Fi Series",
+   "sources": [
+    {
+     "identifier": "a_20260724",
+     "titles": {
+      "Angel (1999–2004)/Season 1/1-1_City Of.ia.mp4": [
+       [
+        1,
+        1
+       ],
+       "S01E01 City of"
+      ],
+      "Angel (1999–2004)/Season 1/1-2_Lonely Hearts.ia.mp4": [
+       [
+        1,
+        2
+       ],
+       "S01E02 Lonely Hearts"
+      ],
+      "Angel (1999–2004)/Season 1/1-3_In The Dark.ia.mp4": [
+       [
+        1,
+        3
+       ],
+       "S01E03 In the Dark"
+      ],
+      "Angel (1999–2004)/Season 1/1-4_I Fall to Pieces.ia.mp4": [
+       [
+        1,
+        4
+       ],
+       "S01E04 I Fall to Pieces"
+      ],
+      "Angel (1999–2004)/Season 1/1-5_RM W-A VU.ia.mp4": [
+       [
+        1,
+        5
+       ],
+       "S01E05 Rm w/a Vu"
+      ],
+      "Angel (1999–2004)/Season 1/1-6_Sense and Sensitivity.ia.mp4": [
+       [
+        1,
+        6
+       ],
+       "S01E06 Sense & Sensitivity"
+      ],
+      "Angel (1999–2004)/Season 1/1-7_The Bachelor Party.ia.mp4": [
+       [
+        1,
+        7
+       ],
+       "S01E07 The Bachelor Party"
+      ],
+      "Angel (1999–2004)/Season 1/1-8_I Will Remmember You.ia.mp4": [
+       [
+        1,
+        8
+       ],
+       "S01E08 I Will Remember You"
+      ],
+      "Angel (1999–2004)/Season 1/1-9_Hero.ia.mp4": [
+       [
+        1,
+        9
+       ],
+       "S01E09 Hero"
+      ],
+      "Angel (1999–2004)/Season 1/1-10_Parting Gifts.ia.mp4": [
+       [
+        1,
+        10
+       ],
+       "S01E10 Parting Gifts"
+      ],
+      "Angel (1999–2004)/Season 1/1-11_Somnambulist.ia.mp4": [
+       [
+        1,
+        11
+       ],
+       "S01E11 Somnambulist"
+      ],
+      "Angel (1999–2004)/Season 1/1-12_Expecting.ia.mp4": [
+       [
+        1,
+        12
+       ],
+       "S01E12 Expecting"
+      ],
+      "Angel (1999–2004)/Season 1/1-13_She.ia.mp4": [
+       [
+        1,
+        13
+       ],
+       "S01E13 She"
+      ],
+      "Angel (1999–2004)/Season 1/1-14_Ive Got You Under My Skin.ia.mp4": [
+       [
+        1,
+        14
+       ],
+       "S01E14 I've Got You Under My Skin"
+      ],
+      "Angel (1999–2004)/Season 1/1-15_The Prodigal.ia.mp4": [
+       [
+        1,
+        15
+       ],
+       "S01E15 The Prodigal"
+      ],
+      "Angel (1999–2004)/Season 1/1-16_The Ring.ia.mp4": [
+       [
+        1,
+        16
+       ],
+       "S01E16 The Ring"
+      ],
+      "Angel (1999–2004)/Season 1/1-17_Eternity.ia.mp4": [
+       [
+        1,
+        17
+       ],
+       "S01E17 Eternity"
+      ],
+      "Angel (1999–2004)/Season 1/1-18_Five By Five.ia.mp4": [
+       [
+        1,
+        18
+       ],
+       "S01E18 Five by Five"
+      ],
+      "Angel (1999–2004)/Season 1/1-19_Sanctuary.ia.mp4": [
+       [
+        1,
+        19
+       ],
+       "S01E19 Sanctuary"
+      ],
+      "Angel (1999–2004)/Season 1/1-20_War Zone.ia.mp4": [
+       [
+        1,
+        20
+       ],
+       "S01E20 War Zone"
+      ],
+      "Angel (1999–2004)/Season 1/1-21_Blind Date.ia.mp4": [
+       [
+        1,
+        21
+       ],
+       "S01E21 Blind Date"
+      ],
+      "Angel (1999–2004)/Season 1/1-22_To Shanshu In LA.ia.mp4": [
+       [
+        1,
+        22
+       ],
+       "S01E22 To Shanshu in L.A."
+      ],
+      "Angel (1999–2004)/Season 2/2-1_Judgement.ia.mp4": [
+       [
+        2,
+        1
+       ],
+       "S02E01 Judgment"
+      ],
+      "Angel (1999–2004)/Season 2/2-2_Are You Now Or Have You Ever Been.ia.mp4": [
+       [
+        2,
+        2
+       ],
+       "S02E02 Are You Now or Have You Ever Been?"
+      ],
+      "Angel (1999–2004)/Season 2/2-3_First Impressions.ia.mp4": [
+       [
+        2,
+        3
+       ],
+       "S02E03 First Impressions"
+      ],
+      "Angel (1999–2004)/Season 2/2-4_Untouched.ia.mp4": [
+       [
+        2,
+        4
+       ],
+       "S02E04 Untouched"
+      ],
+      "Angel (1999–2004)/Season 2/2-5_Dear Boy.ia.mp4": [
+       [
+        2,
+        5
+       ],
+       "S02E05 Dear Boy"
+      ],
+      "Angel (1999–2004)/Season 2/2-6_Guise Will Be Guise.ia.mp4": [
+       [
+        2,
+        6
+       ],
+       "S02E06 Guise Will Be Guise"
+      ],
+      "Angel (1999–2004)/Season 2/2-7_Darla.ia.mp4": [
+       [
+        2,
+        7
+       ],
+       "S02E07 Darla"
+      ],
+      "Angel (1999–2004)/Season 2/2-8_The Shroud of Rahmon.ia.mp4": [
+       [
+        2,
+        8
+       ],
+       "S02E08 The Shroud of Rahmon"
+      ],
+      "Angel (1999–2004)/Season 2/2-9_The Trial.ia.mp4": [
+       [
+        2,
+        9
+       ],
+       "S02E09 The Trial"
+      ],
+      "Angel (1999–2004)/Season 2/2-10_Reunion.ia.mp4": [
+       [
+        2,
+        10
+       ],
+       "S02E10 Reunion"
+      ],
+      "Angel (1999–2004)/Season 2/2-11_Redefinition.ia.mp4": [
+       [
+        2,
+        11
+       ],
+       "S02E11 Redefinition"
+      ],
+      "Angel (1999–2004)/Season 2/2-12_Blood Money.ia.mp4": [
+       [
+        2,
+        12
+       ],
+       "S02E12 Blood Money"
+      ],
+      "Angel (1999–2004)/Season 2/2-13_Happy Anniversary.ia.mp4": [
+       [
+        2,
+        13
+       ],
+       "S02E13 Happy Anniversary"
+      ],
+      "Angel (1999–2004)/Season 2/2-14_The Thin Dead Line.ia.mp4": [
+       [
+        2,
+        14
+       ],
+       "S02E14 The Thin Dead Line"
+      ],
+      "Angel (1999–2004)/Season 2/2-15_Reprise.ia.mp4": [
+       [
+        2,
+        15
+       ],
+       "S02E15 Reprise"
+      ],
+      "Angel (1999–2004)/Season 2/2-16_Epiphany.ia.mp4": [
+       [
+        2,
+        16
+       ],
+       "S02E16 Epiphany"
+      ],
+      "Angel (1999–2004)/Season 2/2-17_Disharmony.ia.mp4": [
+       [
+        2,
+        17
+       ],
+       "S02E17 Disharmony"
+      ],
+      "Angel (1999–2004)/Season 2/2-18_Dead End.ia.mp4": [
+       [
+        2,
+        18
+       ],
+       "S02E18 Dead End"
+      ],
+      "Angel (1999–2004)/Season 2/2-19_Belonging.ia.mp4": [
+       [
+        2,
+        19
+       ],
+       "S02E19 Belonging"
+      ],
+      "Angel (1999–2004)/Season 2/2-20_Over the Rainbow.ia.mp4": [
+       [
+        2,
+        20
+       ],
+       "S02E20 Over the Rainbow"
+      ],
+      "Angel (1999–2004)/Season 2/2-21_Through the Looking Glass.ia.mp4": [
+       [
+        2,
+        21
+       ],
+       "S02E21 Through the Looking Glass"
+      ],
+      "Angel (1999–2004)/Season 2/2-22_There is No Place Like PLRTZ GLRB.ia.mp4": [
+       [
+        2,
+        22
+       ],
+       "S02E22 There's No Place Like Plrtz Glrb"
+      ],
+      "Angel (1999–2004)/Season 3/3-1_Heartthrob.ia.mp4": [
+       [
+        3,
+        1
+       ],
+       "S03E01 Heartthrob"
+      ],
+      "Angel (1999–2004)/Season 3/3-2_That Vision Thing.ia.mp4": [
+       [
+        3,
+        2
+       ],
+       "S03E02 That Vision Thing"
+      ],
+      "Angel (1999–2004)/Season 3/3-3_That Old Gang of Mine.ia.mp4": [
+       [
+        3,
+        3
+       ],
+       "S03E03 That Old Gang of Mine"
+      ],
+      "Angel (1999–2004)/Season 3/3-4_Carpe Noctem.ia.mp4": [
+       [
+        3,
+        4
+       ],
+       "S03E04 Carpe Noctem"
+      ],
+      "Angel (1999–2004)/Season 3/3-5_Fredless.ia.mp4": [
+       [
+        3,
+        5
+       ],
+       "S03E05 Fredless"
+      ],
+      "Angel (1999–2004)/Season 3/3-6_Billy.ia.mp4": [
+       [
+        3,
+        6
+       ],
+       "S03E06 Billy"
+      ],
+      "Angel (1999–2004)/Season 3/3-7_Offspring.ia.mp4": [
+       [
+        3,
+        7
+       ],
+       "S03E07 Offspring"
+      ],
+      "Angel (1999–2004)/Season 3/3-8_Quickening.ia.mp4": [
+       [
+        3,
+        8
+       ],
+       "S03E08 Quickening"
+      ],
+      "Angel (1999–2004)/Season 3/3-9_Lullaby.ia.mp4": [
+       [
+        3,
+        9
+       ],
+       "S03E09 Lullaby"
+      ],
+      "Angel (1999–2004)/Season 3/3-10_Dad.ia.mp4": [
+       [
+        3,
+        10
+       ],
+       "S03E10 Dad"
+      ],
+      "Angel (1999–2004)/Season 3/3-11_Birthday.ia.mp4": [
+       [
+        3,
+        11
+       ],
+       "S03E11 Birthday"
+      ],
+      "Angel (1999–2004)/Season 3/3-12_Provider.ia.mp4": [
+       [
+        3,
+        12
+       ],
+       "S03E12 Provider"
+      ],
+      "Angel (1999–2004)/Season 3/3-13_Waiting in the Wings.ia.mp4": [
+       [
+        3,
+        13
+       ],
+       "S03E13 Waiting in the Wings"
+      ],
+      "Angel (1999–2004)/Season 3/3-14_Couplet.ia.mp4": [
+       [
+        3,
+        14
+       ],
+       "S03E14 Couplet"
+      ],
+      "Angel (1999–2004)/Season 3/3-15_Loyalty.ia.mp4": [
+       [
+        3,
+        15
+       ],
+       "S03E15 Loyalty"
+      ],
+      "Angel (1999–2004)/Season 3/3-16_Sleep Tight.ia.mp4": [
+       [
+        3,
+        16
+       ],
+       "S03E16 Sleep Tight"
+      ],
+      "Angel (1999–2004)/Season 3/3-17_Forgiving.ia.mp4": [
+       [
+        3,
+        17
+       ],
+       "S03E17 Forgiving"
+      ],
+      "Angel (1999–2004)/Season 3/3-18_Double or Nothing.ia.mp4": [
+       [
+        3,
+        18
+       ],
+       "S03E18 Double or Nothing"
+      ],
+      "Angel (1999–2004)/Season 3/3-19_The Price.ia.mp4": [
+       [
+        3,
+        19
+       ],
+       "S03E19 The Price"
+      ],
+      "Angel (1999–2004)/Season 3/3-20_A New World.ia.mp4": [
+       [
+        3,
+        20
+       ],
+       "S03E20 A New World"
+      ],
+      "Angel (1999–2004)/Season 3/3-21_Benediction.ia.mp4": [
+       [
+        3,
+        21
+       ],
+       "S03E21 Benediction"
+      ],
+      "Angel (1999–2004)/Season 3/3-22_Tomorrow.ia.mp4": [
+       [
+        3,
+        22
+       ],
+       "S03E22 Tomorrow"
+      ],
+      "Angel (1999–2004)/Season 4/4-1_Deep Down.ia.mp4": [
+       [
+        4,
+        1
+       ],
+       "S04E01 Deep Down"
+      ],
+      "Angel (1999–2004)/Season 4/4-2_Ground State.ia.mp4": [
+       [
+        4,
+        2
+       ],
+       "S04E02 Ground State"
+      ],
+      "Angel (1999–2004)/Season 4/4-3_The Houuse Always Wins.ia.mp4": [
+       [
+        4,
+        3
+       ],
+       "S04E03 The House Always Wins"
+      ],
+      "Angel (1999–2004)/Season 4/4-4_Slouching Toward Bethlehem.ia.mp4": [
+       [
+        4,
+        4
+       ],
+       "S04E04 Slouching Toward Bethlehem"
+      ],
+      "Angel (1999–2004)/Season 4/4-5_Supersymmetry.ia.mp4": [
+       [
+        4,
+        5
+       ],
+       "S04E05 Supersymmetry"
+      ],
+      "Angel (1999–2004)/Season 4/4-6_Spin the Bottle.ia.mp4": [
+       [
+        4,
+        6
+       ],
+       "S04E06 Spin the Bottle"
+      ],
+      "Angel (1999–2004)/Season 4/4-7_Apocalypse-Nowish.ia.mp4": [
+       [
+        4,
+        7
+       ],
+       "S04E07 Apocalypse, Nowish"
+      ],
+      "Angel (1999–2004)/Season 4/4-8_Habeas Corpses.ia.mp4": [
+       [
+        4,
+        8
+       ],
+       "S04E08 Habeas Corpses"
+      ],
+      "Angel (1999–2004)/Season 4/4-9_Long Days Journey.ia.mp4": [
+       [
+        4,
+        9
+       ],
+       "S04E09 Long Day's Journey"
+      ],
+      "Angel (1999–2004)/Season 4/4-10_Awakening.ia.mp4": [
+       [
+        4,
+        10
+       ],
+       "S04E10 Awakening"
+      ],
+      "Angel (1999–2004)/Season 4/4-11_Soulless.ia.mp4": [
+       [
+        4,
+        11
+       ],
+       "S04E11 Soulless"
+      ],
+      "Angel (1999–2004)/Season 4/4-12_Calvary.ia.mp4": [
+       [
+        4,
+        12
+       ],
+       "S04E12 Calvary"
+      ],
+      "Angel (1999–2004)/Season 4/4-13_Salvage.ia.mp4": [
+       [
+        4,
+        13
+       ],
+       "S04E13 Salvage"
+      ],
+      "Angel (1999–2004)/Season 4/4-14_Release.ia.mp4": [
+       [
+        4,
+        14
+       ],
+       "S04E14 Release"
+      ],
+      "Angel (1999–2004)/Season 4/4-15_Orpheus.ia.mp4": [
+       [
+        4,
+        15
+       ],
+       "S04E15 Orpheus"
+      ],
+      "Angel (1999–2004)/Season 4/4-16_Players.ia.mp4": [
+       [
+        4,
+        16
+       ],
+       "S04E16 Players"
+      ],
+      "Angel (1999–2004)/Season 4/4-17_Inside Out.ia.mp4": [
+       [
+        4,
+        17
+       ],
+       "S04E17 Inside Out"
+      ],
+      "Angel (1999–2004)/Season 4/4-18_Shiny Happy People.ia.mp4": [
+       [
+        4,
+        18
+       ],
+       "S04E18 Shiny Happy People"
+      ],
+      "Angel (1999–2004)/Season 4/4-19_The Magic Bullet.ia.mp4": [
+       [
+        4,
+        19
+       ],
+       "S04E19 The Magic Bullet"
+      ],
+      "Angel (1999–2004)/Season 4/4-20_Sacrifice.ia.mp4": [
+       [
+        4,
+        20
+       ],
+       "S04E20 Sacrifice"
+      ],
+      "Angel (1999–2004)/Season 4/4-21_Peace Out.ia.mp4": [
+       [
+        4,
+        21
+       ],
+       "S04E21 Peace Out"
+      ],
+      "Angel (1999–2004)/Season 4/4-22_Home.ia.mp4": [
+       [
+        4,
+        22
+       ],
+       "S04E22 Home"
+      ],
+      "Angel (1999–2004)/Season 5/5-1_Conviction.ia.mp4": [
+       [
+        5,
+        1
+       ],
+       "S05E01 Conviction"
+      ],
+      "Angel (1999–2004)/Season 5/5-2_Just Rewards.ia.mp4": [
+       [
+        5,
+        2
+       ],
+       "S05E02 Just Rewards"
+      ],
+      "Angel (1999–2004)/Season 5/5-3_Unleashed.ia.mp4": [
+       [
+        5,
+        3
+       ],
+       "S05E03 Unleashed"
+      ],
+      "Angel (1999–2004)/Season 5/5-4_Hell Bound.ia.mp4": [
+       [
+        5,
+        4
+       ],
+       "S05E04 Hell Bound"
+      ],
+      "Angel (1999–2004)/Season 5/5-5_Life of the Party.ia.mp4": [
+       [
+        5,
+        5
+       ],
+       "S05E05 Life of the Party"
+      ],
+      "Angel (1999–2004)/Season 5/5-6_The Cautionary tale of Numero Cinco.ia.mp4": [
+       [
+        5,
+        6
+       ],
+       "S05E06 The Cautionary Tale of Numero Cinco"
+      ],
+      "Angel (1999–2004)/Season 5/5-7_Lineage.ia.mp4": [
+       [
+        5,
+        7
+       ],
+       "S05E07 Lineage"
+      ],
+      "Angel (1999–2004)/Season 5/5-8_Destiny.ia.mp4": [
+       [
+        5,
+        8
+       ],
+       "S05E08 Destiny"
+      ],
+      "Angel (1999–2004)/Season 5/5-9_Harm-s Way.ia.mp4": [
+       [
+        5,
+        9
+       ],
+       "S05E09 Harm's Way"
+      ],
+      "Angel (1999–2004)/Season 5/5-10_Soul Purpose.ia.mp4": [
+       [
+        5,
+        10
+       ],
+       "S05E10 Soul Purpose"
+      ],
+      "Angel (1999–2004)/Season 5/5-11_Damage.ia.mp4": [
+       [
+        5,
+        11
+       ],
+       "S05E11 Damage"
+      ],
+      "Angel (1999–2004)/Season 5/5-12_You-re Welcome.ia.mp4": [
+       [
+        5,
+        12
+       ],
+       "S05E12 You're Welcome"
+      ],
+      "Angel (1999–2004)/Season 5/5-13_Why We Fight.ia.mp4": [
+       [
+        5,
+        13
+       ],
+       "S05E13 Why We Fight"
+      ],
+      "Angel (1999–2004)/Season 5/5-14_Smile TIme.ia.mp4": [
+       [
+        5,
+        14
+       ],
+       "S05E14 Smile Time"
+      ],
+      "Angel (1999–2004)/Season 5/5-15_A Hole in the World.ia.mp4": [
+       [
+        5,
+        15
+       ],
+       "S05E15 A Hole in the World"
+      ],
+      "Angel (1999–2004)/Season 5/5-16_Shells.ia.mp4": [
+       [
+        5,
+        16
+       ],
+       "S05E16 Shells"
+      ],
+      "Angel (1999–2004)/Season 5/5-17_Underneath.ia.mp4": [
+       [
+        5,
+        17
+       ],
+       "S05E17 Underneath"
+      ],
+      "Angel (1999–2004)/Season 5/5-18_Origin.ia.mp4": [
+       [
+        5,
+        18
+       ],
+       "S05E18 Origin"
+      ],
+      "Angel (1999–2004)/Season 5/5-19_Time Bomb.ia.mp4": [
+       [
+        5,
+        19
+       ],
+       "S05E19 Time Bomb"
+      ],
+      "Angel (1999–2004)/Season 5/5-20_The Girl in Question.ia.mp4": [
+       [
+        5,
+        20
+       ],
+       "S05E20 The Girl in Question"
+      ],
+      "Angel (1999–2004)/Season 5/5-21_Power Play.ia.mp4": [
+       [
+        5,
+        21
+       ],
+       "S05E21 Power Play"
+      ],
+      "Angel (1999–2004)/Season 5/5-22_Not Fade Away.ia.mp4": [
+       [
+        5,
+        22
+       ],
+       "S05E22 Not Fade Away"
+      ]
+     }
+    }
+   ]
   }
  ]
 }

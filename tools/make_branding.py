@@ -153,6 +153,7 @@ GLYPHS = {
   'salute-your-shorts': '<path d="M16 19h32l5 30-17 4-4-15-4 15-17-4z" fill="#54d6a0" stroke="#c6ffe8" stroke-width="1.5"/><path d="M16 25h32" stroke="#17122e" stroke-width="3"/><path d="M32 25v11" stroke="#17122e" stroke-width="2"/>',
   'charmed': '<circle cx="32" cy="23" r="13" fill="none" stroke="#f1dcff" stroke-width="3"/><circle cx="23" cy="38" r="13" fill="none" stroke="#f1dcff" stroke-width="3"/><circle cx="41" cy="38" r="13" fill="none" stroke="#f1dcff" stroke-width="3"/><circle cx="32" cy="33" r="3" fill="#c792ff"/>',
   'buffy-the-vampire-slayer': '<circle cx="42" cy="22" r="12" fill="#ffe8a3"/><path d="M17 49l25-31 5 4-24 33z" fill="#b87943" stroke="#fff6d8" stroke-width="1.5"/><path d="M15 51l-3 6 7-4z" fill="#fff6d8"/>',
+  'angel': '<path d="M29 35C18 35 10 27 9 15c9 5 15 10 20 20zM35 35c11 0 19-8 20-20-9 5-15 10-20 20z" fill="#e8f0ff"/><path d="M20 17c12 11 12 25 0 36V17z" fill="#8fb7ff"/><path d="M44 17C32 28 32 42 44 53V17z" fill="#8fb7ff"/><path d="M9 18l9 13 4-2-3 8 8 0-10 5c-5-7-8-15-8-24zM55 18l-9 13-4-2 3 8-8 0 10 5c5-7 8-15 8-24z" fill="#e8f0ff"/>',
 }
 ACCENTS = {
   'mtv-originals': '#b4ff39',
@@ -215,6 +216,7 @@ ACCENTS = {
   'salute-your-shorts': '#54d6a0',
   'charmed': '#c792ff',
   'buffy-the-vampire-slayer': '#ff5c8a',
+  'angel': '#8fb7ff',
 }
 
 def bug(slug):
