@@ -77984,6 +77984,552 @@
      }
     }
    ]
+  },
+  {
+   "number": 31,
+   "slug": "classic-dance",
+   "name": "CLASSIC DANCE",
+   "blurb": "Dance, techno and electronica TV from the late 1980s through 2001: Club MTV with Downtown Julie Brown, MTV Europe Party Zone, and MTV AMP, the late-night electronica show.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 600,
+   "max_seconds": 36000,
+   "title_prefix": "",
+   "category": "Music",
+   "sources": [
+    {
+     "identifier": "club-mtv-late-spring-1989-partial-first-song-bobby-brown-every-little-step",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "Club MTV- Late Spring 1989 (partial, first song Bobby Brown- Every Little Step).mp4": [
+       [
+        1989,
+        1
+       ],
+       "Club MTV - April 1989 (partial)"
+      ]
+     }
+    },
+    {
+     "identifier": "club-mtv-baseball-1989-full-episode",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "Club MTV - Baseball 1989 Full Episode.ia.mp4": [
+       [
+        1989,
+        2
+       ],
+       "Club MTV - Baseball Episode (1989)"
+      ]
+     }
+    },
+    {
+     "identifier": "club-mtvvma-89-vmas",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "ClubMTVVMA89 (online-video-cutter.com).ia.mp4": [
+       [
+        1989,
+        3
+       ],
+       "Club MTV - August 1989, VMA Special with New Kids on the Block"
+      ]
+     }
+    },
+    {
+     "identifier": "club-mtv-november-1989",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "Club MTV November 1989.ia.mp4": [
+       [
+        1989,
+        4
+       ],
+       "Club MTV - November 1989"
+      ]
+     }
+    },
+    {
+     "identifier": "club-mtv-february-1990",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "Club MTV February 1990.mp4": [
+       [
+        1990,
+        5
+       ],
+       "Club MTV - February 16, 1990 with Quincy Jones"
+      ]
+     }
+    },
+    {
+     "identifier": "club-mtvfull-beloved",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "ClubMTVFullBeloved.ia.mp4": [
+       [
+        1990,
+        6
+       ],
+       "Club MTV - May 1990 with The Beloved"
+      ]
+     }
+    },
+    {
+     "identifier": "club-mtv-1990-full-episode-w-pajama-party",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "Club MTV 1990 - Full Episode (w⧸ Pajama Party).mp4": [
+       [
+        1990,
+        7
+       ],
+       "Club MTV - 1990 with Pajama Party"
+      ]
+     }
+    },
+    {
+     "identifier": "club-mtvboys-iimen-online-video-cutter.com",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "ClubMTVBoysIIMen (online-video-cutter.com).ia.mp4": [
+       [
+        1991,
+        8
+       ],
+       "Club MTV - July 1991 with Boyz II Men"
+      ]
+     }
+    },
+    {
+     "identifier": "1991.00.00-mtv-half-hour-club-mtv-with-vj-downtown-julie-brown-special-guest-naughty-by-nature-1991",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "1991.00.00 - MTV Half Hour Club MTV with VJ Downtown Julie Brown - Special Guest Naughty By Nature - 1991.ia.mp4": [
+       [
+        1991,
+        9
+       ],
+       "Club MTV - 1991 with Naughty By Nature"
+      ]
+     }
+    },
+    {
+     "identifier": "club-mtv-september-1991_202505",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "Club MTV September 1991.ia.mp4": [
+       [
+        1991,
+        10
+       ],
+       "Club MTV - September 1991"
+      ]
+     }
+    },
+    {
+     "identifier": "mtv-partyzone-mtv-1994",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "MTV Partyzone (MTV 1994).ia.mp4": [
+       [
+        1994,
+        11
+       ],
+       "MTV Europe Party Zone - 1994"
+      ]
+     }
+    },
+    {
+     "identifier": "MTV_AMP_100",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "MTV_Amp_100_transcoded.ia.mp4": [
+       [
+        1996,
+        12
+       ],
+       "MTV AMP #100 - September 7, 1996"
+      ]
+     }
+    },
+    {
+     "identifier": "dvd_AMP_TV_MTV",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "AMP#105.mp4": [
+       [
+        1996,
+        13
+       ],
+       "MTV AMP - Season 1, Episode 5 (1996)"
+      ],
+      "AMP#106.mp4": [
+       [
+        1996,
+        14
+       ],
+       "MTV AMP - Season 1, Episode 6 (1996)"
+      ],
+      "AMP#107.mp4": [
+       [
+        1996,
+        15
+       ],
+       "MTV AMP - Season 1, Episode 7 (1996)"
+      ],
+      "AMP#108.mp4": [
+       [
+        1996,
+        16
+       ],
+       "MTV AMP - Season 1, Episode 8 (1996)"
+      ],
+      "AMP#109.mp4": [
+       [
+        1996,
+        17
+       ],
+       "MTV AMP - Season 1, Episode 9 (1996)"
+      ],
+      "AMP#110.mp4": [
+       [
+        1996,
+        18
+       ],
+       "MTV AMP - Season 1, Episode 10 (1996)"
+      ],
+      "AMP#111.mp4": [
+       [
+        1996,
+        19
+       ],
+       "MTV AMP - Season 1, Episode 11 (1996)"
+      ],
+      "AMP#112.mp4": [
+       [
+        1996,
+        20
+       ],
+       "MTV AMP - Season 1, Episode 12 (1996)"
+      ],
+      "AMP#113.mp4": [
+       [
+        1996,
+        21
+       ],
+       "MTV AMP - Season 1, Episode 13 (1996)"
+      ],
+      "AMP#114.mp4": [
+       [
+        1996,
+        22
+       ],
+       "MTV AMP - Season 1, Episode 14 (1996)"
+      ],
+      "AMP#115.mp4": [
+       [
+        1996,
+        23
+       ],
+       "MTV AMP - Season 1, Episode 15 (1996)"
+      ],
+      "AMP#116.mp4": [
+       [
+        1996,
+        24
+       ],
+       "MTV AMP - Season 1, Episode 16 (1996)"
+      ],
+      "AMP#117.mp4": [
+       [
+        1996,
+        25
+       ],
+       "MTV AMP - Season 1, Episode 17 (1996)"
+      ],
+      "AMP#118.mp4": [
+       [
+        1996,
+        26
+       ],
+       "MTV AMP - Season 1, Episode 18 (1996)"
+      ],
+      "AMP#119.mp4": [
+       [
+        1996,
+        27
+       ],
+       "MTV AMP - Season 1, Episode 19 (1996)"
+      ],
+      "AMP#120.mp4": [
+       [
+        1996,
+        28
+       ],
+       "MTV AMP - Season 1, Episode 20 (1996)"
+      ],
+      "AMP#121.mp4": [
+       [
+        1996,
+        29
+       ],
+       "MTV AMP - Season 1, Episode 21 (1996)"
+      ],
+      "AMP#122.mp4": [
+       [
+        1996,
+        30
+       ],
+       "MTV AMP - Season 1, Episode 22 (1996)"
+      ],
+      "AMP#123.mp4": [
+       [
+        1996,
+        31
+       ],
+       "MTV AMP - Season 1, Episode 23 (1996)"
+      ],
+      "AMP#124.mp4": [
+       [
+        1996,
+        32
+       ],
+       "MTV AMP - Season 1, Episode 24 (1996)"
+      ],
+      "AMP#126.mp4": [
+       [
+        1996,
+        33
+       ],
+       "MTV AMP - Season 1, Episode 26 (1996)"
+      ]
+     }
+    },
+    {
+     "identifier": "fsol-aphex-twin-spooky-mtv-partyzone-new-year-s-eve-1996-5-gp-kfvzful-i",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "FSOL_Aphex_Twin_Spooky_-_MTV_Partyzone_New_Year_s_Eve_1996-5GpKFVzfulI.mp4": [
+       [
+        1996,
+        40
+       ],
+       "MTV Europe Party Zone - New Year's Eve 1996"
+      ]
+     }
+    },
+    {
+     "identifier": "mtv-partyzone-in-japan-mtv-1997",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "MTV Partyzone in Japan (MTV 1997).ia.mp4": [
+       [
+        1997,
+        41
+       ],
+       "MTV Party Zone in Japan - 1997"
+      ]
+     }
+    },
+    {
+     "identifier": "mtv-amp-1998-3-of-10_202306",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "MTV AMP (1998) - 3 of 10.ia.mp4": [
+       [
+        1998,
+        50
+       ],
+       "MTV AMP - 1998 (3 of 10)"
+      ]
+     }
+    },
+    {
+     "identifier": "mtv-amp-1998-4-of-10_202306",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "MTV AMP (1998) - 4 of 10.ia.mp4": [
+       [
+        1998,
+        51
+       ],
+       "MTV AMP - 1998 (4 of 10)"
+      ]
+     }
+    },
+    {
+     "identifier": "mtv-amp-1998-5-of-10_202306",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "MTV AMP (1998) - 5 of 10.ia.mp4": [
+       [
+        1998,
+        52
+       ],
+       "MTV AMP - 1998 (5 of 10)"
+      ]
+     }
+    },
+    {
+     "identifier": "AMP_MTV_WOC_1998-06-2x",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "AMP_MTV_WOC_1998-06-2x.mp4": [
+       [
+        1998,
+        53
+       ],
+       "MTV AMP - June 28, 1998"
+      ]
+     }
+    },
+    {
+     "identifier": "AMP_MTV_WOC_1998-08-09",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "AMP_MTV_WOC_1998-08-09.mp4": [
+       [
+        1998,
+        54
+       ],
+       "MTV AMP - August 9, 1998"
+      ]
+     }
+    },
+    {
+     "identifier": "mtv-amp-1998-7-of-10_202306",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "MTV AMP (1998) - 7 of 10.ia.mp4": [
+       [
+        1998,
+        55
+       ],
+       "MTV AMP - 1998 (7 of 10)"
+      ]
+     }
+    },
+    {
+     "identifier": "mtv-amp-1998-8-of-10_202306",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "MTV AMP (1998) - 8 of 10.ia.mp4": [
+       [
+        1998,
+        56
+       ],
+       "MTV AMP - 1998 (8 of 10)"
+      ]
+     }
+    },
+    {
+     "identifier": "mtv-amp-1998-9-of-10",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "MTV AMP (1998) - 9 of 10.ia.mp4": [
+       [
+        1998,
+        57
+       ],
+       "MTV AMP - 1998 (9 of 10)"
+      ]
+     }
+    },
+    {
+     "identifier": "AMP_MTV_WOC_1998-10-25",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "AMP_MTV_WOC_1998-10-25.mp4": [
+       [
+        1998,
+        58
+       ],
+       "MTV AMP - October 25, 1998"
+      ]
+     }
+    },
+    {
+     "identifier": "MTVAMP-1999-01-31",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "03 AMP.mp4": [
+       [
+        1999,
+        70
+       ],
+       "MTV AMP - January 31, 1999"
+      ]
+     }
+    },
+    {
+     "identifier": "AMP_MTV_WOC_Incomplete_1999-03-07",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "AMP_MTV_WOC_Incomplete_1999-03-07.mp4": [
+       [
+        1999,
+        71
+       ],
+       "MTV AMP - March 7, 1999 (incomplete)"
+      ]
+     }
+    },
+    {
+     "identifier": "AMP_MTV_WOC_1999-04-11",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "AMP_MTV_WOC_1999-04-11.mp4": [
+       [
+        1999,
+        72
+       ],
+       "MTV AMP - April 11, 1999"
+      ]
+     }
+    },
+    {
+     "identifier": "AMP_MTV_WOC_1999-04-xx",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "AMP_MTV_WOC_1999-04-xx.mp4": [
+       [
+        1999,
+        73
+       ],
+       "MTV AMP - April 1999"
+      ]
+     }
+    },
+    {
+     "identifier": "amp-1.5episodes-mtv-woc-1999-10-13",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "amp-1.5episodes-mtv-woc-1999-10-13.mp4": [
+       [
+        1999,
+        74
+       ],
+       "MTV AMP - October 13, 1999"
+      ]
+     }
+    },
+    {
+     "identifier": "party-zone-dfc-mtv-22-29-06-2001",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "PartyZone & DFC - MTV 22 & 29-06-2001.mp4": [
+       [
+        2001,
+        80
+       ],
+       "MTV France Party Zone and Dance Floor Chart - June 22 and 29, 2001"
+      ]
+     }
+    }
+   ]
   }
  ]
 }
