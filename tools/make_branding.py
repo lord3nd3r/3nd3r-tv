@@ -171,6 +171,7 @@ GLYPHS = {
   'three-stooges': '<g transform="translate(0,1)"><path d="M12 49V35C12 22 17 17 24 17H40C47 17 52 22 52 35V49Z" fill="#17122e"/><ellipse cx="13" cy="35" rx="3.5" ry="5" fill="#ffd9ae"/><ellipse cx="51" cy="35" rx="3.5" ry="5" fill="#ffd9ae"/><path d="M16 46C15 29 17 19 32 19C47 19 49 29 48 46C46 51 39 52 32 52C25 52 18 51 16 46Z" fill="#ffdc8a" stroke="#17122e" stroke-width="1.5"/><path d="M13 35C11 19 19 12 32 12C45 12 53 19 51 35L47 35L46 26C38 29 25 28 18 26L17 35Z" fill="#39251d" stroke="#ffcf55" stroke-width="1"/><circle cx="25" cy="35" r="4.5" fill="#fff"/><circle cx="39" cy="35" r="4.5" fill="#fff"/><circle cx="26" cy="35" r="2" fill="#17122e"/><circle cx="38" cy="35" r="2" fill="#17122e"/><path d="M23 43Q32 42 41 43Q38 50 32 50Q26 50 23 43Z" fill="#17122e"/></g><rect x="12" y="52" width="40" height="8" rx="2" fill="#17122e"/><text x="32" y="58.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="6.5" letter-spacing=".1" fill="#ffcf55">STOOGE</text>',
   'whose-line-is-it-anyway': "<path d=\"M25 27 V18 a7 7 0 0 1 14 0 V27 a7 7 0 0 1 -14 0 Z\" fill=\"#fff6d8\" stroke=\"#ffcf33\" stroke-width=\"1.5\"/><path d=\"M20 26 v2 a12 12 0 0 0 24 0 v-2 M32 40 V46 M25 46 H39\" fill=\"none\" stroke=\"#ffcf33\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M12 18 l5 2 M11 28 h5 M52 18 l-5 2 M53 28 h-5\" stroke=\"#ff5fa2\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"32\" y=\"57\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-weight=\"bold\" font-size=\"6\" fill=\"#ffcf33\">WHOSE LINE</text>",
   'x-men': '<circle cx="32" cy="29" r="18" fill="#2454c6" stroke="#ffd83d" stroke-width="3"/><path d="M19 16h8l5.5 8 5.5-8h8L36 29l10 13h-8l-6-8-6 8h-8l10-13z" fill="#ffd83d"/><text x="32" y="56" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="8" letter-spacing=".5" fill="#ffd83d">X-MEN</text>',
+  'techtv': '<path d="M22 11l10 9 10-9" fill="none" stroke="#36e0ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="12" y="20" width="40" height="28" rx="5" fill="#fff6d8" stroke="#36e0ff" stroke-width="2.5"/><path d="M20 28l6 5-6 5M30 39h9" fill="none" stroke="#2a2158" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="32" y="57" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="7" fill="#36e0ff">TECHTV</text>',
 }
 ACCENTS = {
   'classic-toonami': '#4f8cff',
@@ -251,6 +252,7 @@ ACCENTS = {
   'three-stooges': '#ffcf55',
   'whose-line-is-it-anyway': '#ffcf33',
   'x-men': '#ffd83d',
+  'techtv': '#36e0ff',
 }
 
 def bug(slug):

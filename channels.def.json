@@ -111527,6 +111527,2052 @@
      }
     }
    ]
+  },
+  {
+   "number": 150,
+   "slug": "techtv",
+   "name": "TECHTV",
+   "blurb": "ZDTV and TechTV from 1998 to 2004: The Screen Savers with Leo Laporte, Kate Botello and Patrick Norton, Call for Help, Extended Play, X-Play, Big Thinkers, Unscrewed, and off-air broadcasts with original commercials.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 600,
+   "max_seconds": 36000,
+   "title_prefix": "",
+   "category": "Educational & Vintage",
+   "sources": [
+    {
+     "identifier": "GameSpotTV-1998",
+     "titles": {
+      "1998-10-31.mp4": [
+       [
+        1998,
+        1
+       ],
+       "GameSpot TV - 1998-10-31"
+      ]
+     },
+     "file_regex": "^(?:1998\\-10\\-31\\.mp4)$"
+    },
+    {
+     "identifier": "nick-jr-91-10-eureekas-castle-3",
+     "titles": {
+      "The Screen Savers 1999.07.30.ia.mp4": [
+       [
+        1999,
+        2
+       ],
+       "The Screen Savers - 1999-07-30"
+      ],
+      "The Screen Savers 2000.02.16.ia.mp4": [
+       [
+        2000,
+        9
+       ],
+       "The Screen Savers - 2000-02-16"
+      ],
+      "The Screen Savers 2000.07.19.ia.mp4": [
+       [
+        2000,
+        22
+       ],
+       "The Screen Savers - 2000-07-19"
+      ],
+      "Call For Help - Leo's Last Show - March 3, 2001 - Full Episode!.ia.mp4": [
+       [
+        2001,
+        29
+       ],
+       "Call for Help - 2001-03-03 (Leo's Last Show)"
+      ]
+     },
+     "file_regex": "^(?:The\\ Screen\\ Savers\\ 1999\\.07\\.30\\.ia\\.mp4|The\\ Screen\\ Savers\\ 2000\\.02\\.16\\.ia\\.mp4|The\\ Screen\\ Savers\\ 2000\\.07\\.19\\.ia\\.mp4|Call\\ For\\ Help\\ \\-\\ Leo's\\ Last\\ Show\\ \\-\\ March\\ 3,\\ 2001\\ \\-\\ Full\\ Episode!\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "GameSpotTV-1999",
+     "titles": {
+      "1999-07-17.mp4": [
+       [
+        1999,
+        3
+       ],
+       "GameSpot TV - 1999-07-17"
+      ],
+      "1999-10-16 (International).mp4": [
+       [
+        1999,
+        6
+       ],
+       "GameSpot TV - 1999-10-16"
+      ]
+     },
+     "file_regex": "^(?:1999\\-07\\-17\\.mp4|1999\\-10\\-16\\ \\(International\\)\\.mp4)$"
+    },
+    {
+     "identifier": "the_screen_savers",
+     "titles": {
+      "The Screen Savers - 1999-08-11.mp4": [
+       [
+        1999,
+        4
+       ],
+       "The Screen Savers - 1999-08-11"
+      ],
+      "The Screen Savers - 2002-09-27 (Steve Wozniak and Kevin Mitnik) [v1].mp4": [
+       [
+        2002,
+        64
+       ],
+       "The Screen Savers - 2002-09-27 (Steve Wozniak and Kevin Mitnik)"
+      ],
+      "The Screen Savers - 2003-04-18 [v1] (with commericals).mp4": [
+       [
+        2003,
+        73
+       ],
+       "The Screen Savers - 2003-04-18 (with commercials)"
+      ],
+      "The Screen Savers - 2003-05-13.mp4": [
+       [
+        2003,
+        88
+       ],
+       "The Screen Savers - 2003-05-13"
+      ],
+      "The Screen Savers - 2003-05-28.mp4": [
+       [
+        2003,
+        94
+       ],
+       "The Screen Savers - 2003-05-28"
+      ]
+     },
+     "file_regex": "^(?:The\\ Screen\\ Savers\\ \\-\\ 1999\\-08\\-11\\.mp4|The\\ Screen\\ Savers\\ \\-\\ 2002\\-09\\-27\\ \\(Steve\\ Wozniak\\ and\\ Kevin\\ Mitnik\\)\\ \\[v1\\]\\.mp4|The\\ Screen\\ Savers\\ \\-\\ 2003\\-04\\-18\\ \\[v1\\]\\ \\(with\\ commericals\\)\\.mp4|The\\ Screen\\ Savers\\ \\-\\ 2003\\-05\\-13\\.mp4|The\\ Screen\\ Savers\\ \\-\\ 2003\\-05\\-28\\.mp4)$"
+    },
+    {
+     "identifier": "the-screen-savers-november-1-1999-full-episode",
+     "titles": {
+      "The Screen Savers November 1, 1999 Full Episode.ia.mp4": [
+       [
+        1999,
+        5
+       ],
+       "The Screen Savers - 1999-11-01"
+      ]
+     },
+     "file_regex": "^(?:The\\ Screen\\ Savers\\ November\\ 1,\\ 1999\\ Full\\ Episode\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "techtv-the-screen-savers",
+     "titles": {
+      "The Screen Savers 1-03-2000-P9q8TRuUSpo.mp4": [
+       [
+        2000,
+        7
+       ],
+       "The Screen Savers - 2000-01-03"
+      ],
+      "Call For Help 4-16-2004-qDh2HN5bh5E.mp4": [
+       [
+        2004,
+        122
+       ],
+       "Call for Help - 2004-04-16"
+      ],
+      "The Screen Savers 5-31-2004-PSEtVXjr6YU.mp4": [
+       [
+        2004,
+        143
+       ],
+       "The Screen Savers - 2004-05-31"
+      ],
+      "The Screen Savers 6-25-2004-ILyF9h7kouc.mp4": [
+       [
+        2004,
+        153
+       ],
+       "The Screen Savers - 2004-06-25"
+      ],
+      "The Screen Savers 7-9-2004-nx-Ifs_Iwiw.mp4": [
+       [
+        2004,
+        158
+       ],
+       "The Screen Savers - 2004-07-09"
+      ]
+     },
+     "file_regex": "^(?:The\\ Screen\\ Savers\\ 1\\-03\\-2000\\-P9q8TRuUSpo\\.mp4|Call\\ For\\ Help\\ 4\\-16\\-2004\\-qDh2HN5bh5E\\.mp4|The\\ Screen\\ Savers\\ 5\\-31\\-2004\\-PSEtVXjr6YU\\.mp4|The\\ Screen\\ Savers\\ 6\\-25\\-2004\\-ILyF9h7kouc\\.mp4|The\\ Screen\\ Savers\\ 7\\-9\\-2004\\-nx\\-Ifs_Iwiw\\.mp4)$"
+    },
+    {
+     "identifier": "ss-03-feb-2000-600kbps",
+     "titles": {
+      "SS_03Feb2000_600kbps.ia.mp4": [
+       [
+        2000,
+        8
+       ],
+       "The Screen Savers - 2000-02-03"
+      ]
+     },
+     "file_regex": "^(?:SS_03Feb2000_600kbps\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "GameSpotTV-2000",
+     "titles": {
+      "2000-02-12.mp4": [
+       [
+        2000,
+        10
+       ],
+       "GameSpot TV - 2000-02-12"
+      ],
+      "2000-06-03.mp4": [
+       [
+        2000,
+        18
+       ],
+       "GameSpot TV - 2000-06-03"
+      ],
+      "2000-10-28.mp4": [
+       [
+        2000,
+        24
+       ],
+       "GameSpot TV - 2000-10-28"
+      ]
+     },
+     "file_regex": "^(?:2000\\-02\\-12\\.mp4|2000\\-06\\-03\\.mp4|2000\\-10\\-28\\.mp4)$"
+    },
+    {
+     "identifier": "the-screen-savers-techtv",
+     "titles": {
+      "2000-03-01_SVR.mp4": [
+       [
+        2000,
+        11
+       ],
+       "The Screen Savers - 2000-03-01"
+      ],
+      "2000-03-02_SVR.mp4": [
+       [
+        2000,
+        12
+       ],
+       "The Screen Savers - 2000-03-02"
+      ],
+      "2000-03-03_SVR.mp4": [
+       [
+        2000,
+        13
+       ],
+       "The Screen Savers - 2000-03-03"
+      ],
+      "2000-03-07_SVR.mp4": [
+       [
+        2000,
+        14
+       ],
+       "The Screen Savers - 2000-03-07"
+      ],
+      "2000-04-06_SVR.mp4": [
+       [
+        2000,
+        16
+       ],
+       "The Screen Savers - 2000-04-06 (Kate's Last Episode)"
+      ],
+      "2000-04-17_SVR.mp4": [
+       [
+        2000,
+        17
+       ],
+       "The Screen Savers - 2000-04-17"
+      ],
+      "July 25 2000.mp4": [
+       [
+        2000,
+        23
+       ],
+       "The Screen Savers - 2000-07-25"
+      ],
+      "2002-09-19_SVR.mp4": [
+       [
+        2002,
+        57
+       ],
+       "The Screen Savers - 2002-09-19"
+      ],
+      "TSS June 5th 2003.mp4": [
+       [
+        2003,
+        96
+       ],
+       "The Screen Savers - 2003-06-05"
+      ],
+      "The Screensavers 1-6-04.mp4": [
+       [
+        2004,
+        111
+       ],
+       "The Screen Savers - 2004-01-06"
+      ],
+      "tss-12.09.2004-mrtux.(divx).mp4": [
+       [
+        2004,
+        203
+       ],
+       "The Screen Savers - 2004-12-09"
+      ]
+     },
+     "file_regex": "^(?:2000\\-03\\-01_SVR\\.mp4|2000\\-03\\-02_SVR\\.mp4|2000\\-03\\-03_SVR\\.mp4|2000\\-03\\-07_SVR\\.mp4|2000\\-04\\-06_SVR\\.mp4|2000\\-04\\-17_SVR\\.mp4|July\\ 25\\ 2000\\.mp4|2002\\-09\\-19_SVR\\.mp4|TSS\\ June\\ 5th\\ 2003\\.mp4|The\\ Screensavers\\ 1\\-6\\-04\\.mp4|tss\\-12\\.09\\.2004\\-mrtux\\.\\(divx\\)\\.mp4)$"
+    },
+    {
+     "identifier": "2000.02.09-6-hours-of-zdtv-ddos-night-money-machine-zdnn-screen-savers-internet-",
+     "titles": {
+      "2000.02.09 - 6 Hours of ZDTV - DDOS Night - Money Machine, ZDNN, Screen Savers, Internet Tonight, Big Thinkers, Silicon Spin.mp4": [
+       [
+        2000,
+        15
+       ],
+       "ZDTV Off Air - 2000-02-09 (Screen Savers, Big Thinkers, Silicon Spin; with commercials)"
+      ]
+     },
+     "file_regex": "^(?:2000\\.02\\.09\\ \\-\\ 6\\ Hours\\ of\\ ZDTV\\ \\-\\ DDOS\\ Night\\ \\-\\ Money\\ Machine,\\ ZDNN,\\ Screen\\ Savers,\\ Internet\\ Tonight,\\ Big\\ Thinkers,\\ Silicon\\ Spin\\.mp4)$"
+    },
+    {
+     "identifier": "kvox-tv-channel-68",
+     "titles": {
+      "The Screen Savers April 26, 2000.mp4": [
+       [
+        2000,
+        19
+       ],
+       "The Screen Savers - 2000-04-26"
+      ],
+      "The Screen Savers May 10, 2000.mp4": [
+       [
+        2000,
+        20
+       ],
+       "The Screen Savers - 2000-05-10"
+      ],
+      "The Screen Savers June 2, 2000.mp4": [
+       [
+        2000,
+        21
+       ],
+       "The Screen Savers - 2000-06-02"
+      ],
+      "The Screen Savers October 11, 2000 (Early TechTV).mp4": [
+       [
+        2000,
+        26
+       ],
+       "The Screen Savers - 2000-10-11"
+      ]
+     },
+     "file_regex": "^(?:The\\ Screen\\ Savers\\ April\\ 26,\\ 2000\\.mp4|The\\ Screen\\ Savers\\ May\\ 10,\\ 2000\\.mp4|The\\ Screen\\ Savers\\ June\\ 2,\\ 2000\\.mp4|The\\ Screen\\ Savers\\ October\\ 11,\\ 2000\\ \\(Early\\ TechTV\\)\\.mp4)$"
+    },
+    {
+     "identifier": "2000.06.00-zdtv-call-for-help-screen-savers-fresh-gear-zdtv-news-wcau-freaks-and-geeks",
+     "titles": {
+      "2000.06.00 - ZDTV - Call for Help, Screen Savers, Fresh Gear, ZDTV News - WCAU - Freaks and Geeks.mp4": [
+       [
+        2000,
+        25
+       ],
+       "ZDTV Off Air - June 2000 (Call for Help, Screen Savers, Fresh Gear; with commercials)"
+      ]
+     },
+     "file_regex": "^(?:2000\\.06\\.00\\ \\-\\ ZDTV\\ \\-\\ Call\\ for\\ Help,\\ Screen\\ Savers,\\ Fresh\\ Gear,\\ ZDTV\\ News\\ \\-\\ WCAU\\ \\-\\ Freaks\\ and\\ Geeks\\.mp4)$"
+    },
+    {
+     "identifier": "ExtendedPlay-2001",
+     "titles": {
+      "2001-02-17.mp4": [
+       [
+        2001,
+        27
+       ],
+       "Extended Play - 2001-02-17"
+      ],
+      "2001-02-27.mp4": [
+       [
+        2001,
+        28
+       ],
+       "Extended Play - 2001-02-27"
+      ],
+      "2001-03-09.mp4": [
+       [
+        2001,
+        30
+       ],
+       "Extended Play - 2001-03-09"
+      ],
+      "2001-05-18.mp4": [
+       [
+        2001,
+        31
+       ],
+       "Extended Play - 2001-05-18"
+      ],
+      "2001-06-22.mp4": [
+       [
+        2001,
+        32
+       ],
+       "Extended Play - 2001-06-22"
+      ],
+      "2001-06-29.mp4": [
+       [
+        2001,
+        33
+       ],
+       "Extended Play - 2001-06-29"
+      ],
+      "2001-08-31.mp4": [
+       [
+        2001,
+        35
+       ],
+       "Extended Play - 2001-08-31"
+      ],
+      "2001-10-12.mp4": [
+       [
+        2001,
+        39
+       ],
+       "Extended Play - 2001-10-12"
+      ],
+      "2001-10-26.mp4": [
+       [
+        2001,
+        40
+       ],
+       "Extended Play - 2001-10-26"
+      ]
+     },
+     "file_regex": "^(?:2001\\-02\\-17\\.mp4|2001\\-02\\-27\\.mp4|2001\\-03\\-09\\.mp4|2001\\-05\\-18\\.mp4|2001\\-06\\-22\\.mp4|2001\\-06\\-29\\.mp4|2001\\-08\\-31\\.mp4|2001\\-10\\-12\\.mp4|2001\\-10\\-26\\.mp4)$"
+    },
+    {
+     "identifier": "GameSpotTV-2001",
+     "titles": {
+      "2001-01-27.mp4": [
+       [
+        2001,
+        34
+       ],
+       "GameSpot TV - 2001-01-27"
+      ]
+     },
+     "file_regex": "^(?:2001\\-01\\-27\\.mp4)$"
+    },
+    {
+     "identifier": "call_for_help_2001_march_15",
+     "titles": {
+      "Call-For-Help-03-15-2001.mp4": [
+       [
+        2001,
+        36
+       ],
+       "Call for Help - 2001-03-15"
+      ]
+     },
+     "file_regex": "^(?:Call\\-For\\-Help\\-03\\-15\\-2001\\.mp4)$"
+    },
+    {
+     "identifier": "Big_Thinkers_-_Alvin_Toffler_Futurist",
+     "titles": {
+      "Big_Thinkers_-_Alvin_Toffler_Futurist.mp4": [
+       [
+        2001,
+        37
+       ],
+       "Big Thinkers - 2001 (Alvin Toffier, Futurist)"
+      ]
+     },
+     "file_regex": "^(?:Big_Thinkers_\\-_Alvin_Toffler_Futurist\\.mp4)$"
+    },
+    {
+     "identifier": "2001.06.29-techtv-zdtv-scifi-lifetime-2001.06.30-techtv",
+     "titles": {
+      "2001.06.29 - TechTV - ZDTV - SciFi - Lifetime - 2001.06.30 - TechTV.mp4": [
+       [
+        2001,
+        38
+       ],
+       "TechTV Off Air - 2001-06-29 (Call for Help, Screen Savers, Extended Play; with commercials)"
+      ]
+     },
+     "file_regex": "^(?:2001\\.06\\.29\\ \\-\\ TechTV\\ \\-\\ ZDTV\\ \\-\\ SciFi\\ \\-\\ Lifetime\\ \\-\\ 2001\\.06\\.30\\ \\-\\ TechTV\\.mp4)$"
+    },
+    {
+     "identifier": "TechTV_TSS_2002_Full_Episodes",
+     "titles": {
+      "TSS_Star_Wars_Episode_May_15_2002.mp4": [
+       [
+        2002,
+        41
+       ],
+       "The Screen Savers - 2002-05-15 (Star Wars Episode)"
+      ],
+      "TSS_August_22_2002_Pat_and_Martin.mp4": [
+       [
+        2002,
+        45
+       ],
+       "The Screen Savers - 2002-08-22 (Pat and Martin)"
+      ],
+      "2002-09-16_SVR.mp4": [
+       [
+        2002,
+        52
+       ],
+       "The Screen Savers - 2002-09-16"
+      ],
+      "2002-09-23_SVR_First_Day_on_new_set.mp4": [
+       [
+        2002,
+        61
+       ],
+       "The Screen Savers - 2002-09-23 (First Day on New Set)"
+      ],
+      "2002-11-11_SVR.mp4": [
+       [
+        2002,
+        68
+       ],
+       "The Screen Savers - 2002-11-11"
+      ]
+     },
+     "file_regex": "^(?:TSS_Star_Wars_Episode_May_15_2002\\.mp4|TSS_August_22_2002_Pat_and_Martin\\.mp4|2002\\-09\\-16_SVR\\.mp4|2002\\-09\\-23_SVR_First_Day_on_new_set\\.mp4|2002\\-11\\-11_SVR\\.mp4)$"
+    },
+    {
+     "identifier": "ExtendedPlay-2002",
+     "titles": {
+      "2002-02-22.mp4": [
+       [
+        2002,
+        42
+       ],
+       "Extended Play - 2002-02-22"
+      ],
+      "2002-03-15.mp4": [
+       [
+        2002,
+        46
+       ],
+       "Extended Play - 2002-03-15"
+      ],
+      "2002-05-10.mp4": [
+       [
+        2002,
+        50
+       ],
+       "Extended Play - 2002-05-10"
+      ],
+      "2002-06-14.mp4": [
+       [
+        2002,
+        55
+       ],
+       "Extended Play - 2002-06-14"
+      ],
+      "2002-06-28.mp4": [
+       [
+        2002,
+        58
+       ],
+       "Extended Play - 2002-06-28"
+      ],
+      "2002-08-09.mp4": [
+       [
+        2002,
+        62
+       ],
+       "Extended Play - 2002-08-09"
+      ],
+      "2002-12-18.mp4": [
+       [
+        2002,
+        66
+       ],
+       "Extended Play - 2002-12-18"
+      ],
+      "2002-12-23.mp4": [
+       [
+        2002,
+        71
+       ],
+       "Extended Play - 2002-12-23"
+      ]
+     },
+     "file_regex": "^(?:2002\\-02\\-22\\.mp4|2002\\-03\\-15\\.mp4|2002\\-05\\-10\\.mp4|2002\\-06\\-14\\.mp4|2002\\-06\\-28\\.mp4|2002\\-08\\-09\\.mp4|2002\\-12\\-18\\.mp4|2002\\-12\\-23\\.mp4)$"
+    },
+    {
+     "identifier": "Big_Thinkers_-_Daniel_Dennett_Philosopher",
+     "titles": {
+      "Big_Thinkers_-_Daniel_Dennett_Philosopher.mp4": [
+       [
+        2002,
+        43
+       ],
+       "Big Thinkers - 2002 (Daniel Dennett, Philosopher)"
+      ]
+     },
+     "file_regex": "^(?:Big_Thinkers_\\-_Daniel_Dennett_Philosopher\\.mp4)$"
+    },
+    {
+     "identifier": "GameOn-2002",
+     "titles": {
+      "01 - Human Pac-Man.mp4": [
+       [
+        2002,
+        44
+       ],
+       "Game On - 2002 (Human Pac-Man)"
+      ],
+      "05 - Iron Gamer.mp4": [
+       [
+        2002,
+        51
+       ],
+       "Game On - 2002 (Iron Gamer)"
+      ],
+      "08 - Hawaii Part 2.mp4": [
+       [
+        2002,
+        60
+       ],
+       "Game On - 2002 (Hawaii Part 2)"
+      ],
+      "11 - Men of Game On.mp4": [
+       [
+        2002,
+        67
+       ],
+       "Game On - 2002 (Men of Game On)"
+      ]
+     },
+     "file_regex": "^(?:01\\ \\-\\ Human\\ Pac\\-Man\\.mp4|05\\ \\-\\ Iron\\ Gamer\\.mp4|08\\ \\-\\ Hawaii\\ Part\\ 2\\.mp4|11\\ \\-\\ Men\\ of\\ Game\\ On\\.mp4)$"
+    },
+    {
+     "identifier": "Big_Thinkers_-_David_Gelernter_Computer_Scientist",
+     "titles": {
+      "Big_Thinkers_-_David_Gelernter_Computer_Scientist.mp4": [
+       [
+        2002,
+        47
+       ],
+       "Big Thinkers - 2002 (David Gelernter, Computer Scientist)"
+      ]
+     },
+     "file_regex": "^(?:Big_Thinkers_\\-_David_Gelernter_Computer_Scientist\\.mp4)$"
+    },
+    {
+     "identifier": "the-screen-savers-on-tech-live-set-september-9-2002-90-min-episode",
+     "titles": {
+      "The Screen Savers - On TechLive Set - September 9, 2002 - 90 Min Episode!-6eYbdO3M1zg.mp4": [
+       [
+        2002,
+        48
+       ],
+       "The Screen Savers - 2002-09-09 (On the Tech Live Set)"
+      ]
+     },
+     "file_regex": "^(?:The\\ Screen\\ Savers\\ \\-\\ On\\ TechLive\\ Set\\ \\-\\ September\\ 9,\\ 2002\\ \\-\\ 90\\ Min\\ Episode!\\-6eYbdO3M1zg\\.mp4)$"
+    },
+    {
+     "identifier": "Big_Thinkers_-_Douglas_Adams_Author",
+     "titles": {
+      "Big_Thinkers_-_Douglas_Adams_Author.mp4": [
+       [
+        2002,
+        49
+       ],
+       "Big Thinkers - 2002 (Douglas Adams, Author)"
+      ]
+     },
+     "file_regex": "^(?:Big_Thinkers_\\-_Douglas_Adams_Author\\.mp4)$"
+    },
+    {
+     "identifier": "Big_Thinkers_-_Lawrence_Lessig_Law_Professor",
+     "titles": {
+      "Big_Thinkers_-_Lawrence_Lessig_Law_Professor.mp4": [
+       [
+        2002,
+        53
+       ],
+       "Big Thinkers - 2002 (Lawrence Lessig, Law Professor)"
+      ]
+     },
+     "file_regex": "^(?:Big_Thinkers_\\-_Lawrence_Lessig_Law_Professor\\.mp4)$"
+    },
+    {
+     "identifier": "2002.01.07-techtv-ces-coverage-3-episodes-of-call-for-help-and-screen-savers",
+     "titles": {
+      "2002.01.07 - TechTV - CES Coverage - 3 Episodes of Call for Help and Screen Savers.mp4": [
+       [
+        2002,
+        54
+       ],
+       "TechTV Off Air - 2002-01-07 (CES: Call for Help, Screen Savers; with commercials)"
+      ]
+     },
+     "file_regex": "^(?:2002\\.01\\.07\\ \\-\\ TechTV\\ \\-\\ CES\\ Coverage\\ \\-\\ 3\\ Episodes\\ of\\ Call\\ for\\ Help\\ and\\ Screen\\ Savers\\.mp4)$"
+    },
+    {
+     "identifier": "Big_Thinkers_-_Michio_Kaku_Theoretical_Physicist",
+     "titles": {
+      "Big_Thinkers_-_Michio_Kaku_Theoretical_Physicist.mp4": [
+       [
+        2002,
+        56
+       ],
+       "Big Thinkers - 2002 (Michio Kaku, Theoretical Physicist)"
+      ]
+     },
+     "file_regex": "^(?:Big_Thinkers_\\-_Michio_Kaku_Theoretical_Physicist\\.mp4)$"
+    },
+    {
+     "identifier": "Big_Thinkers_-_Ralph_Merkle_Nanotechnologist",
+     "titles": {
+      "Big_Thinkers_-_Ralph_Merkle_Nanotechnologist.mp4": [
+       [
+        2002,
+        59
+       ],
+       "Big Thinkers - 2002 (Ralph Merkle, Nanotechnologist)"
+      ]
+     },
+     "file_regex": "^(?:Big_Thinkers_\\-_Ralph_Merkle_Nanotechnologist\\.mp4)$"
+    },
+    {
+     "identifier": "Big_Thinkers_-_Robert_Langer_Biomedical_Engineer",
+     "titles": {
+      "Big_Thinkers_-_Robert_Langer_Biomedical_Engineer.mp4": [
+       [
+        2002,
+        63
+       ],
+       "Big Thinkers - 2002 (Robert Langer, Biomedical Engineer)"
+      ]
+     },
+     "file_regex": "^(?:Big_Thinkers_\\-_Robert_Langer_Biomedical_Engineer\\.mp4)$"
+    },
+    {
+     "identifier": "Big_Thinkers_-_Rodney_Brooks_Roboticist",
+     "titles": {
+      "Big_Thinkers_-_Rodney_Brooks_Roboticist.mp4": [
+       [
+        2002,
+        65
+       ],
+       "Big Thinkers - 2002 (Rodney Brooks, Roboticist)"
+      ]
+     },
+     "file_regex": "^(?:Big_Thinkers_\\-_Rodney_Brooks_Roboticist\\.mp4)$"
+    },
+    {
+     "identifier": "Big_Thinkers_-_Sherry_Turkle_Sociologist",
+     "titles": {
+      "Big_Thinkers_-_Sherry_Turkle_Sociologist.mp4": [
+       [
+        2002,
+        69
+       ],
+       "Big Thinkers - 2002 (Sherry Turkle, Sociologist)"
+      ]
+     },
+     "file_regex": "^(?:Big_Thinkers_\\-_Sherry_Turkle_Sociologist\\.mp4)$"
+    },
+    {
+     "identifier": "techtvscreensaversextendedplay2002",
+     "titles": {
+      "techtv screensavers extended play 2002.mp4": [
+       [
+        2002,
+        70
+       ],
+       "TechTV Off Air - 2002 (Screen Savers and Extended Play)"
+      ]
+     },
+     "file_regex": "^(?:techtv\\ screensavers\\ extended\\ play\\ 2002\\.mp4)$"
+    },
+    {
+     "identifier": "Big_Thinkers_-_Tod_Machover_Composer_and_Inventor",
+     "titles": {
+      "Big_Thinkers_-_Tod_Machover_Composer_and_Inventor.mp4": [
+       [
+        2002,
+        72
+       ],
+       "Big Thinkers - 2002 (Tod Machover, Composer & Inventor)"
+      ]
+     },
+     "file_regex": "^(?:Big_Thinkers_\\-_Tod_Machover_Composer_and_Inventor\\.mp4)$"
+    },
+    {
+     "identifier": "XPlay-2003",
+     "titles": {
+      "2003-04-28.mp4": [
+       [
+        2003,
+        74
+       ],
+       "X-Play - 2003-04-28"
+      ],
+      "2003-08-12.mp4": [
+       [
+        2003,
+        79
+       ],
+       "X-Play - 2003-08-12"
+      ],
+      "2003-09-15.mp4": [
+       [
+        2003,
+        83
+       ],
+       "X-Play - 2003-09-15"
+      ],
+      "2003-09-30.mp4": [
+       [
+        2003,
+        87
+       ],
+       "X-Play - 2003-09-30"
+      ],
+      "2003-10-16.mp4": [
+       [
+        2003,
+        91
+       ],
+       "X-Play - 2003-10-16"
+      ],
+      "2003-11-03.mp4": [
+       [
+        2003,
+        95
+       ],
+       "X-Play - 2003-11-03"
+      ],
+      "2003-11-18.mp4": [
+       [
+        2003,
+        100
+       ],
+       "X-Play - 2003-11-18"
+      ],
+      "2003-12-09.mp4": [
+       [
+        2003,
+        104
+       ],
+       "X-Play - 2003-12-09"
+      ],
+      "2003-12-24.mp4": [
+       [
+        2003,
+        108
+       ],
+       "X-Play - 2003-12-24"
+      ]
+     },
+     "file_regex": "^(?:2003\\-04\\-28\\.mp4|2003\\-08\\-12\\.mp4|2003\\-09\\-15\\.mp4|2003\\-09\\-30\\.mp4|2003\\-10\\-16\\.mp4|2003\\-11\\-03\\.mp4|2003\\-11\\-18\\.mp4|2003\\-12\\-09\\.mp4|2003\\-12\\-24\\.mp4)$"
+    },
+    {
+     "identifier": "TheScreenSavers04232003",
+     "titles": {
+      "The Screen Savers - 04-22-2003.mp4": [
+       [
+        2003,
+        75
+       ],
+       "The Screen Savers - 2003-04-22"
+      ],
+      "The Screen Savers - 04-23-2003.mp4": [
+       [
+        2003,
+        77
+       ],
+       "The Screen Savers - 2003-04-23"
+      ],
+      "The Screen Savers - 04-29-2003.mp4": [
+       [
+        2003,
+        80
+       ],
+       "The Screen Savers - 2003-04-29"
+      ],
+      "The Screen Savers - 04-30-2003.mp4": [
+       [
+        2003,
+        82
+       ],
+       "The Screen Savers - 2003-04-30"
+      ],
+      "The Screen Savers - 05-02-2003.mp4": [
+       [
+        2003,
+        84
+       ],
+       "The Screen Savers - 2003-05-02"
+      ],
+      "The Screen Savers - 05-06-2003.mp4": [
+       [
+        2003,
+        86
+       ],
+       "The Screen Savers - 2003-05-06"
+      ],
+      "The Screen Savers - 05-15-2003.mp4": [
+       [
+        2003,
+        90
+       ],
+       "The Screen Savers - 2003-05-15"
+      ],
+      "The Screen Savers - 05-23-2003.mp4": [
+       [
+        2003,
+        92
+       ],
+       "The Screen Savers - 2003-05-23"
+      ],
+      "The Screen Savers - 06-10-2003.mp4": [
+       [
+        2003,
+        99
+       ],
+       "The Screen Savers - 2003-06-10"
+      ],
+      "The Screen Savers - 06-12-2003.mp4": [
+       [
+        2003,
+        101
+       ],
+       "The Screen Savers - 2003-06-12"
+      ],
+      "The Screen Savers - 06-13-2003.mp4": [
+       [
+        2003,
+        103
+       ],
+       "The Screen Savers - 2003-06-13"
+      ],
+      "The Screen Savers - 06-18-2003.mp4": [
+       [
+        2003,
+        105
+       ],
+       "The Screen Savers - 2003-06-18"
+      ],
+      "The Screen Savers - 06-23-2003.mp4": [
+       [
+        2003,
+        107
+       ],
+       "The Screen Savers - 2003-06-23"
+      ]
+     },
+     "file_regex": "^(?:The\\ Screen\\ Savers\\ \\-\\ 04\\-22\\-2003\\.mp4|The\\ Screen\\ Savers\\ \\-\\ 04\\-23\\-2003\\.mp4|The\\ Screen\\ Savers\\ \\-\\ 04\\-29\\-2003\\.mp4|The\\ Screen\\ Savers\\ \\-\\ 04\\-30\\-2003\\.mp4|The\\ Screen\\ Savers\\ \\-\\ 05\\-02\\-2003\\.mp4|The\\ Screen\\ Savers\\ \\-\\ 05\\-06\\-2003\\.mp4|The\\ Screen\\ Savers\\ \\-\\ 05\\-15\\-2003\\.mp4|The\\ Screen\\ Savers\\ \\-\\ 05\\-23\\-2003\\.mp4|The\\ Screen\\ Savers\\ \\-\\ 06\\-10\\-2003\\.mp4|The\\ Screen\\ Savers\\ \\-\\ 06\\-12\\-2003\\.mp4|The\\ Screen\\ Savers\\ \\-\\ 06\\-13\\-2003\\.mp4|The\\ Screen\\ Savers\\ \\-\\ 06\\-18\\-2003\\.mp4|The\\ Screen\\ Savers\\ \\-\\ 06\\-23\\-2003\\.mp4)$"
+    },
+    {
+     "identifier": "Unscrewed",
+     "titles": {
+      "D:/Video/G4TechTV/Unscrewed with Martin Sargent/Season 01/e01.mp4": [
+       [
+        2003,
+        76
+       ],
+       "Unscrewed - 2003 (Season 1, Episode 1)"
+      ],
+      "D:/Video/G4TechTV/Unscrewed with Martin Sargent/Season 01/e17.ia.mp4": [
+       [
+        2003,
+        81
+       ],
+       "Unscrewed - 2003 (Season 1, Episode 17)"
+      ],
+      "D:/Video/G4TechTV/Unscrewed with Martin Sargent/Season 01/e22.ia.mp4": [
+       [
+        2003,
+        85
+       ],
+       "Unscrewed - 2003 (Season 1, Episode 22)"
+      ],
+      "D:/Video/G4TechTV/Unscrewed with Martin Sargent/Season 01/e30.ia.mp4": [
+       [
+        2003,
+        89
+       ],
+       "Unscrewed - 2003 (Season 1, Episode 30)"
+      ],
+      "D:/Video/G4TechTV/Unscrewed with Martin Sargent/Season 01/e38.ia.mp4": [
+       [
+        2003,
+        93
+       ],
+       "Unscrewed - 2003 (Season 1, Episode 38)"
+      ],
+      "D:/Video/G4TechTV/Unscrewed with Martin Sargent/Season 01/e49.ia.mp4": [
+       [
+        2003,
+        98
+       ],
+       "Unscrewed - 2003 (Season 1, Episode 49)"
+      ],
+      "D:/Video/G4TechTV/Unscrewed with Martin Sargent/Season 01/e65.mp4": [
+       [
+        2003,
+        102
+       ],
+       "Unscrewed - 2003 (Season 1, Episode 65)"
+      ],
+      "D:/Video/G4TechTV/Unscrewed with Martin Sargent/Season 01/e08.ia.mp4": [
+       [
+        2003,
+        106
+       ],
+       "Unscrewed - 2003 (Season 1, Episode 8)"
+      ],
+      "D:/Video/G4TechTV/Unscrewed with Martin Sargent/Season 01/e87.ia.mp4": [
+       [
+        2003,
+        110
+       ],
+       "Unscrewed - 2003 (Season 1, Episode 87)"
+      ],
+      "D:/Video/G4TechTV/Unscrewed with Martin Sargent/Season 02/e101.mp4": [
+       [
+        2004,
+        133
+       ],
+       "Unscrewed - 2004 (Season 2, Episode 101)"
+      ],
+      "D:/Video/G4TechTV/Unscrewed with Martin Sargent/Season 02/e115.mp4": [
+       [
+        2004,
+        165
+       ],
+       "Unscrewed - 2004 (Season 2, Episode 115)"
+      ],
+      "D:/Video/G4TechTV/Unscrewed with Martin Sargent/Season 02/e069.mp4": [
+       [
+        2004,
+        197
+       ],
+       "Unscrewed - 2004 (Season 2, Episode 69)"
+      ]
+     },
+     "file_regex": "^(?:D:/Video/G4TechTV/Unscrewed\\ with\\ Martin\\ Sargent/Season\\ 01/e01\\.mp4|D:/Video/G4TechTV/Unscrewed\\ with\\ Martin\\ Sargent/Season\\ 01/e17\\.ia\\.mp4|D:/Video/G4TechTV/Unscrewed\\ with\\ Martin\\ Sargent/Season\\ 01/e22\\.ia\\.mp4|D:/Video/G4TechTV/Unscrewed\\ with\\ Martin\\ Sargent/Season\\ 01/e30\\.ia\\.mp4|D:/Video/G4TechTV/Unscrewed\\ with\\ Martin\\ Sargent/Season\\ 01/e38\\.ia\\.mp4|D:/Video/G4TechTV/Unscrewed\\ with\\ Martin\\ Sargent/Season\\ 01/e49\\.ia\\.mp4|D:/Video/G4TechTV/Unscrewed\\ with\\ Martin\\ Sargent/Season\\ 01/e65\\.mp4|D:/Video/G4TechTV/Unscrewed\\ with\\ Martin\\ Sargent/Season\\ 01/e08\\.ia\\.mp4|D:/Video/G4TechTV/Unscrewed\\ with\\ Martin\\ Sargent/Season\\ 01/e87\\.ia\\.mp4|D:/Video/G4TechTV/Unscrewed\\ with\\ Martin\\ Sargent/Season\\ 02/e101\\.mp4|D:/Video/G4TechTV/Unscrewed\\ with\\ Martin\\ Sargent/Season\\ 02/e115\\.mp4|D:/Video/G4TechTV/Unscrewed\\ with\\ Martin\\ Sargent/Season\\ 02/e069\\.mp4)$"
+    },
+    {
+     "identifier": "ExtendedPlay-2003",
+     "titles": {
+      "2003-04-25.mp4": [
+       [
+        2003,
+        78
+       ],
+       "Extended Play - 2003-04-25"
+      ]
+     },
+     "file_regex": "^(?:2003\\-04\\-25\\.mp4)$"
+    },
+    {
+     "identifier": "TechTVExtendedPlayEpisodes",
+     "titles": {
+      "Extended Play final episode.mp4": [
+       [
+        2003,
+        97
+       ],
+       "Extended Play - 2003 (Final Episode)"
+      ]
+     },
+     "file_regex": "^(?:Extended\\ Play\\ final\\ episode\\.mp4)$"
+    },
+    {
+     "identifier": "The.Screen.Savers.2003.07.14",
+     "titles": {
+      "The.Screen.Savers.2003.07.14.mp4": [
+       [
+        2003,
+        109
+       ],
+       "The Screen Savers - 2003-07-14"
+      ]
+     },
+     "file_regex": "^(?:The\\.Screen\\.Savers\\.2003\\.07\\.14\\.mp4)$"
+    },
+    {
+     "identifier": "call-for-help-airdate-1-26-04-episode-00801404",
+     "titles": {
+      "Call For Help Airdate 1 26 04 Episode 00801404.mp4": [
+       [
+        2004,
+        112
+       ],
+       "Call for Help - 2004-01-26"
+      ],
+      "Call For Help Airdate 1 29 04 Episode 00801704.mp4": [
+       [
+        2004,
+        115
+       ],
+       "Call for Help - 2004-01-29"
+      ],
+      "Call For Help Airdate 2 3 04 Episode 00802004 P1.mp4": [
+       [
+        2004,
+        117
+       ],
+       "Call for Help - 2004-02-03 (Part 1)"
+      ],
+      "Call For Help Airdate 2 3 04 Episode 00802004 P2.mp4": [
+       [
+        2004,
+        118
+       ],
+       "Call for Help - 2004-02-03 (Part 2)"
+      ]
+     },
+     "file_regex": "^(?:Call\\ For\\ Help\\ Airdate\\ 1\\ 26\\ 04\\ Episode\\ 00801404\\.mp4|Call\\ For\\ Help\\ Airdate\\ 1\\ 29\\ 04\\ Episode\\ 00801704\\.mp4|Call\\ For\\ Help\\ Airdate\\ 2\\ 3\\ 04\\ Episode\\ 00802004\\ P1\\.mp4|Call\\ For\\ Help\\ Airdate\\ 2\\ 3\\ 04\\ Episode\\ 00802004\\ P2\\.mp4)$"
+    },
+    {
+     "identifier": "screensavers2004",
+     "titles": {
+      "02-20-2004_SVR - patrick and kevin.mp4": [
+       [
+        2004,
+        113
+       ],
+       "The Screen Savers - 2004-02-20"
+      ],
+      "03-25-2004_SVR - patrick and leo, leo's last episode.mp4": [
+       [
+        2004,
+        119
+       ],
+       "The Screen Savers - 2004-03-25 (Leo's Last Episode)"
+      ],
+      "03-29-2004_SVR - patrick and kevin, robot week.mp4": [
+       [
+        2004,
+        120
+       ],
+       "The Screen Savers - 2004-03-29 (Robot Week)"
+      ],
+      "The Screen Savers 4-2-2004.mp4": [
+       [
+        2004,
+        121
+       ],
+       "The Screen Savers - 2004-04-02"
+      ],
+      "The Screen Savers 4-19-2004.mp4": [
+       [
+        2004,
+        128
+       ],
+       "The Screen Savers - 2004-04-19"
+      ],
+      "The Screen Savers 5-6-2004.mp4": [
+       [
+        2004,
+        135
+       ],
+       "The Screen Savers - 2004-05-06"
+      ],
+      "The Screen Savers 5-13-2004.mp4": [
+       [
+        2004,
+        137
+       ],
+       "The Screen Savers - 2004-05-13"
+      ],
+      "07-23-2004_SVR - from june 7th.mp4": [
+       [
+        2004,
+        162
+       ],
+       "The Screen Savers - 2004-07-23 (Rerun from June 7)"
+      ],
+      "10-14-2004_SVR.mp4": [
+       [
+        2004,
+        187
+       ],
+       "The Screen Savers - 2004-10-14"
+      ],
+      "2004-11-29_SVR - first ep with kevin pereira.mp4": [
+       [
+        2004,
+        199
+       ],
+       "The Screen Savers - 2004-11-29 (First Episode with Kevin Pereira)"
+      ],
+      "tss-12.03.2004-mrtux.(divx).mp4": [
+       [
+        2004,
+        201
+       ],
+       "The Screen Savers - 2004-12-03"
+      ],
+      "12-17-2004_SVR.mp4": [
+       [
+        2004,
+        205
+       ],
+       "The Screen Savers - 2004-12-17"
+      ]
+     },
+     "file_regex": "^(?:02\\-20\\-2004_SVR\\ \\-\\ patrick\\ and\\ kevin\\.mp4|03\\-25\\-2004_SVR\\ \\-\\ patrick\\ and\\ leo,\\ leo's\\ last\\ episode\\.mp4|03\\-29\\-2004_SVR\\ \\-\\ patrick\\ and\\ kevin,\\ robot\\ week\\.mp4|The\\ Screen\\ Savers\\ 4\\-2\\-2004\\.mp4|The\\ Screen\\ Savers\\ 4\\-19\\-2004\\.mp4|The\\ Screen\\ Savers\\ 5\\-6\\-2004\\.mp4|The\\ Screen\\ Savers\\ 5\\-13\\-2004\\.mp4|07\\-23\\-2004_SVR\\ \\-\\ from\\ june\\ 7th\\.mp4|10\\-14\\-2004_SVR\\.mp4|2004\\-11\\-29_SVR\\ \\-\\ first\\ ep\\ with\\ kevin\\ pereira\\.mp4|tss\\-12\\.03\\.2004\\-mrtux\\.\\(divx\\)\\.mp4|12\\-17\\-2004_SVR\\.mp4)$"
+    },
+    {
+     "identifier": "XPlay-2004",
+     "titles": {
+      "2004-01-12.mp4": [
+       [
+        2004,
+        114
+       ],
+       "X-Play - 2004-01-12"
+      ],
+      "2004-02-16.mp4": [
+       [
+        2004,
+        124
+       ],
+       "X-Play - 2004-02-16"
+      ],
+      "2004-03-22.mp4": [
+       [
+        2004,
+        136
+       ],
+       "X-Play - 2004-03-22"
+      ],
+      "2004-05-04.mp4": [
+       [
+        2004,
+        146
+       ],
+       "X-Play - 2004-05-04"
+      ],
+      "2004-06-22.mp4": [
+       [
+        2004,
+        156
+       ],
+       "X-Play - 2004-06-22"
+      ],
+      "2004-08-16.mp4": [
+       [
+        2004,
+        168
+       ],
+       "X-Play - 2004-08-16"
+      ],
+      "2004-10-11.mp4": [
+       [
+        2004,
+        178
+       ],
+       "X-Play - 2004-10-11"
+      ],
+      "2004-11-15.mp4": [
+       [
+        2004,
+        188
+       ],
+       "X-Play - 2004-11-15"
+      ],
+      "2004-12-27.mp4": [
+       [
+        2004,
+        200
+       ],
+       "X-Play - 2004-12-27"
+      ]
+     },
+     "file_regex": "^(?:2004\\-01\\-12\\.mp4|2004\\-02\\-16\\.mp4|2004\\-03\\-22\\.mp4|2004\\-05\\-04\\.mp4|2004\\-06\\-22\\.mp4|2004\\-08\\-16\\.mp4|2004\\-10\\-11\\.mp4|2004\\-11\\-15\\.mp4|2004\\-12\\-27\\.mp4)$"
+    },
+    {
+     "identifier": "The.Screen.Savers.2004.03.22",
+     "titles": {
+      "The.Screen.Savers.2004.03.22.mp4": [
+       [
+        2004,
+        116
+       ],
+       "The Screen Savers - 2004-03-22"
+      ]
+     },
+     "file_regex": "^(?:The\\.Screen\\.Savers\\.2004\\.03\\.22\\.mp4)$"
+    },
+    {
+     "identifier": "TechTV_TSS_2004_04_Full_Episodes",
+     "titles": {
+      "The_Screen_Savers_04_08_2004-e0wAQpyQezc.mp4": [
+       [
+        2004,
+        123
+       ],
+       "The Screen Savers - 2004-04-08"
+      ],
+      "The_Screen_Savers_4_14_2004-b1wNADzW4RI.mp4": [
+       [
+        2004,
+        126
+       ],
+       "The Screen Savers - 2004-04-14"
+      ],
+      "The_Screen_Savers_4_26_2004-FR03DexFASo.mp4": [
+       [
+        2004,
+        130
+       ],
+       "The Screen Savers - 2004-04-26"
+      ],
+      "The_Screen_Savers_4_30_2004-u9VJ5hrrlY8.mp4": [
+       [
+        2004,
+        132
+       ],
+       "The Screen Savers - 2004-04-30"
+      ]
+     },
+     "file_regex": "^(?:The_Screen_Savers_04_08_2004\\-e0wAQpyQezc\\.mp4|The_Screen_Savers_4_14_2004\\-b1wNADzW4RI\\.mp4|The_Screen_Savers_4_26_2004\\-FR03DexFASo\\.mp4|The_Screen_Savers_4_30_2004\\-u9VJ5hrrlY8\\.mp4)$"
+    },
+    {
+     "identifier": "call_for_help_2004_may_20",
+     "titles": {
+      "Call-For-Help.20May2004.TechTV.AC3.DivX.mp4": [
+       [
+        2004,
+        125
+       ],
+       "Call for Help - 2004-05-20"
+      ]
+     },
+     "file_regex": "^(?:Call\\-For\\-Help\\.20May2004\\.TechTV\\.AC3\\.DivX\\.mp4)$"
+    },
+    {
+     "identifier": "call_for_help_2004_may_21",
+     "titles": {
+      "Call-For-Help.Final-Show.21May2004.TechTV.AC3.DivX.mp4": [
+       [
+        2004,
+        127
+       ],
+       "Call for Help - 2004-05-21 (Final Show)"
+      ]
+     },
+     "file_regex": "^(?:Call\\-For\\-Help\\.Final\\-Show\\.21May2004\\.TechTV\\.AC3\\.DivX\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.08.16",
+     "titles": {
+      "Call.For.Help.Canada.2004.08.16.mp4": [
+       [
+        2004,
+        129
+       ],
+       "Call for Help Canada - 2004-08-16"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.08\\.16\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.08.18",
+     "titles": {
+      "Call.For.Help.Canada.2004.08.18.mp4": [
+       [
+        2004,
+        131
+       ],
+       "Call for Help Canada - 2004-08-18"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.08\\.18\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.08.20",
+     "titles": {
+      "Call.For.Help.Canada.2004.08.20.mp4": [
+       [
+        2004,
+        134
+       ],
+       "Call for Help Canada - 2004-08-20"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.08\\.20\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.08.24",
+     "titles": {
+      "Call.For.Help.Canada.2004.08.24.mp4": [
+       [
+        2004,
+        138
+       ],
+       "Call for Help Canada - 2004-08-24"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.08\\.24\\.mp4)$"
+    },
+    {
+     "identifier": "TechTV_TSS_2004_05_Full_Episodes",
+     "titles": {
+      "The_Screen_Savers_5_18_2004-DdsIrn_-oTM.mp4": [
+       [
+        2004,
+        139
+       ],
+       "The Screen Savers - 2004-05-18"
+      ],
+      "The_Screen_Savers_5_25_2004-wN8IaBkYoZw.mp4": [
+       [
+        2004,
+        141
+       ],
+       "The Screen Savers - 2004-05-25"
+      ]
+     },
+     "file_regex": "^(?:The_Screen_Savers_5_18_2004\\-DdsIrn_\\-oTM\\.mp4|The_Screen_Savers_5_25_2004\\-wN8IaBkYoZw\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.08.25",
+     "titles": {
+      "Call.For.Help.Canada.2004.08.25.mp4": [
+       [
+        2004,
+        140
+       ],
+       "Call for Help Canada - 2004-08-25"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.08\\.25\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.08.27",
+     "titles": {
+      "Call.For.Help.Canada.2004.08.27.mp4": [
+       [
+        2004,
+        142
+       ],
+       "Call for Help Canada - 2004-08-27"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.08\\.27\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.08.31",
+     "titles": {
+      "Call.For.Help.Canada.2004.08.31.mp4": [
+       [
+        2004,
+        144
+       ],
+       "Call for Help Canada - 2004-08-31"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.08\\.31\\.mp4)$"
+    },
+    {
+     "identifier": "The.Screen.Savers.2004.06.04",
+     "titles": {
+      "06-04-2004_SVR.mp4": [
+       [
+        2004,
+        145
+       ],
+       "The Screen Savers - 2004-06-04"
+      ]
+     },
+     "file_regex": "^(?:06\\-04\\-2004_SVR\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.09.02",
+     "titles": {
+      "Call.For.Help.Canada.2004.09.02.mp4": [
+       [
+        2004,
+        147
+       ],
+       "Call for Help Canada - 2004-09-02"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.09\\.02\\.mp4)$"
+    },
+    {
+     "identifier": "08-02-2004-svr",
+     "titles": {
+      "06-10-2004_SVR.ia.mp4": [
+       [
+        2004,
+        148
+       ],
+       "The Screen Savers - 2004-06-10"
+      ],
+      "07-01-2004_SVR.ia.mp4": [
+       [
+        2004,
+        155
+       ],
+       "The Screen Savers - 2004-07-01"
+      ],
+      "08-02-2004_svr.ia.mp4": [
+       [
+        2004,
+        164
+       ],
+       "The Screen Savers - 2004-08-02"
+      ]
+     },
+     "file_regex": "^(?:06\\-10\\-2004_SVR\\.ia\\.mp4|07\\-01\\-2004_SVR\\.ia\\.mp4|08\\-02\\-2004_svr\\.ia\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.09.08",
+     "titles": {
+      "Call.For.Help.Canada.2004.09.08.mp4": [
+       [
+        2004,
+        149
+       ],
+       "Call for Help Canada - 2004-09-08"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.09\\.08\\.mp4)$"
+    },
+    {
+     "identifier": "The.Screen.Savers.2004.06.15",
+     "titles": {
+      "06-15-2004_SVR.mp4": [
+       [
+        2004,
+        150
+       ],
+       "The Screen Savers - 2004-06-15"
+      ]
+     },
+     "file_regex": "^(?:06\\-15\\-2004_SVR\\.mp4)$"
+    },
+    {
+     "identifier": "The.Screen.Savers.2004.06.21",
+     "titles": {
+      "06-21-2004_SVR.mp4": [
+       [
+        2004,
+        151
+       ],
+       "The Screen Savers - 2004-06-21"
+      ]
+     },
+     "file_regex": "^(?:06\\-21\\-2004_SVR\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.09.13",
+     "titles": {
+      "Call.For.Help.Canada.2004.09.13.mp4": [
+       [
+        2004,
+        152
+       ],
+       "Call for Help Canada - 2004-09-13"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.09\\.13\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.09.15",
+     "titles": {
+      "Call.For.Help.Canada.2004.09.15.mp4": [
+       [
+        2004,
+        154
+       ],
+       "Call for Help Canada - 2004-09-15"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.09\\.15\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.09.20",
+     "titles": {
+      "Call.For.Help.Canada.2004.09.20.mp4": [
+       [
+        2004,
+        157
+       ],
+       "Call for Help Canada - 2004-09-20"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.09\\.20\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.09.22",
+     "titles": {
+      "Call.For.Help.Canada.2004.09.22.mp4": [
+       [
+        2004,
+        159
+       ],
+       "Call for Help Canada - 2004-09-22"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.09\\.22\\.mp4)$"
+    },
+    {
+     "identifier": "The.Screen.Savers.2004.07.14",
+     "titles": {
+      "07-14-2004_SVR.mp4": [
+       [
+        2004,
+        160
+       ],
+       "The Screen Savers - 2004-07-14"
+      ]
+     },
+     "file_regex": "^(?:07\\-14\\-2004_SVR\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.09.27",
+     "titles": {
+      "Call.For.Help.Canada.2004.09.27.mp4": [
+       [
+        2004,
+        161
+       ],
+       "Call for Help Canada - 2004-09-27"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.09\\.27\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.09.29",
+     "titles": {
+      "Call.For.Help.Canada.2004.09.29.mp4": [
+       [
+        2004,
+        163
+       ],
+       "Call for Help Canada - 2004-09-29"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.09\\.29\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.10.04",
+     "titles": {
+      "Call.For.Help.Canada.2004.10.04.mp4": [
+       [
+        2004,
+        166
+       ],
+       "Call for Help Canada - 2004-10-04"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.10\\.04\\.mp4)$"
+    },
+    {
+     "identifier": "The.Screen.Savers.2004.08.11",
+     "titles": {
+      "08-11-2004_SVR.mp4": [
+       [
+        2004,
+        167
+       ],
+       "The Screen Savers - 2004-08-11"
+      ]
+     },
+     "file_regex": "^(?:08\\-11\\-2004_SVR\\.mp4)$"
+    },
+    {
+     "identifier": "The.Screen.Savers.2004.08.16",
+     "titles": {
+      "The.Screen.Savers.2004.08.16.mp4": [
+       [
+        2004,
+        169
+       ],
+       "The Screen Savers - 2004-08-16"
+      ]
+     },
+     "file_regex": "^(?:The\\.Screen\\.Savers\\.2004\\.08\\.16\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.10.07",
+     "titles": {
+      "Call.For.Help.Canada.2004.10.07.mp4": [
+       [
+        2004,
+        170
+       ],
+       "Call for Help Canada - 2004-10-07"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.10\\.07\\.mp4)$"
+    },
+    {
+     "identifier": "The.Screen.Savers.2004.08.23",
+     "titles": {
+      "The.Screen.Savers.2004.08.23.mp4": [
+       [
+        2004,
+        171
+       ],
+       "The Screen Savers - 2004-08-23"
+      ]
+     },
+     "file_regex": "^(?:The\\.Screen\\.Savers\\.2004\\.08\\.23\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.10.12",
+     "titles": {
+      "Call.For.Help.Canada.2004.10.12.mp4": [
+       [
+        2004,
+        172
+       ],
+       "Call for Help Canada - 2004-10-12"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.10\\.12\\.mp4)$"
+    },
+    {
+     "identifier": "The.Screen.Savers.2004.09.02",
+     "titles": {
+      "09-02-2004_SVR.mp4": [
+       [
+        2004,
+        173
+       ],
+       "The Screen Savers - 2004-09-02"
+      ]
+     },
+     "file_regex": "^(?:09\\-02\\-2004_SVR\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.10.25",
+     "titles": {
+      "Call.For.Help.Canada.2004.10.25.mp4": [
+       [
+        2004,
+        174
+       ],
+       "Call for Help Canada - 2004-10-25"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.10\\.25\\.mp4)$"
+    },
+    {
+     "identifier": "The.Screen.Savers.2004.09.10",
+     "titles": {
+      "09-10-2004_SVR.mp4": [
+       [
+        2004,
+        175
+       ],
+       "The Screen Savers - 2004-09-10"
+      ]
+     },
+     "file_regex": "^(?:09\\-10\\-2004_SVR\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.10.28",
+     "titles": {
+      "Call.For.Help.Canada.2004.10.28.mp4": [
+       [
+        2004,
+        176
+       ],
+       "Call for Help Canada - 2004-10-28"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.10\\.28\\.mp4)$"
+    },
+    {
+     "identifier": "The.Screen.Savers.2004.09.16",
+     "titles": {
+      "09-16-2004_SVR.mp4": [
+       [
+        2004,
+        177
+       ],
+       "The Screen Savers - 2004-09-16"
+      ]
+     },
+     "file_regex": "^(?:09\\-16\\-2004_SVR\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.10.29",
+     "titles": {
+      "Call.For.Help.Canada.2004.10.29.mp4": [
+       [
+        2004,
+        179
+       ],
+       "Call for Help Canada - 2004-10-29"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.10\\.29\\.mp4)$"
+    },
+    {
+     "identifier": "The.Screen.Savers.2004.09.21",
+     "titles": {
+      "09-21-2004-No-Commercials.mp4": [
+       [
+        2004,
+        180
+       ],
+       "The Screen Savers - 2004-09-21"
+      ]
+     },
+     "file_regex": "^(?:09\\-21\\-2004\\-No\\-Commercials\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.11.03",
+     "titles": {
+      "Call.For.Help.Canada.2004.11.03.mp4": [
+       [
+        2004,
+        181
+       ],
+       "Call for Help Canada - 2004-11-03"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.11\\.03\\.mp4)$"
+    },
+    {
+     "identifier": "The.Screen.Savers.2004.09.27",
+     "titles": {
+      "09-27-2004-No-Commercials.mp4": [
+       [
+        2004,
+        182
+       ],
+       "The Screen Savers - 2004-09-27"
+      ]
+     },
+     "file_regex": "^(?:09\\-27\\-2004\\-No\\-Commercials\\.mp4)$"
+    },
+    {
+     "identifier": "The.Screen.Savers.2004.10.04",
+     "titles": {
+      "10-04-2004-No-Commercials.mp4": [
+       [
+        2004,
+        183
+       ],
+       "The Screen Savers - 2004-10-04"
+      ]
+     },
+     "file_regex": "^(?:10\\-04\\-2004\\-No\\-Commercials\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.11.10",
+     "titles": {
+      "Call.For.Help.Canada.2004.11.10.mp4": [
+       [
+        2004,
+        184
+       ],
+       "Call for Help Canada - 2004-11-10"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.11\\.10\\.mp4)$"
+    },
+    {
+     "identifier": "The.Screen.Savers.2004.10.08",
+     "titles": {
+      "10-08-2004_SVR.mp4": [
+       [
+        2004,
+        185
+       ],
+       "The Screen Savers - 2004-10-08"
+      ]
+     },
+     "file_regex": "^(?:10\\-08\\-2004_SVR\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.11.16",
+     "titles": {
+      "Call.For.Help.Canada.2004.11.16.mp4": [
+       [
+        2004,
+        186
+       ],
+       "Call for Help Canada - 2004-11-16"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.11\\.16\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.11.24",
+     "titles": {
+      "Call.For.Help.Canada.2004.11.24.mp4": [
+       [
+        2004,
+        189
+       ],
+       "Call for Help Canada - 2004-11-24"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.11\\.24\\.mp4)$"
+    },
+    {
+     "identifier": "The.Screen.Savers.2004.10.19",
+     "titles": {
+      "10-19-2004_SVR.mp4": [
+       [
+        2004,
+        190
+       ],
+       "The Screen Savers - 2004-10-19"
+      ]
+     },
+     "file_regex": "^(?:10\\-19\\-2004_SVR\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.11.29",
+     "titles": {
+      "Call.For.Help.Canada.2004.11.29.mp4": [
+       [
+        2004,
+        191
+       ],
+       "Call for Help Canada - 2004-11-29"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.11\\.29\\.mp4)$"
+    },
+    {
+     "identifier": "The.Screen.Savers.2004.10.25",
+     "titles": {
+      "10-25-2004_SVR.mp4": [
+       [
+        2004,
+        192
+       ],
+       "The Screen Savers - 2004-10-25"
+      ]
+     },
+     "file_regex": "^(?:10\\-25\\-2004_SVR\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.12.01",
+     "titles": {
+      "Call.For.Help.Canada.2004.12.01.mp4": [
+       [
+        2004,
+        193
+       ],
+       "Call for Help Canada - 2004-12-01"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.12\\.01\\.mp4)$"
+    },
+    {
+     "identifier": "The.Screen.Savers.2004.11.01",
+     "titles": {
+      "11-01-2004_SVR.mp4": [
+       [
+        2004,
+        194
+       ],
+       "The Screen Savers - 2004-11-01"
+      ]
+     },
+     "file_regex": "^(?:11\\-01\\-2004_SVR\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.12.06",
+     "titles": {
+      "Call.For.Help.Canada.2004.12.06.mp4": [
+       [
+        2004,
+        195
+       ],
+       "Call for Help Canada - 2004-12-06"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.12\\.06\\.mp4)$"
+    },
+    {
+     "identifier": "The.Screen.Savers.2004.11.05",
+     "titles": {
+      "11-05-2004_SVR.mp4": [
+       [
+        2004,
+        196
+       ],
+       "The Screen Savers - 2004-11-05"
+      ]
+     },
+     "file_regex": "^(?:11\\-05\\-2004_SVR\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.12.09",
+     "titles": {
+      "Call.For.Help.Canada.2004.12.09.mp4": [
+       [
+        2004,
+        198
+       ],
+       "Call for Help Canada - 2004-12-09"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.12\\.09\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.12.15",
+     "titles": {
+      "Call.For.Help.Canada.2004.12.15.mp4": [
+       [
+        2004,
+        202
+       ],
+       "Call for Help Canada - 2004-12-15"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.12\\.15\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.12.27",
+     "titles": {
+      "Call.For.Help.Canada.2004.12.27.mp4": [
+       [
+        2004,
+        204
+       ],
+       "Call for Help Canada - 2004-12-27"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.12\\.27\\.mp4)$"
+    },
+    {
+     "identifier": "Call.For.Help.Canada.2004.12.31",
+     "titles": {
+      "Call.For.Help.Canada.2004.12.31.mp4": [
+       [
+        2004,
+        206
+       ],
+       "Call for Help Canada - 2004-12-31"
+      ]
+     },
+     "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.12\\.31\\.mp4)$"
+    }
+   ]
   }
  ]
 }
