@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="beavis-and-butt-head channel emblem">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2158"/><stop offset="1" stop-color="#0e0a22"/></linearGradient>
+    <pattern id="sl" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="1.2" fill="#000" opacity=".22"/></pattern>
+    <clipPath id="cp"><rect x="3" y="3" width="58" height="58" rx="14"/></clipPath>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="14" fill="url(#bg)" stroke="#ff9a2e" stroke-width="3"/>
+  <g clip-path="url(#cp)">
+    <rect x="3" y="3" width="58" height="5" fill="#ff9a2e"/>
+    <circle cx="24" cy="30" r="11" fill="#f2c27a" stroke="#5a3a1a" stroke-width="1.4"/><circle cx="41" cy="31" r="10" fill="#f2c27a" stroke="#5a3a1a" stroke-width="1.4"/><path d="M14 24c4-7 16-7 20 0z" fill="#c8782a"/><path d="M33 22c3-6 13-6 16 0z" fill="#8a4a1a"/><circle cx="22" cy="30" r="1.8" fill="#1a1236"/><circle cx="27" cy="30" r="1.8" fill="#1a1236"/><circle cx="39" cy="31" r="1.8" fill="#1a1236"/><circle cx="44" cy="31" r="1.8" fill="#1a1236"/><path d="M20 36h9M38 37h7" stroke="#5a3a1a" stroke-width="1.4"/><text x="32" y="52" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="8" fill="#ffe066">B&amp;B</text>
+    <rect x="3" y="3" width="58" height="58" fill="url(#sl)"/>
+  </g>
+</svg>

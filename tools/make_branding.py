@@ -139,6 +139,11 @@ GLYPHS = {
   'classic-mtv': '<path d="M40 15v-3l-13 4v15" fill="none" stroke="#ffe066" stroke-width="3" stroke-linejoin="round"/><path d="M40 12l0 16" stroke="#ffe066" stroke-width="3"/><ellipse cx="23" cy="32" rx="5" ry="3.5" fill="#ffe066"/><ellipse cx="36" cy="29" rx="5" ry="3.5" fill="#ffe066"/><path d="M9 38h46l-2 15H7z" fill="#ff4fa3" transform="rotate(-4 32 45)"/><text x="31" y="50" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="14" fill="#fff6d8" transform="rotate(-4 32 45)">MTV</text>',
   'classic-bet': '<rect x="8" y="12" width="48" height="30" rx="5" fill="#17122e" stroke="#ffb23f" stroke-width="3"/><text x="32" y="34" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="17" letter-spacing=".5" fill="#ffb23f">BET</text><path d="M14 48h36" stroke="#ff4fa3" stroke-width="3" stroke-linecap="round"/><path d="M20 54h24" stroke="#3fe0c5" stroke-width="3" stroke-linecap="round"/>',
   'classic-vh1': '<circle cx="32" cy="27" r="20" fill="#17122e" stroke="#3fe0c5" stroke-width="3"/><circle cx="32" cy="27" r="14" fill="none" stroke="#3fe0c5" stroke-width="1" opacity=".5"/><path d="M36 18v20" stroke="#fff6d8" stroke-width="3"/><path d="M36 18l10 4v5l-10-3" fill="#fff6d8"/><ellipse cx="31" cy="39" rx="5.5" ry="4" fill="#fff6d8"/><text x="32" y="57.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="9" letter-spacing=".4" fill="#3fe0c5">VH1</text>',
+  'beavis-and-butt-head': '<circle cx="24" cy="30" r="11" fill="#f2c27a" stroke="#5a3a1a" stroke-width="1.4"/><circle cx="41" cy="31" r="10" fill="#f2c27a" stroke="#5a3a1a" stroke-width="1.4"/><path d="M14 24c4-7 16-7 20 0z" fill="#c8782a"/><path d="M33 22c3-6 13-6 16 0z" fill="#8a4a1a"/><circle cx="22" cy="30" r="1.8" fill="#1a1236"/><circle cx="27" cy="30" r="1.8" fill="#1a1236"/><circle cx="39" cy="31" r="1.8" fill="#1a1236"/><circle cx="44" cy="31" r="1.8" fill="#1a1236"/><path d="M20 36h9M38 37h7" stroke="#5a3a1a" stroke-width="1.4"/><text x="32" y="52" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="8" fill="#ffe066">B&amp;B</text>',
+  'ren-and-stimpy': '<ellipse cx="23" cy="31" rx="8" ry="13" fill="#f2a0a8" stroke="#7a2030" stroke-width="1.4"/><path d="M18 18l5-6 2 7" fill="#f2a0a8" stroke="#7a2030" stroke-width="1.2"/><circle cx="21" cy="27" r="2" fill="#fff"/><circle cx="26" cy="27" r="2" fill="#fff"/><circle cx="21" cy="27" r="1" fill="#c0202a"/><circle cx="26" cy="27" r="1" fill="#c0202a"/><circle cx="41" cy="34" r="11" fill="#5b8fd6" stroke="#1d3f73" stroke-width="1.4"/><circle cx="38" cy="31" r="2.2" fill="#fff"/><circle cx="45" cy="31" r="2.2" fill="#fff"/><circle cx="38" cy="31" r="1" fill="#1a1236"/><circle cx="45" cy="31" r="1" fill="#1a1236"/><ellipse cx="41" cy="38" rx="3" ry="2" fill="#e0506a"/>',
+  'he-man': '<path d="M32 10l4 12h-8z" fill="#dfe6f0" stroke="#8a93a6" stroke-width="1.2"/><rect x="30.5" y="21" width="3" height="22" fill="#dfe6f0"/><rect x="23" y="40" width="18" height="3.5" rx="1" fill="#f2c14e"/><rect x="30" y="43" width="4" height="8" rx="1.5" fill="#8a5a2a"/><path d="M17 30l6-3 3 6-6 3zM47 30l-6-3-3 6 6 3z" fill="#f2c14e" stroke="#8a6a12" stroke-width="1"/>',
+  'thundercats': '<path d="M32 14l14 8v12c0 9-6 15-14 18-8-3-14-9-14-18V22z" fill="#c0202a" stroke="#f2c14e" stroke-width="2"/><circle cx="32" cy="32" r="6" fill="#1a1236" stroke="#f2c14e" stroke-width="1.5"/><path d="M32 22v4M32 38v4M22 32h4M38 32h4" stroke="#f2c14e" stroke-width="2"/>',
+  'daria': '<ellipse cx="32" cy="32" rx="15" ry="16" fill="#f2c9a0" stroke="#6a4a2a" stroke-width="1.4"/><path d="M17 30c0-12 8-18 15-18s15 6 15 18c-3-6-8-8-15-8s-12 2-15 8z" fill="#8a4a22"/><circle cx="26" cy="32" r="5" fill="none" stroke="#1a1236" stroke-width="1.8"/><circle cx="38" cy="32" r="5" fill="none" stroke="#1a1236" stroke-width="1.8"/><path d="M31 32h2" stroke="#1a1236" stroke-width="1.8"/><path d="M27 42h10" stroke="#6a3a2a" stroke-width="1.6"/>',
 }
 ACCENTS = {
   'mtv-originals': '#b4ff39',
@@ -187,6 +192,11 @@ ACCENTS = {
   "warehouse-13": "#c9a46a",
   "training-day": "#f2c14e", "duck-and-cover": "#ffe066", "dusty-trail": "#e0a060", "whodunit": "#8fb4ff",
   "creature-feature": "#b46bff", "rocket-pictures": "#3fe0c5", "feature-presentation": "#ff6b6b", "travelogue": "#f2c14e",
+  'beavis-and-butt-head': '#ff9a2e',
+  'ren-and-stimpy': '#5b8fd6',
+  'he-man': '#f2c14e',
+  'thundercats': '#c0202a',
+  'daria': '#e0503a',
 }
 
 def bug(slug):

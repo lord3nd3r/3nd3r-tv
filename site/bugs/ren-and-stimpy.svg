@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ren-and-stimpy channel emblem">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2158"/><stop offset="1" stop-color="#0e0a22"/></linearGradient>
+    <pattern id="sl" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="1.2" fill="#000" opacity=".22"/></pattern>
+    <clipPath id="cp"><rect x="3" y="3" width="58" height="58" rx="14"/></clipPath>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="14" fill="url(#bg)" stroke="#5b8fd6" stroke-width="3"/>
+  <g clip-path="url(#cp)">
+    <rect x="3" y="3" width="58" height="5" fill="#5b8fd6"/>
+    <ellipse cx="23" cy="31" rx="8" ry="13" fill="#f2a0a8" stroke="#7a2030" stroke-width="1.4"/><path d="M18 18l5-6 2 7" fill="#f2a0a8" stroke="#7a2030" stroke-width="1.2"/><circle cx="21" cy="27" r="2" fill="#fff"/><circle cx="26" cy="27" r="2" fill="#fff"/><circle cx="21" cy="27" r="1" fill="#c0202a"/><circle cx="26" cy="27" r="1" fill="#c0202a"/><circle cx="41" cy="34" r="11" fill="#5b8fd6" stroke="#1d3f73" stroke-width="1.4"/><circle cx="38" cy="31" r="2.2" fill="#fff"/><circle cx="45" cy="31" r="2.2" fill="#fff"/><circle cx="38" cy="31" r="1" fill="#1a1236"/><circle cx="45" cy="31" r="1" fill="#1a1236"/><ellipse cx="41" cy="38" rx="3" ry="2" fill="#e0506a"/>
+    <rect x="3" y="3" width="58" height="58" fill="url(#sl)"/>
+  </g>
+</svg>

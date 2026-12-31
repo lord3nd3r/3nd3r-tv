@@ -73786,6 +73786,4204 @@
      }
     }
    ]
+  },
+  {
+   "number": 24,
+   "slug": "beavis-and-butt-head",
+   "name": "BEAVIS AND BUTT-HEAD",
+   "blurb": "Beavis and Butt-Head, the original MTV run. The Liquid Television pilots, every episode from 1993 to 1997, and the 1996 movie Beavis and Butt-Head Do America.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 120,
+   "max_seconds": 12000,
+   "title_prefix": "Beavis and Butt-Head: ",
+   "category": "Cartoons",
+   "sources": [
+    {
+     "identifier": "beavis-butt-head-1992-97",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "Beavis and Butt-Head (1992 - 97)/00 Pilots (Liquid Television, 1992)/S00E00 Frog Baseball.mp4": [
+       [
+        0,
+        0
+       ],
+       "Pilot S00E00 - Frog Baseball"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/00 Pilots (Liquid Television, 1992)/S00E02 Peace, Love and Understanding.mp4": [
+       [
+        0,
+        2
+       ],
+       "Pilot S00E02 - Peace, Love and Understanding"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/01 Season 1 (1993)/S01E01 Door to Door.mp4": [
+       [
+        1,
+        1
+       ],
+       "S01E01 - Door to Door"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/01 Season 1 (1993)/S01E02 Give Blood.mp4": [
+       [
+        1,
+        2
+       ],
+       "S01E02 - Give Blood"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/01 Season 1 (1993)/S01E03 Balloon.mp4": [
+       [
+        1,
+        3
+       ],
+       "S01E03 - Balloon"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/02 Season 2 (1993)/S02E01 Scientific Stuff.mp4": [
+       [
+        2,
+        1
+       ],
+       "S02E01 - Scientific Stuff"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/02 Season 2 (1993)/S02E02 Good Credit.mp4": [
+       [
+        2,
+        2
+       ],
+       "S02E02 - Good Credit"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/02 Season 2 (1993)/S02E03 Burger World.mp4": [
+       [
+        2,
+        3
+       ],
+       "S02E03 - Burger World"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/02 Season 2 (1993)/S02E04 Baby Makes Uh, Three.mp4": [
+       [
+        2,
+        4
+       ],
+       "S02E04 - Baby Makes Uh, Three"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/02 Season 2 (1993)/S02E05 Beware of the Butt.mp4": [
+       [
+        2,
+        5
+       ],
+       "S02E05 - Beware of the Butt"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/02 Season 2 (1993)/S02E06 At the Sideshow.mp4": [
+       [
+        2,
+        6
+       ],
+       "S02E06 - At the Sideshow"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/02 Season 2 (1993)/S02E07 Customers Suck.mp4": [
+       [
+        2,
+        7
+       ],
+       "S02E07 - Customers Suck"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/02 Season 2 (1993)/S02E08 Sick.mp4": [
+       [
+        2,
+        8
+       ],
+       "S02E08 - Sick"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/02 Season 2 (1993)/S02E09 Home Improvement.mp4": [
+       [
+        2,
+        9
+       ],
+       "S02E09 - Home Improvement"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/02 Season 2 (1993)/S02E10-11 Way Down Mexico Way.mp4": [
+       [
+        2,
+        10
+       ],
+       "S02E10-11 - Way Down Mexico Way"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/02 Season 2 (1993)/S02E12 At the Movies.mp4": [
+       [
+        2,
+        12
+       ],
+       "S02E12 - At the Movies"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/02 Season 2 (1993)/S02E13-14 No Laughing.mp4": [
+       [
+        2,
+        13
+       ],
+       "S02E13-14 - No Laughing"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/02 Season 2 (1993)/S02E15 The Butt-Head Experience.mp4": [
+       [
+        2,
+        15
+       ],
+       "S02E15 - The Butt-Head Experience"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/02 Season 2 (1993)/S02E16 Lawn and Garden.mp4": [
+       [
+        2,
+        16
+       ],
+       "S02E16 - Lawn and Garden"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/02 Season 2 (1993)/S02E17 Stewart's House.mp4": [
+       [
+        2,
+        17
+       ],
+       "S02E17 - Stewart's House"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/02 Season 2 (1993)/S02E18 For Better or Verse.mp4": [
+       [
+        2,
+        18
+       ],
+       "S02E18 - For Better or Verse"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/02 Season 2 (1993)/S02E19 Bedpans & Broomsticks.mp4": [
+       [
+        2,
+        19
+       ],
+       "S02E19 - Bedpans & Broomsticks"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/02 Season 2 (1993)/S02E20 Babes 'R' Us.mp4": [
+       [
+        2,
+        20
+       ],
+       "S02E20 - Babes 'R' Us"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/02 Season 2 (1993)/S02E21 Yogurt's Cool.mp4": [
+       [
+        2,
+        21
+       ],
+       "S02E21 - Yogurt's Cool"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/02 Season 2 (1993)/S02E22 Heroes.mp4": [
+       [
+        2,
+        22
+       ],
+       "S02E22 - Heroes"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/02 Season 2 (1993)/S02E23 Sign Here.mp4": [
+       [
+        2,
+        23
+       ],
+       "S02E23 - Sign Here"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/02 Season 2 (1993)/S02E24 Washing the Dog.mp4": [
+       [
+        2,
+        24
+       ],
+       "S02E24 - Washing the Dog"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/02 Season 2 (1993)/S02E25 Friday Night.mp4": [
+       [
+        2,
+        25
+       ],
+       "S02E25 - Friday Night"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/02 Season 2 (1993)/S02E26 Be All You Can Be.mp4": [
+       [
+        2,
+        26
+       ],
+       "S02E26 - Be All You Can Be"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/03 Season 3 (1993 - 94)/S03E01 Comedians.mp4": [
+       [
+        3,
+        1
+       ],
+       "S03E01 - Comedians"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/03 Season 3 (1993 - 94)/S03E02 Carwash.mp4": [
+       [
+        3,
+        2
+       ],
+       "S03E02 - Carwash"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/03 Season 3 (1993 - 94)/S03E03 Couch-Fishing.mp4": [
+       [
+        3,
+        3
+       ],
+       "S03E03 - Couch-Fishing"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/03 Season 3 (1993 - 94)/S03E04 Incognito.mp4": [
+       [
+        3,
+        4
+       ],
+       "S03E04 - Incognito"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/03 Season 3 (1993 - 94)/S03E05-06 Kidnapped.mp4": [
+       [
+        3,
+        5
+       ],
+       "S03E05-06 - Kidnapped"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/03 Season 3 (1993 - 94)/S03E07 Naked Colony.mp4": [
+       [
+        3,
+        7
+       ],
+       "S03E07 - Naked Colony"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/03 Season 3 (1993 - 94)/S03E08 Tornado.mp4": [
+       [
+        3,
+        8
+       ],
+       "S03E08 - Tornado"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/03 Season 3 (1993 - 94)/S03E09 Cleaning House.mp4": [
+       [
+        3,
+        9
+       ],
+       "S03E09 - Cleaning House"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/03 Season 3 (1993 - 94)/S03E10 Scratch 'n' Win.mp4": [
+       [
+        3,
+        10
+       ],
+       "S03E10 - Scratch 'n' Win"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/03 Season 3 (1993 - 94)/S03E11 Scared Straight.mp4": [
+       [
+        3,
+        11
+       ],
+       "S03E11 - Scared Straight"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/03 Season 3 (1993 - 94)/S03E12 Eating Contest.mp4": [
+       [
+        3,
+        12
+       ],
+       "S03E12 - Eating Contest"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/03 Season 3 (1993 - 94)/S03E13 Sporting Goods.mp4": [
+       [
+        3,
+        13
+       ],
+       "S03E13 - Sporting Goods"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/03 Season 3 (1993 - 94)/S03E14 Sperm Bank.mp4": [
+       [
+        3,
+        14
+       ],
+       "S03E14 - Sperm Bank"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/03 Season 3 (1993 - 94)/S03E15 Buff 'n' Stuff.mp4": [
+       [
+        3,
+        15
+       ],
+       "S03E15 - Buff 'n' Stuff"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/03 Season 3 (1993 - 94)/S03E16-17 Citizen Butt-Head.mp4": [
+       [
+        3,
+        16
+       ],
+       "S03E16-17 - Citizen Butt-Head"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/03 Season 3 (1993 - 94)/S03E18 Politically Correct.mp4": [
+       [
+        3,
+        18
+       ],
+       "S03E18 - Politically Correct"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/03 Season 3 (1993 - 94)/S03E19 Ball Breakers.mp4": [
+       [
+        3,
+        19
+       ],
+       "S03E19 - Ball Breakers"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/03 Season 3 (1993 - 94)/S03E20-21 Meet God.mp4": [
+       [
+        3,
+        20
+       ],
+       "S03E20-21 - Meet God"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/03 Season 3 (1993 - 94)/S03E22 True Crime.mp4": [
+       [
+        3,
+        22
+       ],
+       "S03E22 - True Crime"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/03 Season 3 (1993 - 94)/S03E23 The Trial.mp4": [
+       [
+        3,
+        23
+       ],
+       "S03E23 - The Trial"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/03 Season 3 (1993 - 94)/S03E24 The Crush.mp4": [
+       [
+        3,
+        24
+       ],
+       "S03E24 - The Crush"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/03 Season 3 (1993 - 94)/S03E25 Plate Frisbee.mp4": [
+       [
+        3,
+        25
+       ],
+       "S03E25 - Plate Frisbee"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/03 Season 3 (1993 - 94)/S03E26 Canoe.mp4": [
+       [
+        3,
+        26
+       ],
+       "S03E26 - Canoe"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/03 Season 3 (1993 - 94)/S03E27 Young, Gifted, & Crude.mp4": [
+       [
+        3,
+        27
+       ],
+       "S03E27 - Young, Gifted, & Crude"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/03 Season 3 (1993 - 94)/S03E28 Foreign Exchange.mp4": [
+       [
+        3,
+        28
+       ],
+       "S03E28 - Foreign Exchange"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/03 Season 3 (1993 - 94)/S03E29 A Very Special Christmas with Beavis and Butt-Head.mp4": [
+       [
+        3,
+        29
+       ],
+       "S03E29 - A Very Special Christmas with Beavis and Butt-Head"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/03 Season 3 (1993 - 94)/S03E30 Closing Time.mp4": [
+       [
+        3,
+        30
+       ],
+       "S03E30 - Closing Time"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/03 Season 3 (1993 - 94)/S03E31 Most Wanted.mp4": [
+       [
+        3,
+        31
+       ],
+       "S03E31 - Most Wanted"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E01 Wall of Youth.mp4": [
+       [
+        4,
+        1
+       ],
+       "S04E01 - Wall of Youth"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E02 Cow Tipping.mp4": [
+       [
+        4,
+        2
+       ],
+       "S04E02 - Cow Tipping"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E03 Trouble Urinating.mp4": [
+       [
+        4,
+        3
+       ],
+       "S04E03 - Trouble Urinating"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E04 Rabies Scare.mp4": [
+       [
+        4,
+        4
+       ],
+       "S04E04 - Rabies Scare"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E05 They're Coming to Take Me Away, Huh Huh.mp4": [
+       [
+        4,
+        5
+       ],
+       "S04E05 - They're Coming to Take Me Away, Huh Huh"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E06 Jump.mp4": [
+       [
+        4,
+        6
+       ],
+       "S04E06 - Jump"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E07 Pumping Iron.mp4": [
+       [
+        4,
+        7
+       ],
+       "S04E07 - Pumping Iron"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E08 Let's Clean it Up.mp4": [
+       [
+        4,
+        8
+       ],
+       "S04E08 - Let's Clean it Up"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E09 1-900-BEAVIS.mp4": [
+       [
+        4,
+        9
+       ],
+       "S04E09 - 1-900-BEAVIS"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E10 Water Safety.mp4": [
+       [
+        4,
+        10
+       ],
+       "S04E10 - Water Safety"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E11 Blackout.mp4": [
+       [
+        4,
+        11
+       ],
+       "S04E11 - Blackout"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E12 Late Night with Butt-Head.mp4": [
+       [
+        4,
+        12
+       ],
+       "S04E12 - Late Night with Butt-Head"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E13 The Final Judgement of Beavis.mp4": [
+       [
+        4,
+        13
+       ],
+       "S04E13 - The Final Judgement of Beavis"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E14 Pool Toys.mp4": [
+       [
+        4,
+        14
+       ],
+       "S04E14 - Pool Toys"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E15 Madame Blavatsky.mp4": [
+       [
+        4,
+        15
+       ],
+       "S04E15 - Madame Blavatsky"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E16 Beavis and Butt-Head's Island.mp4": [
+       [
+        4,
+        16
+       ],
+       "S04E16 - Beavis and Butt-Head's Island"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E17 Figure Drawing.mp4": [
+       [
+        4,
+        17
+       ],
+       "S04E17 - Figure Drawing"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E18 Date Bait.mp4": [
+       [
+        4,
+        18
+       ],
+       "S04E18 - Date Bait"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E19 Butt Is It Art.mp4": [
+       [
+        4,
+        19
+       ],
+       "S04E19 - Butt Is It Art"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E20 Right On.mp4": [
+       [
+        4,
+        20
+       ],
+       "S04E20 - Right On"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E21 Manners Suck.mp4": [
+       [
+        4,
+        21
+       ],
+       "S04E21 - Manners Suck"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E22 The Pipe of Doom.mp4": [
+       [
+        4,
+        22
+       ],
+       "S04E22 - The Pipe of Doom"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E23 Safe Driving.mp4": [
+       [
+        4,
+        23
+       ],
+       "S04E23 - Safe Driving"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E24 Mr. Anderson's Balls.mp4": [
+       [
+        4,
+        24
+       ],
+       "S04E24 - Mr. Anderson's Balls"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E25 Patients Patients.mp4": [
+       [
+        4,
+        25
+       ],
+       "S04E25 - Patients Patients"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E26 Teen Talk.mp4": [
+       [
+        4,
+        26
+       ],
+       "S04E26 - Teen Talk"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E27 Crisis Line.mp4": [
+       [
+        4,
+        27
+       ],
+       "S04E27 - Crisis Line"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E28 Beavis and Butt-Head vs. the Vending Machine.mp4": [
+       [
+        4,
+        28
+       ],
+       "S04E28 - Beavis and Butt-Head vs. the Vending Machine"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E29 Generation in Crisis.mp4": [
+       [
+        4,
+        29
+       ],
+       "S04E29 - Generation in Crisis"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E30 Radio Sweethearts.mp4": [
+       [
+        4,
+        30
+       ],
+       "S04E30 - Radio Sweethearts"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E31 The Great Cornholio.mp4": [
+       [
+        4,
+        31
+       ],
+       "S04E31 - The Great Cornholio"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/04 Season 4 (1994)/S04E32 Liar! Liar!.mp4": [
+       [
+        4,
+        32
+       ],
+       "S04E32 - Liar! Liar!"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E01 Held Back.mp4": [
+       [
+        5,
+        1
+       ],
+       "S05E01 - Held Back"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E02 Killing Time.mp4": [
+       [
+        5,
+        2
+       ],
+       "S05E02 - Killing Time"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E03 Beard Boys.mp4": [
+       [
+        5,
+        3
+       ],
+       "S05E03 - Beard Boys"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E04 Choke.mp4": [
+       [
+        5,
+        4
+       ],
+       "S05E04 - Choke"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E05 Safe House.mp4": [
+       [
+        5,
+        5
+       ],
+       "S05E05 - Safe House"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E06 Hard Sell.mp4": [
+       [
+        5,
+        6
+       ],
+       "S05E06 - Hard Sell"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E07 Walkathon.mp4": [
+       [
+        5,
+        7
+       ],
+       "S05E07 - Walkathon"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E08 Temporary Insanity.mp4": [
+       [
+        5,
+        8
+       ],
+       "S05E08 - Temporary Insanity"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E09 Dude, a Reward.mp4": [
+       [
+        5,
+        9
+       ],
+       "S05E09 - Dude, a Reward"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E10 Walking Erect.mp4": [
+       [
+        5,
+        10
+       ],
+       "S05E10 - Walking Erect"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E11 Career Day.mp4": [
+       [
+        5,
+        11
+       ],
+       "S05E11 - Career Day"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E12 Plastic Surgin'.mp4": [
+       [
+        5,
+        12
+       ],
+       "S05E12 - Plastic Surgin'"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E13 Take a Number.mp4": [
+       [
+        5,
+        13
+       ],
+       "S05E13 - Take a Number"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E14 Beaverly Buttbillies.mp4": [
+       [
+        5,
+        14
+       ],
+       "S05E14 - Beaverly Buttbillies"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E15 Tainted Meat.mp4": [
+       [
+        5,
+        15
+       ],
+       "S05E15 - Tainted Meat"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E16 Stewart Moves Away.mp4": [
+       [
+        5,
+        16
+       ],
+       "S05E16 - Stewart Moves Away"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E17 Top o' the Mountain.mp4": [
+       [
+        5,
+        17
+       ],
+       "S05E17 - Top o' the Mountain"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E18 Party.mp4": [
+       [
+        5,
+        18
+       ],
+       "S05E18 - Party"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E19 Wet Behind the Rears.mp4": [
+       [
+        5,
+        19
+       ],
+       "S05E19 - Wet Behind the Rears"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E20 Bad Dog.mp4": [
+       [
+        5,
+        20
+       ],
+       "S05E20 - Bad Dog"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E21 Lightning Strikes.mp4": [
+       [
+        5,
+        21
+       ],
+       "S05E21 - Lightning Strikes"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E22 Dream On.mp4": [
+       [
+        5,
+        22
+       ],
+       "S05E22 - Dream On"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E23 Candy Sale.mp4": [
+       [
+        5,
+        23
+       ],
+       "S05E23 - Candy Sale"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E24 Animation Sucks.mp4": [
+       [
+        5,
+        24
+       ],
+       "S05E24 - Animation Sucks"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E25 What's the Deal.mp4": [
+       [
+        5,
+        25
+       ],
+       "S05E25 - What's the Deal"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E26 The History of Women.mp4": [
+       [
+        5,
+        26
+       ],
+       "S05E26 - The History of Women"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E27 To the Rescue.mp4": [
+       [
+        5,
+        27
+       ],
+       "S05E27 - To the Rescue"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E28 I Dream of Beavis.mp4": [
+       [
+        5,
+        28
+       ],
+       "S05E28 - I Dream of Beavis"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E29 Pregnant Pause.mp4": [
+       [
+        5,
+        29
+       ],
+       "S05E29 - Pregnant Pause"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E30 Here Comes the Bride's Butt.mp4": [
+       [
+        5,
+        30
+       ],
+       "S05E30 - Here Comes the Bride's Butt"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E31 Screamers.mp4": [
+       [
+        5,
+        31
+       ],
+       "S05E31 - Screamers"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E32 Beavis, Can You Spare a Dime.mp4": [
+       [
+        5,
+        32
+       ],
+       "S05E32 - Beavis, Can You Spare a Dime"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E33 Skin Trade.mp4": [
+       [
+        5,
+        33
+       ],
+       "S05E33 - Skin Trade"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E34 Oil Change.mp4": [
+       [
+        5,
+        34
+       ],
+       "S05E34 - Oil Change"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E35 Buttniks.mp4": [
+       [
+        5,
+        35
+       ],
+       "S05E35 - Buttniks"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E36 Bang the Drum Slowly Dumbass.mp4": [
+       [
+        5,
+        36
+       ],
+       "S05E36 - Bang the Drum Slowly Dumbass"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E37 Another Friday Night.mp4": [
+       [
+        5,
+        37
+       ],
+       "S05E37 - Another Friday Night"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E38 Tired.mp4": [
+       [
+        5,
+        38
+       ],
+       "S05E38 - Tired"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E39 Close Encounters.mp4": [
+       [
+        5,
+        39
+       ],
+       "S05E39 - Close Encounters"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E40 Womyn.mp4": [
+       [
+        5,
+        40
+       ],
+       "S05E40 - Womyn"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E41 Premature Evacuation.mp4": [
+       [
+        5,
+        41
+       ],
+       "S05E41 - Premature Evacuation"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E42 Whiplash.mp4": [
+       [
+        5,
+        42
+       ],
+       "S05E42 - Whiplash"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E43 Spare Me.mp4": [
+       [
+        5,
+        43
+       ],
+       "S05E43 - Spare Me"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E44 Patsies.mp4": [
+       [
+        5,
+        44
+       ],
+       "S05E44 - Patsies"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E45 Murder Site.mp4": [
+       [
+        5,
+        45
+       ],
+       "S05E45 - Murder Site"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E46 Spanish Fly.mp4": [
+       [
+        5,
+        46
+       ],
+       "S05E46 - Spanish Fly"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E47 Sexual Harassment.mp4": [
+       [
+        5,
+        47
+       ],
+       "S05E47 - Sexual Harassment"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E48 Bus Trip.mp4": [
+       [
+        5,
+        48
+       ],
+       "S05E48 - Bus Trip"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E49 Green Thumbs.mp4": [
+       [
+        5,
+        49
+       ],
+       "S05E49 - Green Thumbs"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/05 Season 5 (1994 - 95)/S05E50 Steamroller.mp4": [
+       [
+        5,
+        50
+       ],
+       "S05E50 - Steamroller"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/06 Season 6 (1995 - 96)/S06E01 Bungholio- Lord of the Harvest.mp4": [
+       [
+        6,
+        1
+       ],
+       "S06E01 - Bungholio- Lord of the Harvest"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/06 Season 6 (1995 - 96)/S06E02 The Mystery of Morning Wood.mp4": [
+       [
+        6,
+        2
+       ],
+       "S06E02 - The Mystery of Morning Wood"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/06 Season 6 (1995 - 96)/S06E03 US History.mp4": [
+       [
+        6,
+        3
+       ],
+       "S06E03 - US History"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/06 Season 6 (1995 - 96)/S06E04 Feel a Cop.mp4": [
+       [
+        6,
+        4
+       ],
+       "S06E04 - Feel a Cop"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/06 Season 6 (1995 - 96)/S06E05 Date Watchers.mp4": [
+       [
+        6,
+        5
+       ],
+       "S06E05 - Date Watchers"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/06 Season 6 (1995 - 96)/S06E06 Blood Pressure.mp4": [
+       [
+        6,
+        6
+       ],
+       "S06E06 - Blood Pressure"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/06 Season 6 (1995 - 96)/S06E07-08 Beavis and Butt-Head Do Christmas.mp4": [
+       [
+        6,
+        7
+       ],
+       "S06E07-08 - Beavis and Butt-Head Do Christmas"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/06 Season 6 (1995 - 96)/S06E09 Babysitting.mp4": [
+       [
+        6,
+        9
+       ],
+       "S06E09 - Babysitting"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/06 Season 6 (1995 - 96)/S06E10 Vidiots.mp4": [
+       [
+        6,
+        10
+       ],
+       "S06E10 - Vidiots"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/06 Season 6 (1995 - 96)/S06E11 Stewart is Missing.mp4": [
+       [
+        6,
+        11
+       ],
+       "S06E11 - Stewart is Missing"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/06 Season 6 (1995 - 96)/S06E12 Gang of Two.mp4": [
+       [
+        6,
+        12
+       ],
+       "S06E12 - Gang of Two"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/06 Season 6 (1995 - 96)/S06E13 Sprout.mp4": [
+       [
+        6,
+        13
+       ],
+       "S06E13 - Sprout"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/06 Season 6 (1995 - 96)/S06E14 Prank Call.mp4": [
+       [
+        6,
+        14
+       ],
+       "S06E14 - Prank Call"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/06 Season 6 (1995 - 96)/S06E15 No Service.mp4": [
+       [
+        6,
+        15
+       ],
+       "S06E15 - No Service"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/06 Season 6 (1995 - 96)/S06E16 Yard Sale.mp4": [
+       [
+        6,
+        16
+       ],
+       "S06E16 - Yard Sale"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/06 Season 6 (1995 - 96)/S06E17 P.T.A..mp4": [
+       [
+        6,
+        17
+       ],
+       "S06E17 - P.T.A."
+      ],
+      "Beavis and Butt-Head (1992 - 97)/06 Season 6 (1995 - 96)/S06E18 Substitute.mp4": [
+       [
+        6,
+        18
+       ],
+       "S06E18 - Substitute"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/06 Season 6 (1995 - 96)/S06E19 Shopping List.mp4": [
+       [
+        6,
+        19
+       ],
+       "S06E19 - Shopping List"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/06 Season 6 (1995 - 96)/S06E20 Buy Beer.mp4": [
+       [
+        6,
+        20
+       ],
+       "S06E20 - Buy Beer"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/07 Beavis and Butt-Head Do America (1996)/Beavis and Butt-Head Do America (1996).mp4": [
+       [
+        6,
+        99
+       ],
+       "Beavis and Butt-Head Do America (1996 movie)"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E01 Butt, Butt, Hike.mp4": [
+       [
+        7,
+        1
+       ],
+       "S07E01 - Butt, Butt, Hike"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E02 Vaya Con Cornholio.mp4": [
+       [
+        7,
+        2
+       ],
+       "S07E02 - Vaya Con Cornholio"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E03 Evolution Sucks.mp4": [
+       [
+        7,
+        3
+       ],
+       "S07E03 - Evolution Sucks"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E04 Ding-Dong-Ditch.mp4": [
+       [
+        7,
+        4
+       ],
+       "S07E04 - Ding-Dong-Ditch"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E05 Just for Girls.mp4": [
+       [
+        7,
+        5
+       ],
+       "S07E05 - Just for Girls"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E06 A Very Special Episode.mp4": [
+       [
+        7,
+        6
+       ],
+       "S07E06 - A Very Special Episode"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E07 Dumbasses Anonymous.mp4": [
+       [
+        7,
+        7
+       ],
+       "S07E07 - Dumbasses Anonymous"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E08 Underwear.mp4": [
+       [
+        7,
+        8
+       ],
+       "S07E08 - Underwear"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E09 Head Lice.mp4": [
+       [
+        7,
+        9
+       ],
+       "S07E09 - Head Lice"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E10 Cyber-Butt.mp4": [
+       [
+        7,
+        10
+       ],
+       "S07E10 - Cyber-Butt"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E11 Nose Bleed.mp4": [
+       [
+        7,
+        11
+       ],
+       "S07E11 - Nose Bleed"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E12 Citizens Arrest.mp4": [
+       [
+        7,
+        12
+       ],
+       "S07E12 - Citizens Arrest"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E13 Pierced.mp4": [
+       [
+        7,
+        13
+       ],
+       "S07E13 - Pierced"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E14 A Great Day.mp4": [
+       [
+        7,
+        14
+       ],
+       "S07E14 - A Great Day"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E15 On Strike.mp4": [
+       [
+        7,
+        15
+       ],
+       "S07E15 - On Strike"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E16 Follow Me.mp4": [
+       [
+        7,
+        16
+       ],
+       "S07E16 - Follow Me"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E17 Nothing Happened.mp4": [
+       [
+        7,
+        17
+       ],
+       "S07E17 - Nothing Happened"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E18 Take a Lap.mp4": [
+       [
+        7,
+        18
+       ],
+       "S07E18 - Take a Lap"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E19 Shortcuts.mp4": [
+       [
+        7,
+        19
+       ],
+       "S07E19 - Shortcuts"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E20 Bride of Butt-Head.mp4": [
+       [
+        7,
+        20
+       ],
+       "S07E20 - Bride of Butt-Head"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E21 Special Delivery.mp4": [
+       [
+        7,
+        21
+       ],
+       "S07E21 - Special Delivery"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E22 Woodshop.mp4": [
+       [
+        7,
+        22
+       ],
+       "S07E22 - Woodshop"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E23 T.V. Violence.mp4": [
+       [
+        7,
+        23
+       ],
+       "S07E23 - T.V. Violence"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E24 Canned.mp4": [
+       [
+        7,
+        24
+       ],
+       "S07E24 - Canned"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E25 Garage Band.mp4": [
+       [
+        7,
+        25
+       ],
+       "S07E25 - Garage Band"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E26 Impotence.mp4": [
+       [
+        7,
+        26
+       ],
+       "S07E26 - Impotence"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E27 The Miracle That is Beavis.mp4": [
+       [
+        7,
+        27
+       ],
+       "S07E27 - The Miracle That is Beavis"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E28 Shopping Cart.mp4": [
+       [
+        7,
+        28
+       ],
+       "S07E28 - Shopping Cart"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E29 Inventors.mp4": [
+       [
+        7,
+        29
+       ],
+       "S07E29 - Inventors"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E30 Die Fly, Die.mp4": [
+       [
+        7,
+        30
+       ],
+       "S07E30 - Die Fly, Die"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E31 Drinking Butt-ies.mp4": [
+       [
+        7,
+        31
+       ],
+       "S07E31 - Drinking Butt-ies"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E32 Work is Death.mp4": [
+       [
+        7,
+        32
+       ],
+       "S07E32 - Work is Death"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E33 Breakdown.mp4": [
+       [
+        7,
+        33
+       ],
+       "S07E33 - Breakdown"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E34 Graduation Day.mp4": [
+       [
+        7,
+        34
+       ],
+       "S07E34 - Graduation Day"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E35 The Future of Beavis and Butt-Head.mp4": [
+       [
+        7,
+        35
+       ],
+       "S07E35 - The Future of Beavis and Butt-Head"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E36 Speech Therapy.mp4": [
+       [
+        7,
+        36
+       ],
+       "S07E36 - Speech Therapy"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E37 Leave it to Beavis.mp4": [
+       [
+        7,
+        37
+       ],
+       "S07E37 - Leave it to Beavis"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E38 Butt Flambe.mp4": [
+       [
+        7,
+        38
+       ],
+       "S07E38 - Butt Flambe"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E39 Our Founding Losers.mp4": [
+       [
+        7,
+        39
+       ],
+       "S07E39 - Our Founding Losers"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E40 Beavis and Butt-Head Do Thanksgiving.mp4": [
+       [
+        7,
+        40
+       ],
+       "S07E40 - Beavis and Butt-Head Do Thanksgiving"
+      ],
+      "Beavis and Butt-Head (1992 - 97)/08 Season 7 (1997)/S07E41 Beavis and Butt-Head Are Dead.mp4": [
+       [
+        7,
+        41
+       ],
+       "S07E41 - Beavis and Butt-Head Are Dead"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "number": 26,
+   "slug": "ren-and-stimpy",
+   "name": "REN & STIMPY",
+   "blurb": "The Ren & Stimpy Show, 1991-1996. The pilot Big House Blues and all five seasons, uncut, with each half hour's cartoons together the way they aired.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 120,
+   "max_seconds": 12000,
+   "title_prefix": "Ren & Stimpy: ",
+   "category": "Cartoons",
+   "sources": [
+    {
+     "identifier": "the-ren-and-stimpy-show-fully-uncut",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "S00E00 Big House Blues.mp4": [
+       [
+        0,
+        0
+       ],
+       "Pilot - Big House Blues"
+      ],
+      "S02E01-E02 In the Army - Powdered Toast Man.mp4": [
+       [
+        2,
+        1
+       ],
+       "S02E01-02 - In the Army - Powdered Toast Man"
+      ],
+      "S02E03 Ren's Toothache - Man's Best Friend.mp4": [
+       [
+        2,
+        3
+       ],
+       "S02E03 - Ren's Toothache - Man's Best Friend"
+      ],
+      "S02E04-E05 Out West - Rubber Nipple Salesmen.mp4": [
+       [
+        2,
+        4
+       ],
+       "S02E04-05 - Out West - Rubber Nipple Salesmen"
+      ],
+      "S02E06 Sven Hoek (The Ultimate Cut).mp4": [
+       [
+        2,
+        6
+       ],
+       "S02E06 - Sven Hoek (The Ultimate Cut)"
+      ],
+      "S02E07-E08 Haunted House - Mad Dog Hoek.mp4": [
+       [
+        2,
+        7
+       ],
+       "S02E07-08 - Haunted House - Mad Dog Hoek"
+      ],
+      "S02E09-E10 Big Baby Scam - Dog Show.mp4": [
+       [
+        2,
+        9
+       ],
+       "S02E09-10 - Big Baby Scam - Dog Show"
+      ],
+      "S02E11 Son of Stimpy (Stimpy's First Fart).mp4": [
+       [
+        2,
+        11
+       ],
+       "S02E11 - Son of Stimpy (Stimpy's First Fart)"
+      ],
+      "S02E12-E13 Monkey See, Monkey Don't - Fake Dad.mp4": [
+       [
+        2,
+        12
+       ],
+       "S02E12-13 - Monkey See, Monkey Don't - Fake Dad"
+      ],
+      "S02E14-E15 The Great Outdoors - The Cat That Laid the Golden Hairball.mp4": [
+       [
+        2,
+        14
+       ],
+       "S02E14-15 - The Great Outdoors - The Cat That Laid the Golden Hairball"
+      ],
+      "S02E16 Stimpy's Fan Club.mp4": [
+       [
+        2,
+        16
+       ],
+       "S02E16 - Stimpy's Fan Club"
+      ],
+      "S02E17 A Visit to Anthony.mp4": [
+       [
+        2,
+        17
+       ],
+       "S02E17 - A Visit to Anthony"
+      ],
+      "S02E18 The Royal Canadian Kilted Yaksmen.mp4": [
+       [
+        2,
+        18
+       ],
+       "S02E18 - The Royal Canadian Kilted Yaksmen"
+      ],
+      "S03E01-E02 To Salve and Salve Not - A Yard Too Far.mp4": [
+       [
+        3,
+        1
+       ],
+       "S03E01-02 - To Salve and Salve Not - A Yard Too Far"
+      ],
+      "S03E03-E04 Circus Midgets - No Pants Today.mp4": [
+       [
+        3,
+        3
+       ],
+       "S03E03-04 - Circus Midgets - No Pants Today"
+      ],
+      "S03E05-E06 Ren's Pecs - An Abe Divided.mp4": [
+       [
+        3,
+        5
+       ],
+       "S03E05-06 - Ren's Pecs - An Abe Divided"
+      ],
+      "S03E07 Stimpy's Cartoon Show.mp4": [
+       [
+        3,
+        7
+       ],
+       "S03E07 - Stimpy's Cartoon Show"
+      ],
+      "S03E08-E09 Jimminy Lummox - Bass Masters.mp4": [
+       [
+        3,
+        8
+       ],
+       "S03E08-09 - Jiminy Lummox - Bass Masters"
+      ],
+      "S03E10 Ren's Retirement.mp4": [
+       [
+        3,
+        10
+       ],
+       "S03E10 - Ren's Retirement"
+      ],
+      "S03E11-E12 Jerry the Bellybutton Elf - Road Apples.mp4": [
+       [
+        3,
+        11
+       ],
+       "S03E11-12 - Jerry the Bellybutton Elf - Road Apples"
+      ],
+      "S03E13 Hard Times for Haggis.mp4": [
+       [
+        3,
+        13
+       ],
+       "S03E13 - Hard Times for Haggis"
+      ],
+      "S03E14-E15 Eat My Cookies - Ren's Bitter Half.mp4": [
+       [
+        3,
+        14
+       ],
+       "S03E14-15 - Eat My Cookies - Ren's Bitter Half"
+      ],
+      "S03E16 Lair of the Lummox.mp4": [
+       [
+        3,
+        16
+       ],
+       "S03E16 - Lair of the Lummox"
+      ],
+      "S04E01 Hermit Ren.mp4": [
+       [
+        4,
+        1
+       ],
+       "S04E01 - Hermit Ren"
+      ],
+      "S04E02-E03 House of Next Tuesday - A Friend in Your Face.mp4": [
+       [
+        4,
+        2
+       ],
+       "S04E02-03 - House of Next Tuesday - A Friend in Your Face"
+      ],
+      "S04E04-E05 Blazing Entrails - Lumber Jerks.mp4": [
+       [
+        4,
+        4
+       ],
+       "S04E04-05 - Blazing Entrails - Lumber Jerks"
+      ],
+      "S04E06-E07 Prehistoric Stimpy - Farm Hands.mp4": [
+       [
+        4,
+        6
+       ],
+       "S04E06-07 - Prehistoric Stimpy - Farm Hands"
+      ],
+      "S04E08-E09 Magical Golden Singing Cheeses - A Hard Days Luck.mp4": [
+       [
+        4,
+        8
+       ],
+       "S04E08-09 - Magical Golden Singing Cheeses - A Hard Day's Luck"
+      ],
+      "S04E10-E11 I Love Chicken - Powdered Toast Man vs  Waffle Woman.mp4": [
+       [
+        4,
+        10
+       ],
+       "S04E10-11 - I Love Chicken - Powdered Toast Man vs. Waffle Woman"
+      ],
+      "S04E12-E13 It's a Dogs Life - Egg Yolkeo.mp4": [
+       [
+        4,
+        12
+       ],
+       "S04E12-13 - It's a Dogs Life - Egg Yolkeo"
+      ],
+      "S04E14-E15 Double Header - The Scotsman in Space.mp4": [
+       [
+        4,
+        14
+       ],
+       "S04E14-15 - Double Header - The Scotsman in Space"
+      ],
+      "S04E16-E17 Pixie King - Aloha Hoek!.mp4": [
+       [
+        4,
+        16
+       ],
+       "S04E16-17 - Pixie King - Aloha Hoek!"
+      ],
+      "S04E18-E19 Insomniac Ren - My Shiny Friend.mp4": [
+       [
+        4,
+        18
+       ],
+       "S04E18-19 - Insomniac Ren - My Shiny Friend"
+      ],
+      "S04E20-E21 Cheese Rush Days - Wiener Barons.mp4": [
+       [
+        4,
+        20
+       ],
+       "S04E20-21 - Cheese Rush Days - Wiener Barons"
+      ],
+      "S04E22-E23 Galoot Wranglers - Ren Needs Help!.mp4": [
+       [
+        4,
+        22
+       ],
+       "S04E22-23 - Galoot Wranglers - Ren Needs Help!"
+      ],
+      "S04E24-E25 Superstitous Stimpy - Travelogue.mp4": [
+       [
+        4,
+        24
+       ],
+       "S04E24-25 - Superstitious Stimpy - Travelogue"
+      ],
+      "S05E01-E02 Ol' Blue Nose - Stupid Sidekick Union.mp4": [
+       [
+        5,
+        1
+       ],
+       "S05E01-02 - Ol' Blue Nose - Stupid Sidekick Union"
+      ],
+      "S05E03-E04 Space Dogged - Fued for Sale.mp4": [
+       [
+        5,
+        3
+       ],
+       "S05E03-04 - Space Dogged - Feud for Sale"
+      ],
+      "S05E05-E06 Hair of the Cat - City Hicks.mp4": [
+       [
+        5,
+        5
+       ],
+       "S05E05-06 - Hair of the Cat - City Hicks"
+      ],
+      "S05E07-E08 Stimpy's Pet - Ren's Brain.mp4": [
+       [
+        5,
+        7
+       ],
+       "S05E07-08 - Stimpy's Pet - Ren's Brain"
+      ],
+      "S05E09-E10 Bell Hops - Dog Tags.mp4": [
+       [
+        5,
+        9
+       ],
+       "S05E09-10 - Bell Hops - Dog Tags"
+      ],
+      "S05E11-E12 I Was A Teenage Stimpy - Who's Stupid Now.mp4": [
+       [
+        5,
+        11
+       ],
+       "S05E11-12 - I Was A Teenage Stimpy - Who's Stupid Now"
+      ],
+      "S05E13-E14 School Mates - Dinner Party.mp4": [
+       [
+        5,
+        13
+       ],
+       "S05E13-14 - School Mates - Dinner Party"
+      ],
+      "S05E15-E16 Big Flakes - Pen Pals.mp4": [
+       [
+        5,
+        15
+       ],
+       "S05E15-16 - Big Flakes - Pen Pals"
+      ],
+      "S05E17-E18 Terminal Stimpy - Reverend Jack.mp4": [
+       [
+        5,
+        17
+       ],
+       "S05E17-18 - Terminal Stimpy - Reverend Jack"
+      ],
+      "S05E19 A Scooter for Yaksmas.mp4": [
+       [
+        5,
+        19
+       ],
+       "S05E19 - A Scooter for Yaksmas"
+      ],
+      "S05E20-E21 Sammy And Me - The Last Temptation Of Ren.mp4": [
+       [
+        5,
+        20
+       ],
+       "S05E20-21 - Sammy And Me - The Last Temptation Of Ren"
+      ],
+      "The Ren & Stimpy Show S01E01-E02.mp4": [
+       [
+        1,
+        1
+       ],
+       "S01E01-02 - Stimpy's Big Day! / The Big Shot!"
+      ],
+      "The Ren & Stimpy Show S01E03-E04.mp4": [
+       [
+        1,
+        3
+       ],
+       "S01E03-04 - Robin Höek / Nurse Stimpy"
+      ],
+      "The Ren & Stimpy Show S01E05-E06.mp4": [
+       [
+        1,
+        5
+       ],
+       "S01E05-06 - Space Madness / The Boy Who Cried Rat!"
+      ],
+      "The Ren & Stimpy Show S01E07-E08.mp4": [
+       [
+        1,
+        7
+       ],
+       "S01E07-08 - Fire Dogs / The Littlest Giant"
+      ],
+      "The Ren & Stimpy Show S01E09-E10.mp4": [
+       [
+        1,
+        9
+       ],
+       "S01E09-10 - Marooned / Untamed World"
+      ],
+      "The Ren & Stimpy Show S01E11-E12.mp4": [
+       [
+        1,
+        11
+       ],
+       "S01E11-12 - Black Hole / Stimpy's Invention"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "number": 27,
+   "slug": "he-man",
+   "name": "HE-MAN",
+   "blurb": "He-Man and the Masters of the Universe, the 1983 Filmation series. By the power of Grayskull! All 130 episodes of both seasons, in order.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 120,
+   "max_seconds": 12000,
+   "title_prefix": "He-Man: ",
+   "category": "Cartoons",
+   "sources": [
+    {
+     "identifier": "he-man-and-the-masters-of-the-universe-19831985-season-01",
+     "titles": {
+      "He-Man and The Masters of The Universe S01 E01 Diamond Ray Of Disappearance.mp4": [
+       [
+        1,
+        1
+       ],
+       "S01E01 - Diamond Ray of Disappearance"
+      ],
+      "He-Man and The Masters of The Universe S01 E02 Teela's Quest.mp4": [
+       [
+        1,
+        2
+       ],
+       "S01E02 - Teela's Quest"
+      ],
+      "He-Man and The Masters of The Universe S01 E03 Colossor Awakes.mp4": [
+       [
+        1,
+        3
+       ],
+       "S01E03 - Colossor Awakes"
+      ],
+      "He-Man and The Masters of The Universe S01 E04 The Dragon Invasion.mp4": [
+       [
+        1,
+        4
+       ],
+       "S01E04 - The Dragon Invasion"
+      ],
+      "He-Man and The Masters of The Universe S01 E05 The Curse Of The Spellstone.mp4": [
+       [
+        1,
+        5
+       ],
+       "S01E05 - The Curse of the Spellstone"
+      ],
+      "He-Man and The Masters of The Universe S01 E06 The Time Corridor.mp4": [
+       [
+        1,
+        6
+       ],
+       "S01E06 - The Time Corridor"
+      ],
+      "He-Man and The Masters of The Universe S01 E07 Creatures From The Tar Swamp.mp4": [
+       [
+        1,
+        7
+       ],
+       "S01E07 - Creatures from the Tar Swamp"
+      ],
+      "He-Man and The Masters of The Universe S01 E08 Song Of Celice.mp4": [
+       [
+        1,
+        8
+       ],
+       "S01E08 - Song of Celice"
+      ],
+      "He-Man and The Masters of The Universe S01 E09 She Demon Of Phantos.mp4": [
+       [
+        1,
+        9
+       ],
+       "S01E09 - She-Demon of Phantos"
+      ],
+      "He-Man and The Masters of The Universe S01 E10 Reign Of The Monster.mp4": [
+       [
+        1,
+        10
+       ],
+       "S01E10 - Reign of the Monster"
+      ],
+      "He-Man and The Masters of The Universe S01 E11 Like Father Like Daughter.mp4": [
+       [
+        1,
+        11
+       ],
+       "S01E11 - Like Father, Like Daughter"
+      ],
+      "He-Man and The Masters of The Universe S01 E12 Disappearing Act.mp4": [
+       [
+        1,
+        12
+       ],
+       "S01E12 - Disappearing Act"
+      ],
+      "He-Man and The Masters of The Universe S01 E13 Evil Lyn's Plot.mp4": [
+       [
+        1,
+        13
+       ],
+       "S01E13 - Evil-Lyn's Plot"
+      ],
+      "He-Man and The Masters of The Universe S01 E14 Dawn Of Dragoon.mp4": [
+       [
+        1,
+        14
+       ],
+       "S01E14 - Dawn of Dragoon"
+      ],
+      "He-Man and The Masters of The Universe S01 E15 Prince Adam No More.mp4": [
+       [
+        1,
+        15
+       ],
+       "S01E15 - Prince Adam No More"
+      ],
+      "He-Man and The Masters of The Universe S01 E16 A Friend In Need.mp4": [
+       [
+        1,
+        16
+       ],
+       "S01E16 - A Friend in Need"
+      ],
+      "He-Man and The Masters of The Universe S01 E17 Daimar The Demon.mp4": [
+       [
+        1,
+        17
+       ],
+       "S01E17 - Daimar the Demon"
+      ],
+      "He-Man and The Masters of The Universe S01 E18 The Dragon's Gift.mp4": [
+       [
+        1,
+        18
+       ],
+       "S01E18 - The Dragon's Gift"
+      ],
+      "He-Man and The Masters of The Universe S01 E19 The Shaping Staff.mp4": [
+       [
+        1,
+        19
+       ],
+       "S01E19 - The Shaping Staff"
+      ],
+      "He-Man and The Masters of The Universe S01 E20 The Cosmic Comet.mp4": [
+       [
+        1,
+        20
+       ],
+       "S01E20 - The Cosmic Comet"
+      ],
+      "He-Man and The Masters of The Universe S01 E21 The Taking Of Grayskull.mp4": [
+       [
+        1,
+        21
+       ],
+       "S01E21 - The Taking of Grayskull"
+      ],
+      "He-Man and The Masters of The Universe S01 E22 Double Edged Sword.mp4": [
+       [
+        1,
+        22
+       ],
+       "S01E22 - Double Edged Sword"
+      ],
+      "He-Man and The Masters of The Universe S01 E23 Quest For He Man.mp4": [
+       [
+        1,
+        23
+       ],
+       "S01E23 - Quest for He Man"
+      ],
+      "He-Man and The Masters of The Universe S01 E24 Orko's Favorite Uncle.mp4": [
+       [
+        1,
+        24
+       ],
+       "S01E24 - Orko's Favorite Uncle"
+      ],
+      "He-Man and The Masters of The Universe S01 E25 Quest For The Sword.mp4": [
+       [
+        1,
+        25
+       ],
+       "S01E25 - Quest for the Sword"
+      ],
+      "He-Man and The Masters of The Universe S01 E26 A Beastly Sideshow.mp4": [
+       [
+        1,
+        26
+       ],
+       "S01E26 - A Beastly Sideshow"
+      ],
+      "He-Man and The Masters of The Universe S01 E27 A Tale Of Two Cities.mp4": [
+       [
+        1,
+        27
+       ],
+       "S01E27 - A Tale of Two Cities"
+      ],
+      "He-Man and The Masters of The Universe S01 E28 Valley Of Power.mp4": [
+       [
+        1,
+        28
+       ],
+       "S01E28 - Valley of Power"
+      ],
+      "He-Man and The Masters of The Universe S01 E29 Game Plan.mp4": [
+       [
+        1,
+        29
+       ],
+       "S01E29 - Game Plan"
+      ],
+      "He-Man and The Masters of The Universe S01 E30 The Return Of Orko's Uncle.mp4": [
+       [
+        1,
+        30
+       ],
+       "S01E30 - The Return of Orko's Uncle"
+      ],
+      "He-Man and The Masters of The Universe S01 E31 The Mystery Of Man E Faces.mp4": [
+       [
+        1,
+        31
+       ],
+       "S01E31 - The Mystery of Man-E-Faces"
+      ],
+      "He-Man and The Masters of The Universe S01 E32 Keeper Of The Ancient Ruins.mp4": [
+       [
+        1,
+        32
+       ],
+       "S01E32 - Keeper of the Ancient Ruins"
+      ],
+      "He-Man and The Masters of The Universe S01 E33 The Region Of Ice.mp4": [
+       [
+        1,
+        33
+       ],
+       "S01E33 - The Region of Ice"
+      ],
+      "He-Man and The Masters of The Universe S01 E34 Masks Of Power.mp4": [
+       [
+        1,
+        34
+       ],
+       "S01E34 - Masks of Power"
+      ],
+      "He-Man and The Masters of The Universe S01 E35 Ordeal In The Darklands.mp4": [
+       [
+        1,
+        35
+       ],
+       "S01E35 - Ordeal in the Darklands"
+      ],
+      "He-Man and The Masters of The Universe S01 E36 City Beneath The Sea.mp4": [
+       [
+        1,
+        36
+       ],
+       "S01E36 - City Beneath the Sea"
+      ],
+      "He-Man and The Masters of The Universe S01 E37 The Defection.mp4": [
+       [
+        1,
+        37
+       ],
+       "S01E37 - The Defection"
+      ],
+      "He-Man and The Masters of The Universe S01 E38 Teela's Trial.mp4": [
+       [
+        1,
+        38
+       ],
+       "S01E38 - Teela's Trial"
+      ],
+      "He-Man and The Masters of The Universe S01 E39 The Starchild.mp4": [
+       [
+        1,
+        39
+       ],
+       "S01E39 - The Starchild"
+      ],
+      "He-Man and The Masters of The Universe S01 E40 Orko's Missing Magic.mp4": [
+       [
+        1,
+        40
+       ],
+       "S01E40 - Orko's Missing Magic"
+      ],
+      "He-Man and The Masters of The Universe S01 E41 The Search.mp4": [
+       [
+        1,
+        41
+       ],
+       "S01E41 - The Search"
+      ],
+      "He-Man and The Masters of The Universe S01 E42 Eternal Darkness.mp4": [
+       [
+        1,
+        42
+       ],
+       "S01E42 - Eternal Darkness"
+      ],
+      "He-Man and The Masters of The Universe S01 E43 The Royal Cousin.mp4": [
+       [
+        1,
+        43
+       ],
+       "S01E43 - The Royal Cousin"
+      ],
+      "He-Man and The Masters of The Universe S01 E44 Return Of Evil.mp4": [
+       [
+        1,
+        44
+       ],
+       "S01E44 - Return of Evil"
+      ],
+      "He-Man and The Masters of The Universe S01 E45 Eye Of The Beholder.mp4": [
+       [
+        1,
+        45
+       ],
+       "S01E45 - Eye of the Beholder"
+      ],
+      "He-Man and The Masters of The Universe S01 E46 It's Not My Fault.mp4": [
+       [
+        1,
+        46
+       ],
+       "S01E46 - It's Not My Fault"
+      ],
+      "He-Man and The Masters of The Universe S01 E47 Trouble In Arcadia.mp4": [
+       [
+        1,
+        47
+       ],
+       "S01E47 - Trouble in Arcadia"
+      ],
+      "He-Man and The Masters of The Universe S01 E48 Castle Of Heroes.mp4": [
+       [
+        1,
+        48
+       ],
+       "S01E48 - Castle of Heroes"
+      ],
+      "He-Man and The Masters of The Universe S01 E49 Temple Of The Sun.mp4": [
+       [
+        1,
+        49
+       ],
+       "S01E49 - Temple of the Sun"
+      ],
+      "He-Man and The Masters of The Universe S01 E50 Wizard Of Stone Mountain.mp4": [
+       [
+        1,
+        50
+       ],
+       "S01E50 - Wizard of Stone Mountain"
+      ],
+      "He-Man and The Masters of The Universe S01 E51 Dree Elle's Return.mp4": [
+       [
+        1,
+        51
+       ],
+       "S01E51 - Dree Elle's Return"
+      ],
+      "He-Man and The Masters of The Universe S01 E52 The Sleepers Awaken.mp4": [
+       [
+        1,
+        52
+       ],
+       "S01E52 - The Sleepers Awaken"
+      ],
+      "He-Man and The Masters of The Universe S01 E53 Return Of The Gryphon.mp4": [
+       [
+        1,
+        53
+       ],
+       "S01E53 - Return of the Gryphon"
+      ],
+      "He-Man and The Masters of The Universe S01 E54 The Return Of Granamyr.mp4": [
+       [
+        1,
+        54
+       ],
+       "S01E54 - The Return of Granamyr"
+      ],
+      "He-Man and The Masters of The Universe S01 E55 Pawns Of The Game Master.mp4": [
+       [
+        1,
+        55
+       ],
+       "S01E55 - Pawns of the Game Master"
+      ],
+      "He-Man and The Masters of The Universe S01 E56 The Huntsman.mp4": [
+       [
+        1,
+        56
+       ],
+       "S01E56 - The Huntsman"
+      ],
+      "He-Man and The Masters of The Universe S01 E57 The Remedy.mp4": [
+       [
+        1,
+        57
+       ],
+       "S01E57 - The Remedy"
+      ],
+      "He-Man and The Masters of The Universe S01 E58 The Witch And The Warrior.mp4": [
+       [
+        1,
+        58
+       ],
+       "S01E58 - The Witch and the Warrior"
+      ],
+      "He-Man and The Masters of The Universe S01 E59 Evilseed.mp4": [
+       [
+        1,
+        59
+       ],
+       "S01E59 - Evilseed"
+      ],
+      "He-Man and The Masters of The Universe S01 E60 Search For The VHO.mp4": [
+       [
+        1,
+        60
+       ],
+       "S01E60 - Search for the VHO"
+      ],
+      "He-Man and The Masters of The Universe S01 E61 House Of Shokoti Part 1.mp4": [
+       [
+        1,
+        61
+       ],
+       "S01E61 - House of Shokoti Part 1"
+      ],
+      "He-Man and The Masters of The Universe S01 E62 House Of Shokoti Part 2.mp4": [
+       [
+        1,
+        62
+       ],
+       "S01E62 - House of Shokoti Part 2"
+      ],
+      "He-Man and The Masters of The Universe S01 E63 The Once And Future Duke.mp4": [
+       [
+        1,
+        63
+       ],
+       "S01E63 - The Once and Future Duke"
+      ],
+      "He-Man and The Masters of The Universe S01 E64 Golden Disks Of Knowledge.mp4": [
+       [
+        1,
+        64
+       ],
+       "S01E64 - Golden Disks of Knowledge"
+      ],
+      "He-Man and The Masters of The Universe S01 E65 The Heart Of A Giant.mp4": [
+       [
+        1,
+        65
+       ],
+       "S01E65 - The Heart of a Giant"
+      ]
+     }
+    },
+    {
+     "identifier": "he-man-and-the-master-of-the-universe-19831985-season-02",
+     "titles": {
+      "He-Man and The Master of The Universe S02 E01 The Cat and the Spider.mp4": [
+       [
+        2,
+        1
+       ],
+       "S02E01 - The Cat and the Spider"
+      ],
+      "He-Man and The Master of The Universe S02 E02 The Energy Beast.mp4": [
+       [
+        2,
+        2
+       ],
+       "S02E02 - The Energy Beast"
+      ],
+      "He-Man and The Master of The Universe S02 E03 Day of The Machines.mp4": [
+       [
+        2,
+        3
+       ],
+       "S02E03 - Day of the Machines"
+      ],
+      "He-Man and The Master of The Universe S02 E04 The Gamesman.mp4": [
+       [
+        2,
+        4
+       ],
+       "S02E04 - The Gamesman"
+      ],
+      "He-Man and The Master of The Universe S02 E05 Fistos Forest.mp4": [
+       [
+        2,
+        5
+       ],
+       "S02E05 - Fisto's Forest"
+      ],
+      "He-Man and The Master of The Universe S02 E06 The Rarest Gift of All.mp4": [
+       [
+        2,
+        6
+       ],
+       "S02E06 - The Rarest Gift of All"
+      ],
+      "He-Man and The Master of The Universe S02 E07 The Great Books Mystery.mp4": [
+       [
+        2,
+        7
+       ],
+       "S02E07 - The Great Books Mystery"
+      ],
+      "He-Man and The Master of The Universe S02 E08 Origin of The Sorceress.mp4": [
+       [
+        2,
+        8
+       ],
+       "S02E08 - Origin of the Sorceress"
+      ],
+      "He-Man and The Master of The Universe S02 E09 Island of Fear.mp4": [
+       [
+        2,
+        9
+       ],
+       "S02E09 - Island of Fear"
+      ],
+      "He-Man and The Master of The Universe S02 E10 To Save Kkeletor.mp4": [
+       [
+        2,
+        10
+       ],
+       "S02E10 - To Save Skeletor"
+      ],
+      "He-Man and The Master of The Universe S02 E11 The Ice Age Cometh.mp4": [
+       [
+        2,
+        11
+       ],
+       "S02E11 - The Ice Age Cometh"
+      ],
+      "He-Man and The Master of The Universe S02 E12 Trouble in Trolla.mp4": [
+       [
+        2,
+        12
+       ],
+       "S02E12 - Trouble in Trolla"
+      ],
+      "He-Man and The Master of The Universe S02 E13 Betrayal of Stratos.mp4": [
+       [
+        2,
+        13
+       ],
+       "S02E13 - Betrayal of Stratos"
+      ],
+      "He-Man and The Master of The Universe S02 E14 Dissapearing Dragons.mp4": [
+       [
+        2,
+        14
+       ],
+       "S02E14 - Disappearing Dragons"
+      ],
+      "He-Man and The Master of The Universe S02 E15 The Shadow of Skeletor.mp4": [
+       [
+        2,
+        15
+       ],
+       "S02E15 - The Shadow of Skeletor"
+      ],
+      "He-Man and The Master of The Universe S02 E16 The Arena.mp4": [
+       [
+        2,
+        16
+       ],
+       "S02E16 - The Arena"
+      ],
+      "He-Man and The Master of The Universe S02 E17 Attack From Below.mp4": [
+       [
+        2,
+        17
+       ],
+       "S02E17 - Attack from Below"
+      ],
+      "He-Man and The Master of The Universe S02 E18 Into The Abyss.mp4": [
+       [
+        2,
+        18
+       ],
+       "S02E18 - Into the Abyss"
+      ],
+      "He-Man and The Master of The Universe S02 E19 Fraidy Cat.mp4": [
+       [
+        2,
+        19
+       ],
+       "S02E19 - Fraidy Cat"
+      ],
+      "He-Man and The Master of The Universe S02 E20 The Rainbow Warrior.mp4": [
+       [
+        2,
+        20
+       ],
+       "S02E20 - The Rainbow Warrior"
+      ],
+      "He-Man and The Master of The Universe S02 E21 A Trip To Morainia.mp4": [
+       [
+        2,
+        21
+       ],
+       "S02E21 - A Trip to Morainia"
+      ],
+      "He-Man and The Master of The Universe S02 E22 Things That Go Bump in the Night.mp4": [
+       [
+        2,
+        22
+       ],
+       "S02E22 - Things That Go Bump in the Night"
+      ],
+      "He-Man and The Master of The Universe S02 E23 Three on a Dare.mp4": [
+       [
+        2,
+        23
+       ],
+       "S02E23 - Three on a Dare"
+      ],
+      "He-Man and The Master of The Universe S02 E24 Just a little Lie.mp4": [
+       [
+        2,
+        24
+       ],
+       "S02E24 - Just a Little Lie"
+      ],
+      "He-Man and The Master of The Universe S02 E25 One for All.mp4": [
+       [
+        2,
+        25
+       ],
+       "S02E25 - One for All"
+      ],
+      "He-Man and The Master of The Universe S02 E26 Jacob and The Widgets.mp4": [
+       [
+        2,
+        26
+       ],
+       "S02E26 - Jacob and the Widgets"
+      ],
+      "He-Man and The Master of The Universe S02 E27 The Littlest Giant.mp4": [
+       [
+        2,
+        27
+       ],
+       "S02E27 - The Littlest Giant"
+      ],
+      "He-Man and The Master of The Universe S02 E28 Troubles Middle Name.mp4": [
+       [
+        2,
+        28
+       ],
+       "S02E28 - Trouble's Middle Name"
+      ],
+      "He-Man and The Master of The Universe S02 E29 Journey to Stone City.mp4": [
+       [
+        2,
+        29
+       ],
+       "S02E29 - Journey to Stone City"
+      ],
+      "He-Man and The Master of The Universe S02 E30 A Bird in the Hand.mp4": [
+       [
+        2,
+        30
+       ],
+       "S02E30 - A Bird in the Hand"
+      ],
+      "He-Man and The Master of The Universe S02 E31 Battlecat.mp4": [
+       [
+        2,
+        31
+       ],
+       "S02E31 - Battlecat"
+      ],
+      "He-Man and The Master of The Universe S02 E32 The Time Wheel.mp4": [
+       [
+        2,
+        32
+       ],
+       "S02E32 - The Time Wheel"
+      ],
+      "He-Man and The Master of The Universe S02 E33 Search for the Past.mp4": [
+       [
+        2,
+        33
+       ],
+       "S02E33 - Search for the Past"
+      ],
+      "He-Man and The Master of The Universe S02 E34 Hunt for He-Man.mp4": [
+       [
+        2,
+        34
+       ],
+       "S02E34 - Hunt for He-Man"
+      ],
+      "He-Man and The Master of The Universe S02 E35 The Greatest Show on Eternia.mp4": [
+       [
+        2,
+        35
+       ],
+       "S02E35 - The Greatest Show on Eternia"
+      ],
+      "He-Man and The Master of The Universe S02 E36 Not so Blind.mp4": [
+       [
+        2,
+        36
+       ],
+       "S02E36 - Not So Blind"
+      ],
+      "He-Man and The Master of The Universe S02 E37 Revenge is Never Sweet.mp4": [
+       [
+        2,
+        37
+       ],
+       "S02E37 - Revenge is Never Sweet"
+      ],
+      "He-Man and The Master of The Universe S02 E38 the Good Shall Survive.mp4": [
+       [
+        2,
+        38
+       ],
+       "S02E38 - the Good Shall Survive"
+      ],
+      "He-Man and The Master of The Universe S02 E39 The Secret of Grayskull.mp4": [
+       [
+        2,
+        39
+       ],
+       "S02E39 - The Secret of Grayskull"
+      ],
+      "He-Man and The Master of The Universe S02 E40 No Job Too Small.mp4": [
+       [
+        2,
+        40
+       ],
+       "S02E40 - No Job Too Small"
+      ],
+      "He-Man and The Master of The Universe S02 E41 The Bitter Rose.mp4": [
+       [
+        2,
+        41
+       ],
+       "S02E41 - The Bitter Rose"
+      ],
+      "He-Man and The Master of The Universe S02 E42 The Gambler.mp4": [
+       [
+        2,
+        42
+       ],
+       "S02E42 - The Gambler"
+      ],
+      "He-Man and The Master of The Universe S02 E43 Teelas Triumph.mp4": [
+       [
+        2,
+        43
+       ],
+       "S02E43 - Teela's Triumph"
+      ],
+      "He-Man and The Master of The Universe S02 E44 Orkos New Friend.mp4": [
+       [
+        2,
+        44
+       ],
+       "S02E44 - Orko's New Friend"
+      ],
+      "He-Man and The Master of The Universe S02 E45 Double Trouble.mp4": [
+       [
+        2,
+        45
+       ],
+       "S02E45 - Double Trouble"
+      ],
+      "He-Man and The Master of The Universe S02 E46 The Eternia Flower.mp4": [
+       [
+        2,
+        46
+       ],
+       "S02E46 - The Eternia Flower"
+      ],
+      "He-Man and The Master of The Universe S02 E47 Mistaken Identity.mp4": [
+       [
+        2,
+        47
+       ],
+       "S02E47 - Mistaken Identity"
+      ],
+      "He-Man and The Master of The Universe S02 E48 Battle of The Dragons.mp4": [
+       [
+        2,
+        48
+       ],
+       "S02E48 - Battle of the Dragons"
+      ],
+      "He-Man and The Master of The Universe S02 E49 Time Doesnt Fly.mp4": [
+       [
+        2,
+        49
+       ],
+       "S02E49 - Time Doesn't Fly"
+      ],
+      "He-Man and The Master of The Universe S02 E50 Herethereskeletors Everywhere.mp4": [
+       [
+        2,
+        50
+       ],
+       "S02E50 - Here, There, Skeletors Everywhere"
+      ],
+      "He-Man and The Master of The Universe S02 E51 Beauty and the Beast.mp4": [
+       [
+        2,
+        51
+       ],
+       "S02E51 - Beauty and the Beast"
+      ],
+      "He-Man and The Master of The Universe S02 E52 Orkos Return.mp4": [
+       [
+        2,
+        52
+       ],
+       "S02E52 - Orko's Return"
+      ],
+      "He-Man and The Master of The Universe S02 E53 Visitors From Earth.mp4": [
+       [
+        2,
+        53
+       ],
+       "S02E53 - Visitors from Earth"
+      ],
+      "He-Man and The Master of The Universe S02 E54 Monster On the Mountain.mp4": [
+       [
+        2,
+        54
+       ],
+       "S02E54 - Monster on the Mountain"
+      ],
+      "He-Man and The Master of The Universe S02 E55 The Magic Falls.mp4": [
+       [
+        2,
+        55
+       ],
+       "S02E55 - The Magic Falls"
+      ],
+      "He-Man and The Master of The Universe S02 E56 Search for a Son.mp4": [
+       [
+        2,
+        56
+       ],
+       "S02E56 - Search for a Son"
+      ],
+      "He-Man and The Master of The Universe S02 E57 Happy Birthday Roboto.mp4": [
+       [
+        2,
+        57
+       ],
+       "S02E57 - Happy Birthday Roboto"
+      ],
+      "He-Man and The Master of The Universe S02 E58 The Toy Maker.mp4": [
+       [
+        2,
+        58
+       ],
+       "S02E58 - The Toy Maker"
+      ],
+      "He-Man and The Master of The Universe S02 E59 Bargain with Evil.mp4": [
+       [
+        2,
+        59
+       ],
+       "S02E59 - Bargain with Evil"
+      ],
+      "He-Man and The Master of The Universe S02 E60 Capture the Comet Keeper.mp4": [
+       [
+        2,
+        60
+       ],
+       "S02E60 - Capture the Comet Keeper"
+      ],
+      "He-Man and The Master of The Universe S02 E61 The Ancient Mirror of Avathar.mp4": [
+       [
+        2,
+        61
+       ],
+       "S02E61 - The Ancient Mirror of Avathar"
+      ],
+      "He-Man and The Master of The Universe S02 E62 The Games.mp4": [
+       [
+        2,
+        62
+       ],
+       "S02E62 - The Games"
+      ],
+      "He-Man and The Master of The Universe S02 E63 To Save The Creatures.mp4": [
+       [
+        2,
+        63
+       ],
+       "S02E63 - To Save the Creatures"
+      ],
+      "He-Man and The Master of The Universe S02 E64 The Cold Zone.mp4": [
+       [
+        2,
+        64
+       ],
+       "S02E64 - The Cold Zone"
+      ],
+      "He-Man and The Masters of The Universe S02 E65 The Problem With Power.mp4": [
+       [
+        2,
+        65
+       ],
+       "S02E65 - The Problem With Power"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "number": 28,
+   "slug": "thundercats",
+   "name": "THUNDERCATS",
+   "blurb": "ThunderCats, the 1985 series. ThunderCats, HO! All 130 episodes across all four seasons, plus the 1986 movie ThunderCats - Ho! in five parts.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 120,
+   "max_seconds": 12000,
+   "title_prefix": "ThunderCats: ",
+   "category": "Cartoons",
+   "sources": [
+    {
+     "identifier": "thunder-cats-season-01-1985",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "ThunderCats S01E01 Exodus.mp4": [
+       [
+        1,
+        1
+       ],
+       "S01E01 - Exodus"
+      ],
+      "ThunderCats S01E02 The Unholy Alliance.mp4": [
+       [
+        1,
+        2
+       ],
+       "S01E02 - The Unholy Alliance"
+      ],
+      "ThunderCats S01E03 Berbils.mp4": [
+       [
+        1,
+        3
+       ],
+       "S01E03 - Berbils"
+      ],
+      "ThunderCats S01E04 The Slaves of Castle Plun-Darr.mp4": [
+       [
+        1,
+        4
+       ],
+       "S01E04 - The Slaves of Castle Plun-Darr"
+      ],
+      "ThunderCats S01E05 Pumm-Ra.mp4": [
+       [
+        1,
+        5
+       ],
+       "S01E05 - Pumm-Ra"
+      ],
+      "ThunderCats S01E06 The Terror of Hammerhand.mp4": [
+       [
+        1,
+        6
+       ],
+       "S01E06 - The Terror of Hammerhand"
+      ],
+      "ThunderCats S01E07 Trouble with Time.mp4": [
+       [
+        1,
+        7
+       ],
+       "S01E07 - Trouble with Time"
+      ],
+      "ThunderCats S01E08 The Tower of Traps.mp4": [
+       [
+        1,
+        8
+       ],
+       "S01E08 - The Tower of Traps"
+      ],
+      "ThunderCats S01E09 The Garden of Delights.mp4": [
+       [
+        1,
+        9
+       ],
+       "S01E09 - The Garden of Delights"
+      ],
+      "ThunderCats S01E10 Mandora The Evil Chaser.mp4": [
+       [
+        1,
+        10
+       ],
+       "S01E10 - Mandora The Evil Chaser"
+      ],
+      "ThunderCats S01E11 The Ghost Warrior.mp4": [
+       [
+        1,
+        11
+       ],
+       "S01E11 - The Ghost Warrior"
+      ],
+      "ThunderCats S01E12 The Doomgaze.mp4": [
+       [
+        1,
+        12
+       ],
+       "S01E12 - The Doomgaze"
+      ],
+      "ThunderCats S01E13 Lord of the Snows.mp4": [
+       [
+        1,
+        13
+       ],
+       "S01E13 - Lord of the Snows"
+      ],
+      "ThunderCats S01E14 The Spaceship Beneath the Sands.mp4": [
+       [
+        1,
+        14
+       ],
+       "S01E14 - The Spaceship Beneath the Sands"
+      ],
+      "ThunderCats S01E15 The Time Capsule.mp4": [
+       [
+        1,
+        15
+       ],
+       "S01E15 - The Time Capsule"
+      ],
+      "ThunderCats S01E16 The Fireballs of Plun-Darr.mp4": [
+       [
+        1,
+        16
+       ],
+       "S01E16 - The Fireballs of Plun-Darr"
+      ],
+      "ThunderCats S01E17 All That Glitters.mp4": [
+       [
+        1,
+        17
+       ],
+       "S01E17 - All That Glitters"
+      ],
+      "ThunderCats S01E18 Spitting Image.mp4": [
+       [
+        1,
+        18
+       ],
+       "S01E18 - Spitting Image"
+      ],
+      "ThunderCats S01E19 Mongor.mp4": [
+       [
+        1,
+        19
+       ],
+       "S01E19 - Mongor"
+      ],
+      "ThunderCats S01E20 Return to Thundera.mp4": [
+       [
+        1,
+        20
+       ],
+       "S01E20 - Return to Thundera"
+      ],
+      "ThunderCats S01E21 Dr. Dometone.mp4": [
+       [
+        1,
+        21
+       ],
+       "S01E21 - Dr. Dometone"
+      ],
+      "ThunderCats S01E22 The Astral Prison.mp4": [
+       [
+        1,
+        22
+       ],
+       "S01E22 - The Astral Prison"
+      ],
+      "ThunderCats S01E23 The Crystal Queen.mp4": [
+       [
+        1,
+        23
+       ],
+       "S01E23 - The Crystal Queen"
+      ],
+      "ThunderCats S01E24 Safari Joe.mp4": [
+       [
+        1,
+        24
+       ],
+       "S01E24 - Safari Joe"
+      ],
+      "ThunderCats S01E25 Snarf Takes Up the Challenge.mp4": [
+       [
+        1,
+        25
+       ],
+       "S01E25 - Snarf Takes Up the Challenge"
+      ],
+      "ThunderCats S01E26 Sixth Sense.mp4": [
+       [
+        1,
+        26
+       ],
+       "S01E26 - Sixth Sense"
+      ],
+      "ThunderCats S01E27 The Thunder-Cutter.mp4": [
+       [
+        1,
+        27
+       ],
+       "S01E27 - The Thunder-Cutter"
+      ],
+      "ThunderCats S01E28 The Wolfrat.mp4": [
+       [
+        1,
+        28
+       ],
+       "S01E28 - The Wolfrat"
+      ],
+      "ThunderCats S01E29 Feliner (Part-01).mp4": [
+       [
+        1,
+        29
+       ],
+       "S01E29 - Feliner (Part-01)"
+      ],
+      "ThunderCats S01E30 Feliner (Part-02).mp4": [
+       [
+        1,
+        30
+       ],
+       "S01E30 - Feliner (Part-02)"
+      ],
+      "ThunderCats S01E31 Mandora and the Pirates.mp4": [
+       [
+        1,
+        31
+       ],
+       "S01E31 - Mandora and the Pirates"
+      ],
+      "ThunderCats S01E32 Return of the Driller.mp4": [
+       [
+        1,
+        32
+       ],
+       "S01E32 - Return of the Driller"
+      ],
+      "ThunderCats S01E33 Dimension Doom.mp4": [
+       [
+        1,
+        33
+       ],
+       "S01E33 - Dimension Doom"
+      ],
+      "ThunderCats S01E34 Queen of 8 Legs.mp4": [
+       [
+        1,
+        34
+       ],
+       "S01E34 - Queen of 8 Legs"
+      ],
+      "ThunderCats S01E35 Sword in a Hole.mp4": [
+       [
+        1,
+        35
+       ],
+       "S01E35 - Sword in a Hole"
+      ],
+      "ThunderCats S01E36 The Evil Harp of Charr-Nin.mp4": [
+       [
+        1,
+        36
+       ],
+       "S01E36 - The Evil Harp of Charr-Nin"
+      ],
+      "ThunderCats S01E37 Lion-O's Anointment First Day The Trial of Strength.mp4": [
+       [
+        1,
+        37
+       ],
+       "S01E37 - Lion-O's Anointment First Day The Trial of Strength"
+      ],
+      "ThunderCats S01E38 The Demolisher.mp4": [
+       [
+        1,
+        38
+       ],
+       "S01E38 - The Demolisher"
+      ],
+      "ThunderCats S01E39 Monkian's Bargain.mp4": [
+       [
+        1,
+        39
+       ],
+       "S01E39 - Monkian's Bargain"
+      ],
+      "ThunderCats S01E40 Tight Squeeze.mp4": [
+       [
+        1,
+        40
+       ],
+       "S01E40 - Tight Squeeze"
+      ],
+      "ThunderCats S01E41 The Micrits.mp4": [
+       [
+        1,
+        41
+       ],
+       "S01E41 - The Micrits"
+      ],
+      "ThunderCats S01E42 Lion-O's Anointment Second Day The Trial of Speed.mp4": [
+       [
+        1,
+        42
+       ],
+       "S01E42 - Lion-O's Anointment Second Day The Trial of Speed"
+      ],
+      "ThunderCats S01E43 The Rock Giant.mp4": [
+       [
+        1,
+        43
+       ],
+       "S01E43 - The Rock Giant"
+      ],
+      "ThunderCats S01E44 Jackalman's Rebellion.mp4": [
+       [
+        1,
+        44
+       ],
+       "S01E44 - Jackalman's Rebellion"
+      ],
+      "ThunderCats S01E45 Turmagar the Tuska.mp4": [
+       [
+        1,
+        45
+       ],
+       "S01E45 - Turmagar the Tuska"
+      ],
+      "ThunderCats S01E46 Lion-O's Anointment Third Day The Trial of Cunning.mp4": [
+       [
+        1,
+        46
+       ],
+       "S01E46 - Lion-O's Anointment Third Day The Trial of Cunning"
+      ],
+      "ThunderCats S01E47 The Mumm-Ra Berbil.mp4": [
+       [
+        1,
+        47
+       ],
+       "S01E47 - The Mumm-Ra Berbil"
+      ],
+      "ThunderCats S01E48 Mechanical Plague.mp4": [
+       [
+        1,
+        48
+       ],
+       "S01E48 - Mechanical Plague"
+      ],
+      "ThunderCats S01E49 Trapped.mp4": [
+       [
+        1,
+        49
+       ],
+       "S01E49 - Trapped"
+      ],
+      "ThunderCats S01E50 Lion-O's Anointment Fourth Day The Trial of Mind Power.mp4": [
+       [
+        1,
+        50
+       ],
+       "S01E50 - Lion-O's Anointment Fourth Day The Trial of Mind Power"
+      ],
+      "ThunderCats S01E51 Excalibur.mp4": [
+       [
+        1,
+        51
+       ],
+       "S01E51 - Excalibur"
+      ],
+      "ThunderCats S01E52 Secret of the Ice King.mp4": [
+       [
+        1,
+        52
+       ],
+       "S01E52 - Secret of the Ice King"
+      ],
+      "ThunderCats S01E53 Good and Ugly.mp4": [
+       [
+        1,
+        53
+       ],
+       "S01E53 - Good and Ugly"
+      ],
+      "ThunderCats S01E54 The Transfer.mp4": [
+       [
+        1,
+        54
+       ],
+       "S01E54 - The Transfer"
+      ],
+      "ThunderCats S01E55 Divide and Conquer.mp4": [
+       [
+        1,
+        55
+       ],
+       "S01E55 - Divide and Conquer"
+      ],
+      "ThunderCats S01E56 Dream Master.mp4": [
+       [
+        1,
+        56
+       ],
+       "S01E56 - Dream Master"
+      ],
+      "ThunderCats S01E57 Out of Sight.mp4": [
+       [
+        1,
+        57
+       ],
+       "S01E57 - Out of Sight"
+      ],
+      "ThunderCats S01E58 The Mountain.mp4": [
+       [
+        1,
+        58
+       ],
+       "S01E58 - The Mountain"
+      ],
+      "ThunderCats S01E59 The Superpower Potion.mp4": [
+       [
+        1,
+        59
+       ],
+       "S01E59 - The Superpower Potion"
+      ],
+      "ThunderCats S01E60 Eye of the Beholder.mp4": [
+       [
+        1,
+        60
+       ],
+       "S01E60 - Eye of the Beholder"
+      ],
+      "ThunderCats S01E61 Lion-O's Anointment Final Day The Trial of Evil.mp4": [
+       [
+        1,
+        61
+       ],
+       "S01E61 - Lion-O's Anointment Final Day The Trial of Evil"
+      ],
+      "ThunderCats S01E62 The Trouble with ThunderKittens.mp4": [
+       [
+        1,
+        62
+       ],
+       "S01E62 - The Trouble with ThunderKittens"
+      ],
+      "ThunderCats S01E63 Mumm-Rana.mp4": [
+       [
+        1,
+        63
+       ],
+       "S01E63 - Mumm-Rana"
+      ],
+      "ThunderCats S01E64 The Shifter.mp4": [
+       [
+        1,
+        64
+       ],
+       "S01E64 - The Shifter"
+      ],
+      "ThunderCats S01E65 Fond Memories.mp4": [
+       [
+        1,
+        65
+       ],
+       "S01E65 - Fond Memories"
+      ]
+     }
+    },
+    {
+     "identifier": "thundercats-season-02-1987",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "ThunderCats S02E01 Mumm-Ra Lives! Part - 01.mp4": [
+       [
+        2,
+        1
+       ],
+       "S02E01 - Mumm-Ra Lives! Part 01"
+      ],
+      "ThunderCats S02E02 Mumm-Ra Lives! Part - 02.mp4": [
+       [
+        2,
+        2
+       ],
+       "S02E02 - Mumm-Ra Lives! Part 02"
+      ],
+      "ThunderCats S02E03 Mumm-Ra Lives! Part - 03.mp4": [
+       [
+        2,
+        3
+       ],
+       "S02E03 - Mumm-Ra Lives! Part 03"
+      ],
+      "ThunderCats S02E04 Mumm-Ra Lives! Part - 04.mp4": [
+       [
+        2,
+        4
+       ],
+       "S02E04 - Mumm-Ra Lives! Part 04"
+      ],
+      "ThunderCats S02E05 Mumm-Ra Lives! Part - 05.mp4": [
+       [
+        2,
+        5
+       ],
+       "S02E05 - Mumm-Ra Lives! Part 05"
+      ],
+      "ThunderCats S02E06 Catfight.mp4": [
+       [
+        2,
+        6
+       ],
+       "S02E06 - Catfight"
+      ],
+      "ThunderCats S02E07 Psych Out!.mp4": [
+       [
+        2,
+        7
+       ],
+       "S02E07 - Psych Out!"
+      ],
+      "ThunderCats S02E08 The Mask of Gorgon.mp4": [
+       [
+        2,
+        8
+       ],
+       "S02E08 - The Mask of Gorgon"
+      ],
+      "ThunderCats S02E09 The Mad Bubbler.mp4": [
+       [
+        2,
+        9
+       ],
+       "S02E09 - The Mad Bubbler"
+      ],
+      "ThunderCats S02E10 Together We Stand.mp4": [
+       [
+        2,
+        10
+       ],
+       "S02E10 - Together We Stand"
+      ],
+      "ThunderCats S02E11 Ravage Island.mp4": [
+       [
+        2,
+        11
+       ],
+       "S02E11 - Ravage Island"
+      ],
+      "ThunderCats S02E12 Time Switch.mp4": [
+       [
+        2,
+        12
+       ],
+       "S02E12 - Time Switch"
+      ],
+      "ThunderCats S02E13 The Sound Stones.mp4": [
+       [
+        2,
+        13
+       ],
+       "S02E13 - The Sound Stones"
+      ],
+      "ThunderCats S02E14 Day of the Eclipse.mp4": [
+       [
+        2,
+        14
+       ],
+       "S02E14 - Day of the Eclipse"
+      ],
+      "ThunderCats S02E15 Sideswipe.mp4": [
+       [
+        2,
+        15
+       ],
+       "S02E15 - Sideswipe"
+      ],
+      "ThunderCats S02E16 Mumm-Rana's Belt.mp4": [
+       [
+        2,
+        16
+       ],
+       "S02E16 - Mumm-Rana's Belt"
+      ],
+      "ThunderCats S02E17 Hachiman's Honor.mp4": [
+       [
+        2,
+        17
+       ],
+       "S02E17 - Hachiman's Honor"
+      ],
+      "ThunderCats S02E18 Runaways.mp4": [
+       [
+        2,
+        18
+       ],
+       "S02E18 - Runaways"
+      ],
+      "ThunderCats S02E19 Hair of the Dog.mp4": [
+       [
+        2,
+        19
+       ],
+       "S02E19 - Hair of the Dog"
+      ],
+      "ThunderCats S02E20 Vultureman's Revenge.mp4": [
+       [
+        2,
+        20
+       ],
+       "S02E20 - Vultureman's Revenge"
+      ]
+     }
+    },
+    {
+     "identifier": "thundercats-season-03-1988",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "ThunderCats S03E01 ThunderCubs Part - 01.mp4": [
+       [
+        3,
+        1
+       ],
+       "S03E01 - ThunderCubs Part 01"
+      ],
+      "ThunderCats S03E02 ThunderCubs Part - 02.mp4": [
+       [
+        3,
+        2
+       ],
+       "S03E02 - ThunderCubs Part 02"
+      ],
+      "ThunderCats S03E03 ThunderCubs Part - 03.mp4": [
+       [
+        3,
+        3
+       ],
+       "S03E03 - ThunderCubs Part 03"
+      ],
+      "ThunderCats S03E04 ThunderCubs Part - 04.mp4": [
+       [
+        3,
+        4
+       ],
+       "S03E04 - ThunderCubs Part 04"
+      ],
+      "ThunderCats S03E05 ThunderCubs Part - 05.mp4": [
+       [
+        3,
+        5
+       ],
+       "S03E05 - ThunderCubs Part 05"
+      ],
+      "ThunderCats S03E06 Totem of Dera.mp4": [
+       [
+        3,
+        6
+       ],
+       "S03E06 - Totem of Dera"
+      ],
+      "ThunderCats S03E07 Chain of Loyalty.mp4": [
+       [
+        3,
+        7
+       ],
+       "S03E07 - Chain of Loyalty"
+      ],
+      "ThunderCats S03E08 Crystal Canyon.mp4": [
+       [
+        3,
+        8
+       ],
+       "S03E08 - Crystal Canyon"
+      ],
+      "ThunderCats S03E09 The Telepathy Beam.mp4": [
+       [
+        3,
+        9
+       ],
+       "S03E09 - The Telepathy Beam"
+      ],
+      "ThunderCats S03E10 Exile Isle.mp4": [
+       [
+        3,
+        10
+       ],
+       "S03E10 - Exile Isle"
+      ],
+      "ThunderCats S03E11 Key to Thundera.mp4": [
+       [
+        3,
+        11
+       ],
+       "S03E11 - Key to Thundera"
+      ],
+      "ThunderCats S03E12 Return of the ThunderCubs.mp4": [
+       [
+        3,
+        12
+       ],
+       "S03E12 - Return of the ThunderCubs"
+      ],
+      "ThunderCats S03E13 The Formula.mp4": [
+       [
+        3,
+        13
+       ],
+       "S03E13 - The Formula"
+      ],
+      "ThunderCats S03E14 Locket of Lies.mp4": [
+       [
+        3,
+        14
+       ],
+       "S03E14 - Locket of Lies"
+      ],
+      "ThunderCats S03E15 Bracelet of Power.mp4": [
+       [
+        3,
+        15
+       ],
+       "S03E15 - Bracelet of Power"
+      ],
+      "ThunderCats S03E16 The Wild Workout.mp4": [
+       [
+        3,
+        16
+       ],
+       "S03E16 - The Wild Workout"
+      ],
+      "ThunderCats S03E17 The Thunderscope.mp4": [
+       [
+        3,
+        17
+       ],
+       "S03E17 - The Thunderscope"
+      ],
+      "ThunderCats S03E18 The Jade Dragon.mp4": [
+       [
+        3,
+        18
+       ],
+       "S03E18 - The Jade Dragon"
+      ],
+      "ThunderCats S03E19 The Circus Train.mp4": [
+       [
+        3,
+        19
+       ],
+       "S03E19 - The Circus Train"
+      ],
+      "ThunderCats S03E20 The Last Day.mp4": [
+       [
+        3,
+        20
+       ],
+       "S03E20 - The Last Day"
+      ]
+     }
+    },
+    {
+     "identifier": "thundercats-season-04-1989",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "ThunderCats S00E09 ThunderCats - Ho! Part - 01.mp4": [
+       [
+        1,
+        91
+       ],
+       "ThunderCats - Ho! The Movie (1986), Part 1"
+      ],
+      "ThunderCats S00E10 ThunderCats - Ho! Part - 02.mp4": [
+       [
+        1,
+        92
+       ],
+       "ThunderCats - Ho! The Movie (1986), Part 2"
+      ],
+      "ThunderCats S00E11 ThunderCats - Ho! Part - 03.mp4": [
+       [
+        1,
+        93
+       ],
+       "ThunderCats - Ho! The Movie (1986), Part 3"
+      ],
+      "ThunderCats S00E12 ThunderCats - Ho! Part - 04.mp4": [
+       [
+        1,
+        94
+       ],
+       "ThunderCats - Ho! The Movie (1986), Part 4"
+      ],
+      "ThunderCats S00E13 ThunderCats - Ho! Part - 05.mp4": [
+       [
+        1,
+        95
+       ],
+       "ThunderCats - Ho! The Movie (1986), Part 5"
+      ],
+      "ThunderCats S04E01 Return to Thundera! Part - 01.mp4": [
+       [
+        4,
+        1
+       ],
+       "S04E01 - Return to Thundera! Part 01"
+      ],
+      "ThunderCats S04E02 Return to Thundera! Part - 02.mp4": [
+       [
+        4,
+        2
+       ],
+       "S04E02 - Return to Thundera! Part 02"
+      ],
+      "ThunderCats S04E03 Return to Thundera! Part - 03.mp4": [
+       [
+        4,
+        3
+       ],
+       "S04E03 - Return to Thundera! Part 03"
+      ],
+      "ThunderCats S04E04 Return to Thundera! Part - 04.mp4": [
+       [
+        4,
+        4
+       ],
+       "S04E04 - Return to Thundera! Part 04"
+      ],
+      "ThunderCats S04E05 Return to Thundera! Part - 05.mp4": [
+       [
+        4,
+        5
+       ],
+       "S04E05 - Return to Thundera! Part 05"
+      ],
+      "ThunderCats S04E06 Leah.mp4": [
+       [
+        4,
+        6
+       ],
+       "S04E06 - Leah"
+      ],
+      "ThunderCats S04E07 Frogman.mp4": [
+       [
+        4,
+        7
+       ],
+       "S04E07 - Frogman"
+      ],
+      "ThunderCats S04E08 The Heritage.mp4": [
+       [
+        4,
+        8
+       ],
+       "S04E08 - The Heritage"
+      ],
+      "ThunderCats S04E09 Screwloose.mp4": [
+       [
+        4,
+        9
+       ],
+       "S04E09 - Screwloose"
+      ],
+      "ThunderCats S04E10 Malcar.mp4": [
+       [
+        4,
+        10
+       ],
+       "S04E10 - Malcar"
+      ],
+      "ThunderCats S04E11 Helpless Laughter.mp4": [
+       [
+        4,
+        11
+       ],
+       "S04E11 - Helpless Laughter"
+      ],
+      "ThunderCats S04E12 Cracker's Revenge.mp4": [
+       [
+        4,
+        12
+       ],
+       "S04E12 - Cracker's Revenge"
+      ],
+      "ThunderCats S04E13 The Mossland Monster.mp4": [
+       [
+        4,
+        13
+       ],
+       "S04E13 - The Mossland Monster"
+      ],
+      "ThunderCats S04E14 Ma-Mutt's Confusion.mp4": [
+       [
+        4,
+        14
+       ],
+       "S04E14 - Ma-Mutt's Confusion"
+      ],
+      "ThunderCats S04E15 Shadowmaster.mp4": [
+       [
+        4,
+        15
+       ],
+       "S04E15 - Shadowmaster"
+      ],
+      "ThunderCats S04E16 Swan Song.mp4": [
+       [
+        4,
+        16
+       ],
+       "S04E16 - Swan Song"
+      ],
+      "ThunderCats S04E17 Touch of Amortus.mp4": [
+       [
+        4,
+        17
+       ],
+       "S04E17 - Touch of Amortus"
+      ],
+      "ThunderCats S04E18 The Zaxx Factor.mp4": [
+       [
+        4,
+        18
+       ],
+       "S04E18 - The Zaxx Factor"
+      ],
+      "ThunderCats S04E19 Well of Doubt.mp4": [
+       [
+        4,
+        19
+       ],
+       "S04E19 - Well of Doubt"
+      ],
+      "ThunderCats S04E20 The Book of Omens.mp4": [
+       [
+        4,
+        20
+       ],
+       "S04E20 - The Book of Omens"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "number": 29,
+   "slug": "daria",
+   "name": "DARIA",
+   "blurb": "Daria, the 1997-2002 MTV series. All 65 episodes of all five seasons, plus the TV movies Is It Fall Yet? and Is It College Yet?",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 120,
+   "max_seconds": 12000,
+   "title_prefix": "Daria: ",
+   "category": "Cartoons",
+   "sources": [
+    {
+     "identifier": "daria-the-full-series_202612",
+     "titles": {
+      "01 S1 EP1 Esteemers.mp4": [
+       [
+        1,
+        1
+       ],
+       "S01E01 - Esteemsters"
+      ],
+      "02 S1 EP2 The Invitation.mp4": [
+       [
+        1,
+        2
+       ],
+       "S01E02 - The Invitation"
+      ],
+      "03 S1 EP3 College Bored.mp4": [
+       [
+        1,
+        3
+       ],
+       "S01E03 - College Bored"
+      ],
+      "04 S1 EP4 Cafe Disaffecto.mp4": [
+       [
+        1,
+        4
+       ],
+       "S01E04 - Cafe Disaffecto"
+      ],
+      "05 S1 EP5 Malled.mp4": [
+       [
+        1,
+        5
+       ],
+       "S01E05 - Malled"
+      ],
+      "06 S1 EP6 This Year's Model.mp4": [
+       [
+        1,
+        6
+       ],
+       "S01E06 - This Year's Model"
+      ],
+      "07 S1 EP7 The Lab Brat.mp4": [
+       [
+        1,
+        7
+       ],
+       "S01E07 - The Lab Brat"
+      ],
+      "08 S1 EP8 Pinch Sitter.mp4": [
+       [
+        1,
+        8
+       ],
+       "S01E08 - Pinch Sitter"
+      ],
+      "09 S1 EP9 Too Cute.mp4": [
+       [
+        1,
+        9
+       ],
+       "S01E09 - Too Cute"
+      ],
+      "10 S1 EP10 The Big House.mp4": [
+       [
+        1,
+        10
+       ],
+       "S01E10 - The Big House"
+      ],
+      "11 S1 EP11 Road Worrier.mp4": [
+       [
+        1,
+        11
+       ],
+       "S01E11 - Road Worrier"
+      ],
+      "12 S1 EP12 The Teachings of Don Jake.mp4": [
+       [
+        1,
+        12
+       ],
+       "S01E12 - The Teachings of Don Jake"
+      ],
+      "13 S1 EP13 The Misery Chick.mp4": [
+       [
+        1,
+        13
+       ],
+       "S01E13 - The Misery Chick"
+      ],
+      "14 S2 EP1 Arts 'N' Crass.mp4": [
+       [
+        2,
+        1
+       ],
+       "S02E01 - Arts 'N' Crass"
+      ],
+      "15 S2 EP2 The Daria Hunter.mp4": [
+       [
+        2,
+        2
+       ],
+       "S02E02 - The Daria Hunter"
+      ],
+      "16 S2 EP3 Quinn The Brain.mp4": [
+       [
+        2,
+        3
+       ],
+       "S02E03 - Quinn The Brain"
+      ],
+      "17 S2 EP4 I Don't.mp4": [
+       [
+        2,
+        4
+       ],
+       "S02E04 - I Don't"
+      ],
+      "18 S2 EP5 That Was Then,This Is Dumb.mp4": [
+       [
+        2,
+        5
+       ],
+       "S02E05 - That Was Then,This Is Dumb"
+      ],
+      "19 S2 EP6 Monster.mp4": [
+       [
+        2,
+        6
+       ],
+       "S02E06 - Monster"
+      ],
+      "20 S2 EP7 The New Kid.mp4": [
+       [
+        2,
+        7
+       ],
+       "S02E07 - The New Kid"
+      ],
+      "21 S2 EP8 Gifted.mp4": [
+       [
+        2,
+        8
+       ],
+       "S02E08 - Gifted"
+      ],
+      "22 S2 EP9 Ill.mp4": [
+       [
+        2,
+        9
+       ],
+       "S02E09 - Ill"
+      ],
+      "23 S2 EP10 Fair Enough.mp4": [
+       [
+        2,
+        10
+       ],
+       "S02E10 - Fair Enough"
+      ],
+      "24 S2 EP11 See Jane Run.mp4": [
+       [
+        2,
+        11
+       ],
+       "S02E11 - See Jane Run"
+      ],
+      "25 S2 EP12 Pierce Me.mp4": [
+       [
+        2,
+        12
+       ],
+       "S02E12 - Pierce Me"
+      ],
+      "26 S2 EP13 Write Where It Hurts.mp4": [
+       [
+        2,
+        13
+       ],
+       "S02E13 - Write Where It Hurts"
+      ],
+      "27 S3 EP1 Daria!.mp4": [
+       [
+        3,
+        1
+       ],
+       "S03E01 - Daria!"
+      ],
+      "28 S3 EP2 Through a Lens Darkly.mp4": [
+       [
+        3,
+        2
+       ],
+       "S03E02 - Through a Lens Darkly"
+      ],
+      "29 S3 EP3 The Old and The Beautiful.mp4": [
+       [
+        3,
+        3
+       ],
+       "S03E03 - The Old and The Beautiful"
+      ],
+      "30 S3 EP4 Depth Takes a Holiday.mp4": [
+       [
+        3,
+        4
+       ],
+       "S03E04 - Depth Takes a Holiday"
+      ],
+      "31 S3 EP5 Daria Dance Party.mp4": [
+       [
+        3,
+        5
+       ],
+       "S03E05 - Daria Dance Party"
+      ],
+      "32 S3 EP6 The Lost Girls.mp4": [
+       [
+        3,
+        6
+       ],
+       "S03E06 - The Lost Girls"
+      ],
+      "33 S3 EP7 It Happened One Nut.mp4": [
+       [
+        3,
+        7
+       ],
+       "S03E07 - It Happened One Nut"
+      ],
+      "34 S3 EP8 Lane Miserables.mp4": [
+       [
+        3,
+        8
+       ],
+       "S03E08 - Lane Miserables"
+      ],
+      "35 S3 EP9 Jake of Hearts.mp4": [
+       [
+        3,
+        9
+       ],
+       "S03E09 - Jake of Hearts"
+      ],
+      "36 S3 EP10 Speedtrapped.mp4": [
+       [
+        3,
+        10
+       ],
+       "S03E10 - Speedtrapped"
+      ],
+      "37 S3 EP11 The Lawndale File.mp4": [
+       [
+        3,
+        11
+       ],
+       "S03E11 - The Lawndale File"
+      ],
+      "38 S3 EP12 Just Add Water.mp4": [
+       [
+        3,
+        12
+       ],
+       "S03E12 - Just Add Water"
+      ],
+      "39 S3 EP13 Jane's Addition.mp4": [
+       [
+        3,
+        13
+       ],
+       "S03E13 - Jane's Addition"
+      ],
+      "40 S4 EP1 Partner's Complaint.mp4": [
+       [
+        4,
+        1
+       ],
+       "S04E01 - Partner's Complaint"
+      ],
+      "41 S4 EP2 Antisocial Climbers.mp4": [
+       [
+        4,
+        2
+       ],
+       "S04E02 - Antisocial Climbers"
+      ],
+      "42 S4 EP3 A Tree Grows In Lawndale.mp4": [
+       [
+        4,
+        3
+       ],
+       "S04E03 - A Tree Grows In Lawndale"
+      ],
+      "43 S4 EP4 Murder, She Snored.mp4": [
+       [
+        4,
+        4
+       ],
+       "S04E04 - Murder, She Snored"
+      ],
+      "44 S4 EP5 The F Word.mp4": [
+       [
+        4,
+        5
+       ],
+       "S04E05 - The F Word"
+      ],
+      "45 S4 EP6 I Loathe a Parade.mp4": [
+       [
+        4,
+        6
+       ],
+       "S04E06 - I Loathe a Parade"
+      ],
+      "46 S4 EP7 Of Human Bonding.mp4": [
+       [
+        4,
+        7
+       ],
+       "S04E07 - Of Human Bonding"
+      ],
+      "47 S4 EP8 Psycho Therapy.mp4": [
+       [
+        4,
+        8
+       ],
+       "S04E08 - Psycho Therapy"
+      ],
+      "48 S4 EP9 Mart of Darkness.mp4": [
+       [
+        4,
+        9
+       ],
+       "S04E09 - Mart of Darkness"
+      ],
+      "49 S4 EP10 Legends of the Mall.mp4": [
+       [
+        4,
+        10
+       ],
+       "S04E10 - Legends of the Mall"
+      ],
+      "50 S4 EP11 Groped by an Angel.mp4": [
+       [
+        4,
+        11
+       ],
+       "S04E11 - Groped by an Angel"
+      ],
+      "51 S4 EP12 Fire!.mp4": [
+       [
+        4,
+        12
+       ],
+       "S04E12 - Fire!"
+      ],
+      "52 S4 EP13 Die! Die! My Darling.mp4": [
+       [
+        4,
+        13
+       ],
+       "S04E13 - Dye! Dye! My Darling!"
+      ],
+      "53 S4 EP14 Is It Fall.mp4": [
+       [
+        4,
+        14
+       ],
+       "Movie - Is It Fall Yet? (2000)"
+      ],
+      "54 S5 EP1 Fizz Ed.mp4": [
+       [
+        5,
+        1
+       ],
+       "S05E01 - Fizz Ed"
+      ],
+      "55 S5 EP2 Sappy Anniversary.mp4": [
+       [
+        5,
+        2
+       ],
+       "S05E02 - Sappy Anniversary"
+      ],
+      "56 S5 EP3 Fat Like Me.mp4": [
+       [
+        5,
+        3
+       ],
+       "S05E03 - Fat Like Me"
+      ],
+      "57 S5 EP4 Camp Fear.mp4": [
+       [
+        5,
+        4
+       ],
+       "S05E04 - Camp Fear"
+      ],
+      "58 S5 EP5 The Story of D.mp4": [
+       [
+        5,
+        5
+       ],
+       "S05E05 - The Story of D"
+      ],
+      "59 S5 EP6 Lucky Strike.mp4": [
+       [
+        5,
+        6
+       ],
+       "S05E06 - Lucky Strike"
+      ],
+      "60 S5 EP7 Art Burn.mp4": [
+       [
+        5,
+        7
+       ],
+       "S05E07 - Art Burn"
+      ],
+      "61 S5 EP8 One J at a Time.mp4": [
+       [
+        5,
+        8
+       ],
+       "S05E08 - One J at a Time"
+      ],
+      "62 S5 EP9 Life in the Past Lane.mp4": [
+       [
+        5,
+        9
+       ],
+       "S05E09 - Life in the Past Lane"
+      ],
+      "63 S5 EP10 Aunt Nauseam.mp4": [
+       [
+        5,
+        10
+       ],
+       "S05E10 - Aunt Nauseam"
+      ],
+      "64 S5 EP11 Prize Fighters.mp4": [
+       [
+        5,
+        11
+       ],
+       "S05E11 - Prize Fighters"
+      ],
+      "65 S5 EP12 My Night at Daria's.mp4": [
+       [
+        5,
+        12
+       ],
+       "S05E12 - My Night at Daria's"
+      ],
+      "66 S5 EP13 Boxing Daria.mp4": [
+       [
+        5,
+        13
+       ],
+       "S05E13 - Boxing Daria"
+      ],
+      "67 S5 EP14 Is It College Yet.mp4": [
+       [
+        5,
+        14
+       ],
+       "Movie - Is It College Yet? (2002)"
+      ],
+      "18 S2 EP5 That Was Then,This Is Dumb.ia.mp4": [
+       [
+        2,
+        5
+       ],
+       "S02E05 - That Was Then,This Is Dumb"
+      ]
+     }
+    }
+   ]
   }
  ]
 }
