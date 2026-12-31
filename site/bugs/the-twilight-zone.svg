@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="the-twilight-zone channel emblem">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2158"/><stop offset="1" stop-color="#0e0a22"/></linearGradient>
+    <pattern id="sl" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="1.2" fill="#000" opacity=".22"/></pattern>
+    <clipPath id="cp"><rect x="3" y="3" width="58" height="58" rx="14"/></clipPath>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="14" fill="url(#bg)" stroke="#b9a5ff" stroke-width="3"/>
+  <g clip-path="url(#cp)">
+    <rect x="3" y="3" width="58" height="5" fill="#b9a5ff"/>
+    <circle cx="32" cy="33" r="20" fill="#17122e" stroke="#d6ccff" stroke-width="2.5"/><path d="M32 34c0-3 4-3 5 0 1 5-5 7-8 4-5-5 0-12 6-11 8 1 10 12 3 16-9 5-18-3-16-12 2-10 15-13 22-6 8 8 4 22-7 25" fill="none" stroke="#b9a5ff" stroke-width="2.5" stroke-linecap="round"/><path d="M13 33c9-13 29-13 38 0-9 13-29 13-38 0z" fill="#fff6d8" stroke="#17122e" stroke-width="2"/><circle cx="32" cy="33" r="6.5" fill="#8f74e8"/><circle cx="32" cy="33" r="3" fill="#17122e"/>
+    <rect x="3" y="3" width="58" height="58" fill="url(#sl)"/>
+  </g>
+</svg>

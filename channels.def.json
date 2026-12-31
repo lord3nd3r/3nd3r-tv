@@ -427,6 +427,1126 @@
    "category": "Star Trek"
   },
   {
+   "number": 59,
+   "slug": "the-twilight-zone",
+   "name": "THE TWILIGHT ZONE",
+   "blurb": "The original 1959-1964 Twilight Zone with Rod Serling. All 156 episodes from all five seasons, in order.",
+   "series": true,
+   "shuffle": false,
+   "order": "episode",
+   "rewind": true,
+   "min_seconds": 1200,
+   "max_seconds": 4000,
+   "title_prefix": "The Twilight Zone: ",
+   "title_replace": [
+    [
+     "\\bMr (?=[A-Z])",
+     "Mr. "
+    ]
+   ],
+   "sources": [
+    {
+     "identifier": "the-twilight-zone-1959-s01s02s03s04s05",
+     "file_regex": "\\.mp4$",
+     "titles": {
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E01.mp4": [
+       [
+        1,
+        1
+       ],
+       "S01E01 - Where Is Everybody"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E02.mp4": [
+       [
+        1,
+        2
+       ],
+       "S01E02 - One for the Angels"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E03.mp4": [
+       [
+        1,
+        3
+       ],
+       "S01E03 - Mr. Denton on Doomsday"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E04.mp4": [
+       [
+        1,
+        4
+       ],
+       "S01E04 - The Sixteen-Millimeter Shrine"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E05.mp4": [
+       [
+        1,
+        5
+       ],
+       "S01E05 - Walking Distance"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E06.mp4": [
+       [
+        1,
+        6
+       ],
+       "S01E06 - Escape Clause"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E07.mp4": [
+       [
+        1,
+        7
+       ],
+       "S01E07 - The Lonely"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E08.mp4": [
+       [
+        1,
+        8
+       ],
+       "S01E08 - Time Enough at Last"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E09.mp4": [
+       [
+        1,
+        9
+       ],
+       "S01E09 - Perchance to Dream"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E10.mp4": [
+       [
+        1,
+        10
+       ],
+       "S01E10 - Judgment Night"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E11.mp4": [
+       [
+        1,
+        11
+       ],
+       "S01E11 - And When the Sky Was Opened"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E12.mp4": [
+       [
+        1,
+        12
+       ],
+       "S01E12 - What You Need"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E13.mp4": [
+       [
+        1,
+        13
+       ],
+       "S01E13 - The Four of Us Are Dying"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E14.mp4": [
+       [
+        1,
+        14
+       ],
+       "S01E14 - Third from the Sun"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E15.mp4": [
+       [
+        1,
+        15
+       ],
+       "S01E15 - I Shot an Arrow into the Air"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E16.mp4": [
+       [
+        1,
+        16
+       ],
+       "S01E16 - The Hitch-Hiker"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E17.mp4": [
+       [
+        1,
+        17
+       ],
+       "S01E17 - The Fever"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E18.mp4": [
+       [
+        1,
+        18
+       ],
+       "S01E18 - The Last Flight"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E19.mp4": [
+       [
+        1,
+        19
+       ],
+       "S01E19 - The Purple Testament"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E20.mp4": [
+       [
+        1,
+        20
+       ],
+       "S01E20 - Elegy"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E21.mp4": [
+       [
+        1,
+        21
+       ],
+       "S01E21 - Mirror Image"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E22.mp4": [
+       [
+        1,
+        22
+       ],
+       "S01E22 - The Monsters Are Due on Maple Street"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E23.mp4": [
+       [
+        1,
+        23
+       ],
+       "S01E23 - A World of Difference"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E24.mp4": [
+       [
+        1,
+        24
+       ],
+       "S01E24 - Long Live Walter Jameson"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E25.mp4": [
+       [
+        1,
+        25
+       ],
+       "S01E25 - People Are Alike All Over"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E26.mp4": [
+       [
+        1,
+        26
+       ],
+       "S01E26 - Execution"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E27.mp4": [
+       [
+        1,
+        27
+       ],
+       "S01E27 - The Big Tall Wish"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E28.mp4": [
+       [
+        1,
+        28
+       ],
+       "S01E28 - A Nice Place to Visit"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E29.mp4": [
+       [
+        1,
+        29
+       ],
+       "S01E29 - Nightmare as a Child"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E30.mp4": [
+       [
+        1,
+        30
+       ],
+       "S01E30 - A Stop at Willoughby"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E31.mp4": [
+       [
+        1,
+        31
+       ],
+       "S01E31 - The Chaser"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E32.mp4": [
+       [
+        1,
+        32
+       ],
+       "S01E32 - A Passage for Trumpet"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E33.mp4": [
+       [
+        1,
+        33
+       ],
+       "S01E33 - Mr. Bevis"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E34.mp4": [
+       [
+        1,
+        34
+       ],
+       "S01E34 - The After Hours"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E35.mp4": [
+       [
+        1,
+        35
+       ],
+       "S01E35 - The Mighty Casey"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S01E36.mp4": [
+       [
+        1,
+        36
+       ],
+       "S01E36 - A World of His Own"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S02E01.mp4": [
+       [
+        2,
+        1
+       ],
+       "S02E01 - King Nine Will Not Return"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S02E02.mp4": [
+       [
+        2,
+        2
+       ],
+       "S02E02 - The Man in the Bottle"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S02E03.mp4": [
+       [
+        2,
+        3
+       ],
+       "S02E03 - Nervous Man in a Four Dollar Room"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S02E04.mp4": [
+       [
+        2,
+        4
+       ],
+       "S02E04 - A Thing About Machines"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S02E05.mp4": [
+       [
+        2,
+        5
+       ],
+       "S02E05 - The Howling Man"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S02E06.mp4": [
+       [
+        2,
+        6
+       ],
+       "S02E06 - Eye of the Beholder"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S02E07.mp4": [
+       [
+        2,
+        7
+       ],
+       "S02E07 - Nick of Time"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S02E08.mp4": [
+       [
+        2,
+        8
+       ],
+       "S02E08 - The Lateness of the Hour"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S02E09.mp4": [
+       [
+        2,
+        9
+       ],
+       "S02E09 - The Trouble with Templeton"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S02E10.mp4": [
+       [
+        2,
+        10
+       ],
+       "S02E10 - A Most Unusual Camera"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S02E11.mp4": [
+       [
+        2,
+        11
+       ],
+       "S02E11 - The Night of the Meek"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S02E12.mp4": [
+       [
+        2,
+        12
+       ],
+       "S02E12 - Dust"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S02E13.mp4": [
+       [
+        2,
+        13
+       ],
+       "S02E13 - Back There"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S02E14.mp4": [
+       [
+        2,
+        14
+       ],
+       "S02E14 - The Whole Truth"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S02E15.mp4": [
+       [
+        2,
+        15
+       ],
+       "S02E15 - The Invaders"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S02E16.mp4": [
+       [
+        2,
+        16
+       ],
+       "S02E16 - A Penny for Your Thoughts"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S02E17.mp4": [
+       [
+        2,
+        17
+       ],
+       "S02E17 - Twenty-Two"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S02E18.mp4": [
+       [
+        2,
+        18
+       ],
+       "S02E18 - The Odyssey of Flight 33"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S02E19.mp4": [
+       [
+        2,
+        19
+       ],
+       "S02E19 - Mr. Dingle, the Strong"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S02E20.mp4": [
+       [
+        2,
+        20
+       ],
+       "S02E20 - Static"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S02E21.mp4": [
+       [
+        2,
+        21
+       ],
+       "S02E21 - The Prime Mover"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S02E22.mp4": [
+       [
+        2,
+        22
+       ],
+       "S02E22 - Long Distance Call"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S02E23.mp4": [
+       [
+        2,
+        23
+       ],
+       "S02E23 - A Hundred Yards Over the Rim"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S02E24.mp4": [
+       [
+        2,
+        24
+       ],
+       "S02E24 - The Rip Van Winkle Caper"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S02E25.mp4": [
+       [
+        2,
+        25
+       ],
+       "S02E25 - The Silence"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S02E26.mp4": [
+       [
+        2,
+        26
+       ],
+       "S02E26 - Shadow Play"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S02E27.mp4": [
+       [
+        2,
+        27
+       ],
+       "S02E27 - The Mind and the Matter"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S02E28.mp4": [
+       [
+        2,
+        28
+       ],
+       "S02E28 - Will the Real Martian Please Stand Up"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S02E29.mp4": [
+       [
+        2,
+        29
+       ],
+       "S02E29 - The Obsolete Man"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E01.mp4": [
+       [
+        3,
+        1
+       ],
+       "S03E01 - Two"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E02.mp4": [
+       [
+        3,
+        2
+       ],
+       "S03E02 - The Arrival"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E03.mp4": [
+       [
+        3,
+        3
+       ],
+       "S03E03 - The Shelter"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E04.mp4": [
+       [
+        3,
+        4
+       ],
+       "S03E04 - The Passersby"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E05.mp4": [
+       [
+        3,
+        5
+       ],
+       "S03E05 - A Game of Pool"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E06.mp4": [
+       [
+        3,
+        6
+       ],
+       "S03E06 - The Mirror"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E07.mp4": [
+       [
+        3,
+        7
+       ],
+       "S03E07 - The Grave"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E08.mp4": [
+       [
+        3,
+        8
+       ],
+       "S03E08 - It's a Good Life"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E09.mp4": [
+       [
+        3,
+        9
+       ],
+       "S03E09 - Deaths-Head Revisited"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E10.mp4": [
+       [
+        3,
+        10
+       ],
+       "S03E10 - The Midnight Sun"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E11.mp4": [
+       [
+        3,
+        11
+       ],
+       "S03E11 - Still Valley"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E12.mp4": [
+       [
+        3,
+        12
+       ],
+       "S03E12 - The Jungle"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E13.mp4": [
+       [
+        3,
+        13
+       ],
+       "S03E13 - Once Upon a Time"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E14.mp4": [
+       [
+        3,
+        14
+       ],
+       "S03E14 - Five Characters in Search of an Exit"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E15.mp4": [
+       [
+        3,
+        15
+       ],
+       "S03E15 - A Quality of Mercy"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E16.mp4": [
+       [
+        3,
+        16
+       ],
+       "S03E16 - Nothing in the Dark"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E17.mp4": [
+       [
+        3,
+        17
+       ],
+       "S03E17 - One More Pallbearer"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E18.mp4": [
+       [
+        3,
+        18
+       ],
+       "S03E18 - Dead Man's Shoes"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E19.mp4": [
+       [
+        3,
+        19
+       ],
+       "S03E19 - The Hunt"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E20.mp4": [
+       [
+        3,
+        20
+       ],
+       "S03E20 - Showdown with Rance McGrew"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E21.mp4": [
+       [
+        3,
+        21
+       ],
+       "S03E21 - Kick the Can"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E22.mp4": [
+       [
+        3,
+        22
+       ],
+       "S03E22 - A Piano in the House"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E23.mp4": [
+       [
+        3,
+        23
+       ],
+       "S03E23 - The Last Rites of Jeff Myrtlebank"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E24.mp4": [
+       [
+        3,
+        24
+       ],
+       "S03E24 - To Serve Man"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E25.mp4": [
+       [
+        3,
+        25
+       ],
+       "S03E25 - The Fugitive"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E26.mp4": [
+       [
+        3,
+        26
+       ],
+       "S03E26 - Little Girl Lost"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E27.mp4": [
+       [
+        3,
+        27
+       ],
+       "S03E27 - Person or Persons Unknown"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E28.mp4": [
+       [
+        3,
+        28
+       ],
+       "S03E28 - The Little People"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E29.mp4": [
+       [
+        3,
+        29
+       ],
+       "S03E29 - Four O'Clock"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E30.mp4": [
+       [
+        3,
+        30
+       ],
+       "S03E30 - Hocus-Pocus and Frisby"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E31.mp4": [
+       [
+        3,
+        31
+       ],
+       "S03E31 - The Trade-Ins"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E32.mp4": [
+       [
+        3,
+        32
+       ],
+       "S03E32 - The Gift"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E33.mp4": [
+       [
+        3,
+        33
+       ],
+       "S03E33 - The Dummy"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E34.mp4": [
+       [
+        3,
+        34
+       ],
+       "S03E34 - Young Man's Fancy"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E35.mp4": [
+       [
+        3,
+        35
+       ],
+       "S03E35 - I Sing the Body Electric"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E36.mp4": [
+       [
+        3,
+        36
+       ],
+       "S03E36 - Cavender Is Coming"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S03E37.mp4": [
+       [
+        3,
+        37
+       ],
+       "S03E37 - The Changing of the Guard"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S04E01.mp4": [
+       [
+        4,
+        1
+       ],
+       "S04E01 - In His Image"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S04E02.mp4": [
+       [
+        4,
+        2
+       ],
+       "S04E02 - The Thirty-Fathom Grave"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S04E03.mp4": [
+       [
+        4,
+        3
+       ],
+       "S04E03 - Valley of the Shadow"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S04E04.mp4": [
+       [
+        4,
+        4
+       ],
+       "S04E04 - He's Alive"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S04E05.mp4": [
+       [
+        4,
+        5
+       ],
+       "S04E05 - Mute"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S04E06.mp4": [
+       [
+        4,
+        6
+       ],
+       "S04E06 - Death Ship"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S04E07.mp4": [
+       [
+        4,
+        7
+       ],
+       "S04E07 - Jess-Belle"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S04E08.mp4": [
+       [
+        4,
+        8
+       ],
+       "S04E08 - Miniature"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S04E09.mp4": [
+       [
+        4,
+        9
+       ],
+       "S04E09 - Printer's Devil"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S04E10.mp4": [
+       [
+        4,
+        10
+       ],
+       "S04E10 - No Time Like the Past"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S04E11.mp4": [
+       [
+        4,
+        11
+       ],
+       "S04E11 - The Parallel"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S04E12.mp4": [
+       [
+        4,
+        12
+       ],
+       "S04E12 - I Dream of Genie"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S04E13.mp4": [
+       [
+        4,
+        13
+       ],
+       "S04E13 - The New Exhibit"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S04E14.mp4": [
+       [
+        4,
+        14
+       ],
+       "S04E14 - Of Late I Think of Cliffordville"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S04E15.mp4": [
+       [
+        4,
+        15
+       ],
+       "S04E15 - The Incredible World of Horace Ford"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S04E16.mp4": [
+       [
+        4,
+        16
+       ],
+       "S04E16 - On Thursday We Leave for Home"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S04E17.mp4": [
+       [
+        4,
+        17
+       ],
+       "S04E17 - Passage on the Lady Anne"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S04E18.mp4": [
+       [
+        4,
+        18
+       ],
+       "S04E18 - The Bard"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E01.mp4": [
+       [
+        5,
+        1
+       ],
+       "S05E01 - In Praise of Pip"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E02.mp4": [
+       [
+        5,
+        2
+       ],
+       "S05E02 - Steel"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E03.mp4": [
+       [
+        5,
+        3
+       ],
+       "S05E03 - Nightmare at 20,000 Feet"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E04.mp4": [
+       [
+        5,
+        4
+       ],
+       "S05E04 - A Kind of a Stopwatch"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E05.mp4": [
+       [
+        5,
+        5
+       ],
+       "S05E05 - The Last Night of a Jockey"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E06.mp4": [
+       [
+        5,
+        6
+       ],
+       "S05E06 - Living Doll"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E07.mp4": [
+       [
+        5,
+        7
+       ],
+       "S05E07 - The Old Man in the Cave"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E08.mp4": [
+       [
+        5,
+        8
+       ],
+       "S05E08 - Uncle Simon"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E09.mp4": [
+       [
+        5,
+        9
+       ],
+       "S05E09 - Probe 7, Over and Out"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E10.mp4": [
+       [
+        5,
+        10
+       ],
+       "S05E10 - The 7th Is Made Up of Phantoms"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E11.mp4": [
+       [
+        5,
+        11
+       ],
+       "S05E11 - A Short Drink from a Certain Fountain"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E12.mp4": [
+       [
+        5,
+        12
+       ],
+       "S05E12 - Ninety Years Without Slumbering"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E13.mp4": [
+       [
+        5,
+        13
+       ],
+       "S05E13 - Ring-a-Ding Girl"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E14.mp4": [
+       [
+        5,
+        14
+       ],
+       "S05E14 - You Drive"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E15.mp4": [
+       [
+        5,
+        15
+       ],
+       "S05E15 - The Long Morrow"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E16.mp4": [
+       [
+        5,
+        16
+       ],
+       "S05E16 - The Self-Improvement of Salvadore Ross"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E17.mp4": [
+       [
+        5,
+        17
+       ],
+       "S05E17 - Number 12 Looks Just Like You"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E18.mp4": [
+       [
+        5,
+        18
+       ],
+       "S05E18 - Black Leather Jackets"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E19.mp4": [
+       [
+        5,
+        19
+       ],
+       "S05E19 - Night Call"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E20.mp4": [
+       [
+        5,
+        20
+       ],
+       "S05E20 - From Agnes - With Love"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E21.mp4": [
+       [
+        5,
+        21
+       ],
+       "S05E21 - Spur of the Moment"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E22.mp4": [
+       [
+        5,
+        22
+       ],
+       "S05E22 - An Occurrence at Owl Creek Bridge"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E23.mp4": [
+       [
+        5,
+        23
+       ],
+       "S05E23 - Queen of the Nile"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E24.mp4": [
+       [
+        5,
+        24
+       ],
+       "S05E24 - What's in the Box"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E25.mp4": [
+       [
+        5,
+        25
+       ],
+       "S05E25 - The Masks"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E26.mp4": [
+       [
+        5,
+        26
+       ],
+       "S05E26 - I Am the Night - Color Me Black"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E27.mp4": [
+       [
+        5,
+        27
+       ],
+       "S05E27 - Sounds and Silences"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E28.mp4": [
+       [
+        5,
+        28
+       ],
+       "S05E28 - Caesar and Me"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E29.mp4": [
+       [
+        5,
+        29
+       ],
+       "S05E29 - The Jeopardy Room"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E30.mp4": [
+       [
+        5,
+        30
+       ],
+       "S05E30 - Stopover in a Quiet Town"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E31.mp4": [
+       [
+        5,
+        31
+       ],
+       "S05E31 - The Encounter"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E32.mp4": [
+       [
+        5,
+        32
+       ],
+       "S05E32 - Mr. Garrity and the Graves"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E33.mp4": [
+       [
+        5,
+        33
+       ],
+       "S05E33 - The Brain Center at Whipple's"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E34.mp4": [
+       [
+        5,
+        34
+       ],
+       "S05E34 - Come Wander with Me"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E35.mp4": [
+       [
+        5,
+        35
+       ],
+       "S05E35 - The Fear"
+      ],
+      "the-twilight-zone-1959-s01s02s03s04s05.S05E36.mp4": [
+       [
+        5,
+        36
+       ],
+       "S05E36 - The Bewitchin' Pool"
+      ]
+     }
+    }
+   ],
+   "category": "Classic TV"
+  },
+  {
    "number": 60,
    "slug": "dusty-trail",
    "name": "DUSTY TRAIL",

@@ -75,6 +75,7 @@ FAVICON = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
 '''
 
 GLYPHS = {
+  "the-twilight-zone": '<circle cx="32" cy="33" r="20" fill="#17122e" stroke="#d6ccff" stroke-width="2.5"/><path d="M32 34c0-3 4-3 5 0 1 5-5 7-8 4-5-5 0-12 6-11 8 1 10 12 3 16-9 5-18-3-16-12 2-10 15-13 22-6 8 8 4 22-7 25" fill="none" stroke="#b9a5ff" stroke-width="2.5" stroke-linecap="round"/><path d="M13 33c9-13 29-13 38 0-9 13-29 13-38 0z" fill="#fff6d8" stroke="#17122e" stroke-width="2"/><circle cx="32" cy="33" r="6.5" fill="#8f74e8"/><circle cx="32" cy="33" r="3" fill="#17122e"/>',
   "hearthside": '<path d="M32 14c2 8-6 10-6 18a10 10 0 0 0 20 0c0-5-3-7-4-11-2 3-3 4-5 5 1-5-2-8-5-12z" fill="#ffb23f"/><path d="M34 30c1 4-3 5-3 8a4 4 0 0 0 8 0c0-3-2-4-2-6z" fill="#fff1b8"/>',
   "saturday-morning": '<path d="M32 12l5 12 13 1-10 8 3 13-11-7-11 7 3-13-10-8 13-1z" fill="#ffe066"/><circle cx="32" cy="33" r="4" fill="#ff4fa3"/>',
   "slapstick": '<circle cx="32" cy="34" r="15" fill="#fff6d8"/><circle cx="26" cy="30" r="2.5" fill="#1a1236"/><circle cx="38" cy="30" r="2.5" fill="#1a1236"/><path d="M24 39q8 8 16 0" stroke="#1a1236" stroke-width="2.5" fill="none"/><path d="M17 24q15-12 30 0l-3-8h-24z" fill="#ff4fa3"/>',
@@ -110,6 +111,7 @@ GLYPHS = {
   "travelogue": '<rect x="14" y="20" width="36" height="26" rx="4" fill="#c98a4b" stroke="#fff1b8" stroke-width="2"/><path d="M25 20v-4h14v4" stroke="#fff1b8" stroke-width="2" fill="none"/><path d="M32 20v26M14 33h36" stroke="#6b3f1d" stroke-width="2"/><circle cx="41" cy="40" r="4" fill="#3fe0c5"/>',
 }
 ACCENTS = {
+  "the-twilight-zone": "#b9a5ff",
   "hearthside": "#ff7a3d", "saturday-morning": "#ffd23f", "slapstick": "#ff4fa3", "laugh-track": "#3fe0c5",
   "computer-chronicles": "#6ee7a8", "homeroom": "#ffe066", "manners-matter": "#ff8fc7", "commercial-break": "#ffb23f",
   "wild-kingdom": "#3fe0c5", "newsreel": "#c9c3e6", "mission-control": "#4f8cff", "starship": "#9fd3ff",
