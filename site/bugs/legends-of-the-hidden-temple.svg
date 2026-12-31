@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="legends-of-the-hidden-temple channel emblem">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2158"/><stop offset="1" stop-color="#0e0a22"/></linearGradient>
+    <pattern id="sl" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="1.2" fill="#000" opacity=".22"/></pattern>
+    <clipPath id="cp"><rect x="3" y="3" width="58" height="58" rx="14"/></clipPath>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="14" fill="url(#bg)" stroke="#e6b85c" stroke-width="3"/>
+  <g clip-path="url(#cp)">
+    <rect x="3" y="3" width="58" height="5" fill="#e6b85c"/>
+    <path d="M10 27L32 12l22 15z" fill="#e6b85c"/><rect x="12" y="28" width="40" height="5" fill="#c9973d"/><g fill="#e6b85c"><rect x="15" y="34" width="6" height="14"/><rect x="29" y="34" width="6" height="14"/><rect x="43" y="34" width="6" height="14"/><rect x="10" y="49" width="44" height="5"/></g><circle cx="32" cy="22" r="3" fill="#17122e"/>
+    <rect x="3" y="3" width="58" height="58" fill="url(#sl)"/>
+  </g>
+</svg>

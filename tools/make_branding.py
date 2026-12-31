@@ -156,6 +156,13 @@ GLYPHS = {
   'angel': '<path d="M29 35C18 35 10 27 9 15c9 5 15 10 20 20zM35 35c11 0 19-8 20-20-9 5-15 10-20 20z" fill="#e8f0ff"/><path d="M20 17c12 11 12 25 0 36V17z" fill="#8fb7ff"/><path d="M44 17C32 28 32 42 44 53V17z" fill="#8fb7ff"/><path d="M9 18l9 13 4-2-3 8 8 0-10 5c-5-7-8-15-8-24zM55 18l-9 13-4-2 3 8-8 0 10 5c5-7 8-15 8-24z" fill="#e8f0ff"/>',
   'roswell': '<path d="M32 12c-20 0-22 16-16 27 5 10 12 15 16 15s11-5 16-15c6-11 4-27-16-27z" fill="#7dff9b"/><path d="M18 28c8 0 12 4 12 10-8 0-12-4-12-10zM46 28c-8 0-12 4-12 10 8 0 12-4 12-10z" fill="#10201b"/>',
   'supernatural': '<circle cx="32" cy="33" r="18" fill="none" stroke="#ffe2c4" stroke-width="2.5"/><path d="M32 15l10 29-25-18h30L22 44z" fill="none" stroke="#ff9d4d" stroke-width="2.5" stroke-linejoin="round"/>',
+  'spongebob-squarepants': '<rect x="15" y="11" width="34" height="45" rx="5" fill="#ffe135" stroke="#8a6d00" stroke-width="1.5"/><circle cx="25" cy="24" r="6" fill="#fff" stroke="#503f16"/><circle cx="39" cy="24" r="6" fill="#fff" stroke="#503f16"/><circle cx="26" cy="25" r="2.3" fill="#1677b8"/><circle cx="38" cy="25" r="2.3" fill="#1677b8"/><path d="M23 35q9 11 18 0z" fill="#8d291f" stroke="#503f16"/><path d="M29 37h6v5h-6z" fill="#fff"/><path d="M15 46h34v10H15z" fill="#8b5a2b"/><path d="M30 45h4l2 10h-8z" fill="#d9352b"/><circle cx="19" cy="15" r="1.7" fill="#a8b52b"/><circle cx="44" cy="39" r="2" fill="#a8b52b"/>',
+  'rugrats': '<path d="M17 54V39q15-8 30 0v15z" fill="#a8e6a1"/><circle cx="32" cy="29" r="17" fill="#ffe0b5"/><path d="M30 13q-3-6 3-6 5 1 2 6" fill="none" stroke="#6b4526" stroke-width="2"/><circle cx="26" cy="26" r="2.3" fill="#17122e"/><circle cx="38" cy="26" r="2.3" fill="#17122e"/><ellipse cx="32" cy="36" rx="6" ry="4" fill="#7cc7ff" stroke="#fff6d8"/><circle cx="32" cy="36" r="1.5" fill="#17122e"/>',
+  'doug': '<path d="M13 13h38l6 9-3 8 4 8-6 7 1 7H13l-5-7 4-8-5-7 6-8z" fill="#17122e" stroke="#ffb347" stroke-width="2"/><text x="32" y="39" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="13" fill="#ffb347">DOUG</text>',
+  'angry-beavers': '<circle cx="32" cy="28" r="18" fill="#a9693d" stroke="#ffb36b" stroke-width="2"/><path d="M19 20l10 5M45 20l-10 5" stroke="#24150e" stroke-width="3" stroke-linecap="round"/><circle cx="25" cy="28" r="2.5" fill="#17122e"/><circle cx="39" cy="28" r="2.5" fill="#17122e"/><ellipse cx="32" cy="38" rx="12" ry="8" fill="#f3d2a2"/><ellipse cx="32" cy="34" rx="5" ry="3" fill="#3b2117"/><rect x="26" y="40" width="6" height="14" rx="2" fill="#fff6d8" stroke="#3b2117"/><rect x="32" y="40" width="6" height="14" rx="2" fill="#fff6d8" stroke="#3b2117"/>',
+  'classic-nick': '<path d="M13 13h38l6 9-3 8 4 8-6 7 1 7H13l-5-7 4-8-5-7 6-8z" fill="#17122e" stroke="#ff8a1f" stroke-width="2"/><text x="32" y="30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="7" fill="#ff8a1f">classic</text><text x="32" y="45" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="13" fill="#ff8a1f">NICK</text>',
+  'all-that': '<path d="M13 13h38l6 9-3 8 4 8-6 7 1 7H13l-5-7 4-8-5-7 6-8z" fill="#17122e" stroke="#ffe066" stroke-width="2"/><text x="32" y="30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="17" fill="#ffe066">ALL</text><text x="32" y="45" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="13" fill="#ffe066">THAT</text>',
+  'legends-of-the-hidden-temple': '<path d="M10 27L32 12l22 15z" fill="#e6b85c"/><rect x="12" y="28" width="40" height="5" fill="#c9973d"/><g fill="#e6b85c"><rect x="15" y="34" width="6" height="14"/><rect x="29" y="34" width="6" height="14"/><rect x="43" y="34" width="6" height="14"/><rect x="10" y="49" width="44" height="5"/></g><circle cx="32" cy="22" r="3" fill="#17122e"/>',
 }
 ACCENTS = {
   'mtv-originals': '#b4ff39',
@@ -221,6 +228,13 @@ ACCENTS = {
   'angel': '#8fb7ff',
   'roswell': '#7dff9b',
   'supernatural': '#ff9d4d',
+  'spongebob-squarepants': '#ffe135',
+  'rugrats': '#a8e6a1',
+  'doug': '#ffb347',
+  'angry-beavers': '#ff8c42',
+  'classic-nick': '#ff8a1f',
+  'all-that': '#ffe066',
+  'legends-of-the-hidden-temple': '#e6b85c',
 }
 
 def bug(slug):
