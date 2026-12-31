@@ -75,6 +75,7 @@ FAVICON = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
 '''
 
 GLYPHS = {
+  'mtv-originals': '<path d="M24 17l-5-7m19 7l5-7" stroke="#b4ff39" stroke-width="3" stroke-linecap="round"/><rect x="10" y="18" width="44" height="34" rx="4" fill="#17122e" stroke="#b4ff39" stroke-width="3"/><path d="M16 44l-1-18 8 9 7-11 3 20" fill="none" stroke="#ffe066" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><rect x="34" y="33" width="16" height="12" rx="1" fill="#ff4fa3" transform="rotate(-8 42 39)"/><text x="42" y="42" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="8" fill="#fff6d8" transform="rotate(-8 42 39)">TV</text><path d="M22 53v4m20-4v4" stroke="#b4ff39" stroke-width="3" stroke-linecap="round"/>',
   'alfred-hitchcock-presents': '<path d="M22 46c-2-10 0-20 6-25 5-4 12-3 14 2 1 3 0 5 2 7l3 3-3 1c0 3-1 5-3 6l1 6z" fill="#1a1236" stroke="#fff6d8" stroke-width="1.6" stroke-linejoin="round"/><text x="32" y="57.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="6.5" letter-spacing=".4" fill="#fff6d8">HITCHCOCK</text>',
   'alfred-hitchcock-hour': '<circle cx="32" cy="30" r="17" fill="#111" stroke="#e8e2c8" stroke-width="2"/><path d="M32 30V18M32 30l8 5" stroke="#e8e2c8" stroke-width="2.2" stroke-linecap="round"/><circle cx="32" cy="30" r="1.8" fill="#e8e2c8"/><text x="32" y="57.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="7" letter-spacing=".4" fill="#e8e2c8">HOUR</text>',
   'hitchcock-movies': '<rect x="14" y="16" width="36" height="26" rx="2" fill="#111" stroke="#e8e2c8" stroke-width="1.8"/><path d="M14 22h36M14 36h36" stroke="#e8e2c8" stroke-width="1"/><path d="M28 25l10 5-10 5z" fill="#fff6d8"/><text x="32" y="56" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="6" letter-spacing=".4" fill="#e8e2c8">HITCHCOCK</text>',
@@ -139,6 +140,7 @@ GLYPHS = {
   'classic-vh1': '<circle cx="32" cy="27" r="20" fill="#17122e" stroke="#3fe0c5" stroke-width="3"/><circle cx="32" cy="27" r="14" fill="none" stroke="#3fe0c5" stroke-width="1" opacity=".5"/><path d="M36 18v20" stroke="#fff6d8" stroke-width="3"/><path d="M36 18l10 4v5l-10-3" fill="#fff6d8"/><ellipse cx="31" cy="39" rx="5.5" ry="4" fill="#fff6d8"/><text x="32" y="57.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="9" letter-spacing=".4" fill="#3fe0c5">VH1</text>',
 }
 ACCENTS = {
+  'mtv-originals': '#b4ff39',
   'classic-vh1': '#3fe0c5',
   'classic-mtv': '#ff4fa3',
   'alfred-hitchcock-presents': '#e8e2c8',
