@@ -30,8 +30,13 @@ def log(*a):
     print(time.strftime("%Y-%m-%d %H:%M:%S"), *a, flush=True)
 
 
+def is_live(c):
+    return c.get("type") == "live_hls"
+
+
 def verify(data):
-    items = [(c, p) for c in data["channels"] for p in c["programs"]]
+    # Live stream channels have no archive.org files to check.
+    items = [(c, p) for c in data["channels"] if not is_live(c) for p in c.get("programs", [])]
     with ThreadPoolExecutor(8) as ex:
         results = list(ex.map(lambda cp: check_url(video_url(cp[1])), items))
     dead = [(c, p, why) for (c, p), (ok, why) in zip(items, results) if ok is False]
@@ -43,10 +48,12 @@ def sane(new, old):
     if len(new["channels"]) < len(old["channels"]):
         return False
     for c in new["channels"]:
+        if is_live(c):
+            continue
         if len(c["programs"]) < 2 or c["duration"] < 3600:
             return False
-    old_n = sum(len(c["programs"]) for c in old["channels"])
-    new_n = sum(len(c["programs"]) for c in new["channels"])
+    old_n = sum(len(c["programs"]) for c in old["channels"] if not is_live(c))
+    new_n = sum(len(c["programs"]) for c in new["channels"] if not is_live(c))
     return new_n >= 0.5 * old_n
 
 
@@ -101,6 +108,9 @@ def main():
             pruned = dict(old)
             pruned["channels"] = []
             for c in old["channels"]:
+                if is_live(c):
+                    pruned["channels"].append(c)
+                    continue
                 ps = [p for p in c["programs"] if (p["id"], p["file"]) not in dead_keys]
                 if ps:
                     c = dict(c, programs=ps, duration=round(sum(p["duration"] for p in ps), 2))
@@ -122,6 +132,9 @@ def main():
     with open(CHANNELS) as f:
         final = json.load(f)
     for c in final["channels"]:
+        if is_live(c):
+            log(f"  {c['number']} {c['name']}: live stream {c.get('hls', '')}")
+            continue
         log(f"  {c['number']} {c['name']}: {len(c['programs'])} items, {c['duration'] / 3600:.1f} h")
 
 

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="wiriamu channel emblem">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2158"/><stop offset="1" stop-color="#0e0a22"/></linearGradient>
+    <pattern id="sl" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="1.2" fill="#000" opacity=".22"/></pattern>
+    <clipPath id="cp"><rect x="3" y="3" width="58" height="58" rx="14"/></clipPath>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="14" fill="url(#bg)" stroke="#7CFC9A" stroke-width="3"/>
+  <g clip-path="url(#cp)">
+    <rect x="3" y="3" width="58" height="5" fill="#7CFC9A"/>
+    <rect x="12" y="18" width="40" height="27" rx="4" fill="#d8ffe4" stroke="#7CFC9A" stroke-width="2"/><circle cx="24" cy="31" r="5" fill="#1a1030"/><circle cx="40" cy="31" r="5" fill="#1a1030"/><circle cx="25.5" cy="29.5" r="1.6" fill="#fff"/><circle cx="41.5" cy="29.5" r="1.6" fill="#fff"/><path d="M22 40h20" stroke="#1a1030" stroke-width="2" stroke-linecap="round"/><path d="M32 18l-4-7M32 18l5-7" stroke="#7CFC9A" stroke-width="2" stroke-linecap="round"/>
+    <text x="32" y="57" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="7" fill="#7CFC9A">MST3K</text>
+    <rect x="3" y="3" width="58" height="58" fill="url(#sl)"/>
+  </g>
+  <circle cx="52" cy="14" r="4" fill="#e0142c"/>
+</svg>

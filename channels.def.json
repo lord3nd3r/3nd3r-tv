@@ -113573,6 +113573,42 @@
      "file_regex": "^(?:Call\\.For\\.Help\\.Canada\\.2004\\.12\\.31\\.mp4)$"
     }
    ]
+  },
+  {
+   "number": 151,
+   "slug": "chillertheatre",
+   "name": "CHILLER THEATRE",
+   "blurb": "Live 24/7 from Vaughn Live: horror, sci-fi, fantasy, thrillers, action, comedies, short films and toons.",
+   "category": "Live",
+   "type": "live_hls",
+   "hls": "https://gateway33.vaughnsoft.net/vl/chillertheatre.m3u8",
+   "page": "https://vaughnlive.com/chillertheatre",
+   "source_name": "Vaughn Live",
+   "live_title": "Horror, Sci-Fi, Fantasy, Thrillers & Toons"
+  },
+  {
+   "number": 152,
+   "slug": "crab",
+   "name": "CRAB",
+   "blurb": "Live 24/7 from Vaughn Live: Family Guy, American Dad and The Cleveland Show.",
+   "category": "Live",
+   "type": "live_hls",
+   "hls": "https://gateway33.vaughnsoft.net/vl/crab.m3u8",
+   "page": "https://vaughnlive.com/crab",
+   "source_name": "Vaughn Live",
+   "live_title": "Family Guy, American Dad & The Cleveland Show"
+  },
+  {
+   "number": 153,
+   "slug": "wiriamu",
+   "name": "WIRIAMU",
+   "blurb": "Live 24/7 from Vaughn Live: Mystery Science Theater 3000 and RiffTrax.",
+   "category": "Live",
+   "type": "live_hls",
+   "hls": "https://gateway33.vaughnsoft.net/vl/wiriamu.m3u8",
+   "page": "https://vaughnlive.com/wiriamu",
+   "source_name": "Vaughn Live",
+   "live_title": "Mystery Science Theater 3000 + RiffTrax"
   }
  ]
 }

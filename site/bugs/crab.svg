@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="crab channel emblem">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2158"/><stop offset="1" stop-color="#0e0a22"/></linearGradient>
+    <pattern id="sl" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="1.2" fill="#000" opacity=".22"/></pattern>
+    <clipPath id="cp"><rect x="3" y="3" width="58" height="58" rx="14"/></clipPath>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="14" fill="url(#bg)" stroke="#ffd23f" stroke-width="3"/>
+  <g clip-path="url(#cp)">
+    <rect x="3" y="3" width="58" height="5" fill="#ffd23f"/>
+    <ellipse cx="32" cy="32" rx="14" ry="9" fill="#e8452c"/><path d="M18 30l-7-6M46 30l7-6" stroke="#e8452c" stroke-width="3" stroke-linecap="round"/><circle cx="10" cy="22" r="4" fill="#e8452c"/><circle cx="54" cy="22" r="4" fill="#e8452c"/><path d="M27 24v-5M37 24v-5" stroke="#e8452c" stroke-width="2"/><circle cx="27" cy="18" r="2.2" fill="#fff"/><circle cx="37" cy="18" r="2.2" fill="#fff"/><path d="M19 38l-6 5M45 38l6 5M22 40l-3 6M42 40l3 6" stroke="#e8452c" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="32" y="57" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="7" fill="#ffd23f">CRAB</text>
+    <rect x="3" y="3" width="58" height="58" fill="url(#sl)"/>
+  </g>
+  <circle cx="52" cy="14" r="4" fill="#e0142c"/>
+</svg>

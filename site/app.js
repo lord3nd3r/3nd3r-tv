@@ -198,7 +198,7 @@
     const idx = channels.findIndex((c) => c.slug === last.slug);
     if (idx < 0) { box.hidden = true; return; }
     const ch = channels[idx];
-    const np = locate(ch, nowSec()).program;
+    const np = isLive(ch) ? { title: liveTitle(ch) } : locate(ch, nowSec()).program;
     box.hidden = false;
     box.innerHTML = '<button type="button" class="resume-btn" id="resumeBtn">' +
       '<img src="' + bugUrl(ch) + '" alt="" onerror="this.src=\'/bugs/default.svg\'">' +
@@ -470,6 +470,102 @@
     return ARCHIVE + encodeURIComponent(p.id) + "/" + p.file.split("/").map(encodeURIComponent).join("/");
   }
   function bugUrl(ch) { return "/bugs/" + ch.slug + ".svg"; }
+
+  // ---------- live streams (e.g. Vaughn Live 24/7 channels) ----------
+  // A channel with "type": "live_hls" plays a public HLS URL directly in the
+  // <video> element (hls.js, or natively on Safari). The viewer's browser
+  // fetches the stream straight from the stream host; nothing is relayed.
+  function isLive(ch) { return !!(ch && ch.type === "live_hls" && ch.hls); }
+  function liveTitle(ch) { return ch.live_title || ("LIVE: " + ch.name); }
+  let hls = null;          // current hls.js instance
+  let liveSlug = null;     // slug of the live channel currently attached
+  let liveRetryTimer = null;
+  let liveRetries = 0;
+
+  function stopLive() {
+    clearTimeout(liveRetryTimer);
+    liveRetryTimer = null;
+    if (hls) { try { hls.destroy(); } catch (e) {} hls = null; }
+    if (liveSlug) {
+      liveSlug = null;
+      try { video.pause(); video.removeAttribute("src"); video.load(); } catch (e) {}
+    }
+  }
+
+  function liveFailed(ch, why) {
+    if (liveSlug !== ch.slug || cur < 0 || channels[cur] !== ch) return;
+    console.warn("3nd3r TV: live stream problem on", ch.slug, why);
+    showStatic(liveRetries >= 2 ? "LIVE STREAM OFFLINE \u2013 RETRYING\u2026" : "LIVE STREAM BUFFERING\u2026");
+    liveRetries++;
+    clearTimeout(liveRetryTimer);
+    liveRetryTimer = setTimeout(() => {
+      liveRetryTimer = null;
+      if (cur >= 0 && channels[cur] === ch && tuned) { stopLive(); startLive(ch); }
+    }, Math.min(30000, 4000 * Math.max(1, liveRetries)));
+  }
+
+  function startLive(ch) {
+    if (liveSlug === ch.slug) return;
+    stopLive();
+    liveSlug = ch.slug;
+    loadedKey = "live|" + ch.slug;
+    video.dataset.offset = "0";
+    lastProgress = { t: 0, at: Date.now() };
+    loadStartedAt = Date.now();
+    playedSinceLoad = false;
+    const url = ch.hls;
+    if (window.Hls && window.Hls.isSupported()) {
+      const h = new window.Hls({ liveSyncDurationCount: 3, backBufferLength: 30 });
+      hls = h;
+      h.on(window.Hls.Events.MANIFEST_PARSED, () => { if (hls === h) video.play().catch(() => {}); });
+      h.on(window.Hls.Events.ERROR, (ev, data) => {
+        if (hls !== h || !data || !data.fatal) return;
+        if (data.type === window.Hls.ErrorTypes.MEDIA_ERROR && liveRetries < 2) {
+          liveRetries++;
+          try { h.recoverMediaError(); return; } catch (e) {}
+        }
+        liveFailed(ch, data.type + " " + data.details);
+      });
+      h.loadSource(url);
+      h.attachMedia(video);
+    } else if (video.canPlayType("application/vnd.apple.mpegurl")) {
+      video.src = url;
+      video.load();
+      video.play().catch(() => {});
+    } else {
+      showStatic("LIVE STREAM NOT SUPPORTED IN THIS BROWSER");
+    }
+  }
+
+  function tickLive(ch) {
+    if (liveSlug !== ch.slug) startLive(ch);
+    if (liveSlug === ch.slug && !liveRetryTimer) {
+      if (video.paused && video.readyState >= 2 && !video.ended) video.play().catch(() => {});
+      // Live playback that stops advancing for a while: reconnect.
+      if (!document.hidden && playedSinceLoad && Date.now() - lastProgress.at > 30000) {
+        lastProgress.at = Date.now();
+        liveFailed(ch, "stalled");
+      } else if (!document.hidden && !playedSinceLoad && Date.now() - loadStartedAt > 60000) {
+        loadStartedAt = Date.now();
+        liveFailed(ch, "never started");
+      }
+    }
+    updateLiveOsd(ch);
+    if (detailsOpen()) renderDetails();
+    if (guideOpen()) updateNowLine();
+  }
+
+  function updateLiveOsd(ch) {
+    $("clock").textContent = new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+    $("osdCh").textContent = "CH " + ch.number;
+    $("osdName").textContent = ch.name;
+    $("osdTitle").innerHTML = '<span class="badge live-badge">LIVE</span> ' + esc(liveTitle(ch));
+    $("osdYear").textContent = "";
+    $("osdRewind").hidden = true;
+    $("osdTimes").textContent = "LIVE \u00b7 24/7";
+    $("osdProgress").style.width = "100%";
+    $("osdNext").innerHTML = ch.page ? "<b>STREAMING FROM</b> &nbsp;" + esc(ch.source_name || "Vaughn Live") : "";
+  }
   function fmtClock(sec) {
     return new Date(sec * 1000).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
   }
@@ -495,6 +591,11 @@
 
   // Where is the channel at time t (unix seconds)?
   function locate(ch, t) {
+    if (isLive(ch)) {
+      // Live streams have no schedule: one "program" covering the whole guide window.
+      const start = Math.floor(t / 1800) * 1800 - 86400;
+      return { idx: 0, offset: t - start, start, end: start + 2 * 86400, program: { id: "live", file: "", title: liveTitle(ch), duration: 2 * 86400, year: null, rewind: false } };
+    }
     const total = ch.duration;
     let x = (t - epoch + (ch.offset || 0)) % total;
     if (x < 0) x += total;
@@ -640,6 +741,7 @@
   function seekToSchedule() {
     if (cur < 0) return;
     const ch = channels[cur];
+    if (isLive(ch)) return;
     const target = currentTarget(ch);
     const want = target.offset;
     if (isFinite(video.duration) && video.duration > 0 && want > video.duration - 1) {
@@ -678,6 +780,7 @@
   });
   video.addEventListener("playing", () => {
     if (!tuneTimer) hideStatic();
+    if (liveSlug) liveRetries = 0;
     lastProgress.at = Date.now();
   });
   video.addEventListener("timeupdate", () => {
@@ -692,8 +795,12 @@
       if (!playedSinceLoad || video.readyState < 3) lastProgress.at = Date.now();
     });
   });
-  video.addEventListener("error", () => { if (tuned && loadedKey) failCurrent("error"); });
+  video.addEventListener("error", () => {
+    if (cur >= 0 && isLive(channels[cur])) { if (tuned && liveSlug && !hls) liveFailed(channels[cur], "video error"); return; }
+    if (tuned && loadedKey) failCurrent("error");
+  });
   video.addEventListener("ended", () => {
+    if (cur >= 0 && isLive(channels[cur])) { if (tuned) liveFailed(channels[cur], "ended"); return; }
     if (tuned && cur >= 0) {
       const ch = channels[cur];
       const fin = loadedIndex();
@@ -731,6 +838,7 @@
   function tick(force) {
     if (!tuned || cur < 0 || tuneTimer) return;
     const ch = channels[cur];
+    if (isLive(ch)) { tickLive(ch); return; }
     const target = currentTarget(ch);
     loadProgram(ch, target, force);
     if (!video.paused && video.readyState >= 1) seekToSchedule();
@@ -787,6 +895,8 @@
     skip = null;
     early = null;
     loadedKey = null;
+    stopLive();
+    liveRetries = 0;
     const ch = channels[cur];
     $("bug").src = bugUrl(ch);
     $("bug").onerror = () => { $("bug").src = "/bugs/default.svg"; };
@@ -840,7 +950,7 @@
   function closeGuide() { $("guide").hidden = true; showOsd(); }
   function toggleGuide() { guideOpen() ? closeGuide() : openGuide(); }
 
-  const CATEGORY_ORDER = ["Classic TV", "Cartoons", "Educational & Vintage", "Star Trek", "Doctor Who", "Stargate", "Sci-Fi Series", "Reality", "Movies", "Anime"];
+  const CATEGORY_ORDER = ["Classic TV", "Cartoons", "Educational & Vintage", "Star Trek", "Doctor Who", "Stargate", "Sci-Fi Series", "Reality", "Movies", "Anime", "Live"];
   let guideCat = null;
   function catOf(ch) { return ch.category || "More"; }
   function guideCategories() {
@@ -897,7 +1007,7 @@
       }
       const ch = r.ch, ci = r.ci;
       const isCur = ci === cur;
-      const np = locate(ch, now).program;
+      const np = isLive(ch) ? { title: liveTitle(ch) } : locate(ch, now).program;
       gridRow++;
       const favOn = isFav(ch.slug);
       html += '<div class="g-chan' + (isCur ? " current" : "") + '" data-ch="' + ci + '" style="grid-row:' + gridRow + '"><div class="g-chan-in">' +
@@ -906,6 +1016,17 @@
         '<button type="button" class="g-star' + (favOn ? " fav-active" : "") + '" data-slug="' + esc(ch.slug) + '" aria-label="Toggle favorite" aria-pressed="' + (favOn ? "true" : "false") + '" title="Favorite">' + (favOn ? "&#9733;" : "&#9734;") + '</button>' +
         '<span class="np">' + esc(np.title) + "</span></div></div>";
       html += '<div class="g-row' + (isCur ? " current" : "") + '" data-ch="' + ci + '" style="grid-row:' + gridRow + ';grid-column: 2 / span ' + slots + '">';
+      if (isLive(ch)) {
+        // One cell per guide slot, so the LIVE title is visible wherever the guide is scrolled.
+        for (let s = 0; s < slots; s++) {
+          const left = s * SLOT * pps, width = SLOT * pps - 3;
+          html += '<div class="g-prog on g-live" data-ch="' + ci + '" style="left:' + left.toFixed(1) + "px;width:" + width.toFixed(1) + 'px" title="' + esc(liveTitle(ch)) + '">' +
+            '<span class="t"><span class="badge live-badge">LIVE</span> ' + esc(liveTitle(ch)) + "</span>" +
+            '<span class="m">Live 24/7 stream' + (ch.source_name ? " from " + esc(ch.source_name) : "") + "</span></div>";
+        }
+        html += "</div>";
+        continue;
+      }
       for (const pos of lineup(ch, guideStart, end)) {
         const a = Math.max(pos.start, guideStart), b = Math.min(pos.end, end);
         const left = (a - guideStart) * pps, width = (b - a) * pps - 3;
@@ -955,6 +1076,19 @@
     $("detName").textContent = ch.name;
     $("detBlurb").textContent = ch.blurb || "";
     const p = pos.program;
+    if (isLive(ch)) {
+      $("detNow").innerHTML = '<div class="lbl"><span class="badge live-badge">LIVE</span> ON NOW</div>' +
+        '<div class="ttl">' + esc(liveTitle(ch)) + "</div>" +
+        '<div class="tm"><span>Live 24/7 stream' + (ch.source_name ? " from " + esc(ch.source_name) : "") + "</span></div>";
+      $("detList").innerHTML = '<li class="on"><span class="when">LIVE</span><span>' + esc(liveTitle(ch)) + '</span><span class="dur">24/7</span></li>';
+      $("detLink").href = "/" + ch.slug;
+      $("detLink").textContent = "tv.3nd3r.net/" + ch.slug;
+      $("detArchive").href = ch.page || ch.hls;
+      $("detArchive").textContent = "Watch on " + (ch.source_name || "Vaughn Live");
+      syncFavUI();
+      return;
+    }
+    $("detArchive").textContent = "Now playing on archive.org";
     $("detNow").innerHTML = '<div class="lbl">ON NOW' + (p.rewind ? ' <span class="badge">REWIND</span>' : "") + "</div>" +
       '<div class="ttl">' + esc(p.title) + (p.year ? ' <span style="color:var(--muted);font-weight:normal">(' + esc(p.year) + ")</span>" : "") + "</div>" +
       '<div class="progress"><div class="progress-bar" style="width:' + ((pos.offset / p.duration) * 100).toFixed(2) + '%"></div></div>' +
@@ -1201,9 +1335,9 @@
   // ---------- boot ----------
   fetch("/channels.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => {
     data = d;
-    channels = d.channels.filter((c) => c.programs && c.programs.length);
+    channels = d.channels.filter((c) => (c.programs && c.programs.length) || isLive(c));
     epoch = d.epoch || 0;
-    const hours = channels.reduce((a, c) => a + c.duration, 0) / 3600;
+    const hours = channels.reduce((a, c) => a + (isLive(c) ? 0 : c.duration), 0) / 3600;
     $("landingStats").innerHTML = "<span>" + channels.length + " channels</span><span>&#9679;</span><span>" +
       Math.round(hours).toLocaleString() + " hours in rotation</span><span>&#9679;</span><span>24/7 synced schedule</span>";
     window._renderLandingChannels = function renderLandingChannels() {

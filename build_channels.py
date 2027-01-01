@@ -496,6 +496,27 @@ def main():
             channels.append(existing[ch["slug"]])
             continue
         print(f"[{ch['number']}] {ch['name']}", flush=True)
+        if ch.get("type") == "live_hls":
+            # Live stream channel (e.g. Vaughn Live). Nothing to fetch from
+            # archive.org; the browser plays the public HLS URL directly.
+            live = {
+                "number": str(ch["number"]).zfill(2),
+                "slug": ch["slug"],
+                "name": ch["name"],
+                "blurb": ch.get("blurb", ""),
+                "bug": "/bugs/" + ch["slug"] + ".svg",
+                "category": ch.get("category", "Live"),
+                "type": "live_hls",
+                "hls": ch["hls"],
+                "page": ch.get("page", ""),
+                "source_name": ch.get("source_name", ""),
+                "live_title": ch.get("live_title") or ch["name"],
+                "duration": 0,
+                "programs": [],
+            }
+            channels.append(live)
+            print(f"    live stream: {ch['hls']}", flush=True)
+            continue
         if ch.get("series"):
             programs = build_series_channel(ch, defaults, args.refresh)
         else:
